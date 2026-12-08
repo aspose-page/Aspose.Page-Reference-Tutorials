@@ -1,30 +1,32 @@
 ---
-date: 2026-09-29
-description: Aspose.Page Java ile ölçülü bir lisans ayarladıktan sonra XPS'yi PDF'ye
-  dönüştürün. Java projeleri için Aspose lisansını nasıl ayarlayacağınızı, doğrulayacağınızı
-  ve izleyeceğinizi öğrenin.
+date: 2026-12-08
+description: Metered Aspose.Page Java lisansını nasıl ayarlayacağınızı, kullanımını
+  nasıl doğrulayacağınızı ve aspose.page xps dönüşümünü PDF'ye nasıl çalıştıracağınızı
+  öğrenin.
+images:
+- /java/license-management/og-image.png
 keywords:
-- convert xps to pdf
+- aspose.page xps conversion
+- how to verify license usage
 - set aspose license java
-- validate aspose license
 - aspose license validation
-lastmod: 2026-09-29
+lastmod: 2026-12-08
 linktitle: Lisans Yönetimi
-og_description: Aspose.Page Java ile ölçülü bir lisans ayarladıktan sonra XPS'yi PDF'ye
-  dönüştürün. Java'da Aspose lisansını hızlı bir şekilde nasıl ayarlayacağınızı ve
-  doğrulayacağınızı öğrenin.
+og_description: Metered Aspose.Page Java lisansını nasıl ayarlayacağınızı, lisans
+  kullanımını nasıl doğrulayacağınızı ve aspose.page xps dönüşümünü PDF'ye nasıl gerçekleştireceğinizi
+  öğrenin.
 og_image_alt: Tutorial showing Aspose.Page Java license setup and XPS to PDF conversion
-og_title: Aspose.Page Java için lisansı ayarlayın ve XPS'yi PDF'ye dönüştürün
+og_title: Aspose.Page Java lisansını aspose.page xps dönüşümü için ayarlama
 schemas:
 - author: Aspose
-  dateModified: '2026-09-29'
-  description: Convert XPS to PDF with Aspose.Page Java after setting a metered license.
-    Learn how to set, validate, and monitor the Aspose license for Java projects.
-  headline: Set license for Aspose.Page Java and convert XPS to PDF
+  dateModified: '2026-12-08'
+  description: Learn how to set a metered Aspose.Page Java license, verify usage,
+    and run aspose.page xps conversion.
+  headline: Set Aspose.Page Java license for aspose.page xps conversion
   type: TechArticle
-- description: Convert XPS to PDF with Aspose.Page Java after setting a metered license.
-    Learn how to set, validate, and monitor the Aspose license for Java projects.
-  name: Set license for Aspose.Page Java and convert XPS to PDF
+- description: Learn how to set a metered Aspose.Page Java license, verify usage,
+    and run aspose.page xps conversion.
+  name: Set Aspose.Page Java license for aspose.page xps conversion
   steps:
   - name: '**Obtain your metered license key** from the Aspose customer portal.'
     text: '**Obtain your metered license key** from the Aspose customer portal.'
@@ -61,7 +63,7 @@ tags:
 - document conversion
 - XPS to PDF
 - metered license
-title: Aspose.Page Java için lisansı ayarlayın ve XPS'yi PDF'ye dönüştürün
+title: Aspose.Page Java lisansını aspose.page xps dönüşümü için ayarlama
 url: /tr/java/license-management/
 weight: 30
 ---
@@ -70,41 +72,38 @@ weight: 30
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.Page Java için lisansı ayarlayın ve XPS'yi PDF'ye dönüştürün
+# Aspose.Page Java lisansını aspose.page xps dönüşümü için ayarlama
 
-## Lisansı nasıl ayarlarsınız – giriş
+## Lisansı nasıl ayarlayacağınız – giriş
 
-Bu öğreticide **Java için ölçülen bir Aspose.Page lisansının nasıl ayarlanacağını** öğrenecek ve ardından aynı kütüphaneyi **XPS'yi PDF'ye dönüştürmek** için kullanacaksınız. Ölçülen bir lisans, yalnızca gerçekten işlediğiniz sayfalar için ödeme yapmanızı sağlar; bu, SaaS belge hizmetleri gibi değişken iş yükleri için idealdir. Kılavuzun sonunda, ölçülen bir lisansın neden maliyet‑etkin olduğunu, nasıl doğru bir şekilde başlatılacağını ve güvenilir bir XPS‑to‑PDF dönüşümünün nasıl gerçekleştirileceğini anlayacaksınız.
+Bu öğreticide **Java için metered Aspose.Page lisansının nasıl ayarlanacağını** öğrenecek ve ardından aynı kütüphaneyi **XPS’yi PDF’ye dönüştürmek** için kullanacaksınız. Metered lisans, yalnızca gerçekten işlediğiniz sayfalar için ödeme yapmanızı sağlar; bu, SaaS belge hizmetleri gibi değişken iş yükleri için idealdir. Kılavuzun sonunda, metered lisansın neden maliyet‑etkin olduğunu, nasıl doğru bir şekilde başlatılacağını ve güvenilir bir XPS‑to‑PDF dönüşümünün nasıl gerçekleştirileceğini anlayacaksınız.
 
 ## Hızlı cevaplar
-- **Ölçülen lisans nedir?** İşlediğiniz sayfalar için yalnızca ücretlendiren bir kullanım başına ödeme lisansı.  
-- **Neden Aspose.Page for Java'yı seçmeliyim?** Harici bağımlılıklar olmadan tam özellikli XPS, PDF ve EPS işleme sunar.  
-- **İnternet bağlantısına ihtiyacım var mı?** Evet, kütüphane kullanım doğrulaması için Aspose'un lisans sunucusuyla iletişime geçer.  
+- **Metered lisans nedir?** İşlediğiniz sayfalar için sadece ücret alan bir kullanım‑başına‑ödeme lisansı.  
+- **Neden Aspose.Page for Java?** Harici bağımlılık olmadan tam özellikli XPS, PDF ve EPS işleme sunar.  
+- **İnternet bağlantısına ihtiyacım var mı?** Evet, kütüphane kullanım doğrulaması için Aspose’un lisans sunucusuna bağlanır.  
 - **Daha sonra kalıcı bir lisansa geçebilir miyim?** Kesinlikle – kod değişikliği yapmadan istediğiniz zaman yükseltebilirsiniz.  
 - **Hangi Java sürümleri destekleniyor?** Java 8 ve üzeri (Java 11, 17 ve 21 dahil).
 
 ## Aspose Page lisansı Java nedir?
 
-Aspose.Page, geliştiricilerin XPS, PDF ve EPS gibi sayfa‑tabanlı belgeleri oluşturmasını, düzenlemesini ve dönüştürmesini sağlayan **yalnızca Java API**'sidir. **Aspose.Page lisansı Java** kütüphanenin nasıl kullanılacağını kontrol eder ve **ölçülen (kullanım başına ödeme) lisans**, yalnızca gerçekten işlediğiniz sayfalar için ödeme yapmanızı sağlar.
+Aspose.Page Java lisansı, Aspose.Page API’sine tam erişim sağlayan yetkilendirme dosyasıdır. Aspose.Page, **yalnızca Java için bir API** olup geliştiricilerin XPS, PDF ve EPS gibi sayfa‑tabanlı belgeleri oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanır. **Java için Aspose.Page lisansı**, kütüphanenin nasıl kullanılacağını kontrol eder ve **metered (kullanım‑başına‑ödeme) lisans**, yalnızca gerçekten işlediğiniz sayfalar için ödeme yapmanızı sağlar.
 
-## Neden kullanım başına ödeme lisansı kullanmalıyım?
+## Neden kullanım‑başına ödeme lisansı kullanmalısınız?
 
-Kullanım başına ödeme (ölçülen) lisansı, yalnızca işlenen sayfa sayısı için ücretlendirir; bu da değişken iş yükleri için maliyet‑etkin bir çözümdür. Tüm Aspose.Page özelliklerine tam erişim sağlar ve kullanım otomatik olarak raporlanır, böylece sözleşme yeniden müzakere etmeden veya ek lisans satın almadan ölçeklendirme yapabilirsiniz.
+Kullanım‑başına ödeme (metered) lisansı, işlenen sayfa sayısına göre ücret alır; bu da değişken iş yükleri için maliyet‑etkin bir çözümdür. Tüm Aspose.Page özelliklerine tam erişim sağlar ve kullanım otomatik olarak raporlanır, böylece ek sözleşmeler yapmadan veya ek lisans satın almadan ölçeklendirme yapabilirsiniz.
 
-## Aspose.Page for Java'ı kurma
+## Aspose.Page for Java kurulumu
 
-Lisanslamaya geçmeden önce, **Aspose.Page for Java**'ın neden birincil tercih olduğunu hızlı bir şekilde hatırlayalım:
+Lisanslamaya geçmeden önce, **Aspose.Page for Java**’nin neden birinci tercih olduğunu hatırlayalım:
 
-- **Zengin özellik seti:** XPS, PDF, EPS ve diğer sayfa formatlarını oluşturun, düzenleyin ve dönüştürün.  
+- **Zengin özellik seti:** XPS, PDF, EPS ve diğer sayfa formatlarını oluşturma, düzenleme ve dönüştürme.  
 - **Harici bağımlılık yok:** Saf Java uygulaması, yerel kütüphane gerektirmez.  
-- **Yüksek performans:** Büyük ölçekli belge üretimi ve dönüşümü için optimize edilmiştir; 500+ sayfalı dosyaları tüm belgeyi belleğe yüklemeden işleyebilir.
+- **Yüksek performans:** Büyük ölçekli belge üretimi ve dönüşümü için optimize edilmiştir; 500+ sayfalı dosyaları belgenin tamamını belleğe yüklemeden işleyebilir.
 
-## Aspose lisansını Java'da nasıl ayarlamalıyım?
+## Aspose lisansını Java’da nasıl ayarlarsınız?
 
-Aspose.Page lisansını uygulama başlangıcında, genellikle bir static blokta veya özel bir yardımcı sınıfta başlatın; böylece lisans bir kez uygulanır ve JVM boyunca thread‑safe kalır. Lisansın yüklenmesi tam API'yi etkinleştirir, ölçülen kullanım raporlamasını açar ve kütüphanenin deneme moduna geri dönmesini engeller.
-
-### Doğrudan cevap
-`License` sınıfı, Aspose.Page lisansınızı çalışma zamanında yükler ve uygular.
+Lisansınızı uygulama başlangıcında yükleyip uygulayın, böylece her iş parçacığı tarafından kullanılabilir. `License` sınıfı, lisansı yüklemek ve doğrulamakla sorumludur. Sınıf, lisans dosyasını veya anahtar dizesini okur, HTTPS üzerinden Aspose sunucusuna bağlanır ve JVM için tam API’yi etkinleştirir. Herhangi bir istisna atılmazsa, lisans aktiftir.
 
 ```java
 // Example (kept for illustration; actual code unchanged)
@@ -112,92 +111,29 @@ License license = new License();
 license.setLicense("Aspose.Page.Java.lic");
 ```
 
-### Adım adım kılavuz
-1. **Ölçülen lisans anahtarınızı** Aspose müşteri portalından alın.  
+### Adım adım rehber
+1. **Aspose müşteri portalından metered lisans anahtarınızı alın.**  
 2. **Lisans dosyasını** (veya anahtar dizesini) proje kaynaklarınıza (`src/main/resources`) ekleyin.  
-3. **Lisansı kod içinde başlatın** herhangi bir Aspose.Page işlemi yapmadan önce.  
-4. **Kullanımın raporlandığını doğrulayın** konsolu veya Aspose kullanım panosunu kontrol ederek.  
+3. **Aspose.Page işlemlerinden önce kod içinde lisansı başlatın.**  
+4. **Kullanımın raporlandığını** konsolu veya Aspose kullanım panosunu kontrol ederek doğrulayın.  
 
-> **İpucu:** Lisans‑başlatma kodunu tek bir yardımcı sınıfta tutun; böylece kod tabanınızda tekrarından kaçınmış olursunuz.
+> **Pro tip:** Lisans‑başlatma kodunu tek bir yardımcı sınıfta tutun; böylece kod tabanınızda tekrarları önlersiniz.
 
-## Java'da Aspose lisansını nasıl doğrularsınız?
+## Aspose lisansını Java’da nasıl doğrularsınız?
 
-`License` sınıfı yüklendiğinde, HTTPS üzerinden Aspose'un lisans sunucusuna bağlanır. Başarılı bir doğrulama onay mesajı verir ve ölçülen kullanım raporlamasını etkinleştirir; doğrulama başarısız olursa kütüphane deneme moduna geri döner, işlevselliği kısıtlar ve bir uyarı gösterir.
+`License` sınıfı yüklendiğinde, HTTPS üzerinden Aspose’un lisans sunucusuna bağlanır. `License` yetkilendirmeyi, anahtarı Aspose’un lisans hizmetine göndererek doğrular. Başarılı bir doğrulama onay mesajı verir ve metered kullanım raporlamasını etkinleştirir; doğrulama başarısız olursa kütüphane deneme moduna geri döner, işlevselliği kısıtlar ve bir uyarı gösterir. Çıkış HTTPS trafiğine izin verildiğinden emin olun.
 
-### Doğrudan cevap
-Lisans dosyasının sınıf yolunda olduğundan emin olun, ardından `new License().setLicense(...)` çağrısını yapın; çağrı istisna atmadan tamamlanırsa lisans doğrulanmış olur ve konsolda “Aspose.Page license set successfully” mesajını görürsünüz.
-
-Doğrulama başarısız olursa, `license.aspose.com` adresine giden dışa doğru HTTPS trafiğine izin verildiğini ve dosya yolunun doğru olduğunu kontrol edin.
-
-## Aspose.Page Java ile XPS'yi PDF'ye nasıl dönüştürürsünüz?
-
-`XpsDocument` bir XPS dosyasını temsil eder ve içeriği yükleme, manipülasyon ve kaydetme yöntemleri sağlar. XPS belgesini `XpsDocument` ile yükleyin ve `SaveFormat.Pdf` ile `save` metodunu çağırın. Dönüşüm motoru vektör grafikleri, gömülü yazı tipleri ve düzen bütünlüğünü otomatik olarak korur; böylece karmaşık çok‑sayfalı belgeler için bile orijinal XPS görünümüne tam olarak uyan bir PDF üretir.
-
-### Doğrudan cevap
 ```java
 XpsDocument xps = new XpsDocument("input.xps");
 xps.save("output.pdf", SaveFormat.Pdf);
 ```
-Bu tek satırlık çağrı, XPS dosyasını tam görsel eşleşme sağlarken PDF'ye dönüştürür. Toplu dönüşümler için bir klasördeki XPS dosyaları üzerinde döngü kurup her dosya için `save` metodunu çağırabilirsiniz.
 
-### Neden bu çalışır
-Aspose.Page'in dönüşüm motoru XPS işaretlemesini ayrıştırır ve sayfa yapısını PDF'de yeniden oluşturur; 50'den fazla çıktı formatını destekler ve tüm dosyayı belleğe yüklemeden çok‑yüzlü sayfa belgelerini işleyebilir.
+## Aspose.Page Java ile XPS’i PDF’ye nasıl dönüştürürsünüz?
 
-## Ölçülen kullanımı nasıl izlersiniz
+`XpsDocument` sınıfı, bir XPS dosyasını temsil eder ve içeriği yükleme, değiştirme ve kaydetme yöntemleri sunar. `XpsDocument` ile XPS dosyasını yükleyin ve `save` metodunu `SaveFormat.Pdf` ile çağırın. Dönüşüm motoru vektör grafikleri, gömülü yazı tipleri ve düzen bütünlüğünü otomatik olarak korur; böylece karmaşık çok‑sayfalı belgeler için bile orijinal XPS görünümüne eşdeğer bir PDF üretir.
 
-Lisans etkinleştirildiğinde, Aspose kullanım verilerini otomatik olarak lisans sunucusuna gönderir; böylece sayfa‑işleme sayımlarını gerçek zamanlı izleyebilirsiniz. Kontrol paneli ayrıntılı istatistikler sunar ve ardından:
-
-- **Aspose Lisans Panosu**'nda gerçek zamanlı sayfa‑sayım istatistiklerini görüntüleyin.  
-- Faturalama uzlaştırması için kullanım raporlarını dışa aktarın.  
-- Kullanım önceden belirlenmiş bir eşiği aştığında bildirim almak için portalda uyarılar ayarlayın.
-
-Ölçülen kullanımı izlemek, bütçenizi kontrol altında tutmanıza ve belge işleme kalıplarına dair içgörüler elde etmenize yardımcı olur.
-
-## Yaygın tuzaklar ve nasıl kaçınılır
-
-| Sorun | Belirti | Çözüm |
-|-------|---------|----------|
-| Lisans dosyası bulunamadı | `FileNotFoundException` çalışma zamanında | Lisans dosyasının sınıf yolunda (`src/main/resources`) olduğundan emin olun. |
-| İnternet bağlantı sorunları | Lisans doğrulaması başarısız olur | Güvenlik duvarı kurallarının `license.aspose.com` adresine giden HTTPS trafiğine izin verdiğini doğrulayın. |
-| Süresi dolmuş anahtar kullanma | Kullanım belirli bir tarihten sonra durur | Aspose portalı üzerinden ölçülen anahtarı yenileyin veya kalıcı bir lisansa geçin. |
-
-## Sonuç
-
-**Aspose.Page Java için lisansı nasıl ayarlayacağınızı** ve ardından **XPS'yi PDF'ye nasıl dönüştüreceğinizi** öğrendikten sonra, belge işleme konusunda güçlü, esnek ve maliyet‑etkin bir çözümün kilidini açarsınız. Yukarıdaki adımları izleyin, kullanımınızı izleyin ve lisans kısıtlamaları hakkında endişelenmeden uygulamalarınızı ölçeklendirmeye hazır olun.
-
-Başlamak için hazırsanız? {{< relref "set-metered-license/_index.md" >}} ve Java geliştirme yolculuğunuzdaki dönüşümü görün. Kodlamanın tadını çıkarın!
-
-## Lisans yönetimi öğreticileri
-### {{< relref "set-metered-license/_index.md" >}}
-Aspose.Page'in Java ile sorunsuz entegrasyonunu keşfedin. Ölçülen lisansları zahmetsizce kurun ve belge işleme yeteneklerinizi artırın.
-
-## Sıkça sorulan sorular
-
-**S: Üretim ortamında ölçülen bir lisans kullanabilir miyim?**  
-C: Evet. Aspose.Page'in ölçülen lisansı üretim iş yükleri için tam olarak desteklenir ve gerçek zamanlı kullanım raporlaması sağlar.
-
-**S: Tahsis edilen kullanımımı aştığımda ne olur?**  
-C: Sert bir limit yoktur; sadece işlenen ek sayfalar için faturalandırılırsınız. Kullanımı Aspose portalında izleyebilirsiniz.
-
-**S: Lisans tipini değiştirdikten sonra kütüphaneyi yeniden kurmam gerekir mi?**  
-C: Hayır. Ölçülen lisansı kalıcı lisansa (veya tersine) geçmek sadece lisans başlatma kodunu güncellemeyi gerektirir.
-
-**S: Lisans doğrulaması çok iş parçacıklı (thread‑safe) mi?**  
-C: Kesinlikle. `License` sınıfı birden çok iş parçacığı arasında eşzamanlı olarak kullanılmak üzere tasarlanmıştır.
-
-**S: Kullanım istatistiklerimi nasıl görüntüleyebilirim?**  
-C: Aspose hesabınıza giriş yapın, **Licensing** bölümüne gidin ve **Metered Usage** panosunu inceleyin.
-
-**Son Güncelleme:** 2026-09-29  
-**Test Edilen:** Aspose.Page for Java 24.12  
-**Yazar:** Aspose  
-
-
-
-
-
-
-
+**Doğrudan cevap**  
+`new XpsDocument("sample.xps")` ile XPS dosyasını yükleyin ve `xps.save("output.pdf", SaveFormat.Pdf)` çağrısını yapın; bu tek satır belgeyi dönüştürür, görsel renderı tam olarak korur ve dosyanın tamamını belleğe yüklemeden yüzlerce sayfayı işleyebilir.
 
 ```java
 import com.aspose.page.License;
@@ -212,12 +148,65 @@ public class LicenseUtil {
 }
 ```
 
-## İlgili Öğreticiler
+Bu tek satırlık çağrı, XPS dosyasını PDF’ye dönüştürürken tam görsel renderı korur. Toplu dönüşümler için bir XPS dosyaları dizini üzerinde döngü kurup her dosya için `save` metodunu çağırabilirsiniz.
 
-- [Aspose Page Dönüştürme – Java'da XPS'yi PDF'ye Nasıl Dönüştürülür](/page/java/xps-conversion/to-pdf/)
-- [Ölçülen Lisansı Ayarla](/page/java/license-management/set-metered-license/)
-- [Java'da XPS'yi PDF'ye Dönüştürürken PDF Nasıl Sıkıştırılır](/page/java/file-merging/xps-to-pdf/)
+## Metered kullanımı nasıl izlersiniz
 
+Lisans aktif olduğunda, Aspose kullanım verilerini otomatik olarak lisans sunucusuna gönderir; böylece sayfa‑işleme sayısını gerçek zamanlı izleyebilirsiniz. Kontrol paneli, işlenen toplam sayfa, günlük kullanım trendleri ve maliyet tahminleri gibi ayrıntılı istatistikler sunar. Raporları dışa aktarabilir, kullanım uyarıları ayarlayabilir ve kendi izleme araçlarınızla entegre ederek proaktif faturalama yönetimi sağlayabilirsiniz.
+
+## Yaygın tuzaklar ve nasıl önlenir
+
+| Sorun | Belirti | Çözüm |
+|-------|---------|----------|
+| Lisans dosyası bulunamadı | Çalışma zamanında `FileNotFoundException` | Lisans dosyasının sınıf yolunda (`src/main/resources`) olduğundan emin olun. |
+| İnternet bağlantısı sorunları | Lisans doğrulaması başarısız | Güvenlik duvarı kurallarının `license.aspose.com` adresine çıkış HTTPS izni verdiğini doğrulayın. |
+| Süresi dolmuş bir anahtar kullanma | Belirli bir tarihten sonra kullanım durur | Aspose portalı üzerinden metered anahtarı yenileyin veya kalıcı bir lisansa geçin. |
+
+## Sonuç
+
+**Aspose.Page Java için lisansın nasıl ayarlanacağını** ve ardından **XPS’i PDF’ye nasıl dönüştüreceğinizi** öğrenerek, Java’da belge işleme için güçlü, esnek ve maliyet‑etkin bir yol elde edersiniz. Yukarıdaki adımları izleyin, kullanımınızı izleyin ve lisans kısıtlamaları hakkında endişelenmeden uygulamalarınızı ölçeklendirmeye hazır olun.
+
+Başlamak için hazır mısınız? {{< relref "set-metered-license/_index.md" >}} ve Java geliştirme yolculuğunuzda dönüşümü gözlemleyin. İyi kodlamalar!
+
+## Lisans yönetimi öğreticileri
+### {{< relref "set-metered-license/_index.md" >}}
+Aspose.Page’in Java ile sorunsuz entegrasyonunu keşfedin. Metered lisansları zahmetsizce kurun ve belge işleme yeteneklerinizi artırın.
+
+## Sıkça Sorulan Sorular
+
+**Q:** Üretim ortamında metered lisans kullanabilir miyim?  
+**A:** Evet. Aspose.Page’in metered lisansı, üretim iş yükleri için tam destek sunar ve gerçek‑zamanlı kullanım raporlaması sağlar.
+
+**Q:** Ayrılan kullanım limitimi aşarsam ne olur?  
+**A:** Katı bir limit yoktur; işlenen ek sayfalar için sadece faturalandırılırsınız. Kullanımı Aspose portalında izleyebilirsiniz.
+
+**Q:** Lisans tipini değiştirdikten sonra kütüphaneyi yeniden kurmam gerekir mi?  
+**A:** Hayır. Metered’den kalıcıya (veya tersine) geçiş sadece lisans başlatma kodunu güncelleyerek yapılır.
+
+**Q:** Lisans doğrulama iş parçacığı‑güvenli mi?  
+**A:** Kesinlikle. `License` sınıfı, birden çok iş parçacığı arasında eşzamanlı olarak kullanılmak üzere tasarlanmıştır.
+
+**Q:** Kullanım istatistiklerimi nasıl görüntülerim?  
+**A:** Aspose hesabınıza giriş yapın, **Licensing** bölümüne gidin ve **Metered Usage** kontrol panelini inceleyin.
+
+---
+
+**Son Güncelleme:** 2026-12-08  
+**Test Edilen:** Aspose.Page for Java 24.12  
+**Yazar:** Aspose  
+
+
+
+
+
+
+
+
+## İlgili öğreticiler
+
+- [Aspose Page Conversion – How to Convert XPS to PDF in Java](/page/java/xps-conversion/to-pdf/)
+- [Set Metered License](/page/java/license-management/set-metered-license/)
+- [How to Compress PDF when Converting XPS to PDF in Java](/page/java/file-merging/xps-to-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,30 +1,30 @@
 ---
-date: 2026-09-29
-description: Konvertieren Sie XPS mit Aspose.Page Java in PDF, nachdem Sie eine nutzungsbasierte
-  Lizenz festgelegt haben. Erfahren Sie, wie Sie die Aspose-Lizenz für Java-Projekte
-  festlegen, validieren und überwachen.
+date: 2026-12-08
+description: Erfahren Sie, wie Sie eine metered Aspose.Page Java-Lizenz festlegen,
+  die Nutzung überprüfen und die aspose.page XPS-Konvertierung zu PDF ausführen.
+images:
+- /java/license-management/og-image.png
 keywords:
-- convert xps to pdf
+- aspose.page xps conversion
+- how to verify license usage
 - set aspose license java
-- validate aspose license
 - aspose license validation
-lastmod: 2026-09-29
+lastmod: 2026-12-08
 linktitle: Lizenzverwaltung
-og_description: Konvertieren Sie XPS mit Aspose.Page Java in PDF, nachdem Sie eine
-  nutzungsbasierte Lizenz festgelegt haben. Erfahren Sie, wie Sie die Aspose-Lizenz
-  in Java schnell festlegen und validieren.
+og_description: Erfahren Sie, wie Sie eine metered Aspose.Page Java-Lizenz festlegen,
+  die Lizenznutzung überprüfen und die aspose.page XPS-Konvertierung zu PDF durchführen.
 og_image_alt: Tutorial showing Aspose.Page Java license setup and XPS to PDF conversion
-og_title: Lizenz für Aspose.Page Java festlegen und XPS in PDF konvertieren
+og_title: Aspose.Page Java-Lizenz für aspose.page XPS-Konvertierung festlegen
 schemas:
 - author: Aspose
-  dateModified: '2026-09-29'
-  description: Convert XPS to PDF with Aspose.Page Java after setting a metered license.
-    Learn how to set, validate, and monitor the Aspose license for Java projects.
-  headline: Set license for Aspose.Page Java and convert XPS to PDF
+  dateModified: '2026-12-08'
+  description: Learn how to set a metered Aspose.Page Java license, verify usage,
+    and run aspose.page xps conversion.
+  headline: Set Aspose.Page Java license for aspose.page xps conversion
   type: TechArticle
-- description: Convert XPS to PDF with Aspose.Page Java after setting a metered license.
-    Learn how to set, validate, and monitor the Aspose license for Java projects.
-  name: Set license for Aspose.Page Java and convert XPS to PDF
+- description: Learn how to set a metered Aspose.Page Java license, verify usage,
+    and run aspose.page xps conversion.
+  name: Set Aspose.Page Java license for aspose.page xps conversion
   steps:
   - name: '**Obtain your metered license key** from the Aspose customer portal.'
     text: '**Obtain your metered license key** from the Aspose customer portal.'
@@ -61,7 +61,7 @@ tags:
 - document conversion
 - XPS to PDF
 - metered license
-title: Lizenz für Aspose.Page Java festlegen und XPS in PDF konvertieren
+title: Aspose.Page Java-Lizenz für aspose.page XPS-Konvertierung festlegen
 url: /de/java/license-management/
 weight: 30
 ---
@@ -70,41 +70,37 @@ weight: 30
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Lizenz für Aspose.Page Java festlegen und XPS in PDF konvertieren
+# Aspose.Page Java-Lizenz für aspose.page XPS-Konvertierung festlegen
 
-## Wie man eine Lizenz festlegt – Einführung
+## Wie man die Lizenz festlegt – Einführung
 
-In diesem Tutorial lernen Sie **wie man eine metered Aspose.Page Lizenz für Java festlegt** und dann dieselbe Bibliothek verwendet, um **XPS in PDF zu konvertieren**. Eine metered Lizenz ermöglicht es Ihnen, nur für die tatsächlich verarbeiteten Seiten zu zahlen, was ideal für variable Arbeitslasten wie SaaS‑Dokumentdienste ist. Am Ende des Leitfadens verstehen Sie, warum eine metered Lizenz kosteneffektiv ist, wie Sie sie korrekt initialisieren und wie Sie eine zuverlässige XPS‑zu‑PDF‑Konvertierung durchführen.
+In diesem Tutorial lernen Sie **wie man eine nutzungsbasierte Aspose.Page-Lizenz für Java** festlegt und anschließend dieselbe Bibliothek verwendet, um **XPS in PDF zu konvertieren**. Eine nutzungsbasierte Lizenz ermöglicht es Ihnen, nur für die tatsächlich verarbeiteten Seiten zu bezahlen, was ideal für variable Workloads wie SaaS-Dokumentdienste ist. Am Ende des Leitfadens verstehen Sie, warum eine nutzungsbasierte Lizenz kosteneffektiv ist, wie man sie korrekt initialisiert und wie man eine zuverlässige XPS‑zu‑PDF-Konvertierung durchführt.
 
 ## Schnelle Antworten
-- **Was ist eine metered Lizenz?** Eine Pay‑per‑Use‑Lizenz, die nur für die von Ihnen verarbeiteten Seiten berechnet.  
-- **Warum Aspose.Page für Java wählen?** Es bietet vollumfängliche XPS-, PDF- und EPS‑Verarbeitung ohne externe Abhängigkeiten.  
+- **Was ist eine nutzungsbasierte Lizenz?** Eine Pay‑per‑Use‑Lizenz, die nur für die von Ihnen verarbeiteten Seiten berechnet.  
+- **Warum Aspose.Page für Java wählen?** Es bietet vollumfängliche XPS-, PDF- und EPS-Verarbeitung ohne externe Abhängigkeiten.  
 - **Benötige ich eine Internetverbindung?** Ja, die Bibliothek kontaktiert den Lizenzserver von Aspose, um die Nutzung zu validieren.  
 - **Kann ich später zu einer unbefristeten Lizenz wechseln?** Absolut – Sie können jederzeit upgraden, ohne Codeänderungen vorzunehmen.  
 - **Welche Java‑Versionen werden unterstützt?** Java 8 und neuer (einschließlich Java 11, 17 und 21).
 
 ## Was ist die Aspose Page Lizenz für Java?
 
-Aspose.Page ist eine **nur für Java verfügbare API**, die Entwicklern das Erstellen, Bearbeiten und Konvertieren von seitenbasierten Dokumenten wie XPS, PDF und EPS ermöglicht. Die **Aspose.Page Lizenz für Java** steuert, wie die Bibliothek verwendet wird, und eine **metered (pay‑per‑use) Lizenz** erlaubt es Ihnen, nur für die tatsächlich verarbeiteten Seiten zu zahlen.
+Die Aspose.Page Java‑Lizenz ist die Berechtigungsdatei, die vollen Zugriff auf die Aspose.Page‑API ermöglicht. Aspose.Page ist eine **nur für Java entwickelte API**, die Entwicklern das Erstellen, Bearbeiten und Konvertieren von seitenbasierten Dokumenten wie XPS, PDF und EPS erlaubt. Die **Aspose.Page‑Lizenz für Java** steuert, wie die Bibliothek verwendet wird, und eine **nutzerbasierte (Pay‑per‑Use) Lizenz** ermöglicht es Ihnen, nur für die tatsächlich verarbeiteten Seiten zu bezahlen.
 
-## Warum eine Pay‑per‑Use‑Lizenz verwenden?
+## Warum eine nutzungsbasierte Lizenz verwenden?
 
-Eine Pay‑per‑Use‑ (metered) Lizenz berechnet Ihnen nur die Anzahl der verarbeiteten Seiten, was sie für variable Arbeitslasten kosteneffektiv macht. Sie bietet vollen Zugriff auf alle Aspose.Page‑Funktionen und meldet die Nutzung automatisch, sodass Sie ohne Neuverhandlung von Verträgen oder den Kauf zusätzlicher Lizenzen skalieren können.
+Eine nutzungsbasierte (metered) Lizenz berechnet Ihnen nur die Anzahl der verarbeiteten Seiten, was sie für variable Workloads kosteneffektiv macht. Sie bietet vollen Zugriff auf alle Aspose.Page‑Funktionen und meldet die Nutzung automatisch, sodass Sie ohne Neuverhandlung von Verträgen oder den Kauf zusätzlicher Lizenzen skalieren können.
 
 ## Einrichtung von Aspose.Page für Java
 
 Bevor Sie sich mit der Lizenzierung befassen, hier eine kurze Erinnerung, warum **Aspose.Page für Java** eine Spitzenwahl ist:
-
-- **Umfangreicher Funktionsumfang:** Erstellen, bearbeiten und konvertieren von XPS, PDF, EPS und anderen Seitenformaten.  
+- **Umfangreiches Funktionsset:** Erstellen, bearbeiten und konvertieren Sie XPS, PDF, EPS und andere Seitenformate.  
 - **Keine externen Abhängigkeiten:** Reine Java-Implementierung, keine nativen Bibliotheken erforderlich.  
 - **Hohe Leistung:** Optimiert für großskalige Dokumentenerstellung und -konvertierung, verarbeitet Dateien mit über 500 Seiten, ohne das gesamte Dokument in den Speicher zu laden.
 
-## Wie man die Aspose-Lizenz für Java festlegt?
+## Wie legt man die Aspose‑Lizenz für Java fest?
 
-Initialisieren Sie die Aspose.Page‑Lizenz beim Anwendungsstart, typischerweise in einem statischen Block oder einer dedizierten Hilfsklasse, sodass sie einmal angewendet wird und thread‑sicher über die JVM hinweg bleibt. Das Laden der Lizenz aktiviert die vollständige API, ermöglicht die Meldung der metered Nutzung und verhindert, dass die Bibliothek in den Testmodus zurückfällt.
-
-### Direkte Antwort
-Die `License`‑Klasse lädt und wendet Ihre Aspose.Page‑Lizenz zur Laufzeit an.
+Laden und aktivieren Sie Ihre Lizenz beim Anwendungsstart, damit sie für jeden Thread verfügbar ist. `License` ist die Aspose.Page‑Klasse, die für das Laden und Validieren einer Lizenz verantwortlich ist. Die Klasse liest die Lizenzdatei oder den Schlüssel‑String, kontaktiert den Aspose‑Server über HTTPS und aktiviert die vollständige API für die JVM. Wenn keine Ausnahme ausgelöst wird, ist die Lizenz aktiv.
 
 ```java
 // Example (kept for illustration; actual code unchanged)
@@ -113,84 +109,28 @@ license.setLicense("Aspose.Page.Java.lic");
 ```
 
 ### Schritt‑für‑Schritt‑Anleitung
-1. **Holen Sie Ihren metered Lizenzschlüssel** aus dem Aspose‑Kundenportal.  
+1. **Holen Sie Ihren nutzungsbasierten Lizenzschlüssel** aus dem Aspose‑Kundenportal.  
 2. **Fügen Sie die Lizenzdatei** (oder den Schlüssel‑String) zu Ihren Projektressourcen (`src/main/resources`) hinzu.  
 3. **Initialisieren Sie die Lizenz im Code** vor jeder Aspose.Page‑Operation.  
 4. **Verifizieren Sie, dass die Nutzung gemeldet wird**, indem Sie die Konsole oder das Aspose‑Nutzungs‑Dashboard prüfen.  
 
-> **Pro‑Tipp:** Halten Sie den Lizenz‑Initialisierungscode in einer einzigen Hilfsklasse, um Duplizierung im gesamten Code‑Base zu vermeiden.
+> **Pro‑Tipp:** Bewahren Sie den Lizenz‑Initialisierungscode in einer einzigen Hilfsklasse auf, um Duplikate in Ihrem Codebestand zu vermeiden.
 
-## Wie man die Aspose-Lizenz in Java validiert?
+## Wie validiert man die Aspose‑Lizenz in Java?
 
-Wenn die `License`‑Klasse geladen wird, kontaktiert sie den Lizenzserver von Aspose über HTTPS. Eine erfolgreiche Validierung gibt eine Bestätigungsnachricht aus und aktiviert die Meldung der metered Nutzung; schlägt die Validierung fehl, wechselt die Bibliothek in den Testmodus, wodurch Funktionen eingeschränkt und eine Warnung angezeigt werden.
+Wenn die Klasse `License` geladen wird, kontaktiert sie den Lizenzserver von Aspose über HTTPS. `License` validiert das Anrecht, indem sie den Schlüssel an den Lizenzdienst von Aspose sendet. Eine erfolgreiche Validierung gibt eine Bestätigungsnachricht aus und aktiviert die Meldung der nutzungsbasierten Nutzung; bei einem Fehlschlag wechselt die Bibliothek in den Testmodus, begrenzt die Funktionalität und zeigt eine Warnung an. Stellen Sie sicher, dass ausgehendes HTTPS erlaubt ist.
 
-### Direkte Antwort
-Stellen Sie sicher, dass die Lizenzdatei im Klassenpfad liegt, und rufen Sie `new License().setLicense(...)` auf; wenn der Aufruf ohne Ausnahme abgeschlossen wird, ist die Lizenz validiert und Sie sehen “Aspose.Page license set successfully” in der Konsole.
-
-Falls die Validierung fehlschlägt, prüfen Sie, ob ausgehender HTTPS‑Verkehr zu `license.aspose.com` erlaubt ist und der Dateipfad korrekt ist.
-
-## Wie man XPS mit Aspose.Page Java in PDF konvertiert?
-
-`XpsDocument` repräsentiert eine XPS‑Datei und bietet Methoden zum Laden, Manipulieren und Speichern ihres Inhalts. Laden Sie das XPS‑Dokument mit `XpsDocument` und rufen Sie dessen `save`‑Methode mit `SaveFormat.Pdf` auf. Die Konvertierungs‑Engine bewahrt automatisch Vektorgrafiken, eingebettete Schriftarten und Layout‑Treue und erzeugt ein PDF, das dem ursprünglichen XPS‑Erscheinungsbild selbst bei komplexen mehrseitigen Dokumenten entspricht.
-
-### Direkte Antwort
 ```java
 XpsDocument xps = new XpsDocument("input.xps");
 xps.save("output.pdf", SaveFormat.Pdf);
 ```
-Dieser einzeilige Aufruf konvertiert die XPS‑Datei in ein PDF und bewahrt dabei die exakte visuelle Darstellung. Für Stapelkonvertierungen iterieren Sie über ein Verzeichnis von XPS‑Dateien und rufen `save` für jede Datei auf.
 
-### Warum das funktioniert
-Die Konvertierungs‑Engine von Aspose.Page analysiert das XPS‑Markup und erstellt die Seitenstruktur im PDF neu, unterstützt über 50 Ausgabeformate und verarbeitet Dokumente mit mehreren hundert Seiten, ohne die gesamte Datei in den Speicher zu laden.
+## Wie konvertiert man XPS zu PDF mit Aspose.Page Java?
 
-## Wie man die metered Nutzung überwacht
+`XpsDocument` ist die Aspose.Page‑Klasse, die eine XPS‑Datei darstellt und Methoden zum Laden, Manipulieren und Speichern ihres Inhalts bereitstellt. `XpsDocument` repräsentiert eine XPS‑Datei und bietet Methoden zum Laden, Manipulieren und Speichern ihres Inhalts. Laden Sie das XPS‑Dokument mit `XpsDocument` und rufen Sie seine `save`‑Methode mit `SaveFormat.Pdf` auf. Die Konvertierungs-Engine bewahrt automatisch Vektorgrafiken, eingebettete Schriftarten und Layout‑Treue, sodass ein PDF entsteht, das dem ursprünglichen XPS‑Erscheinungsbild selbst bei komplexen mehrseitigen Dokumenten entspricht.
 
-Sobald die Lizenz aktiv ist, überträgt Aspose automatisch Nutzungsdaten an den Lizenzserver, sodass Sie die Seitenverarbeitungszahlen in Echtzeit verfolgen können. Das Dashboard liefert detaillierte Statistiken, und Sie können dann:
-
-- Echtzeit‑Statistiken zur Seitenanzahl im **Aspose Licensing Dashboard** anzeigen.  
-- Nutzungsberichte für die Abrechnungsabstimmung exportieren.  
-- Benachrichtigungen im Portal einrichten, um bei Überschreitung eines vordefinierten Schwellenwerts informiert zu werden.
-
-Die Überwachung der metered Nutzung hilft Ihnen, im Budget zu bleiben und liefert Einblicke in Muster der Dokumentenverarbeitung.
-
-## Häufige Fallstricke & wie man sie vermeidet
-
-| Problem | Symptom | Lösung |
-|-------|---------|----------|
-| Lizenzdatei nicht gefunden | `FileNotFoundException` zur Laufzeit | Stellen Sie sicher, dass die Lizenzdatei im Klassenpfad (`src/main/resources`) liegt. |
-| Probleme mit der Internetverbindung | Lizenzvalidierung schlägt fehl | Überprüfen Sie, ob Firewall‑Regeln ausgehenden HTTPS‑Verkehr zu `license.aspose.com` zulassen. |
-| Verwendung eines abgelaufenen Schlüssels | Nutzung stoppt nach einem bestimmten Datum | Erneuern Sie den metered Schlüssel über das Aspose‑Portal oder wechseln Sie zu einer unbefristeten Lizenz. |
-
-## Fazit
-
-Durch das Beherrschen **wie man eine Lizenz für Aspose.Page Java festlegt** und anschließend **XPS in PDF konvertiert**, erschließen Sie eine leistungsstarke, flexible und kosteneffiziente Methode zur Dokumentenverarbeitung in Java. Befolgen Sie die obigen Schritte, behalten Sie Ihre Nutzung im Auge, und Sie sind bereit, Ihre Anwendungen zu skalieren, ohne sich um Lizenzbeschränkungen sorgen zu müssen.
-
-Bereit, loszulegen? {{< relref "set-metered-license/_index.md" >}} und erleben Sie die Transformation in Ihrer Java‑Entwicklungsreise. Viel Spaß beim Coden!
-
-## Lizenzverwaltungs‑Tutorials
-### {{< relref "set-metered-license/_index.md" >}}
-Entdecken Sie die nahtlose Integration von Aspose.Page mit Java. Richten Sie metered Lizenzen mühelos ein und erweitern Sie Ihre Dokumentenverarbeitungs‑Fähigkeiten.
-
-## Häufig gestellte Fragen
-
-**Q: Kann ich eine metered Lizenz in einer Produktionsumgebung verwenden?**  
-A: Ja. Die metered Lizenz von Aspose.Page wird vollständig für Produktions‑Workloads unterstützt und liefert Echtzeit‑Nutzungsberichte.
-
-**Q: Was passiert, wenn ich meine zugewiesene Nutzung überschreite?**  
-A: Es gibt keine feste Obergrenze; Sie werden einfach für die zusätzlich verarbeiteten Seiten abgerechnet. Sie können die Nutzung im Aspose‑Portal überwachen.
-
-**Q: Muss ich die Bibliothek nach einer Lizenzänderung neu installieren?**  
-A: Nein. Der Wechsel von metered zu perpetual (oder umgekehrt) erfordert lediglich die Aktualisierung des Lizenz‑Initialisierungscodes.
-
-**Q: Ist die Lizenzvalidierung thread‑sicher?**  
-A: Absolut. Die `License`‑Klasse ist dafür ausgelegt, gleichzeitig über mehrere Threads hinweg verwendet zu werden.
-
-**Q: Wie kann ich meine Nutzungsstatistiken einsehen?**  
-A: Melden Sie sich bei Ihrem Aspose‑Konto an, navigieren Sie zum **Licensing**‑Bereich und prüfen Sie das **Metered Usage**‑Dashboard.
-
-**Zuletzt aktualisiert:** 2026-09-29  
-**Getestet mit:** Aspose.Page for Java 24.12  
-**Autor:** Aspose  
+**Direkte Antwort**  
+Laden Sie die XPS‑Datei mit `new XpsDocument("sample.xps")` und rufen Sie `xps.save("output.pdf", SaveFormat.Pdf)` auf; diese einzelne Zeile konvertiert das Dokument und behält die exakte visuelle Darstellung bei, und sie funktioniert für Dateien mit Hunderten von Seiten, ohne die gesamte Datei in den Speicher zu laden.
 
 ```java
 import com.aspose.page.License;
@@ -205,12 +145,65 @@ public class LicenseUtil {
 }
 ```
 
+Dieser Einzeiler konvertiert die XPS‑Datei in ein PDF und bewahrt dabei die exakte visuelle Darstellung. Für Stapelkonvertierungen können Sie über ein Verzeichnis von XPS‑Dateien iterieren und für jede Datei `save` aufrufen.
+
+## Wie überwacht man die nutzungsbasierte Nutzung
+
+Sobald die Lizenz aktiv ist, überträgt Aspose automatisch Nutzungsdaten an den Lizenzserver, sodass Sie die Anzahl der verarbeiteten Seiten in Echtzeit verfolgen können. Das Dashboard liefert detaillierte Statistiken wie die Gesamtzahl verarbeiteter Seiten, tägliche Nutzungstrends und Kostenschätzungen. Sie können Berichte exportieren, Nutzungswarnungen festlegen und die Daten in Ihre eigenen Überwachungstools integrieren, um ein proaktives Abrechnungsmanagement zu ermöglichen.
+
+## Häufige Fallstricke & wie man sie vermeidet
+
+| Problem | Symptom | Lösung |
+|-------|---------|----------|
+| Lizenzdatei nicht gefunden | `FileNotFoundException` zur Laufzeit | Stellen Sie sicher, dass die Lizenzdatei im Klassenpfad (`src/main/resources`) liegt. |
+| Probleme mit der Internetverbindung | Lizenzvalidierung schlägt fehl | Überprüfen Sie, ob Firewall‑Regeln ausgehendes HTTPS zu `license.aspose.com` zulassen. |
+| Verwendung eines abgelaufenen Schlüssels | Nutzung stoppt nach einem bestimmten Datum | Erneuern Sie den nutzungsbasierten Schlüssel über das Aspose‑Portal oder wechseln Sie zu einer unbefristeten Lizenz. |
+
+## Fazit
+
+Indem Sie **wie man eine Lizenz für Aspose.Page Java festlegt** und anschließend **XPS zu PDF konvertiert**, erschließen Sie eine leistungsstarke, flexible und kosteneffiziente Methode zur Dokumentenverarbeitung in Java. Befolgen Sie die obigen Schritte, behalten Sie Ihre Nutzung im Auge, und Sie sind bereit, Ihre Anwendungen zu skalieren, ohne sich um Lizenzbeschränkungen sorgen zu müssen.
+
+Bereit, loszulegen? {{< relref "set-metered-license/_index.md" >}} und erleben Sie die Transformation in Ihrer Java‑Entwicklungsreise. Viel Spaß beim Coden!
+
+## Lizenzverwaltungs‑Tutorials
+### {{< relref "set-metered-license/_index.md" >}}
+Entdecken Sie die nahtlose Integration von Aspose.Page mit Java. Richten Sie mühelos nutzungsbasierte Lizenzen ein und erweitern Sie Ihre Dokumentenverarbeitungsfähigkeiten.
+
+## Häufig gestellte Fragen
+
+**F: Kann ich eine nutzungsbasierte Lizenz in einer Produktionsumgebung verwenden?**  
+A: Ja. Die nutzungsbasierte Lizenz von Aspose.Page wird vollständig für Produktions‑Workloads unterstützt und liefert Echtzeit‑Nutzungsberichte.
+
+**F: Was passiert, wenn ich meine zugewiesene Nutzung überschreite?**  
+A: Es gibt kein festes Limit; Sie werden einfach für die zusätzlich verarbeiteten Seiten abgerechnet. Sie können die Nutzung im Aspose‑Portal überwachen.
+
+**F: Muss ich die Bibliothek neu installieren, nachdem ich den Lizenztyp geändert habe?**  
+A: Nein. Der Wechsel von nutzungsbasiert zu unbefristet (oder umgekehrt) erfordert lediglich die Aktualisierung des Lizenz‑Initialisierungscodes.
+
+**F: Ist die Lizenzvalidierung thread‑sicher?**  
+A: Absolut. Die Klasse `License` ist dafür ausgelegt, gleichzeitig von mehreren Threads verwendet zu werden.
+
+**F: Wie kann ich meine Nutzungsstatistiken einsehen?**  
+A: Melden Sie sich bei Ihrem Aspose‑Konto an, navigieren Sie zum Abschnitt **Licensing** und prüfen Sie das Dashboard **Metered Usage**.
+
+---
+
+**Zuletzt aktualisiert:** 2026-12-08  
+**Getestet mit:** Aspose.Page für Java 24.12  
+**Autor:** Aspose  
+
+
+
+
+
+
+
+
 ## Verwandte Tutorials
 
-- [Aspose Page Conversion – Wie man XPS in PDF in Java konvertiert](/page/java/xps-conversion/to-pdf/)
+- [Aspose Page Conversion – Wie man XPS zu PDF in Java konvertiert](/page/java/xps-conversion/to-pdf/)
 - [Metered Lizenz festlegen](/page/java/license-management/set-metered-license/)
 - [Wie man PDF komprimiert beim Konvertieren von XPS zu PDF in Java](/page/java/file-merging/xps-to-pdf/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
