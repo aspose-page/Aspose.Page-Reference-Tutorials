@@ -1,29 +1,32 @@
 ---
-date: 2026-09-24
-description: Ismerje meg, hogyan használhatja az Aspose.Page‑t EPS‑ről PNG‑re Java‑ban,
-  hogyan konfigurálhatja a mért licencet, és hogyan írhat hatékonyan PNG‑fájl Java‑kódot.
+date: 2026-12-14
+description: Ismerje meg, hogyan használhatja az Aspose.Page eps png konvertálást
+  Java-ban, hogyan konfigurálhat metered licencet, és hogyan írhat PNG fájl Java kódot
+  hatékonyan.
+images:
+- /java/license-management/set-metered-license/og-image.png
 keywords:
-- aspose page convert eps
+- aspose page eps png
+- set aspose license java
 - write png file java
-- metered license java
-- eps to png conversion
-lastmod: 2026-09-24
-linktitle: Metered License beállítása Java‑ban
-og_description: Aspose.Page konvertálása EPS‑ről PNG‑re Java‑ban mért licenccel. Ez
-  az útmutató lépésről‑lépésre bemutatja, hogyan konfigurálja a licencet, hogyan rendereli
-  az EPS‑t, és hogyan ír PNG‑fájl Java‑kódot.
+lastmod: 2026-12-14
+linktitle: Metered licenc beállítása Java-ban
+og_description: Az Aspose.Page eps png konvertálás Java-ban lehetővé teszi, hogy EPS
+  fájlokat magas minőségű PNG képekké renderelje metered licenc segítségével. Kövesse
+  ezt a lépésről‑lépésre útmutatót a licenc konfigurálásához, a konvertáláshoz és
+  a PNG fájlok hatékony írásához.
 og_image_alt: Guide showing Aspose.Page Java converting EPS to PNG with metered license
-og_title: Aspose.Page konvertálása EPS‑ről PNG‑re Java‑ban (mért licenc)
+og_title: Hogyan használjuk az Aspose.Page eps png konvertálást Java-ban
 schemas:
 - author: Aspose
-  dateModified: '2026-09-24'
-  description: Learn how to use Aspose.Page to convert EPS to PNG in Java, configure
+  dateModified: '2026-12-14'
+  description: Learn how to use Aspose.Page eps png conversion in Java, configure
     a metered license, and write PNG file Java code efficiently.
-  headline: Aspose.Page convert EPS to PNG in Java (metered license)
+  headline: How to use Aspose.Page eps png conversion in Java
   type: TechArticle
-- description: Learn how to use Aspose.Page to convert EPS to PNG in Java, configure
+- description: Learn how to use Aspose.Page eps png conversion in Java, configure
     a metered license, and write PNG file Java code efficiently.
-  name: Aspose.Page convert EPS to PNG in Java (metered license)
+  name: How to use Aspose.Page eps png conversion in Java
   steps:
   - name: initialize document and image format
     text: First, set the metered keys and define the output format (PNG). This establishes
@@ -33,7 +36,8 @@ schemas:
   - name: initialize PostScript input stream
     text: Open the EPS file you want to convert. The stream feeds the document into
       Aspose.Page. The `FileInputStream` reads the EPS file from disk, allowing the
-      `Document` constructor to parse the PostScript data.
+      `Document` constructor to parse the PostScript data. `Document` represents the
+      loaded EPS/PostScript file and provides rendering capabilities.
   - name: check document license
     text: Always verify that the metered license was applied correctly before processing.
       The `isLicensed()` method returns `true` only when the supplied keys are valid,
@@ -73,7 +77,7 @@ tags:
 - aspose.page
 - java image conversion
 - metered licensing
-title: Aspose.Page konvertálása EPS‑ről PNG‑re Java‑ban (mért licenc)
+title: Hogyan használjuk az Aspose.Page eps png konvertálást Java-ban
 url: /hu/java/license-management/set-metered-license/
 weight: 10
 ---
@@ -82,33 +86,35 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.Page EPS konvertálása PNG-re Java-ban (mért licenc)
+# Hogyan használjuk az Aspose.Page eps png átalakítást Java-ban
 
 ## Bevezetés
-Ha **EPS mentése PNG-ként** Java alkalmazásban, egyszerű licencelés mellett van szükséged, jó helyen vagy. Ez az útmutató végigvezet a **mért licenc** beállításán az Aspose.Page-hez, egy EPS (Encapsulated PostScript) fájl betöltésén, és a PNG képre konvertálásán. A végére megérted, hogyan **renderelj EPS-t PNG-re hatékonyan**, és hogyan **írj PNG fájlt Java-ban** olyan kóddal, amely megbízhatóan működik éles környezetben.
+Ha **EPS-t PNG‑ként szeretne menteni** egy Java alkalmazásban, miközben a licenckezelés egyszerű marad, jó helyen jár. Ez a bemutató végigvezet a **metered licenc** beállításán az Aspose.Page számára, egy EPS (Encapsulated PostScript) fájl betöltésén, és a PNG képpé konvertálásán. A végére megérti, hogyan **rendelhető le hatékonyan az EPS PNG‑re**, és hogyan **írhat PNG fájlt Java‑ban** olyan kóddal, amely megbízhatóan működik termelésben.
 
 ## Gyors válaszok
-- **Mi jelent a “save EPS as PNG”?** Egy vektor EPS fájlt raszteres PNG képpé konvertál, megőrizve az átlátszóságot és a veszteségmentes tömörítést.  
-- **Miért használjunk mért licencet?** Csak a feldolgozott oldalakat fizeted, ami ideális változó terhelés esetén.  
-- **Szükség van internetkapcsolatra?** Nem, a mért kulcsok helyben, a JVM-en ellenőrződnek.  
-- **Melyik Java verzió szükséges?** A Java 8 vagy újabb teljesen támogatott.  
-- **Mennyi időt vesz igénybe a beállítás?** Körülbelül 10 perc egy alap megvalósításhoz.
+- **Mit jelent a „save EPS as PNG”?** Egy vektor EPS fájlt raszteres PNG képpé konvertál, megőrizve az átlátszóságot és a veszteségmentes tömörítést.  
+- **Miért használjunk metered licencet?** Csak a feldolgozott oldalakat fizeti, ami változó terhelés esetén ideális.  
+- **Szükség van internetkapcsolatra?** Nem, a metered kulcsok helyben, a JVM‑en ellenőrződnek.  
+- **Melyik Java verzió szükséges?** A Java 8 vagy újabb teljes mértékben támogatott.  
+- **Mennyi időt vesz igénybe a beállítás?** Körülbelül 10 perc egy alap implementációhoz.
 
-## Mi a “save EPS to PNG”?
-Az EPS PNG-ként mentése egy vektor Encapsulated PostScript dokumentumot raszteres PNG képpé konvertál, megőrizve az átlátszóságot és a veszteségmentes tömörítést. Ez a átalakítás hasznos, ha web‑kész grafikákra, bélyegképekre vagy nyomtatható előnézetekre van szükség, amelyeket bármely böngésző megjeleníthet PostScript értelmező nélkül.
+## Mi az a „save EPS to PNG”?
+Az EPS PNG‑ként való mentése egy vektor Encapsulated PostScript dokumentumot raszteres PNG képpé alakít, megőrizve az átlátszóságot és veszteségmentes tömörítést. Ez a transzformáció akkor hasznos, ha web‑kész grafikára, bélyegképre vagy nyomtatható előnézetre van szükség, amely bármely böngészőben megjeleníthető PostScript interpreter nélkül.
 
-## Miért rendereljünk EPS-t PNG-re az Aspose.Page segítségével?
-Aspose.Page egy tisztán Java API-t biztosít, amely magas hűséggel rasterizálja az EPS fájlokat, több mint 50 kimeneti formátumot támogat, és mért licencelést kínál, így csak a konvertált mennyiségért fizetsz. A könyvtár több száz oldalas dokumentumokat képes feldolgozni anélkül, hogy az egész fájlt a memóriába töltené, gyors, pontos renderelést biztosítva bármely JVM‑t támogató platformon.
+## Miért rendereljük az EPS‑t PNG‑re az Aspose.Page‑del?
+Az Aspose.Page tisztán Java‑alapú API‑t biztosít, amely magas hűséggel rasterizálja az EPS fájlokat, **50+** kimeneti formátumot támogat, és metered licencet kínál, így csak a konvertált mennyiségért fizet. A könyvtár **több száz oldalas** dokumentumokat is képes feldolgozni anélkül, hogy a teljes fájlt memóriába töltené, gyors és pontos renderelést nyújtva bármely JVM‑et támogató platformon.
 
 ## Előfeltételek
-- Alap Java fejlesztői tapasztalat.  
-- Az Aspose.Page könyvtár letöltve a [Aspose.Page Java letöltési oldalról](https://releases.aspose.com/page/java/).  
-- Egy pár mért nyilvános és privát kulcs a Aspose fiókodból.  
+Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
+
+- Alapvető Java fejlesztési tapasztalattal.  
+- Az Aspose.Page könyvtárral, amely letölthető a [Aspose.Page Java letöltési oldalról](https://releases.aspose.com/page/java/).  
+- Egy párral metered nyilvános és privát kulccsal az Aspose fiókjából.  
 
 ## Csomagok importálása
-Az `import` utasítások a szükséges osztályokat a láthatóságba hozzák. Tartsd ezt a blokkot pontosan úgy, ahogy látható, hogy a kód változtatás nélkül leforduljon.
+Az `import` utasítások a szükséges osztályokat a láthatóságba hozzák. Tartsa ezt a blokkot pontosan úgy, ahogy látható, hogy a kód változtatás nélkül leforduljon.
 
-A `java.io` osztályok a fájlfolyamokat kezelik, míg az Aspose.Page osztályok a licencelést, a dokumentum betöltését és a kép renderelését.
+A `java.io` osztályok a fájláramokat kezelik, míg az Aspose.Page osztályok a licencet, a dokumentum betöltését és a kép renderelését.
 
 ```java
 import java.io.FileInputStream;
@@ -119,16 +125,17 @@ import com.aspose.eps.PsDocument;
 import com.aspose.eps.device.ImageSaveOptions;
 ```
 
-## Hogyan mentsünk EPS-t PNG-ként az Aspose.Page Java használatával
-Az alábbi lépésről‑lépésre útmutató a licencelést, betöltést, renderelést és a végső PNG fájl írását egyesíti.
+## Hogyan mentse az EPS‑t PNG‑ként az Aspose.Page Java‑val?
+Töltse be az EPS fájlt, alkalmazzon metered licencet, állítsa be a `ImageSaveOptions`‑t PNG‑hez, renderelje a dokumentumot egy `ImageDevice`‑re, majd írja a kapott bájt tömböt lemezre. Ez a sorozat teljesíti a **save EPS as PNG** munkafolyamatot néhány Java sorban.
 
 ### Közvetlen válasz
-Töltsd be az EPS fájlt, alkalmazz egy mért licencet, konfiguráld a `ImageSaveOptions`-t PNG-re, rendereld a dokumentumot egy `ImageDevice`-re, és végül írd a kapott bájt tömböt a lemezre. Ez a sorozat befejezi a **save EPS as PNG** munkafolyamatot néhány Java sorban.
+Töltse be az EPS fájlt, állítsa be a metered licencet a `MeteredLicense.setMeteredKey(publicKey, privateKey)`‑el, konfigurálja a `ImageSaveOptions`‑t a `SaveFormat.Png`‑el, renderelje a `document.save(device, options)`‑szal, majd írja a `device.getImagesBytes()` első elemét egy `.png` fájlba a `Files.write` használatával. A teljes folyamat tipikusan egy másodpercnél gyorsabb egy 1‑oldalas EPS fájl esetén.
 
-### 1. lépés: dokumentum és képpformátum inicializálása
-Először állítsd be a mért kulcsokat és definiáld a kimeneti formátumot (PNG). Ez lefekteti a konverzió alapját.
+### 1. lépés: dokumentum és képformátum inicializálása
+Először állítsa be a metered kulcsokat, és definiálja a kimeneti formátumot (PNG). Ez adja a konverzió alapját.
 
-A `MeteredLicense` osztály tárolja a nyilvános és privát kulcsaidat, míg az `ImageSaveOptions` azt mondja az Aspose.Page-nek, hogy PNG kimenetet állítson elő.
+**Definíció horgony:** A `MeteredLicense` osztály tárolja a nyilvános és privát kulcsokat a metered licenchez.  
+**Definíció horgony:** Az `ImageSaveOptions` megmondja az Aspose.Page‑nek, milyen raszteres formátumot állítson elő, és lehetővé teszi a DPI, tömörítés és színmélység finomhangolását.
 
 ```java
 // set metered public and private keys
@@ -142,10 +149,10 @@ String dataDir = "Your Document Directory";
 ImageFormat imageFormat = ImageFormat.PNG;
 ```
 
-### 2. lépés: PostScript bemeneti adatfolyam inicializálása
-Nyisd meg a konvertálni kívánt EPS fájlt. Az adatfolyam a dokumentumot az Aspose.Page-be táplálja.
+### 2. lépés: PostScript bemeneti áram inicializálása
+Nyissa meg a konvertálni kívánt EPS fájlt. Az áram a dokumentumot az Aspose.Page‑nek adja át.
 
-A `FileInputStream` a lemezről olvassa be az EPS fájlt, lehetővé téve a `Document` konstruktor számára a PostScript adatok elemzését.
+**Definíció horgony:** A `FileInputStream` beolvassa az EPS fájlt a lemezről, lehetővé téve a `Document` konstruktor számára a PostScript adat elemzését. A `Document` a betöltött EPS/PostScript fájlt képviseli, és renderelési képességeket biztosít.
 
 ```java
 // Initialize PostScript input stream
@@ -154,9 +161,9 @@ PsDocument document = new PsDocument(psStream);
 ```
 
 ### 3. lépés: dokumentum licenc ellenőrzése
-Mindig ellenőrizd, hogy a mért licenc helyesen alkalmazva lett-e a feldolgozás előtt.
+Mindig ellenőrizze, hogy a metered licenc helyesen lett-e alkalmazva a feldolgozás előtt.
 
-Az `isLicensed()` metódus csak akkor ad vissza `true` értéket, ha a megadott kulcsok érvényesek, így megakadályozva egy nem licencelt könyvtár véletlen használatát.
+**Definíció horgony:** Az `isLicensed()` csak akkor ad vissza `true`‑t, ha a megadott kulcsok érvényesek, megakadályozva a nem licencelt könyvtár használatát.
 
 ```java
 // Check if the document is licensed
@@ -166,10 +173,10 @@ else
     System.out.println("Metered License is not set.");
 ```
 
-### 4. lépés: beállítások és képeszköz inicializálása
-Hozd létre a beállítási objektumot, amely a konverziós beállításokat irányítja, és az eszközt, amely a renderelt képet fogadja.
+### 4. lépés: opciók és kép eszköz inicializálása
+Hozza létre az opciós objektumot, amely a konverziós beállításokat irányítja, valamint az eszközt, amely a renderelt képet fogadja.
 
-Az `ImageDevice` a rasterizált kimenetet memóriában tárolja, míg az `ImageSaveOptions` lehetővé teszi a DPI, a tömörítési szint és a színmélység finomhangolását.
+**Definíció horgony:** Az `ImageDevice` a rasterizált kimenetet memóriában tárolja, míg az `ImageSaveOptions` lehetővé teszi a DPI, tömörítési szint és színmélység finomhangolását.
 
 ```java
 // Initialize options object with default parameters.
@@ -179,9 +186,9 @@ com.aspose.eps.device.ImageDevice device = new com.aspose.eps.device.ImageDevice
 ```
 
 ### 5. lépés: EPS fájl mentése képként
-Ez a fő **save EPS as PNG** hívás. A dokumentum a beállított opciókkal a képeszközbe renderelődik.
+Ez a **save EPS as PNG** hívás központi része. A dokumentum a konfigurált opciók szerint a kép eszközre kerül renderelésre.
 
-A `document.save(device, options)` metódus egy lépésben végzi el a rasterizációt.
+**Definíció horgony:** A `document.save(device, options)` egy lépésben végzi a rasterizációt, minden EPS oldalt PNG bájt tömbbé alakítva.
 
 ```java
 // Save EPS file as image
@@ -193,9 +200,9 @@ try {
 ```
 
 ### 6. lépés: kép bájtok lekérése és mentése
-Vedd ki a PNG bájtokat az eszközből, és írd őket egy fájlba a lemezen. Ez a lépés bemutatja, hogyan **írj PNG fájlt Java-ban** biztonságosan.
+Vonja ki a PNG bájtokat az eszközből, és írja lemezre. Ez a lépés bemutatja, hogyan **írhat PNG fájlt Java‑ban** biztonságosan.
 
-A `Files.write(Paths.get("output.png"), device.getImagesBytes()[0])` a képet további könyvtárak nélkül menti.
+**Definíció horgony:** A `Files.write(Paths.get("output.png"), device.getImagesBytes()[0])` a képet további könyvtárak nélkül menti.
 
 ```java
 // Get images bytes. One bytes array for one page. In our case, we have one page.
@@ -214,45 +221,44 @@ try {
 ## Gyakori problémák és megoldások
 | Probléma | Miért fordul elő | Megoldás |
 |----------|------------------|----------|
-| **A licenc nem ismerhető fel** | A kulcsok helytelenek, vagy a `setMeteredKey` a dokumentum feldolgozása után van meghívva. | Ellenőrizd újra a nyilvános/privát kulcs karakterláncokat, és győződj meg róla, hogy a `setMeteredKey` minden Aspose.Page hívás előtt fut. |
-| **A kimeneti fájl üres** | `device.getImagesBytes()` `null` értéket adott vissza, mert az EPS fájlt nem sikerült feldolgozni. | Ellenőrizd, hogy az EPS fájl érvényes, és hogy az `ImageSaveOptions` nem nulla vászonméretet határoz meg. |
-| **OutOfMemoryError nagy EPS esetén** | Nagy vektorfájlok renderelése sok heap memóriát fogyaszt. | Feldolgozd az oldalakat egyesével, vagy növeld a JVM heap méretét (`-Xmx2g`). |
+| **A licenc nem ismerhető fel** | A kulcsok hibásak vagy a `setMeteredKey` a dokumentum feldolgozása után kerül meghívásra. | Ellenőrizze a nyilvános/privát kulcs karakterláncokat, és biztosítsa, hogy a `setMeteredKey` minden Aspose.Page hívás előtt lefusson. |
+| **A kimeneti fájl üres** | A `device.getImagesBytes()` `null`‑t adott vissza, mert az EPS fájlt nem sikerült értelmezni. | Győződjön meg arról, hogy az EPS fájl érvényes, és az `ImageSaveOptions` nem nulla vászonméretet ad meg. |
+| **OutOfMemoryError nagy EPS esetén** | Nagy vektor fájlok renderelése sok heap memóriát igényel. | Oldalak egyenkénti feldolgozása vagy a JVM heap növelése (`-Xmx2g`). |
 
-## Gyakran ismételt kérdések
+## Gyakran feltett kérdések
 
-**Q: Hogyan szerezhetem meg a mért nyilvános és privát kulcsokat?**  
-A: Jelentkezz be a Aspose fiókodba, navigálj a **Metered License** szekcióba, és másold ki a generált nyilvános és privát kulcsokat.
+**K: Hogyan szerezhetem meg a metered nyilvános és privát kulcsokat?**  
+V: Jelentkezzen be az Aspose fiókjába, lépjen a **Metered License** szekcióba, és másolja ki a generált nyilvános és privát kulcsokat.
 
-**Q: Ingyenes az Aspose.Page könyvtár?**  
-A: Az Aspose.Page ingyenes próbaidőszakot kínál teljes funkcionalitással; a termelési használathoz fizetős licenc szükséges. Töltsd le a próbaverziót a [Aspose trial download page](https://releases.aspose.com/) oldalról.
+**K: Ingyenes-e az Aspose.Page könyvtár?**  
+V: Az Aspose.Page ingyenes próba verziót kínál teljes funkcionalitással; a termelési használathoz fizetős licenc szükséges. Töltse le a próbaverziót a [Aspose trial letöltési oldalról](https://releases.aspose.com/).
 
-**Q: Használhatom az Aspose.Page-t kereskedelmi projektekhez?**  
-A: Igen, egy kereskedelmi licenc lehetővé teszi a telepítést éles környezetben. Vásárolj licencet a [Aspose purchase page](https://purchase.aspose.com/buy) oldalon.
+**K: Használhatom-e az Aspose.Page‑t kereskedelmi projektekben?**  
+V: Igen, a kereskedelmi licenc lehetővé teszi a termelési környezetben való telepítést. Licenc vásárlása a [Aspose vásárlási oldalon](https://purchase.aspose.com/buy).
 
-**Q: Hol találok további dokumentációt?**  
-A: A teljes API referencia elérhető a [Aspose.Page Java API reference](https://reference.aspose.com/page/java/) oldalon.
+**K: Hol találok további dokumentációt?**  
+V: A teljes API referencia elérhető a [Aspose.Page Java API referencia](https://reference.aspose.com/page/java/) oldalon.
 
-**Q: Hogyan szerezhetek ideiglenes licencet értékeléshez?**  
-A: Ideiglenes licenceket a Aspose portálon keresztül biztosítanak: [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
+**K: Hogyan kaphatok ideiglenes licencet értékeléshez?**  
+V: Ideiglenes licenceket az Aspose portálon keresztül lehet kérni: [Aspose ideiglenes licenc oldal](https://purchase.aspose.com/temporary-license/).
 
-**Q: Mi a teendő, ha többoldalas EPS fájlokat kell konvertálni?**  
-A: Iterálj végig az egyes oldalakon a `device.getImagesBytes()` használatával, és írd minden bájt tömböt külön PNG fájlba.
+**K: Mit tegyek, ha többoldalas EPS fájlokat kell konvertálnom?**  
+V: Iteráljon a `device.getImagesBytes()` elemein, és minden bájt tömböt írjon külön PNG fájlba.
 
-**Q: Módosíthatom a PNG minőségét vagy színmélységét?**  
-A: Igen, állítsd be az `ImageSaveOptions`-t (pl. `options.setCompressionLevel(9)`) a `document.save(...)` hívása előtt.
+**K: Módosíthatom a PNG minőségét vagy színmélységét?**  
+V: Igen, a `ImageSaveOptions`‑ban (pl. `options.setCompressionLevel(9)`) állíthatja be a tömörítési szintet a `document.save(...)` hívás előtt.
 
 ---
 
-**Utolsó frissítés:** 2026-09-24  
+**Utoljára frissítve:** 2026-12-14  
 **Tesztelve:** Aspose.Page 24.12 for Java (legújabb)  
 **Szerző:** Aspose
 
-## Kapcsolódó oktatóanyagok
+## Kapcsolódó bemutatók
 
-- [Hogyan állítsunk be licencet az Aspose.Page Java API-hoz – Licenckezelés](/page/java/license-management/)
-- [PS konvertálása PNG-re az Aspose.Page Java API-val](/page/java/postscript-conversion/to-image/)
-- [EPS átméretezése az Aspose.Page használatával – Java EPS manipuláció](/page/java/manipulation-eps/)
-
+- [How to Set License for Aspose.Page Java API – License Management](/page/java/license-management/)
+- [Convert PS to PNG with Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
+- [Resize EPS using Aspose.Page – Java EPS Manipulation](/page/java/manipulation-eps/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
