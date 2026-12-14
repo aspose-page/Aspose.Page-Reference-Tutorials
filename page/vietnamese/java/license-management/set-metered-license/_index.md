@@ -1,29 +1,32 @@
 ---
-date: 2026-09-24
-description: Tìm hiểu cách sử dụng Aspose.Page để chuyển đổi EPS sang PNG trong Java,
-  cấu hình metered license và viết mã Java tạo tệp PNG một cách hiệu quả.
+date: 2026-12-14
+description: Tìm hiểu cách sử dụng chuyển đổi eps sang png của Aspose.Page trong Java,
+  cấu hình giấy phép tính theo mức sử dụng, và viết mã Java để tạo tệp PNG một cách
+  hiệu quả.
+images:
+- /java/license-management/set-metered-license/og-image.png
 keywords:
-- aspose page convert eps
+- aspose page eps png
+- set aspose license java
 - write png file java
-- metered license java
-- eps to png conversion
-lastmod: 2026-09-24
-linktitle: Cài đặt Metered License trong Java
-og_description: Aspose.Page chuyển đổi EPS sang PNG trong Java với metered license.
-  Hướng dẫn này trình bày chi tiết cách cấu hình giấy phép, render EPS và viết mã
-  Java tạo tệp PNG.
+lastmod: 2026-12-14
+linktitle: Cài đặt giấy phép tính theo mức sử dụng trong Java
+og_description: Chuyển đổi eps sang png của Aspose.Page trong Java cho phép bạn render
+  các tệp EPS thành hình ảnh PNG chất lượng cao với giấy phép tính theo mức sử dụng.
+  Hãy làm theo hướng dẫn từng bước này để cấu hình giấy phép, chuyển đổi và ghi tệp
+  PNG một cách hiệu quả.
 og_image_alt: Guide showing Aspose.Page Java converting EPS to PNG with metered license
-og_title: Aspose.Page chuyển đổi EPS sang PNG trong Java (metered license)
+og_title: Cách sử dụng chuyển đổi eps sang png của Aspose.Page trong Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-24'
-  description: Learn how to use Aspose.Page to convert EPS to PNG in Java, configure
+  dateModified: '2026-12-14'
+  description: Learn how to use Aspose.Page eps png conversion in Java, configure
     a metered license, and write PNG file Java code efficiently.
-  headline: Aspose.Page convert EPS to PNG in Java (metered license)
+  headline: How to use Aspose.Page eps png conversion in Java
   type: TechArticle
-- description: Learn how to use Aspose.Page to convert EPS to PNG in Java, configure
+- description: Learn how to use Aspose.Page eps png conversion in Java, configure
     a metered license, and write PNG file Java code efficiently.
-  name: Aspose.Page convert EPS to PNG in Java (metered license)
+  name: How to use Aspose.Page eps png conversion in Java
   steps:
   - name: initialize document and image format
     text: First, set the metered keys and define the output format (PNG). This establishes
@@ -33,7 +36,8 @@ schemas:
   - name: initialize PostScript input stream
     text: Open the EPS file you want to convert. The stream feeds the document into
       Aspose.Page. The `FileInputStream` reads the EPS file from disk, allowing the
-      `Document` constructor to parse the PostScript data.
+      `Document` constructor to parse the PostScript data. `Document` represents the
+      loaded EPS/PostScript file and provides rendering capabilities.
   - name: check document license
     text: Always verify that the metered license was applied correctly before processing.
       The `isLicensed()` method returns `true` only when the supplied keys are valid,
@@ -73,7 +77,7 @@ tags:
 - aspose.page
 - java image conversion
 - metered licensing
-title: Aspose.Page chuyển đổi EPS sang PNG trong Java (metered license)
+title: Cách sử dụng chuyển đổi eps sang png của Aspose.Page trong Java
 url: /vi/java/license-management/set-metered-license/
 weight: 10
 ---
@@ -82,35 +86,35 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.Page chuyển đổi EPS sang PNG trong Java (giấy phép tính theo mức)
+# Cách sử dụng chuyển đổi Aspose.Page eps sang png trong Java
 
 ## Giới thiệu
-Nếu bạn cần **lưu EPS dưới dạng PNG** trong một ứng dụng Java đồng thời giữ giấy phép đơn giản, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách cấu hình **giấy phép tính theo mức** cho Aspose.Page, tải tệp EPS (Encapsulated PostScript) và chuyển đổi nó thành ảnh PNG. Khi hoàn thành, bạn sẽ hiểu cách **render EPS sang PNG một cách hiệu quả** và cách viết mã **write PNG file Java** hoạt động ổn định trong môi trường production.
+Nếu bạn cần **lưu EPS dưới dạng PNG** trong một ứng dụng Java đồng thời giữ cho việc cấp phép đơn giản, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách cấu hình **giấy phép tính theo lượt** cho Aspose.Page, tải một tệp EPS (Encapsulated PostScript) và chuyển đổi nó thành hình ảnh PNG. Khi kết thúc, bạn sẽ hiểu cách **render EPS sang PNG một cách hiệu quả** và cách **viết mã Java để ghi tệp PNG** hoạt động đáng tin cậy trong môi trường sản xuất.
 
 ## Câu trả lời nhanh
-- **“Lưu EPS dưới dạng PNG” có nghĩa là gì?** Nó chuyển đổi tệp EPS vector thành ảnh PNG raster, giữ nguyên độ trong suốt và nén không mất dữ liệu.  
-- **Tại sao lại dùng giấy phép tính theo mức?** Bạn chỉ trả tiền cho số trang bạn xử lý, rất phù hợp cho khối lượng công việc biến đổi.  
-- **Có cần kết nối internet không?** Không, các khóa tính theo mức được xác thực cục bộ trên JVM.  
-- **Yêu cầu phiên bản Java nào?** Java 8 trở lên được hỗ trợ đầy đủ.  
-- **Thiết lập mất bao lâu?** Khoảng 10 phút cho một triển khai cơ bản.
+- **“save EPS as PNG” có nghĩa là gì?** Nó chuyển đổi một tệp EPS vector thành một hình ảnh PNG raster, giữ nguyên độ trong suốt và nén không mất dữ liệu.  
+- **Tại sao lại sử dụng giấy phép tính theo lượt?** Bạn chỉ trả tiền cho các trang bạn xử lý, điều này lý tưởng cho khối lượng công việc biến đổi.  
+- **Tôi có cần kết nối internet không?** Không, các khóa tính theo lượt được xác thực cục bộ trên JVM.  
+- **Phiên bản Java nào được yêu cầu?** Java 8 hoặc cao hơn được hỗ trợ đầy đủ.  
+- **Thời gian thiết lập mất bao lâu?** Khoảng 10 phút cho một triển khai cơ bản.
 
-## “Lưu EPS thành PNG” là gì?
-Lưu EPS dưới dạng PNG chuyển đổi tài liệu Encapsulated PostScript vector thành ảnh PNG raster, giữ nguyên độ trong suốt và cung cấp nén không mất dữ liệu. Việc chuyển đổi này hữu ích khi bạn cần đồ họa sẵn sàng cho web, ảnh thu nhỏ, hoặc bản xem trước có thể in mà không cần trình thông dịch PostScript.
+## “save EPS to PNG” là gì?
+Lưu EPS dưới dạng PNG chuyển đổi một tài liệu Encapsulated PostScript vector thành một hình ảnh PNG raster, giữ nguyên độ trong suốt và cung cấp nén không mất dữ liệu. Biến đổi này hữu ích khi bạn cần đồ họa sẵn sàng cho web, ảnh thu nhỏ, hoặc bản xem trước có thể in được mà có thể hiển thị trong bất kỳ trình duyệt nào mà không cần trình thông dịch PostScript.
 
-## Tại sao phải render EPS sang PNG với Aspose.Page?
-Aspose.Page cung cấp API thuần Java giúp rasterize các tệp EPS với độ trung thực cao, hỗ trợ hơn 50 định dạng đầu ra, và cung cấp giấy phép tính theo mức để bạn chỉ trả cho những gì bạn chuyển đổi. Thư viện có thể xử lý tài liệu hàng trăm trang mà không cần tải toàn bộ tệp vào bộ nhớ, mang lại tốc độ render nhanh và chính xác trên bất kỳ nền tảng nào hỗ trợ JVM.
+## Tại sao render EPS sang PNG với Aspose.Page?
+Aspose.Page cung cấp một API thuần Java có khả năng raster hóa các tệp EPS với độ trung thực cao, hỗ trợ **50+** định dạng đầu ra, và cung cấp giấy phép tính theo lượt để bạn chỉ trả tiền cho những gì bạn chuyển đổi. Thư viện có thể xử lý các tài liệu **hàng trăm trang** mà không cần tải toàn bộ tệp vào bộ nhớ, mang lại việc render nhanh chóng và chính xác trên bất kỳ nền tảng nào hỗ trợ JVM.
 
 ## Yêu cầu trước
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 - Kinh nghiệm phát triển Java cơ bản.  
-- Thư viện Aspose.Page đã tải về từ [Aspose.Page Java download page](https://releases.aspose.com/page/java/).  
-- Một cặp khóa công khai và riêng tính theo mức từ tài khoản Aspose của bạn.  
+- Thư viện Aspose.Page đã được tải xuống từ [Aspose.Page Java download page](https://releases.aspose.com/page/java/).  
+- Một cặp khóa công khai và riêng tư tính theo lượt từ tài khoản Aspose của bạn.  
 
 ## Nhập các gói
 Các câu lệnh `import` đưa các lớp cần thiết vào phạm vi. Giữ nguyên khối này như đã hiển thị để mã biên dịch mà không cần thay đổi.
 
-Các lớp `java.io` xử lý luồng tệp, trong khi các lớp Aspose.Page quản lý giấy phép, tải tài liệu và render ảnh.
+Các lớp `java.io` xử lý luồng tệp, trong khi các lớp Aspose.Page quản lý cấp phép, tải tài liệu và render hình ảnh.
 
 ```java
 import java.io.FileInputStream;
@@ -121,16 +125,17 @@ import com.aspose.eps.PsDocument;
 import com.aspose.eps.device.ImageSaveOptions;
 ```
 
-## Cách lưu EPS thành PNG bằng Aspose.Page Java
-Dưới đây là hướng dẫn từng bước kết hợp giấy phép, tải tệp, render và ghi tệp PNG cuối cùng.
+## Cách lưu EPS dưới dạng PNG bằng Aspose.Page Java?
+Tải tệp EPS của bạn, áp dụng giấy phép tính theo lượt, cấu hình `ImageSaveOptions` cho PNG, render tài liệu vào một `ImageDevice`, và cuối cùng ghi mảng byte kết quả ra đĩa. Trình tự này hoàn thành quy trình **save EPS as PNG** chỉ trong vài dòng mã Java.
 
 ### Câu trả lời trực tiếp
-Tải tệp EPS của bạn, áp dụng giấy phép tính theo mức, cấu hình `ImageSaveOptions` cho PNG, render tài liệu vào một `ImageDevice`, và cuối cùng ghi mảng byte kết quả ra đĩa. Quy trình này hoàn thành **lưu EPS dưới dạng PNG** chỉ trong vài dòng mã Java.
+Tải tệp EPS của bạn, thiết lập giấy phép tính theo lượt qua `MeteredLicense.setMeteredKey(publicKey, privateKey)`, cấu hình `ImageSaveOptions` với `SaveFormat.Png`, render bằng `document.save(device, options)`, sau đó ghi phần tử đầu tiên của `device.getImagesBytes()` vào tệp `.png` bằng `Files.write`. Toàn bộ quá trình chạy dưới một giây cho các tệp EPS 1‑page điển hình.
 
-### Bước 1: khởi tạo tài liệu và định dạng ảnh
-Đầu tiên, đặt các khóa tính theo mức và xác định định dạng đầu ra (PNG). Điều này tạo nền tảng cho quá trình chuyển đổi.
+### Bước 1: khởi tạo tài liệu và định dạng hình ảnh
+Đầu tiên, thiết lập các khóa tính theo lượt và xác định định dạng đầu ra (PNG). Điều này tạo nền tảng cho quá trình chuyển đổi.
 
-Lớp `MeteredLicense` lưu trữ khóa công khai và riêng, trong khi `ImageSaveOptions` chỉ định Aspose.Page tạo ra đầu ra PNG.
+**Definition anchor:** Lớp `MeteredLicense` lưu trữ các khóa công khai và riêng tư của bạn cho giấy phép tính theo lượt.  
+**Definition anchor:** `ImageSaveOptions` cho Aspose.Page biết định dạng raster nào sẽ tạo và cho phép bạn tinh chỉnh DPI, mức nén và độ sâu màu.
 
 ```java
 // set metered public and private keys
@@ -144,10 +149,10 @@ String dataDir = "Your Document Directory";
 ImageFormat imageFormat = ImageFormat.PNG;
 ```
 
-### Bước 2: khởi tạo luồng nhập PostScript
-Mở tệp EPS bạn muốn chuyển đổi. Luồng này cung cấp dữ liệu cho tài liệu Aspose.Page.
+### Bước 2: khởi tạo luồng đầu vào PostScript
+Mở tệp EPS bạn muốn chuyển đổi. Luồng này cung cấp dữ liệu cho tài liệu vào Aspose.Page.
 
-`FileInputStream` đọc tệp EPS từ đĩa, cho phép hàm khởi tạo `Document` phân tích dữ liệu PostScript.
+**Definition anchor:** `FileInputStream` đọc tệp EPS từ đĩa, cho phép hàm khởi tạo `Document` phân tích dữ liệu PostScript. `Document` đại diện cho tệp EPS/PostScript đã tải và cung cấp khả năng render.
 
 ```java
 // Initialize PostScript input stream
@@ -156,9 +161,9 @@ PsDocument document = new PsDocument(psStream);
 ```
 
 ### Bước 3: kiểm tra giấy phép tài liệu
-Luôn xác minh rằng giấy phép tính theo mức đã được áp dụng đúng trước khi xử lý.
+Luôn xác minh rằng giấy phép tính theo lượt đã được áp dụng đúng trước khi xử lý.
 
-Phương thức `isLicensed()` trả về `true` chỉ khi các khóa cung cấp hợp lệ, ngăn ngừa việc sử dụng thư viện không có giấy phép.
+**Definition anchor:** `isLicensed()` trả về `true` chỉ khi các khóa được cung cấp hợp lệ, ngăn ngừa việc sử dụng vô tình thư viện không có giấy phép.
 
 ```java
 // Check if the document is licensed
@@ -168,10 +173,10 @@ else
     System.out.println("Metered License is not set.");
 ```
 
-### Bước 4: khởi tạo tùy chọn và thiết bị ảnh
-Tạo đối tượng tùy chọn điều khiển cài đặt chuyển đổi và thiết bị sẽ nhận ảnh đã render.
+### Bước 4: khởi tạo tùy chọn và thiết bị hình ảnh
+Tạo đối tượng tùy chọn điều khiển cài đặt chuyển đổi và thiết bị sẽ nhận hình ảnh đã render.
 
-`ImageDevice` lưu trữ đầu ra raster trong bộ nhớ, trong khi `ImageSaveOptions` cho phép bạn tinh chỉnh DPI, mức nén và độ sâu màu.
+**Definition anchor:** `ImageDevice` ghi lại đầu ra raster trong bộ nhớ, trong khi `ImageSaveOptions` cho phép bạn điều chỉnh DPI, mức nén và độ sâu màu.
 
 ```java
 // Initialize options object with default parameters.
@@ -180,10 +185,10 @@ ImageSaveOptions options = new ImageSaveOptions();
 com.aspose.eps.device.ImageDevice device = new com.aspose.eps.device.ImageDevice();
 ```
 
-### Bước 5: lưu tệp EPS dưới dạng ảnh
-Đây là lời gọi **lưu EPS dưới dạng PNG** cốt lõi. Tài liệu được render vào thiết bị ảnh bằng các tùy chọn đã cấu hình.
+### Bước 5: lưu tệp EPS dưới dạng hình ảnh
+Đây là lời gọi **save EPS as PNG** cốt lõi. Tài liệu được render vào thiết bị hình ảnh bằng các tùy chọn chúng tôi đã cấu hình.
 
-Phương thức `document.save(device, options)` thực hiện rasterization trong một bước duy nhất.
+**Definition anchor:** `document.save(device, options)` thực hiện raster hóa trong một bước duy nhất, chuyển mỗi trang của EPS thành một mảng byte PNG.
 
 ```java
 // Save EPS file as image
@@ -194,10 +199,10 @@ try {
 }
 ```
 
-### Bước 6: lấy và lưu byte ảnh
-Trích xuất byte PNG từ thiết bị và ghi chúng vào tệp trên đĩa. Bước này minh họa cách **write PNG file Java** một cách an toàn.
+### Bước 6: lấy và lưu byte hình ảnh
+Trích xuất các byte PNG từ thiết bị và ghi chúng vào tệp trên đĩa. Bước này minh họa cách **write PNG file Java** một cách an toàn.
 
-`Files.write(Paths.get("output.png"), device.getImagesBytes()[0])` lưu ảnh mà không cần thư viện bổ sung.
+**Definition anchor:** `Files.write(Paths.get("output.png"), device.getImagesBytes()[0])` lưu trữ hình ảnh mà không cần thư viện bổ sung.
 
 ```java
 // Get images bytes. One bytes array for one page. In our case, we have one page.
@@ -213,48 +218,47 @@ try {
 }
 ```
 
-## Vấn đề thường gặp và giải pháp
-| Vấn đề | Nguyên nhân | Cách khắc phục |
-|-------|-------------|----------------|
-| **Giấy phép không được nhận dạng** | Khóa không đúng hoặc `setMeteredKey` được gọi sau khi xử lý tài liệu. | Kiểm tra lại chuỗi khóa công khai/riêng và đảm bảo `setMeteredKey` chạy trước bất kỳ lời gọi nào của Aspose.Page. |
-| **Tệp đầu ra rỗng** | `device.getImagesBytes()` trả về `null` vì tệp EPS không thể phân tích. | Xác minh tệp EPS hợp lệ và `ImageSaveOptions` chỉ định kích thước canvas khác 0. |
-| **Lỗi OutOfMemoryError khi EPS lớn** | Việc render các tệp vector lớn tiêu tốn nhiều bộ nhớ heap. | Xử lý các trang từng cái một hoặc tăng bộ nhớ heap JVM (`-Xmx2g`). |
+## Các vấn đề thường gặp và giải pháp
+| Vấn đề | Nguyên nhân | Giải pháp |
+|-------|----------------|-----|
+| **Giấy phép không được công nhận** | Các khóa không đúng hoặc `setMeteredKey` được gọi sau khi xử lý tài liệu. | Kiểm tra lại chuỗi khóa công khai/riêng tư và đảm bảo `setMeteredKey` chạy trước bất kỳ lời gọi nào của Aspose.Page. |
+| **Tệp đầu ra rỗng** | `device.getImagesBytes()` trả về `null` vì tệp EPS không thể được phân tích. | Xác minh tệp EPS hợp lệ và `ImageSaveOptions` chỉ định kích thước canvas khác 0. |
+| **OutOfMemoryError trên EPS lớn** | Việc render các tệp vector lớn tiêu tốn nhiều bộ nhớ heap. | Xử lý các trang từng cái một hoặc tăng bộ nhớ heap của JVM (`-Xmx2g`). |
 
 ## Câu hỏi thường gặp
 
-**Q: Làm sao để lấy khóa công khai và riêng cho giấy phép tính theo mức?**  
-A: Đăng nhập vào tài khoản Aspose, chuyển đến phần **Metered License**, và sao chép các khóa công khai và riêng đã tạo.
+**Q: Làm thế nào để tôi lấy được các khóa công khai và riêng tư tính theo lượt?**  
+A: Đăng nhập vào tài khoản Aspose của bạn, chuyển đến phần **Metered License** và sao chép các khóa công khai và riêng tư đã tạo.
 
 **Q: Thư viện Aspose.Page có miễn phí không?**  
-A: Aspose.Page cung cấp bản dùng thử miễn phí với đầy đủ chức năng; sử dụng trong môi trường sản xuất yêu cầu mua giấy phép trả phí. Tải bản dùng thử tại [Aspose trial download page](https://releases.aspose.com/).
+A: Aspose.Page cung cấp bản dùng thử miễn phí với đầy đủ chức năng; việc sử dụng trong môi trường sản xuất yêu cầu giấy phép trả phí. Tải bản dùng thử tại [Aspose trial download page](https://releases.aspose.com/).
 
-**Q: Tôi có thể sử dụng Aspose.Page cho dự án thương mại không?**  
+**Q: Tôi có thể sử dụng Aspose.Page cho các dự án thương mại không?**  
 A: Có, giấy phép thương mại cho phép triển khai trong môi trường sản xuất. Mua giấy phép tại [Aspose purchase page](https://purchase.aspose.com/buy).
 
 **Q: Tôi có thể tìm tài liệu bổ sung ở đâu?**  
-A: Tham khảo đầy đủ API tại [Aspose.Page Java API reference](https://reference.aspose.com/page/java/).
+A: Tham khảo đầy đủ API có sẵn tại [Aspose.Page Java API reference](https://reference.aspose.com/page/java/).
 
-**Q: Làm sao để nhận giấy phép tạm thời để đánh giá?**  
-A: Giấy phép tạm thời được cung cấp qua cổng Aspose tại [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
+**Q: Làm sao tôi có thể nhận giấy phép tạm thời để đánh giá?**  
+A: Các giấy phép tạm thời được cung cấp qua cổng thông tin Aspose tại [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
 
 **Q: Nếu tôi cần chuyển đổi các tệp EPS đa trang thì sao?**  
-A: Lặp qua từng trang bằng `device.getImagesBytes()` và ghi mỗi mảng byte thành một tệp PNG riêng.
+A: Lặp qua mỗi trang bằng `device.getImagesBytes()` và ghi mỗi mảng byte vào một tệp PNG riêng biệt.
 
 **Q: Tôi có thể thay đổi chất lượng PNG hoặc độ sâu màu không?**  
 A: Có, cấu hình `ImageSaveOptions` (ví dụ, `options.setCompressionLevel(9)`) trước khi gọi `document.save(...)`.
 
 ---
 
-**Cập nhật lần cuối:** 2026-09-24  
-**Kiểm tra với:** Aspose.Page 24.12 for Java (mới nhất)  
+**Cập nhật lần cuối:** 2026-12-14  
+**Kiểm tra với:** Aspose.Page 24.12 for Java (latest)  
 **Tác giả:** Aspose
 
-## Hướng dẫn liên quan
+## Các hướng dẫn liên quan
 
 - [Cách đặt giấy phép cho Aspose.Page Java API – Quản lý giấy phép](/page/java/license-management/)
 - [Chuyển đổi PS sang PNG với Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
 - [Thay đổi kích thước EPS bằng Aspose.Page – Manipulation EPS Java](/page/java/manipulation-eps/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,28 +1,30 @@
 ---
-date: 2026-09-24
-description: เรียนรู้วิธีใช้ Aspose.Page เพื่อแปลง EPS เป็น PNG ใน Java, กำหนดค่า
-  metered license, และเขียนโค้ด Java สำหรับไฟล์ PNG อย่างมีประสิทธิภาพ
+date: 2026-12-14
+description: เรียนรู้วิธีใช้ Aspose.Page eps png conversion ใน Java, กำหนดค่า metered
+  license, และเขียนโค้ด Java เพื่อสร้างไฟล์ PNG อย่างมีประสิทธิภาพ
+images:
+- /java/license-management/set-metered-license/og-image.png
 keywords:
-- aspose page convert eps
+- aspose page eps png
+- set aspose license java
 - write png file java
-- metered license java
-- eps to png conversion
-lastmod: 2026-09-24
+lastmod: 2026-12-14
 linktitle: ตั้งค่า Metered License ใน Java
-og_description: Aspose.Page แปลง EPS เป็น PNG ใน Java ด้วย metered license. คู่มือนี้แสดงขั้นตอนโดยละเอียดในการกำหนดค่า
-  licensing, render EPS, และเขียนโค้ด Java สำหรับไฟล์ PNG.
+og_description: Aspose.Page eps png conversion ใน Java ช่วยให้คุณเรนเดอร์ไฟล์ EPS
+  เป็นภาพ PNG คุณภาพสูงด้วย metered license. ปฏิบัติตามคู่มือขั้นตอนต่อขั้นตอนนี้เพื่อกำหนดค่า
+  licensing, แปลง, และเขียนไฟล์ PNG อย่างมีประสิทธิภาพ
 og_image_alt: Guide showing Aspose.Page Java converting EPS to PNG with metered license
-og_title: Aspose.Page แปลง EPS เป็น PNG ใน Java (metered license)
+og_title: วิธีใช้ Aspose.Page eps png conversion ใน Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-24'
-  description: Learn how to use Aspose.Page to convert EPS to PNG in Java, configure
+  dateModified: '2026-12-14'
+  description: Learn how to use Aspose.Page eps png conversion in Java, configure
     a metered license, and write PNG file Java code efficiently.
-  headline: Aspose.Page convert EPS to PNG in Java (metered license)
+  headline: How to use Aspose.Page eps png conversion in Java
   type: TechArticle
-- description: Learn how to use Aspose.Page to convert EPS to PNG in Java, configure
+- description: Learn how to use Aspose.Page eps png conversion in Java, configure
     a metered license, and write PNG file Java code efficiently.
-  name: Aspose.Page convert EPS to PNG in Java (metered license)
+  name: How to use Aspose.Page eps png conversion in Java
   steps:
   - name: initialize document and image format
     text: First, set the metered keys and define the output format (PNG). This establishes
@@ -32,7 +34,8 @@ schemas:
   - name: initialize PostScript input stream
     text: Open the EPS file you want to convert. The stream feeds the document into
       Aspose.Page. The `FileInputStream` reads the EPS file from disk, allowing the
-      `Document` constructor to parse the PostScript data.
+      `Document` constructor to parse the PostScript data. `Document` represents the
+      loaded EPS/PostScript file and provides rendering capabilities.
   - name: check document license
     text: Always verify that the metered license was applied correctly before processing.
       The `isLicensed()` method returns `true` only when the supplied keys are valid,
@@ -72,7 +75,7 @@ tags:
 - aspose.page
 - java image conversion
 - metered licensing
-title: Aspose.Page แปลง EPS เป็น PNG ใน Java (metered license)
+title: วิธีใช้ Aspose.Page eps png conversion ใน Java
 url: /th/java/license-management/set-metered-license/
 weight: 10
 ---
@@ -81,35 +84,35 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.Page แปลง EPS เป็น PNG ใน Java (ใบอนุญาตแบบมีการวัด)
+# วิธีใช้การแปลง Aspose.Page eps png ใน Java
 
 ## บทนำ
-หากคุณต้องการ **บันทึก EPS เป็น PNG** ในแอปพลิเคชัน Java พร้อมกับการจัดการใบอนุญาตที่ง่าย คุณมาถูกที่แล้ว บทเรียนนี้จะพาคุณผ่านการกำหนดค่า **ใบอนุญาตแบบมีการวัด** สำหรับ Aspose.Page, การโหลดไฟล์ EPS (Encapsulated PostScript) และการแปลงเป็นภาพ PNG. เมื่อเสร็จสิ้นคุณจะเข้าใจวิธี **เรนเดอร์ EPS เป็น PNG อย่างมีประสิทธิภาพ** และวิธี **เขียนโค้ด Java เพื่อบันทึกไฟล์ PNG** ที่ทำงานได้อย่างเชื่อถือได้ในสภาพแวดล้อมการผลิต.
+หากคุณต้องการ **บันทึก EPS เป็น PNG** ในแอปพลิเคชัน Java พร้อมการจัดการลิขสิทธิ์ที่ง่าย คุณมาถูกที่แล้ว บทแนะนำนี้จะพาคุณผ่านการกำหนด **เมตริกลิขสิทธิ์** สำหรับ Aspose.Page การโหลดไฟล์ EPS (Encapsulated PostScript) และการแปลงเป็นภาพ PNG เมื่อเสร็จสิ้นคุณจะเข้าใจวิธี **เรนเดอร์ EPS เป็น PNG อย่างมีประสิทธิภาพ** และวิธี **เขียนโค้ด Java เพื่อบันทึกไฟล์ PNG** ที่ทำงานได้อย่างเชื่อถือในสภาพแวดล้อมการผลิต
 
-## คำตอบอย่างรวดเร็ว
-- **อะไรหมายถึง “save EPS as PNG”?** มันแปลงไฟล์ EPS แบบเวกเตอร์เป็นภาพ PNG แบบแรสเตอร์ โดยคงความโปร่งใสและการบีบอัดแบบไม่มีการสูญเสีย.  
-- **ทำไมต้องใช้ใบอนุญาตแบบมีการวัด?** คุณจ่ายเฉพาะหน้าที่คุณประมวลผลเท่านั้น ซึ่งเหมาะกับงานที่มีปริมาณเปลี่ยนแปลง.  
-- **ฉันต้องการการเชื่อมต่ออินเทอร์เน็ตหรือไม่?** ไม่, คีย์แบบมีการวัดจะได้รับการตรวจสอบในเครื่องบน JVM.  
-- **ต้องการเวอร์ชัน Java ใด?** Java 8 หรือสูงกว่าได้รับการสนับสนุนเต็มที่.  
-- **การตั้งค่าต้องใช้เวลานานเท่าไหร่?** ประมาณ 10 นาทีสำหรับการใช้งานพื้นฐาน.
+## คำตอบสั้น
+- **“บันทึก EPS เป็น PNG” หมายความว่าอย่างไร?** มันแปลงไฟล์ EPS แบบเวกเตอร์เป็นภาพ PNG แบบแรสเตอร์ พร้อมรักษาความโปร่งใสและการบีบอัดแบบไม่มีการสูญเสีย  
+- **ทำไมต้องใช้เมตริกลิขสิทธิ์?** คุณจ่ายเฉพาะหน้าที่ประมวลผล ซึ่งเหมาะกับงานที่มีปริมาณเปลี่ยนแปลง  
+- **ต้องการการเชื่อมต่ออินเทอร์เน็ตหรือไม่?** ไม่จำเป็น คีย์เมตริกจะตรวจสอบภายใน JVM  
+- **ต้องใช้ Java เวอร์ชันใด?** รองรับ Java 8 หรือสูงกว่าอย่างเต็มที่  
+- **การตั้งค่าต้องใช้เวลานานเท่าไหร่?** ประมาณ 10 นาทีสำหรับการนำไปใช้พื้นฐาน
 
-## “save EPS to PNG” คืออะไร
-การบันทึก EPS เป็น PNG จะเปลี่ยนเอกสาร Encapsulated PostScript แบบเวกเตอร์เป็นภาพ PNG แบบแรสเตอร์ โดยคงความโปร่งใสและให้การบีบอัดแบบไม่มีการสูญเสีย การแปลงนี้มีประโยชน์เมื่อคุณต้องการกราฟิกพร้อมใช้งานบนเว็บ, รูปย่อ, หรือภาพตัวอย่างที่สามารถพิมพ์ได้และสามารถแสดงในเบราว์เซอร์ใดก็ได้โดยไม่ต้องใช้ตัวแปล PostScript.
+## “บันทึก EPS เป็น PNG” คืออะไร?
+การบันทึก EPS เป็น PNG คือการแปลงเอกสาร Encapsulated PostScript แบบเวกเตอร์เป็นภาพ PNG แบบแรสเตอร์ พร้อมรักษาความโปร่งใสและการบีบอัดแบบไม่มีการสูญเสีย การแปลงนี้มีประโยชน์เมื่อคุณต้องการกราฟิกพร้อมใช้งานบนเว็บ รูปย่อ หรือพรีวิวที่สามารถแสดงในเบราว์เซอร์ใดก็ได้โดยไม่ต้องใช้ตัวแปล PostScript
 
 ## ทำไมต้องเรนเดอร์ EPS เป็น PNG ด้วย Aspose.Page?
-Aspose.Page มี API แบบ pure‑Java ที่ทำการแรสเตอร์ไฟล์ EPS ด้วยความแม่นยำสูง, รองรับรูปแบบเอาต์พุตกว่า 50 รูปแบบ, และมีใบอนุญาตแบบมีการวัดเพื่อให้คุณจ่ายเฉพาะสิ่งที่แปลง ไลบรารีนี้สามารถประมวลผลเอกสารหลายร้อยหน้าโดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ, ให้การเรนเดอร์ที่เร็วและแม่นยำบนแพลตฟอร์มใด ๆ ที่รองรับ JVM.
+Aspose.Page มี API แบบ pure‑Java ที่ทำการเรนเดอร์ไฟล์ EPS ด้วยความแม่นยำสูง รองรับ **กว่า 50** รูปแบบผลลัพธ์ และมีลิขสิทธิ์แบบเมตริกที่คุณจ่ายเฉพาะที่แปลงได้ ไลบรารีสามารถประมวลผลเอกสาร **หลายร้อยหน้า** ได้โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ ทำให้การเรนเดอร์เร็วและแม่นยำบนแพลตฟอร์มใด ๆ ที่รองรับ JVM
 
 ## ข้อกำหนดเบื้องต้น
-ก่อนคุณเริ่ม, ตรวจสอบว่าคุณมี:
+ก่อนเริ่มทำงาน ให้ตรวจสอบว่าคุณมี:
 
-- ประสบการณ์พื้นฐานในการพัฒนา Java.  
-- ไลบรารี Aspose.Page ที่ดาวน์โหลดจาก [Aspose.Page Java download page](https://releases.aspose.com/page/java/).  
-- คู่คีย์สาธารณะและส่วนตัวแบบมีการวัดจากบัญชี Aspose ของคุณ.  
+- ประสบการณ์พื้นฐานในการพัฒนา Java  
+- ไลบรารี Aspose.Page ที่ดาวน์โหลดจาก [Aspose.Page Java download page](https://releases.aspose.com/page/java/)  
+- คู่คีย์เมตริกสาธารณะและส่วนตัวจากบัญชี Aspose ของคุณ  
 
 ## นำเข้าแพ็กเกจ
-คำสั่ง `import` จะนำคลาสที่จำเป็นเข้ามาในสโคป. คงบล็อกนี้ไว้ตามที่แสดงเพื่อให้โค้ดคอมไพล์โดยไม่มีการเปลี่ยนแปลง.
+คำสั่ง `import` จะนำคลาสที่จำเป็นเข้าสู่สโคป โปรดเก็บบล็อกนี้ไว้ตามที่แสดงเพื่อให้โค้ดคอมไพล์โดยไม่มีการเปลี่ยนแปลง
 
-คลาส `java.io` จัดการกับสตรีมไฟล์, ในขณะที่คลาสของ Aspose.Page จัดการใบอนุญาต, การโหลดเอกสาร, และการเรนเดอร์ภาพ.
+คลาสจาก `java.io` จัดการสตรีมไฟล์ ส่วนคลาสจาก Aspose.Page จัดการลิขสิทธิ์ การโหลดเอกสาร และการเรนเดอร์ภาพ
 
 ```java
 import java.io.FileInputStream;
@@ -120,16 +123,17 @@ import com.aspose.eps.PsDocument;
 import com.aspose.eps.device.ImageSaveOptions;
 ```
 
-## วิธีบันทึก EPS เป็น PNG ด้วย Aspose.Page Java
-ต่อไปนี้เป็นคู่มือขั้นตอนต่อขั้นตอนที่รวมการจัดการใบอนุญาต, การโหลด, การเรนเดอร์, และการเขียนไฟล์ PNG สุดท้าย.
+## วิธีบันทึก EPS เป็น PNG ด้วย Aspose.Page Java?
+โหลดไฟล์ EPS ของคุณ ตั้งค่าลิขสิทธิ์เมตริกผ่าน `MeteredLicense.setMeteredKey(publicKey, privateKey)` กำหนด `ImageSaveOptions` สำหรับ PNG เรนเดอร์เอกสารไปยัง `ImageDevice` และสุดท้ายเขียนอาร์เรย์ไบต์ที่ได้ลงดิสก์ ลำดับขั้นตอนนี้ทำให้เวิร์กโฟลว์ **บันทึก EPS เป็น PNG** เสร็จสมบูรณ์ในเพียงไม่กี่บรรทัดของโค้ด Java
 
 ### คำตอบโดยตรง
-โหลดไฟล์ EPS ของคุณ, ใช้ใบอนุญาตแบบมีการวัด, กำหนดค่า `ImageSaveOptions` สำหรับ PNG, เรนเดอร์เอกสารไปยัง `ImageDevice`, และสุดท้ายเขียนอาร์เรย์ไบต์ที่ได้ลงดิสก์. ลำดับนี้ทำให้กระบวนการ **save EPS as PNG** เสร็จสมบูรณ์ด้วยเพียงไม่กี่บรรทัดของโค้ด Java.
+โหลดไฟล์ EPS ของคุณ ตั้งค่าลิขสิทธิ์เมตริกด้วย `MeteredLicense.setMeteredKey(publicKey, privateKey)` กำหนด `ImageSaveOptions` ด้วย `SaveFormat.Png` เรนเดอร์ด้วย `document.save(device, options)` แล้วเขียนอีลเมนต์แรกของ `device.getImagesBytes()` ไปยังไฟล์ `.png` ด้วย `Files.write` ทั้งกระบวนการใช้เวลาน้อยกว่าวินาทีสำหรับไฟล์ EPS หนึ่งหน้าทั่วไป
 
 ### ขั้นตอนที่ 1: เริ่มต้นเอกสารและรูปแบบภาพ
-แรกเริ่มตั้งค่าคีย์แบบมีการวัดและกำหนดรูปแบบเอาต์พุต (PNG). นี้เป็นการวางพื้นฐานสำหรับการแปลง.
+แรกเริ่มตั้งค่าคีย์เมตริกและกำหนดรูปแบบผลลัพธ์ (PNG) เพื่อสร้างพื้นฐานสำหรับการแปลง
 
-คลาส `MeteredLicense` จะเก็บคีย์สาธารณะและส่วนตัวของคุณ, ในขณะที่ `ImageSaveOptions` บอก Aspose.Page ให้สร้างเอาต์พุตเป็น PNG.
+**คำนิยาม:** คลาส `MeteredLicense` เก็บคีย์สาธารณะและส่วนตัวของคุณสำหรับลิขสิทธิ์เมตริก  
+**คำนิยาม:** `ImageSaveOptions` บอก Aspose.Page ว่าจะสร้างรูปแบบแรสเตอร์ใดและให้คุณปรับ DPI การบีบอัด และความลึกของสีได้ตามต้องการ
 
 ```java
 // set metered public and private keys
@@ -144,9 +148,9 @@ ImageFormat imageFormat = ImageFormat.PNG;
 ```
 
 ### ขั้นตอนที่ 2: เริ่มต้นสตรีมอินพุต PostScript
-เปิดไฟล์ EPS ที่คุณต้องการแปลง. สตรีมนี้จะส่งข้อมูลเอกสารเข้าสู่ Aspose.Page.
+เปิดไฟล์ EPS ที่ต้องการแปลง สตรีมนี้จะส่งข้อมูลให้เอกสารใน Aspose.Page
 
-`FileInputStream` อ่านไฟล์ EPS จากดิสก์, ทำให้คอนสตรัคเตอร์ `Document` สามารถพาร์สข้อมูล PostScript ได้.
+**คำนิยาม:** `FileInputStream` อ่านไฟล์ EPS จากดิสก์ ทำให้คอนสตรัคเตอร์ `Document` สามารถพาร์สข้อมูล PostScript ได้ `Document` แทนไฟล์ EPS/PostScript ที่โหลดแล้วและให้ความสามารถในการเรนเดอร์
 
 ```java
 // Initialize PostScript input stream
@@ -154,10 +158,10 @@ FileInputStream psStream = new FileInputStream(dataDir + "input.ps");
 PsDocument document = new PsDocument(psStream);
 ```
 
-### ขั้นตอนที่ 3: ตรวจสอบใบอนุญาตเอกสาร
-ตรวจสอบเสมอว่าใบอนุญาตแบบมีการวัดได้ถูกนำไปใช้อย่างถูกต้องก่อนการประมวลผล.
+### ขั้นตอนที่ 3: ตรวจสอบลิขสิทธิ์เอกสาร
+ตรวจสอบเสมอว่าลิขสิทธิ์เมตริกถูกนำไปใช้อย่างถูกต้องก่อนทำการประมวลผล
 
-เมธอด `isLicensed()` จะคืนค่า `true` ก็ต่อเมื่อคีย์ที่ให้มาถูกต้อง, ป้องกันการใช้ไลบรารีที่ไม่มีใบอนุญาตโดยบังเอิญ.
+**คำนิยาม:** `isLicensed()` คืนค่า `true` ก็ต่อเมื่อคีย์ที่ให้มาถูกต้อง ป้องกันการใช้ไลบรารีที่ไม่มีลิขสิทธิ์โดยบังเอิญ
 
 ```java
 // Check if the document is licensed
@@ -168,9 +172,9 @@ else
 ```
 
 ### ขั้นตอนที่ 4: เริ่มต้นตัวเลือกและอุปกรณ์ภาพ
-สร้างอ็อบเจ็กต์ตัวเลือกที่ควบคุมการตั้งค่าการแปลงและอุปกรณ์ที่จะรับภาพที่เรนเดอร์.
+สร้างอ็อบเจ็กต์ตัวเลือกที่ควบคุมการตั้งค่าการแปลงและอุปกรณ์ที่จะรับภาพที่เรนเดอร์
 
-`ImageDevice` จับเอาต์พุตที่แรสเตอร์ไว้ในหน่วยความจำ, ในขณะที่ `ImageSaveOptions` ให้คุณปรับ DPI, ระดับการบีบอัด, และความลึกของสี.
+**คำนิยาม:** `ImageDevice` เก็บผลลัพธ์ที่แรสเตอร์ไว้ในหน่วยความจำ ส่วน `ImageSaveOptions` ให้คุณปรับ DPI ระดับการบีบอัด และความลึกของสีได้
 
 ```java
 // Initialize options object with default parameters.
@@ -180,9 +184,9 @@ com.aspose.eps.device.ImageDevice device = new com.aspose.eps.device.ImageDevice
 ```
 
 ### ขั้นตอนที่ 5: บันทึกไฟล์ EPS เป็นภาพ
-นี่คือการเรียกหลักของ **save EPS as PNG**. เอกสารถูกเรนเดอร์เข้าสู่อุปกรณ์ภาพโดยใช้ตัวเลือกที่เราตั้งค่าไว้.
+นี่คือการเรียก **บันทึก EPS เป็น PNG** หลัก เอกสารถูกเรนเดอร์เข้าสู่อุปกรณ์ภาพโดยใช้ตัวเลือกที่กำหนดไว้
 
-เมธอด `document.save(device, options)` ทำการแรสเตอร์ในขั้นตอนเดียว.
+**คำนิยาม:** `document.save(device, options)` ทำการแรสเตอร์ในขั้นตอนเดียว แปลงแต่ละหน้าของ EPS เป็นอาร์เรย์ไบต์ PNG
 
 ```java
 // Save EPS file as image
@@ -193,10 +197,10 @@ try {
 }
 ```
 
-### ขั้นตอนที่ 6: ดึงและบันทึกไบต์ของภาพ
-ดึงไบต์ PNG จากอุปกรณ์และเขียนลงไฟล์บนดิสก์. ขั้นตอนนี้แสดงวิธี **write PNG file Java** อย่างปลอดภัย.
+### ขั้นตอนที่ 6: ดึงและบันทึกไบต์ภาพ
+ดึงไบต์ PNG จากอุปกรณ์และเขียนลงไฟล์บนดิสก์ ขั้นตอนนี้แสดงวิธี **เขียนไฟล์ PNG ด้วย Java** อย่างปลอดภัย
 
-`Files.write(Paths.get("output.png"), device.getImagesBytes()[0])` จะบันทึกภาพโดยไม่ต้องใช้ไลบรารีเพิ่มเติม.
+**คำนิยาม:** `Files.write(Paths.get("output.png"), device.getImagesBytes()[0])` บันทึกภาพโดยไม่ต้องใช้ไลบรารีเพิ่มเติม
 
 ```java
 // Get images bytes. One bytes array for one page. In our case, we have one page.
@@ -213,47 +217,46 @@ try {
 ```
 
 ## ปัญหาทั่วไปและวิธีแก้
-| Issue | Why it happens | Fix |
-|-------|----------------|-----|
-| **ไม่พบใบอนุญาต** | คีย์ไม่ถูกต้องหรือ `setMeteredKey` ถูกเรียกหลังจากการประมวลผลเอกสาร. | ตรวจสอบสตริงคีย์สาธารณะ/ส่วนตัวอีกครั้งและตรวจสอบให้แน่ใจว่า `setMeteredKey` ทำงานก่อนการเรียกใช้ Aspose.Page ใด ๆ. |
-| **ไฟล์ผลลัพธ์ว่างเปล่า** | `device.getImagesBytes()` คืนค่า `null` เนื่องจากไฟล์ EPS ไม่สามารถพาร์สได้. | ตรวจสอบว่าไฟล์ EPS ถูกต้องและ `ImageSaveOptions` ระบุขนาดแคนวาสที่ไม่เป็นศูนย์. |
-| **OutOfMemoryError กับ EPS ขนาดใหญ่** | การเรนเดอร์ไฟล์เวกเตอร์ขนาดใหญ่ใช้หน่วยความจำ heap มาก. | ประมวลผลหน้าแบบหนึ่งต่อหนึ่งหรือเพิ่มขนาด heap ของ JVM (`-Xmx2g`). |
+| ปัญหา | สาเหตุ | วิธีแก้ |
+|-------|--------|--------|
+| **License not recognized** | คีย์ไม่ถูกต้องหรือ `setMeteredKey` ถูกเรียกหลังจากการประมวลผลเอกสาร | ตรวจสอบสตริงคีย์สาธารณะ/ส่วนตัวและให้แน่ใจว่า `setMeteredKey` ทำงานก่อนการเรียก Aspose.Page ใด ๆ |
+| **Output file is empty** | `device.getImagesBytes()` คืนค่า `null` เนื่องจากไฟล์ EPS ไม่สามารถพาร์สได้ | ตรวจสอบว่าไฟล์ EPS ถูกต้องและ `ImageSaveOptions` กำหนดขนาดแคนวาสที่ไม่เป็นศูนย์ |
+| **OutOfMemoryError on large EPS** | การเรนเดอร์ไฟล์เวกเตอร์ขนาดใหญ่ใช้หน่วยความจำ heap มาก | ประมวลผลหน้าเป็นหน้า หรือเพิ่ม heap ของ JVM (`-Xmx2g`) |
 
 ## คำถามที่พบบ่อย
 
-**Q: ฉันจะรับคีย์สาธารณะและส่วนตัวแบบมีการวัดได้อย่างไร?**  
-A: เข้าสู่ระบบบัญชี Aspose ของคุณ, ไปที่ส่วน **Metered License**, แล้วคัดลอกคีย์สาธารณะและส่วนตัวที่สร้างขึ้น.
+**ถาม: จะหาคีย์สาธารณะและส่วนตัวสำหรับเมตริกได้อย่างไร?**  
+ตอบ: เข้าสู่ระบบบัญชี Aspose ของคุณ ไปที่ส่วน **Metered License** แล้วคัดลอกคีย์สาธารณะและส่วนตัวที่สร้างขึ้น
 
-**Q: ไลบรารี Aspose.Page ฟรีหรือไม่?**  
-A: Aspose.Page มีรุ่นทดลองฟรีพร้อมฟังก์ชันเต็ม; การใช้ในการผลิตต้องมีใบอนุญาตแบบชำระเงิน. ดาวน์โหลดรุ่นทดลองที่ [Aspose trial download page](https://releases.aspose.com/).
+**ถาม: ไลบรารี Aspose.Page ฟรีหรือไม่?**  
+ตอบ: Aspose.Page มีรุ่นทดลองฟรีที่ให้ฟังก์ชันเต็ม; การใช้งานในผลิตภัณฑ์ต้องมีลิขสิทธิ์แบบชำระเงิน ดาวน์โหลดรุ่นทดลองได้ที่ [Aspose trial download page](https://releases.aspose.com/)
 
-**Q: ฉันสามารถใช้ Aspose.Page ในโครงการเชิงพาณิชย์ได้หรือไม่?**  
-A: ได้, ใบอนุญาตเชิงพาณิชย์อนุญาตให้ปรับใช้ในสภาพแวดล้อมการผลิต. ซื้อใบอนุญาตที่ [Aspose purchase page](https://purchase.aspose.com/buy).
+**ถาม: สามารถใช้ Aspose.Page ในโครงการเชิงพาณิชย์ได้หรือไม่?**  
+ตอบ: ได้ ลิขสิทธิ์เชิงพาณิชย์อนุญาตให้นำไปใช้ในสภาพแวดล้อมการผลิต ซื้อได้ที่ [Aspose purchase page](https://purchase.aspose.com/buy)
 
-**Q: ฉันจะหาเอกสารเพิ่มเติมได้จากที่ไหน?**  
-A: อ้างอิง API เต็มรูปแบบสามารถดูได้ที่ [Aspose.Page Java API reference](https://reference.aspose.com/page/java/).
+**ถาม: จะหาเอกสารเพิ่มเติมได้จากที่ไหน?**  
+ตอบ: อ้างอิง API เต็มรูปแบบมีให้ที่ [Aspose.Page Java API reference](https://reference.aspose.com/page/java/)
 
-**Q: ฉันจะขอใบอนุญาตชั่วคราวเพื่อการประเมินได้อย่างไร?**  
-A: ใบอนุญาตชั่วคราวจะให้ผ่านพอร์ทัล Aspose ที่ [Aspose temporary license page](https://purchase.aspose.com/temporary-license/).
+**ถาม: จะขอรับลิขสิทธิ์ชั่วคราวเพื่อประเมินผลได้อย่างไร?**  
+ตอบ: ลิขสิทธิ์ชั่วคราวจัดให้ผ่านพอร์ทัล Aspose ที่ [Aspose temporary license page](https://purchase.aspose.com/temporary-license/)
 
-**Q: ถ้าฉันต้องการแปลงไฟล์ EPS หลายหน้า จะทำอย่างไร?**  
-A: วนลูปผ่านแต่ละหน้าโดยใช้ `device.getImagesBytes()` และเขียนแต่ละอาร์เรย์ไบต์เป็นไฟล์ PNG แยกกัน.
+**ถาม: หากต้องแปลงไฟล์ EPS หลายหน้า จะทำอย่างไร?**  
+ตอบ: วนลูปผ่านแต่ละหน้าโดยใช้ `device.getImagesBytes()` แล้วบันทึกอาร์เรย์ไบต์แต่ละอันเป็นไฟล์ PNG แยกกัน
 
-**Q: ฉันสามารถเปลี่ยนคุณภาพ PNG หรือความลึกของสีได้หรือไม่?**  
-A: ได้, ตั้งค่า `ImageSaveOptions` (เช่น `options.setCompressionLevel(9)`) ก่อนเรียก `document.save(...)`.
+**ถาม: สามารถเปลี่ยนคุณภาพหรือความลึกของสี PNG ได้หรือไม่?**  
+ตอบ: ได้ ปรับ `ImageSaveOptions` (เช่น `options.setCompressionLevel(9)`) ก่อนเรียก `document.save(...)`
 
 ---
 
-**อัปเดตล่าสุด:** 2026-09-24  
-**ทดสอบกับ:** Aspose.Page 24.12 for Java (latest)  
+**อัปเดตล่าสุด:** 2026-12-14  
+**ทดสอบด้วย:** Aspose.Page 24.12 for Java (latest)  
 **ผู้เขียน:** Aspose
 
-## บทเรียนที่เกี่ยวข้อง
+## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีตั้งค่าใบอนุญาตสำหรับ Aspose.Page Java API – การจัดการใบอนุญาต](/page/java/license-management/)
+- [วิธีตั้งค่าลิขสิทธิ์สำหรับ Aspose.Page Java API – การจัดการลิขสิทธิ์](/page/java/license-management/)
 - [แปลง PS เป็น PNG ด้วย Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
 - [ปรับขนาด EPS ด้วย Aspose.Page – การจัดการ EPS ใน Java](/page/java/manipulation-eps/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
