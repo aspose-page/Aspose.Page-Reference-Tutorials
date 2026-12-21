@@ -164,10 +164,10 @@ public class LicenseUtil {
 
 **Aspose.Page Java のライセンス設定方法** と **XPS を PDF に変換する方法** を習得することで、Java におけるドキュメント処理を強力かつ柔軟でコスト効果的に行えるようになります。上記の手順に従い、使用状況を監視すれば、ライセンス制約を気にせずにアプリケーションをスケールさせる準備が整います。
 
-開始する準備はできましたか？ {{< relref "set-metered-license/_index.md" >}} で Java 開発の変革をご体験ください。ハッピーコーディング！
+開始する準備はできましたか？ [Java で Metered License を設定する]({{< relref "set-metered-license/_index.md" >}}) で Java 開発の変革をご体験ください。ハッピーコーディング！
 
 ## ライセンス管理チュートリアル
-### {{< relref "set-metered-license/_index.md" >}}
+### [Java で Metered License を設定する]({{< relref "set-metered-license/_index.md" >}})
 Aspose.Page と Java のシームレスな統合を体験してください。メーター制ライセンスを簡単に設定し、ドキュメント処理機能を強化できます。
 
 ## よくある質問
