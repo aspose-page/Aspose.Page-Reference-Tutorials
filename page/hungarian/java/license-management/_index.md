@@ -164,10 +164,10 @@ Miután a licenc aktív, az Aspose automatikusan továbbítja a használati adat
 
 A **licenc beállításának** az **Aspose.Page Java** esetén, majd az **XPS PDF‑re konvertálásának** elsajátításával egy erőteljes, rugalmas és költséghatékony módot nyit meg a dokumentumfeldolgozás Java‑ban. Kövesse a fenti lépéseket, figyelje a használatot, és készen áll majd alkalmazásai skálázására anélkül, hogy a licencelési korlátok miatt aggódna.
 
-Készen áll a kezdésre? {{< relref "set-metered-license/_index.md" >}} és legyen tanúja a változásnak Java fejlesztési útján. Boldog kódolást!
+Készen áll a kezdésre? [Metered licenc beállítása Java-ban]({{< relref "set-metered-license/_index.md" >}}) és legyen tanúja a változásnak Java fejlesztési útján. Boldog kódolást!
 
 ## Licenckezelési oktatóanyagok
-### {{< relref "set-metered-license/_index.md" >}}
+### [Metered licenc beállítása Java-ban]({{< relref "set-metered-license/_index.md" >}})
 Fedezze fel az Aspose.Page és a Java zökkenőmentes integrációját. Állítson be mérő licenceket könnyedén, és bővítse dokumentumfeldolgozási képességeit.
 
 ## Gyakran ismételt kérdések

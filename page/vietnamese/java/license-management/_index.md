@@ -164,10 +164,10 @@ Khi giấy phép đã hoạt động, Aspose tự động truyền dữ liệu s
 
 Bằng cách nắm vững **cách đặt giấy phép cho Aspose.Page Java** và sau đó **chuyển đổi XPS sang PDF**, bạn mở ra một cách mạnh mẽ, linh hoạt và tiết kiệm chi phí để xử lý tài liệu trong Java. Thực hiện các bước trên, theo dõi việc sử dụng, và bạn sẽ sẵn sàng mở rộng ứng dụng mà không lo lắng về các ràng buộc về giấy phép.
 
-Sẵn sàng bắt đầu? {{< relref "set-metered-license/_index.md" >}} và chứng kiến sự chuyển đổi trong hành trình phát triển Java của bạn. Chúc lập trình vui vẻ!
+Sẵn sàng bắt đầu? [Cài đặt giấy phép tính theo mức sử dụng trong Java]({{< relref "set-metered-license/_index.md" >}}) và chứng kiến sự chuyển đổi trong hành trình phát triển Java của bạn. Chúc lập trình vui vẻ!
 
 ## Các hướng dẫn quản lý giấy phép
-### {{< relref "set-metered-license/_index.md" >}}
+### [Cài đặt giấy phép tính theo mức sử dụng trong Java]({{< relref "set-metered-license/_index.md" >}})
 Khám phá sự tích hợp liền mạch của Aspose.Page với Java. Thiết lập giấy phép đo lường một cách dễ dàng và nâng cao khả năng xử lý tài liệu của bạn.
 
 ## Câu hỏi thường gặp

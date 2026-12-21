@@ -164,10 +164,10 @@ public class LicenseUtil {
 
 من خلال إتقان **كيفية تعيين ترخيص Aspose.Page Java** ثم **تحويل XPS إلى PDF**، تفتح طريقة قوية ومرنة وفعالة من حيث التكلفة لمعالجة المستندات في Java. اتبع الخطوات أعلاه، راقب استخدامك، وستكون جاهزًا لتوسيع تطبيقاتك دون القلق بشأن قيود الترخيص.
 
-هل أنت مستعد للبدء؟ {{< relref "set-metered-license/_index.md" >}} وشاهد التحول في رحلتك لتطوير Java. برمجة سعيدة!
+هل أنت مستعد للبدء؟ [تعيين ترخيص Metered License في Java]({{< relref "set-metered-license/_index.md" >}}) وشاهد التحول في رحلتك لتطوير Java. برمجة سعيدة!
 
 ## دروس إدارة الترخيص
-### {{< relref "set-metered-license/_index.md" >}}
+### [تعيين ترخيص Metered License في Java]({{< relref "set-metered-license/_index.md" >}})
 استكشف التكامل السلس بين Aspose.Page و Java. قم بإعداد تراخيص العداد بسهولة وعزز قدرات معالجة المستندات الخاصة بك.
 
 ## الأسئلة المتكررة

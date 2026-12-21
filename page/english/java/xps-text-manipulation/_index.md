@@ -142,9 +142,9 @@ A: Check the “Exploring Advanced Techniques” and “Optimizing Performance�
 
 ## Related Tutorials
 
-{{< relref "java/xps-image-manipulation/_index.md" >}}  
-{{< relref "java/xps-page-manipulation/add-page/_index.md" >}}  
-{{< relref "java/file-merging/xps-to-pdf/_index.md" >}}
+[Image Manipulation - XPS]({{< relref "java/xps-image-manipulation/_index.md" >}})  
+[Add Page in Java XPS]({{< relref "java/xps-page-manipulation/add-page/_index.md" >}})  
+[How to Compress PDF when Converting XPS to PDF in Java]({{< relref "java/file-merging/xps-to-pdf/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

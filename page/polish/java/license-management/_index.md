@@ -163,10 +163,10 @@ Gdy licencja jest aktywna, Aspose automatycznie przesyła dane o użyciu do serw
 
 Opanowując **sposób ustawiania licencji dla Aspose.Page Java** i następnie **konwersję XPS na PDF**, odblokowujesz potężny, elastyczny i opłacalny sposób obsługi przetwarzania dokumentów w Javie. Postępuj zgodnie z powyższymi krokami, monitoruj swoje użycie i będziesz gotowy skalować aplikacje bez obaw o ograniczenia licencyjne.
 
-Gotowy, aby rozpocząć? {{< relref "set-metered-license/_index.md" >}} i zobacz transformację w swojej podróży programistycznej w Javie. Szczęśliwego kodowania!
+Gotowy, aby rozpocząć? [Ustaw metered license w Javie]({{< relref "set-metered-license/_index.md" >}}) i zobacz transformację w swojej podróży programistycznej w Javie. Szczęśliwego kodowania!
 
 ## Samouczki zarządzania licencjami
-### {{< relref "set-metered-license/_index.md" >}}
+### [Ustaw metered license w Javie]({{< relref "set-metered-license/_index.md" >}})
 Poznaj płynną integrację Aspose.Page z Javą. Skonfiguruj licencje metrowe bez wysiłku i zwiększ możliwości przetwarzania dokumentów.
 
 ## Najczęściej zadawane pytania

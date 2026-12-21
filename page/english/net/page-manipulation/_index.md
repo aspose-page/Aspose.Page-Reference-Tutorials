@@ -26,7 +26,7 @@ Ready to master **add page postscript .net** techniques? In this guide we’ll w
 - **Which .NET versions are supported?** .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7.
 
 ## Adding Pages to PostScript (PS) Document with Aspose.Page
-### {{< relref "add-page-to-postscript-ps-document" >}}
+### [Add Page to PostScript (PS) Document]({{< relref "add-page-to-postscript-ps-document" >}})
 
 Aspose.Page for .NET stands as the ultimate solution for effortlessly manipulating PostScript documents in your .NET projects. In this tutorial, we guide you through the step‑by‑step process of **add page postscript .net**. Unleash the potential of your .NET applications as you learn the intricacies of seamless integration. Elevate your document manipulation skills and explore the vast capabilities of Aspose.Page.
 
@@ -41,12 +41,12 @@ doc.Save("output.ps");
 ```
 
 ## Enhancing .NET applications: adding pages to XPS documents
-### {{< relref "add-page-to-xps-document" >}}
+### [Add Page to XPS Document]({{< relref "add-page-to-xps-document" >}})
 
 Take your .NET applications to the next level by learning **how to add xps page** with Aspose.Page for .NET. Our step‑by‑step guide ensures that you grasp the process seamlessly. Explore the comprehensive tutorial that empowers you to enhance your applications effortlessly. Elevate your understanding of Aspose.Page for .NET and witness the transformation it brings to your document manipulation endeavors.
 
 ## Comprehensive tutorial: removing pages from XPS document
-### {{< relref "remove-page-from-xps-document" >}}
+### [Delete Page from XPS Document]({{< relref "remove-page-from-xps-document" >}})
 
 Delve into a comprehensive tutorial on removing pages from XPS documents using Aspose.Page for .NET. Our guide not only walks you through the step‑by‑step process but also provides essential prerequisites and addresses frequently asked questions. Seamlessly manipulate your documents with Aspose.Page for .NET as you gain insights into efficient page removal. Uncover the power of this tool and revolutionize your approach to document manipulation.
 
@@ -56,13 +56,13 @@ Delve into a comprehensive tutorial on removing pages from XPS documents using A
 - **Scalability:** Handle thousands of files in batch jobs without human intervention.
 
 ## Page manipulation tutorials
-### {{< relref "add-page-to-postscript-ps-document" >}}
+### [Add Page to PostScript (PS) Document]({{< relref "add-page-to-postscript-ps-document" >}})
 Explore Aspose.Page for .NET – the ultimate solution for seamless PostScript document manipulation in your .NET projects.
 
-### {{< relref "add-page-to-xps-document" >}}
+### [Add Page to XPS Document]({{< relref "add-page-to-xps-document" >}})
 Enhance your .NET applications by learning how to add pages to XPS documents with Aspose.Page for .NET. Follow our step‑by‑step guide for seamless integration.
 
-### {{< relref "remove-page-from-xps-document" >}}
+### [Delete Page from XPS Document]({{< relref "remove-page-from-xps-document" >}})
 Explore a comprehensive tutorial on removing pages from XPS documents using Aspose.Page for .NET. Learn the step‑by‑step process, prerequisites, and FAQs for seamless document manipulation.
 
 ## Frequently asked questions

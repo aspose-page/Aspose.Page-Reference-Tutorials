@@ -162,10 +162,10 @@ public class LicenseUtil {
 
 通过掌握 **如何为 Aspose.Page Java 设置许可证** 并随后 **将 XPS 转换为 PDF**，您将解锁一种强大、灵活且具成本效益的 Java 文档处理方式。遵循上述步骤，关注使用情况，您即可在无需担心许可证限制的情况下扩展应用程序。
 
-准备好开始了吗？{{< relref "set-metered-license/_index.md" >}} 并见证您 Java 开发之旅的转变。祝编码愉快！
+准备好开始了吗？[在 Java 中设置计量授权]({{< relref "set-metered-license/_index.md" >}}) 并见证您 Java 开发之旅的转变。祝编码愉快！
 
 ## 许可证管理教程
-### {{< relref "set-metered-license/_index.md" >}}
+### [在 Java 中设置计量授权]({{< relref "set-metered-license/_index.md" >}})
 探索 Aspose.Page 与 Java 的无缝集成。轻松设置计量许可证，提升文档处理能力。
 
 ## 常见问题
