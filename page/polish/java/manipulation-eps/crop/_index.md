@@ -1,22 +1,25 @@
 ---
-date: 2026-09-04
+date: 2026-12-24
 description: Dowiedz się, jak zmniejszyć rozmiar pliku EPS, przycinając pliki EPS
   w Javie przy użyciu Aspose.Page – przewodnik krok po kroku, który pokazuje, jak
   przyciąć EPS, przyciąć obraz EPS i przyciąć plik EPS.
+images:
+- /java/manipulation-eps/crop/og-image.png
 keywords:
 - reduce eps file size
 - how to crop eps
-- Aspose.Page Java
-- EPS cropping Java
-lastmod: 2026-09-04
+- crop eps image
+- how to trim eps
+lastmod: 2026-12-24
 linktitle: Przytnij plik EPS w Javie
 og_description: Dowiedz się, jak zmniejszyć rozmiar pliku EPS, przycinając pliki EPS
-  w Javie przy użyciu Aspose.Page – szybki przewodnik z kodem i wskazówkami.
-og_image_alt: 'Guide: cropping EPS files in Java to reduce file size with Aspose.Page'
-og_title: Jak przyciąć pliki EPS w Javie, aby zmniejszyć rozmiar pliku EPS
+  w Javie przy użyciu Aspose.Page – szybki przewodnik z kodem i wskazówkami, który
+  pokazuje, jak przyciąć EPS, przyciąć obraz EPS i przyciąć plik EPS.
+og_image_alt: 'Guide: cropping EPS files in Java to reduce EPS file size with Aspose.Page'
+og_title: Jak zmniejszyć rozmiar pliku EPS, przycinając pliki EPS w Javie
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
+  dateModified: '2026-12-24'
   description: Learn how to reduce EPS file size by cropping EPS files in Java using
     Aspose.Page – a step‑by‑step guide that shows how to crop eps, crop eps image
     and trim eps file.
@@ -67,7 +70,7 @@ tags:
 - Aspose.Page
 - Java EPS processing
 - crop EPS
-title: Jak przyciąć pliki EPS w Javie, aby zmniejszyć rozmiar pliku EPS
+title: Jak przycinać pliki EPS w Javie, aby zmniejszyć rozmiar pliku EPS
 url: /pl/java/manipulation-eps/crop/
 weight: 10
 ---
@@ -76,34 +79,33 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Jak przycinać pliki EPS w Javie, aby zmniejszyć rozmiar pliku EPS
+# Jak przyciąć pliki EPS w Javie, aby zmniejszyć rozmiar pliku EPS
 
 ## Wprowadzenie
-Jeśli potrzebujesz **przycinać EPS** pliki programowo w aplikacji Java i chcesz **zmniejszyć rozmiar pliku EPS**, trafiłeś we właściwe miejsce. W tym samouczku przeprowadzimy Cię przez cały proces przycinania obrazu EPS przy użyciu potężnej biblioteki Aspose.Page for Java. Po zakończeniu przewodnika zrozumiesz, dlaczego przycinanie EPS ma znaczenie, zobaczysz dokładny kod, którego potrzebujesz, i będziesz gotowy zintegrować rozwiązanie ze swoimi projektami.
+Jeśli potrzebujesz **przycinać pliki EPS** programowo w aplikacji Java i chcesz **zmniejszyć rozmiar pliku EPS**, trafiłeś we właściwe miejsce. W tym tutorialu przeprowadzimy Cię przez cały proces przycinania obrazu EPS przy użyciu potężnej biblioteki Aspose.Page for Java. Po zakończeniu przewodnika zrozumiesz, dlaczego przycinanie EPS ma znaczenie, zobaczysz dokładny kod, którego potrzebujesz, i będziesz gotowy zintegrować rozwiązanie ze swoimi projektami.
 
 ## Szybkie odpowiedzi
 - **Jaką bibliotekę obsługuje przycinanie EPS w Javie?** Aspose.Page for Java.  
-- **Jak długo zajmuje implementacja podstawowego przycięcia?** Approximately 5‑10 minutes.  
-- **Czy potrzebuję licencji do rozwoju?** A free trial works for evaluation; a commercial license is required for production.  
-- **Jakie wersje Javy są obsługiwane?** Java 8 and newer.  
-- **Czy mogę zdefiniować dowolny własny bounding box?** Yes – you provide the coordinates you need.
+- **Jak długo trwa implementacja podstawowego przycięcia?** Około 5‑10 minut.  
+- **Czy potrzebna jest licencja do rozwoju?** Darmowa wersja próbna wystarczy do oceny; licencja komercyjna jest wymagana w produkcji.  
+- **Jakie wersje Javy są obsługiwane?** Java 8 i nowsze.  
+- **Czy mogę zdefiniować dowolny własny bounding box?** Tak – podajesz potrzebne współrzędne.
 
 ## Czym jest przycinanie EPS i dlaczego warto je stosować?
-**Przycinanie EPS tworzy nowy bounding box, który definiuje widoczny obszar pliku EPS.**  
-Przycinanie pliku EPS usuwa niechciane białe przestrzenie i przycina grafikę do obszaru, którego faktycznie potrzebujesz, co bezpośrednio **zmniejsza rozmiar pliku EPS** i poprawia spójność układu w dokumentach pochodnych, takich jak PDF‑y lub raporty.
+Przycinanie EPS tworzy nowy bounding box definiujący widoczny obszar pliku EPS. Usuwając niechciane białe przestrzenie, natychmiast zmniejszasz liczbę bajtów pliku i sprawiasz, że dalsze przetwarzanie układu jest bardziej przewidywalne. Operacja nie zmienia oryginalnych danych wektorowych; po prostu ogranicza to, co jest renderowane, co czyni ją bezpiecznym sposobem **zmniejszenia rozmiaru pliku EPS** bez utraty jakości.
 
 ## Dlaczego przycinać pliki EPS?
-Przycinanie plików EPS pozwala **zmniejszyć rozmiar pliku nawet o 30 %**, wyeliminować nadmiarowe marginesy i ustandaryzować grafikę dla potoków przetwarzania wsadowego. Jest to szczególnie przydatne, gdy trzeba osadzić wiele zasobów EPS w jednym PDF‑ie lub gdy chcesz przyspieszyć renderowanie na urządzeniach o niskiej mocy.
+Przycinanie plików EPS pozwala **zmniejszyć rozmiar pliku nawet o 30 %**, usunąć zbędne marginesy i ustandaryzować grafikę dla potoków przetwarzania wsadowego. Przyspiesza to także renderowanie na urządzeniach o niskiej mocy, ponieważ mniej danych musi zostać przetworzonych. W scenariuszach generowania dokumentów na dużą skalę, takie zmniejszenie może przełożyć się na kilka gigabajtów zaoszczędzonych przy tysiącach zasobów.
 
 ## Wymagania wstępne
-Before we dive into the code, make sure you have:
+Zanim przejdziesz do kodu, upewnij się, że masz:
 
-- Bibliotekę **Aspose.Page for Java** zainstalowaną – pobierz ją z oficjalnej strony [Aspose.Page for Java release page](https://releases.aspose.com/page/java/).  
-- **Java Development Kit (JDK)** 8 lub nowszy zainstalowany na Twoim komputerze.  
+- **Bibliotekę Aspose.Page for Java** – pobierz ją z oficjalnej [strony wydania Aspose.Page dla Java](https://releases.aspose.com/page/java/).  
+- **Java Development Kit (JDK)** w wersji 8 lub nowszej zainstalowany na Twoim komputerze.  
 - **Folder**, w którym przechowasz swój plik wejściowy EPS (`input.eps`) oraz wynikowy przycięty plik (`output_crop.eps`).
 
 ## Importowanie pakietów
-First, import the necessary Java classes. This snippet stays exactly the same as in the original tutorial:
+Najpierw zaimportuj niezbędne klasy Javy. Ten fragment pozostaje dokładnie taki sam jak w oryginalnym tutorialu:
 
 ```java
 import java.io.FileInputStream;
@@ -111,8 +113,8 @@ import java.io.FileOutputStream;
 import com.aspose.eps.PsDocument;
 ```
 
-## Jak przycinać obraz EPS w Javie
-Load your source EPS, define a new bounding box, and call the cropping API – the whole operation is completed in five concise steps.
+## Jak przyciąć obraz EPS w Javie
+Wczytaj źródłowy EPS, zdefiniuj nowy bounding box i wywołaj API przycinania – cała operacja odbywa się w pięciu zwięzłych krokach. Możesz wykonać przycięcie przy użyciu kilku wywołań metod, a biblioteka zajmuje się wszystkimi niskopoziomowymi obliczeniami współrzędnych, więc nie musisz ręcznie manipulować składnią EPS.
 
 ### Krok 1: ustaw katalog dokumentu i strumień wejściowy
 ```java
@@ -121,22 +123,22 @@ String dataDir = "Your Document Directory";
 // Create an input stream for EPS file
 FileInputStream inputEpsStream = new FileInputStream(dataDir + "input.eps");
 ```
-Tutaj wskazujemy kod na folder, który zawiera nasz plik źródłowy EPS i otwieramy strumień do jego odczytu.
+Tutaj wskazujemy kodowi folder, w którym znajduje się nasz plik EPS, i otwieramy strumień do jego odczytu.
 
 ### Krok 2: zainicjalizuj obiekt PsDocument
-The `PsDocument` class represents an EPS file in memory, allowing you to read and modify its properties.  
+Klasa `PsDocument` jest obiektem najwyższego poziomu Aspose.Page, który reprezentuje pojedynczy plik EPS w pamięci. Po utworzeniu wszystkie operacje odczytu i zapisu przebiegają przez ten obiekt.  
 ```java
 // Initialize PsDocument object with input stream
 PsDocument doc = new PsDocument(inputEpsStream);
 ```
-Obiekt daje dostęp do oryginalnego bounding box oraz innych metadanych.
+Obiekt daje dostęp do oryginalnego bounding boxu oraz innych metadanych.
 
 ### Krok 3: wyodrębnij początkowy bounding box
 ```java
 // Get initial bounding box of EPS image
 int[] initialBoundingBox = doc.extractEpsBoundingBox();
 ```
-Wyodrębnienie oryginalnego bounding box dostarcza współrzędnych bieżącego widocznego obszaru – przydatne przy decydowaniu, ile należy przyciąć.
+Wyodrębnienie oryginalnego bounding boxu dostarcza współrzędnych aktualnie widocznego obszaru – przydatne przy decydowaniu, ile trzeba przyciąć.
 
 ### Krok 4: utwórz strumień wyjściowy
 ```java
@@ -146,51 +148,52 @@ FileOutputStream outputEpsStream = new FileOutputStream(dataDir + "output_crop.e
 Otwieramy strumień, do którego zostanie zapisany przycięty EPS.
 
 ### Krok 5: zdefiniuj nowy bounding box i przytnij
-The `cropEps` method trims the document to a new bounding box and writes the result to an output stream.  
+Metoda `cropEps` przycina dokument do nowego bounding boxu i zapisuje wynik do strumienia wyjściowego.  
 ```java
 // Create new bounding box
 float[] newBoundingBox = new float[] { 260, 300, 480, 432 };
 // Crop EPS image and save to the output stream
 doc.cropEps(outputEpsStream, newBoundingBox);
 ```
-Podaj cztery współrzędne (dolny‑lewy x, dolny‑lewy y, górny‑prawy x, górny‑prawy y), które definiują obszar, który chcesz zachować. Metoda wykonuje przycinanie i zapisuje wynik do `output_crop.eps`.
+Podaj cztery współrzędne (dolny‑lewy x, dolny‑lewy y, prawy‑górny x, prawy‑górny y), które definiują obszar, który chcesz zachować. Metoda wykonuje przycinanie i zapisuje wynik do `output_crop.eps`.
 
 ## Typowe problemy i rozwiązania
 - **Nieprawidłowe współrzędne:** EPS używa punktów (1/72 cala). Jeśli przycięcie wygląda niepoprawnie, sprawdź konwersję jednostek.  
-- **Błędy pliku nie znaleziono:** Upewnij się, że `dataDir` kończy się odpowiednim separatorem ścieżki (`/` lub `\`).  
-- **Wyjątki licencyjne:** Uruchomienie kodu bez ważnej licencji może dodać znak wodny do wyniku. Zastosuj tymczasową lub stałą licencję przed użyciem w produkcji.
+- **Błędy „plik nie znaleziony”:** Upewnij się, że `dataDir` kończy się odpowiednim separatorem ścieżki (`/` lub `\`).  
+- **Wyjątki licencyjne:** Uruchomienie kodu bez ważnej licencji może dodać znak wodny do wyniku. Zastosuj tymczasową lub stałą licencję przed użyciem w produkcji.  
+- **Obsługa dużych plików:** Aspose.Page może przetwarzać pliki EPS większe niż 200 MB bez wczytywania całego dokumentu do pamięci, co pomaga utrzymać niskie zużycie pamięci podczas zadań wsadowych.
 
 ## Najczęściej zadawane pytania
 
 **P: Czy Aspose.Page jest kompatybilny z Java 8?**  
-O: Tak, Aspose.Page działa z Java 8 i każdą nowszą wersją.
+O: Tak, Aspose.Page działa z Java 8 i nowszymi wersjami.
 
 **P: Czy mogę używać Aspose.Page w projektach komercyjnych?**  
-O: Oczywiście. Wymagana jest licencja komercyjna do wdrożeń produkcyjnych. Możesz ją uzyskać na [Aspose purchase page](https://purchase.aspose.com/buy).
+O: Oczywiście. Wymagana jest licencja komercyjna do wdrożeń produkcyjnych. Możesz ją uzyskać na [stronie zakupu Aspose](https://purchase.aspose.com/buy).
 
 **P: Gdzie mogę znaleźć dodatkowe zasoby i wsparcie społeczności?**  
-O: Odwiedź oficjalne [Aspose.Page forum](https://forum.aspose.com/c/page/39) w celu dyskusji, przykładów kodu i wskazówek rozwiązywania problemów.
+O: Odwiedź oficjalne [forum Aspose.Page](https://forum.aspose.com/c/page/39) w celu dyskusji, przykładów kodu i wskazówek rozwiązywania problemów.
 
 **P: Czy dostępna jest darmowa wersja próbna do testów?**  
-O: Tak, możesz pobrać darmową wersję próbną Aspose.Page ze strony wydań [Aspose.Page releases page](https://releases.aspose.com/).
+O: Tak, możesz pobrać darmową wersję próbną Aspose.Page ze strony wydań [strona wydań Aspose.Page](https://releases.aspose.com/).
 
-**P: Jak uzyskać tymczasową licencję do krótkoterminowej oceny?**  
-O: Tymczasową licencję można zamówić w portalu licencyjnym [temporary license request page](https://purchase.aspose.com/temporary-license/).
+**P: Jak uzyskać tymczasową licencję na krótkoterminową ocenę?**  
+O: Tymczasową licencję można zamówić w portalu licencyjnym [strona żądania tymczasowej licencji](https://purchase.aspose.com/temporary-license/).
 
-## Podsumowanie
-Teraz wiesz **jak przycinać pliki EPS** w Javie przy użyciu Aspose.Page, aby **zmniejszyć rozmiar pliku EPS**. Definiując własny bounding box i wywołując `cropEps`, możesz przyciąć niechciane marginesy lub wyodrębnić konkretne części grafiki EPS za pomocą kilku linii kodu. Zintegruj ten fragment z większymi potokami przetwarzania dokumentów, aby automatyzować manipulację EPS, **przycinać zasoby obrazu EPS** i **przycinać zawartość pliku EPS** efektywnie.
+## Zakończenie
+Teraz wiesz, **jak przyciąć pliki EPS** w Javie przy użyciu Aspose.Page, aby **zmniejszyć rozmiar pliku EPS**. Definiując własny bounding box i wywołując `cropEps`, możesz usunąć niechciane marginesy lub wyodrębnić konkretne części grafiki EPS w kilku linijkach kodu. Włącz ten fragment do większych potoków przetwarzania dokumentów, aby automatyzować manipulację EPS, **przycinać obrazy EPS** i **obcinać zawartość plików EPS** efektywnie.
 
 ---
 
-**Ostatnia aktualizacja:** 2026-09-04  
-**Testowano z:** Aspose.Page for Java 24.11  
-**Autor:** Aspose
+**Last Updated:** 2026-12-24  
+**Tested With:** Aspose.Page for Java 24.11  
+**Author:** Aspose
 
-## Powiązane samouczki
+## Powiązane tutoriale
 
 - [Jak zmienić rozmiar plików EPS w Javie przy użyciu Aspose.Page](/page/java/manipulation-eps/resize/)
-- [Konwertuj EPS do PNG przy użyciu Aspose.Page Java (licencja metrowana)](/page/java/license-management/set-metered-license/)
-- [Samouczek Aspose Page Java – Dodaj metadane XMP do plików EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
+- [Konwertuj EPS na PNG przy użyciu Aspose.Page Java (licencja metrowa)](/page/java/license-management/set-metered-license/)
+- [Tutorial Aspose Page Java – Dodaj metadane XMP do plików EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 
 
 {{< /blocks/products/pf/tutorial-page-section >}}

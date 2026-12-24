@@ -1,22 +1,25 @@
 ---
-date: 2026-09-04
+date: 2026-12-24
 description: Pelajari cara mengurangi ukuran file EPS dengan memotong file EPS di
   Java menggunakan Aspose.Page – panduan langkah demi langkah yang menunjukkan cara
   memotong EPS, memotong gambar EPS, dan memangkas file EPS.
+images:
+- /java/manipulation-eps/crop/og-image.png
 keywords:
 - reduce eps file size
 - how to crop eps
-- Aspose.Page Java
-- EPS cropping Java
-lastmod: 2026-09-04
-linktitle: Potong File EPS di Java
+- crop eps image
+- how to trim eps
+lastmod: 2026-12-24
+linktitle: Memotong File EPS di Java
 og_description: Pelajari cara mengurangi ukuran file EPS dengan memotong file EPS
-  di Java menggunakan Aspose.Page – panduan singkat dengan kode dan tips.
-og_image_alt: 'Guide: cropping EPS files in Java to reduce file size with Aspose.Page'
-og_title: Cara memotong file EPS di Java untuk mengurangi ukuran file EPS
+  di Java menggunakan Aspose.Page – panduan singkat dengan kode dan tips yang menunjukkan
+  cara memotong EPS, memotong gambar EPS, dan memangkas file EPS.
+og_image_alt: 'Guide: cropping EPS files in Java to reduce EPS file size with Aspose.Page'
+og_title: Cara mengurangi ukuran file EPS dengan memotong file EPS di Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
+  dateModified: '2026-12-24'
   description: Learn how to reduce EPS file size by cropping EPS files in Java using
     Aspose.Page – a step‑by‑step guide that shows how to crop eps, crop eps image
     and trim eps file.
@@ -79,31 +82,30 @@ weight: 10
 # Cara memotong file EPS di Java untuk mengurangi ukuran file EPS
 
 ## Pendahuluan
-Jika Anda perlu **memotong EPS** secara programatis dalam aplikasi Java dan ingin **mengurangi ukuran file EPS**, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membahas seluruh proses memotong gambar EPS menggunakan pustaka Aspose.Page untuk Java yang kuat. Pada akhir panduan, Anda akan memahami mengapa pemotongan EPS penting, melihat kode tepat yang Anda butuhkan, dan siap mengintegrasikan solusi ini ke dalam proyek Anda sendiri.
+Jika Anda perlu **memotong file EPS** secara programatis dalam aplikasi Java dan ingin **mengurangi ukuran file EPS**, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membahas seluruh proses memotong gambar EPS menggunakan perpustakaan Aspose.Page for Java yang kuat. Pada akhir panduan Anda akan memahami mengapa pemotongan EPS penting, melihat kode tepat yang Anda perlukan, dan siap mengintegrasikan solusi ini ke dalam proyek Anda sendiri.
 
 ## Jawaban Cepat
-- **Perpustakaan apa yang menangani pemotongan EPS di Java?** Aspose.Page for Java.  
-- **Berapa lama waktu yang dibutuhkan untuk mengimplementasikan pemotongan dasar?** Approximately 5‑10 minutes.  
-- **Apakah saya memerlukan lisensi untuk pengembangan?** A free trial works for evaluation; a commercial license is required for production.  
-- **Versi Java mana yang didukung?** Java 8 and newer.  
-- **Apakah saya dapat menentukan bounding box khusus?** Yes – you provide the coordinates you need.
+- **Apa perpustakaan yang menangani pemotongan EPS di Java?** Aspose.Page for Java.  
+- **Berapa lama implementasi pemotongan dasar?** Sekitar 5‑10 menit.  
+- **Apakah saya memerlukan lisensi untuk pengembangan?** Versi percobaan gratis dapat digunakan untuk evaluasi; lisensi komersial diperlukan untuk produksi.  
+- **Versi Java mana yang didukung?** Java 8 dan yang lebih baru.  
+- **Bisakah saya menentukan kotak pembatas khusus?** Ya – Anda menyediakan koordinat yang dibutuhkan.
 
 ## Apa itu pemotongan EPS dan mengapa menggunakannya?
-**Pemotongan EPS membuat bounding box baru yang menentukan wilayah yang terlihat dari sebuah file EPS.**  
-Memotong file EPS menghilangkan ruang putih yang tidak diinginkan dan memangkas grafik ke area yang benar‑benar Anda butuhkan, yang secara langsung **mengurangi ukuran file EPS** dan meningkatkan konsistensi tata letak dalam dokumen turunannya seperti PDF atau laporan.
+Pemotongan EPS membuat kotak pembatas baru yang mendefinisikan wilayah yang terlihat dari sebuah file EPS. Dengan memangkas ruang putih yang tidak diinginkan, Anda langsung mengurangi jumlah byte file dan membuat penanganan tata letak selanjutnya lebih dapat diprediksi. Operasi ini tidak mengubah data vektor asli; ia hanya membatasi apa yang dirender, sehingga menjadi cara yang aman untuk **mengurangi ukuran file EPS** tanpa kehilangan kualitas.
 
 ## Mengapa memotong file EPS?
-Memotong file EPS memungkinkan Anda **mengurangi ukuran file hingga 30 %**, menghilangkan margin berlebih, dan menstandarisasi grafik untuk alur pemrosesan batch. Ini sangat berguna ketika Anda perlu menyematkan banyak aset EPS ke dalam satu PDF atau ketika Anda ingin mempercepat rendering pada perangkat berdaya rendah.
+Memotong file EPS memungkinkan Anda **mengurangi ukuran file hingga 30 %**, menghilangkan margin berlebih, dan menstandarisasi grafik untuk pipeline pemrosesan batch. Hal ini juga mempercepat rendering pada perangkat berdaya rendah karena data yang harus diparsing berkurang. Dalam skenario pembuatan dokumen berskala besar, pengurangan ini dapat berarti beberapa gigabyte yang disimpan di ribuan aset.
 
 ## Prasyarat
-Sebelum kita menyelami kode, pastikan Anda memiliki:
+Sebelum kita masuk ke kode, pastikan Anda memiliki:
 
-- **Aspose.Page for Java** library terpasang – unduh dari halaman resmi [Aspose.Page for Java release page](https://releases.aspose.com/page/java/).  
+- **Perpustakaan Aspose.Page for Java** terpasang – unduh dari halaman resmi [Aspose.Page for Java release page](https://releases.aspose.com/page/java/).  
 - **Java Development Kit (JDK)** 8 atau yang lebih baru terpasang di mesin Anda.  
-- **Sebuah folder** untuk menyimpan EPS input Anda (`input.eps`) dan file yang dipotong hasilnya (`output_crop.eps`).
+- **Sebuah folder** untuk menyimpan EPS masukan (`input.eps`) dan file hasil pemotongan (`output_crop.eps`).
 
 ## Impor paket
-Pertama, impor kelas Java yang diperlukan. Potongan kode ini tetap persis sama seperti dalam tutorial asli:
+Pertama, impor kelas Java yang diperlukan. Potongan kode ini tetap persis sama seperti di tutorial asli:
 
 ```java
 import java.io.FileInputStream;
@@ -112,9 +114,9 @@ import com.aspose.eps.PsDocument;
 ```
 
 ## Cara memotong gambar EPS di Java
-Muat EPS sumber Anda, tentukan bounding box baru, dan panggil API pemotongan – seluruh operasi selesai dalam lima langkah singkat.
+Muat EPS sumber Anda, definisikan kotak pembatas baru, dan panggil API pemotongan – seluruh operasi selesai dalam lima langkah singkat. Anda dapat melakukan pemotongan dengan hanya beberapa pemanggilan metode, dan perpustakaan menangani semua perhitungan koordinat tingkat rendah untuk Anda, sehingga Anda tidak perlu memanipulasi sintaks EPS secara manual.
 
-### Langkah 1: atur direktori dokumen dan aliran input
+### Langkah 1: atur direktori dokumen dan aliran masukan
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
@@ -124,41 +126,42 @@ FileInputStream inputEpsStream = new FileInputStream(dataDir + "input.eps");
 Di sini kami mengarahkan kode ke folder yang berisi file EPS sumber kami dan membuka aliran untuk membacanya.
 
 ### Langkah 2: inisialisasi objek PsDocument
-Kelas `PsDocument` mewakili file EPS dalam memori, memungkinkan Anda membaca dan memodifikasi propertinya.  
+Kelas `PsDocument` adalah objek tingkat atas Aspose.Page yang mewakili satu file EPS dalam memori. Setelah diinstansiasi, semua operasi baca dan tulis mengalir melalui objek ini.  
 ```java
 // Initialize PsDocument object with input stream
 PsDocument doc = new PsDocument(inputEpsStream);
 ```
-Objek ini memberi Anda akses ke bounding box asli dan metadata lainnya.
+Objek ini memberi Anda akses ke kotak pembatas asli dan metadata lainnya.
 
-### Langkah 3: ekstrak bounding box awal
+### Langkah 3: ekstrak kotak pembatas awal
 ```java
 // Get initial bounding box of EPS image
 int[] initialBoundingBox = doc.extractEpsBoundingBox();
 ```
-Mengekstrak bounding box asli memberi Anda koordinat area yang terlihat saat ini – berguna untuk memutuskan berapa banyak yang perlu Anda pangkas.
+Mengekstrak kotak pembatas asli memberi Anda koordinat area yang saat ini terlihat – berguna untuk memutuskan berapa banyak yang perlu dipangkas.
 
-### Langkah 4: buat aliran output
+### Langkah 4: buat aliran keluaran
 ```java
 // Create output stream for PostScript document
 FileOutputStream outputEpsStream = new FileOutputStream(dataDir + "output_crop.eps");
 ```
 Kami membuka aliran tempat EPS yang dipotong akan ditulis.
 
-### Langkah 5: tentukan bounding box baru dan potong
-Metode `cropEps` memangkas dokumen ke bounding box baru dan menulis hasilnya ke aliran output.  
+### Langkah 5: definisikan kotak pembatas baru dan potong
+Metode `cropEps` memangkas dokumen ke kotak pembatas baru dan menulis hasilnya ke aliran keluaran.  
 ```java
 // Create new bounding box
 float[] newBoundingBox = new float[] { 260, 300, 480, 432 };
 // Crop EPS image and save to the output stream
 doc.cropEps(outputEpsStream, newBoundingBox);
 ```
-Berikan empat koordinat (x kiri‑bawah, y kiri‑bawah, x kanan‑atas, y kanan‑atas) yang menentukan area yang ingin Anda pertahankan. Metode ini melakukan pemotongan dan menulis hasilnya ke `output_crop.eps`.
+Berikan empat koordinat (x kiri‑bawah, y kiri‑bawah, x kanan‑atas, y kanan‑atas) yang mendefinisikan area yang ingin Anda pertahankan. Metode ini melakukan pemotongan dan menulis hasilnya ke `output_crop.eps`.
 
 ## Masalah umum dan solusi
-- **Koordinat tidak tepat:** EPS menggunakan poin (1/72 inci). Jika hasil pemotongan tampak salah, periksa kembali konversi satuan.  
-- **Kesalahan file tidak ditemukan:** Pastikan `dataDir` diakhiri dengan pemisah path yang sesuai (`/` atau `\`).  
-- **Pengecualian lisensi:** Menjalankan kode tanpa lisensi yang valid dapat menambahkan watermark pada output. Terapkan lisensi sementara atau permanen Anda sebelum penggunaan produksi.
+- **Koordinat tidak tepat:** EPS menggunakan poin (1/72 inci). Jika hasil pemotongan terlihat tidak tepat, periksa kembali konversi satuan.  
+- **Kesalahan file tidak ditemukan:** Pastikan `dataDir` diakhiri dengan pemisah jalur yang sesuai (`/` atau `\`).  
+- **Pengecualian lisensi:** Menjalankan kode tanpa lisensi yang valid dapat menambahkan watermark pada output. Terapkan lisensi sementara atau permanen Anda sebelum penggunaan produksi.  
+- **Penanganan file besar:** Aspose.Page dapat memproses file EPS berukuran lebih dari 200 MB tanpa memuat seluruh dokumen ke memori, yang membantu menjaga penggunaan memori tetap rendah selama pekerjaan batch.
 
 ## Pertanyaan yang sering diajukan
 
@@ -166,27 +169,27 @@ Berikan empat koordinat (x kiri‑bawah, y kiri‑bawah, x kanan‑atas, y kanan
 A: Ya, Aspose.Page bekerja dengan Java 8 dan versi selanjutnya.
 
 **Q: Bisakah saya menggunakan Aspose.Page untuk proyek komersial?**  
-A: Tentu saja. Lisensi komersial diperlukan untuk penerapan produksi. Anda dapat memperoleh satu di [Aspose purchase page](https://purchase.aspose.com/buy).
+A: Tentu saja. Lisensi komersial diperlukan untuk penyebaran produksi. Anda dapat memperoleh satu [Aspose purchase page](https://purchase.aspose.com/buy).
 
 **Q: Di mana saya dapat menemukan sumber daya tambahan dan dukungan komunitas?**  
-A: Kunjungi [Aspose.Page forum](https://forum.aspose.com/c/page/39) resmi untuk diskusi, contoh kode, dan tips pemecahan masalah.
+A: Kunjungi forum resmi [Aspose.Page forum](https://forum.aspose.com/c/page/39) untuk diskusi, contoh kode, dan tips pemecahan masalah.
 
-**Q: Apakah ada percobaan gratis yang tersedia untuk pengujian?**  
-A: Ya, Anda dapat mengunduh percobaan gratis Aspose.Page dari halaman rilis [Aspose.Page releases page](https://releases.aspose.com/).
+**Q: Apakah ada versi percobaan gratis untuk pengujian?**  
+A: Ya, Anda dapat mengunduh versi percobaan gratis Aspose.Page dari halaman rilis [Aspose.Page releases page](https://releases.aspose.com/).
 
-**Q: Bagaimana cara mendapatkan lisensi sementara untuk evaluasi jangka pendek?**  
+**Q: Bagaimana cara memperoleh lisensi sementara untuk evaluasi jangka pendek?**  
 A: Lisensi sementara dapat diminta melalui portal lisensi [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
 ## Kesimpulan
-Anda sekarang tahu **cara memotong EPS** file di Java menggunakan Aspose.Page untuk **mengurangi ukuran file EPS**. Dengan mendefinisikan bounding box khusus dan memanggil `cropEps`, Anda dapat memangkas margin yang tidak diinginkan atau mengisolasi bagian tertentu dari grafik EPS hanya dengan beberapa baris kode. Integrasikan potongan kode ini ke dalam alur pemrosesan dokumen Anda yang lebih besar untuk mengotomatisasi manipulasi EPS, **memotong aset gambar EPS**, dan **memangkas konten file EPS** secara efisien.
+Anda kini tahu **cara memotong file EPS** di Java menggunakan Aspose.Page untuk **mengurangi ukuran file EPS**. Dengan mendefinisikan kotak pembatas khusus dan memanggil `cropEps`, Anda dapat memangkas margin yang tidak diinginkan atau mengisolasi bagian tertentu dari grafik EPS hanya dengan beberapa baris kode. Integrasikan potongan kode ini ke dalam pipeline pemrosesan dokumen Anda yang lebih besar untuk mengotomatisasi manipulasi EPS, **memotong aset gambar EPS**, dan **memangkas konten file EPS** secara efisien.
 
 ---
 
-**Terakhir Diperbarui:** 2026-09-04  
-**Diuji Dengan:** Aspose.Page for Java 24.11  
-**Penulis:** Aspose
+**Last Updated:** 2026-12-24  
+**Tested With:** Aspose.Page for Java 24.11  
+**Author:** Aspose
 
-## Tutorial Terkait
+## Tutorial terkait
 
 - [Cara Mengubah Ukuran File EPS di Java dengan Aspose.Page](/page/java/manipulation-eps/resize/)
 - [Konversi EPS ke PNG dengan Aspose.Page Java (Lisensi Metered)](/page/java/license-management/set-metered-license/)
