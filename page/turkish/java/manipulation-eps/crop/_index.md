@@ -1,22 +1,26 @@
 ---
-date: 2026-09-04
+date: 2026-12-25
 description: Aspose.Page kullanarak Java'da EPS dosyalarını kırparak EPS dosya boyutunu
-  nasıl azaltacağınızı öğrenin – eps kırpma, eps görüntüsü kırpma ve eps dosyasını
-  budama adımlarını gösteren adım adım bir rehber.
+  nasıl azaltacağınızı öğrenin – adım adım bir rehber, eps kırpma, eps görüntüsü kırpma
+  ve eps dosyasını temizleme yöntemlerini gösterir.
+images:
+- /java/manipulation-eps/crop/og-image.png
 keywords:
 - reduce eps file size
 - how to crop eps
 - Aspose.Page Java
-- EPS cropping Java
-lastmod: 2026-09-04
+- eps cropping java
+lastmod: 2026-12-25
 linktitle: Java'da EPS Dosyasını Kırp
 og_description: Aspose.Page kullanarak Java'da EPS dosyalarını kırparak EPS dosya
-  boyutunu nasıl azaltacağınızı öğrenin – kod ve ipuçları içeren hızlı bir rehber.
-og_image_alt: 'Guide: cropping EPS files in Java to reduce file size with Aspose.Page'
+  boyutunu nasıl azaltacağınızı öğrenin – kod ve ipuçları içeren hızlı bir rehber,
+  grafiklerinizi temizlemenize ve dosya boyutunu verimli bir şekilde küçültmenize
+  yardımcı olur.
+og_image_alt: 'Guide: cropping EPS files in Java to reduce EPS file size with Aspose.Page'
 og_title: Java'da EPS dosyalarını kırparak EPS dosya boyutunu azaltma
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
+  dateModified: '2026-12-25'
   description: Learn how to reduce EPS file size by cropping EPS files in Java using
     Aspose.Page – a step‑by‑step guide that shows how to crop eps, crop eps image
     and trim eps file.
@@ -55,7 +59,7 @@ schemas:
       for discussions, code samples, and troubleshooting tips.
     question: Where can I find additional resources and community support?
   - answer: Yes, you can download a free trial of Aspose.Page from the releases page
-      [Aspose.Page releases page](https://releases.aspose.com/).
+      [Aspose.Page releases page](https://releases.aspose.com/page/java/).
     question: Is there a free trial available for testing?
   - answer: A temporary license can be requested from the licensing portal [temporary
       license request page](https://purchase.aspose.com/temporary-license/).
@@ -79,31 +83,28 @@ weight: 10
 # Java'da EPS dosyalarını kırparak EPS dosya boyutunu azaltma
 
 ## Giriş
-Java uygulamasında **EPS** dosyalarını programlı olarak **kırpmanız** ve **EPS dosya boyutunu azaltmanız** gerekiyorsa doğru yerdesiniz. Bu öğreticide, güçlü Aspose.Page for Java kütüphanesini kullanarak bir EPS görüntüsünü kırpma sürecini adım adım inceleyeceğiz. Rehberin sonunda EPS kırpmanın neden önemli olduğunu anlayacak, ihtiyacınız olan tam kodu görecek ve çözümü kendi projelerinize entegre etmeye hazır olacaksınız.
+Java uygulamasında EPS dosyalarını programlı olarak **crop EPS** yapmak ve **reduce EPS file size** istiyorsanız, doğru yerdesiniz. Bu öğreticide, güçlü Aspose.Page for Java kütüphanesini kullanarak bir EPS görüntüsünü kırpma sürecinin tamamını adım adım göstereceğiz. Kılavuzun sonunda, EPS kırpmanın neden önemli olduğunu anlayacak, ihtiyacınız olan tam kodu görecek ve çözümü kendi projelerinize entegre etmeye hazır olacaksınız.
 
 ## Hızlı cevaplar
 - **Java'da EPS kırpma işlemini hangi kütüphane yönetir?** Aspose.Page for Java.  
-- **Temel bir kırpmanın uygulanması ne kadar sürer?** Yaklaşık 5‑10 dakika.  
-- **Geliştirme için lisansa ihtiyacım var mı?** Değerlendirme için ücretsiz deneme çalışır; üretim için ticari lisans gereklidir.  
-- **Hangi Java sürümleri destekleniyor?** Java 8 ve üzeri.  
-- **Herhangi bir özel sınırlayıcı kutu tanımlayabilir miyim?** Evet – ihtiyacınız olan koordinatları sağlarsınız.
+- **Temel bir kırpmanın uygulanması ne kadar sürer?** Approximately 5‑10 minutes.  
+- **Geliştirme için lisansa ihtiyacım var mı?** A free trial works for evaluation; a commercial license is required for production.  
+- **Hangi Java sürümleri destekleniyor?** Java 8 and newer.  
+- **Herhangi bir özel sınırlama kutusu tanımlayabilir miyim?** Yes – you provide the coordinates you need.
 
 ## EPS kırpma nedir ve neden kullanılır?
-**EPS kırpma, bir EPS dosyasının görünen bölgesini tanımlayan yeni bir sınırlayıcı kutu oluşturur.**  
-Bir EPS dosyasını kırpmak, istenmeyen boşlukları kaldırır ve grafiği gerçekten ihtiyacınız olan alana kadar keser; bu doğrudan **EPS dosya boyutunu azaltır** ve PDF'ler ya da raporlar gibi sonraki belgelerde düzen tutarlılığını artırır.
+EPS kırpma, EPS dosyasının görünen bölgesini tanımlayan yeni bir **bounding box** oluşturur. Gereksiz boşlukları temizlemenize, ihtiyacınız olan grafiği izole etmenize ve böylece **reduce EPS file size** sağlarken görsel içeriği bozulmadan tutmanıza olanak tanır. **Bounding box**'ı yeniden tanımlayarak, dosyayı şişirecek boş kenar boşluklarını eklemekten kaçınırsınız; bu da sonraki PDF'ler veya raporlar için daha kompakt ve daha hızlı render edilen dosyalar anlamına gelir.
 
-## Neden EPS dosyalarını kırparız?
-EPS dosyalarını kırpmak, **dosya boyutunu %30'a kadar küçültmenizi**, fazla kenar boşluklarını ortadan kaldırmanızı ve toplu işleme hatları için grafikleri standartlaştırmanızı sağlar. Özellikle çok sayıda EPS varlığını tek bir PDF'e gömmek ya da düşük güçlü cihazlarda render süresini hızlandırmak istediğinizde çok faydalıdır.
+## Neden EPS dosyalarını kırpmalıyız?
+EPS dosyalarını kırpmak, **dosya boyutunu %30'a kadar azaltmanıza**, fazla kenar boşluklarını ortadan kaldırmanıza ve toplu işleme hatları için grafikleri standartlaştırmanıza yardımcı olur. Bu, tek bir PDF içinde onlarca EPS varlığını gömmeniz gerektiğinde veya her kilobaytın önemli olduğu düşük güçlü cihazlara grafik teslim ettiğinizde özellikle değerlidir. Azaltma aynı zamanda ağ aktarımını hızlandırır ve genel belge yükleme sürelerini iyileştirir.
 
 ## Önkoşullar
-Kodlamaya başlamadan önce şunların yüklü olduğundan emin olun:
-
-- **Aspose.Page for Java** kütüphanesi yüklü – resmi sayfadan indirin: [Aspose.Page for Java release page](https://releases.aspose.com/page/java/).  
-- **Java Development Kit (JDK)** 8 veya daha yeni bir sürüm makinenizde kurulu.  
-- **Bir klasör** giriş EPS dosyanızı (`input.eps`) ve ortaya çıkan kırpılmış dosyayı (`output_crop.eps`) saklamak için.
+- **Aspose.Page for Java** kütüphanesi yüklü – resmi sayfadan [Aspose.Page for Java release page](https://releases.aspose.com/page/java/) veya ana [Aspose.Page releases page](https://releases.aspose.com/) indirilebilir.  
+- **Java Development Kit (JDK)** 8 veya daha yeni bir sürüm makinenize kurulu.  
+- **Bir klasör**, giriş EPS dosyanızı (`input.eps`) ve ortaya çıkan kırpılmış dosyayı (`output_crop.eps`) saklamak için.
 
 ## Paketleri içe aktar
-İlk olarak gerekli Java sınıflarını içe aktarın. Bu kod parçacığı orijinal öğreticidekiyle tamamen aynı kalır:
+First, import the necessary Java classes. This snippet stays exactly the same as in the original tutorial:
 
 ```java
 import java.io.FileInputStream;
@@ -112,7 +113,7 @@ import com.aspose.eps.PsDocument;
 ```
 
 ## Java'da EPS görüntüsünü nasıl kırparız
-Kaynak EPS dosyanızı yükleyin, yeni bir sınırlayıcı kutu tanımlayın ve kırpma API'sını çağırın – tüm işlem beş kısa adımda tamamlanır.
+Load your source EPS, define a new bounding box, and call the cropping API – the whole operation is completed in five concise steps.
 
 ### Adım 1: belge dizinini ve giriş akışını ayarla
 ```java
@@ -121,77 +122,76 @@ String dataDir = "Your Document Directory";
 // Create an input stream for EPS file
 FileInputStream inputEpsStream = new FileInputStream(dataDir + "input.eps");
 ```
-Burada kodu, kaynak EPS dosyamızın bulunduğu klasöre yönlendiriyor ve dosyayı okumak için bir akış açıyoruz.
+Here we point the code to the folder that holds our source EPS file and open a stream for reading it.
 
 ### Adım 2: PsDocument nesnesini başlat
-`PsDocument` sınıfı, bir EPS dosyasını bellek içinde temsil eder ve özelliklerini okumanıza ve değiştirmenize olanak tanır.  
+The `PsDocument` class represents an EPS file in memory, allowing you to read and modify its properties.  
 ```java
 // Initialize PsDocument object with input stream
 PsDocument doc = new PsDocument(inputEpsStream);
 ```
-Bu nesne, orijinal sınırlayıcı kutuya ve diğer meta verilere erişim sağlar.
+The object gives you access to the original bounding box and other metadata.
 
-### Adım 3: başlangıç sınırlayıcı kutusunu çıkar
+### Adım 3: ilk sınırlama kutusunu çıkar
 ```java
 // Get initial bounding box of EPS image
 int[] initialBoundingBox = doc.extractEpsBoundingBox();
 ```
-Orijinal sınırlayıcı kutuyu çıkarmak, mevcut görünen alanın koordinatlarını verir – ne kadar kesmeniz gerektiğine karar vermeniz için kullanışlıdır.
+Extracting the original bounding box gives you the coordinates of the current visible area – handy for deciding how much you need to trim.
 
 ### Adım 4: çıktı akışı oluştur
 ```java
 // Create output stream for PostScript document
 FileOutputStream outputEpsStream = new FileOutputStream(dataDir + "output_crop.eps");
 ```
-Kırpılmış EPS'nin yazılacağı bir akış açıyoruz.
+We open a stream where the cropped EPS will be written.
 
-### Adım 5: yeni sınırlayıcı kutuyu tanımla ve kırp
-`cropEps` yöntemi belgeyi yeni bir sınırlayıcı kutuya kadar kırpar ve sonucu bir çıktı akışına yazar.  
+### Adım 5: yeni sınırlama kutusunu tanımla ve kırp
+The `cropEps` method trims the document to a new bounding box and writes the result to an output stream.  
 ```java
 // Create new bounding box
 float[] newBoundingBox = new float[] { 260, 300, 480, 432 };
 // Crop EPS image and save to the output stream
 doc.cropEps(outputEpsStream, newBoundingBox);
 ```
-Tutmak istediğiniz alanı tanımlayan dört koordinatı (sol‑alt x, sol‑alt y, sağ‑üst x, sağ‑üst y) sağlayın. Yöntem kırpma işlemini gerçekleştirir ve sonucu `output_crop.eps` dosyasına yazar.
+Provide the four coordinates (lower‑left x, lower‑left y, upper‑right x, upper‑right y) that define the area you want to keep. The method performs the cropping and writes the result to `output_crop.eps`.
 
 ## Yaygın sorunlar ve çözümler
-- **Yanlış koordinatlar:** EPS, nokta birimini (1/72 inç) kullanır. Kırpma hatalı görünüyorsa birim dönüşümünü tekrar kontrol edin.  
-- **Dosya bulunamadı hataları:** `dataDir` değişkeninin uygun yol ayırıcıyla (`/` veya `\`) bittiğinden emin olun.  
-- **Lisans istisnaları:** Geçerli bir lisans olmadan kodu çalıştırmak çıktıya bir filigran ekleyebilir. Üretim kullanımı öncesinde geçici ya da kalıcı lisansınızı uygulayın.
+- **Yanlış koordinatlar:** EPS, nokta birimini (1/72 inç) kullanır. Kırpma hatalı görünüyorsa, birim dönüşümünü iki kez kontrol edin.  
+- **Dosya bulunamadı hataları:** `dataDir`'in uygun yol ayırıcı (`/` veya `\`) ile bittiğinden emin olun.  
+- **Lisans istisnaları:** Geçerli bir lisans olmadan kodu çalıştırmak çıktıya bir filigran ekleyebilir. Üretim kullanımından önce geçici veya kalıcı lisansınızı uygulayın.
 
 ## Sıkça Sorulan Sorular
 
-**S: Aspose.Page Java 8 ile uyumlu mu?**  
-C: Evet, Aspose.Page Java 8 ve sonraki tüm sürümlerle çalışır.
+**Q: Aspose.Page Java 8 ile uyumlu mu?**  
+A: Yes, Aspose.Page works with Java 8 and any later version.
 
-**S: Aspose.Page'i ticari projelerde kullanabilir miyim?**  
-C: Kesinlikle. Üretim dağıtımları için ticari bir lisans gereklidir. Bir lisans alabilirsiniz [Aspose purchase page](https://purchase.aspose.com/buy).
+**Q: Aspose.Page'i ticari projelerde kullanabilir miyim?**  
+A: Absolutely. A commercial license is required for production deployments. You can obtain one [Aspose purchase page](https://purchase.aspose.com/buy).
 
-**S: Ek kaynakları ve topluluk desteğini nerede bulabilirim?**  
-C: Resmi [Aspose.Page forum](https://forum.aspose.com/c/page/39) adresinde tartışmalar, kod örnekleri ve sorun giderme ipuçları bulunur.
+**Q: Ek kaynakları ve topluluk desteğini nerede bulabilirim?**  
+A: Visit the official [Aspose.Page forum](https://forum.aspose.com/c/page/39) for discussions, code samples, and troubleshooting tips.
 
-**S: Test için ücretsiz bir deneme mevcut mu?**  
-C: Evet, ücretsiz deneme sürümünü yayın sayfasından indirebilirsiniz [Aspose.Page releases page](https://releases.aspose.com/).
+**Q: Test için ücretsiz deneme sürümü var mı?**  
+A: Yes, you can download a free trial of Aspose.Page from the releases page [Aspose.Page releases page](https://releases.aspose.com/page/java/).
 
-**S: Kısa vadeli değerlendirme için geçici bir lisans nasıl alınır?**  
-C: Geçici lisans, lisans portalından talep edilebilir [temporary license request page](https://purchase.aspose.com/temporary-license/).
+**Q: Kısa vadeli değerlendirme için geçici lisans nasıl alınır?**  
+A: A temporary license can be requested from the licensing portal [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
 ## Sonuç
-Artık **Java'da Aspose.Page kullanarak EPS dosyalarını nasıl kırpacağınızı** ve **EPS dosya boyutunu nasıl azaltacağınızı** biliyorsunuz. Özel bir sınırlayıcı kutu tanımlayarak ve `cropEps` metodunu çağırarak sadece birkaç satır kodla istenmeyen kenar boşluklarını temizleyebilir veya bir EPS grafiğinin belirli bölümlerini izole edebilirsiniz. Bu kod parçacığını daha büyük belge‑işleme hatlarınızda EPS manipülasyonunu otomatikleştirmek, **EPS görüntüsü** varlıklarını kırpmak ve **EPS dosyasını** verimli bir şekilde kesmek için entegre edin.
+You now know **how to crop EPS** files in Java using Aspose.Page to **reduce EPS file size**. By defining a custom bounding box and invoking `cropEps`, you can trim unwanted margins or isolate specific parts of an EPS graphic with just a few lines of code. Integrate this snippet into your larger document‑processing pipelines to automate EPS manipulation, **crop EPS image** assets, and **trim EPS file** content efficiently.
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-25  
+**Test Edilen:** Aspose.Page for Java 24.11  
+**Yazar:** Aspose
 
-## İlgili Eğitimler
+## İlgili öğreticiler
 
 - [Java'da Aspose.Page ile EPS Dosyalarını Yeniden Boyutlandırma](/page/java/manipulation-eps/resize/)
 - [Aspose.Page Java ile EPS'yi PNG'ye Dönüştürme (Ölçülü Lisans)](/page/java/license-management/set-metered-license/)
 - [Aspose Page Java Öğreticisi – EPS Dosyalarına XMP Meta Verisi Ekleme](/page/java/xmp-metadata-manipulation/add-metadata/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,23 +1,26 @@
 ---
-date: 2026-09-04
-description: Apprenez comment réduire la taille des fichiers EPS en recadrant des
-  fichiers EPS en Java avec Aspose.Page – un guide étape par étape qui montre comment
-  recadrer un EPS, recadrer une image EPS et couper un fichier EPS.
+date: 2026-12-25
+description: Apprenez à réduire la taille des fichiers EPS en crop les fichiers EPS
+  en Java avec Aspose.Page – un guide étape par étape qui montre comment crop un EPS,
+  crop une image EPS et trim un fichier EPS.
+images:
+- /java/manipulation-eps/crop/og-image.png
 keywords:
 - reduce eps file size
 - how to crop eps
 - Aspose.Page Java
-- EPS cropping Java
-lastmod: 2026-09-04
-linktitle: Recadrer un fichier EPS en Java
-og_description: Apprenez comment réduire la taille des fichiers EPS en recadrant des
-  fichiers EPS en Java avec Aspose.Page – un guide rapide avec du code et des astuces.
-og_image_alt: 'Guide: cropping EPS files in Java to reduce file size with Aspose.Page'
-og_title: Comment recadrer des fichiers EPS en Java pour réduire la taille des fichiers
+- eps cropping java
+lastmod: 2026-12-25
+linktitle: Crop fichier EPS en Java
+og_description: Apprenez à réduire la taille des fichiers EPS en crop les fichiers
+  EPS en Java avec Aspose.Page – un guide rapide avec du code et des astuces qui vous
+  aide à trim les graphiques et à réduire la taille du fichier efficacement.
+og_image_alt: 'Guide: cropping EPS files in Java to reduce EPS file size with Aspose.Page'
+og_title: Comment crop les fichiers EPS en Java pour réduire la taille des fichiers
   EPS
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
+  dateModified: '2026-12-25'
   description: Learn how to reduce EPS file size by cropping EPS files in Java using
     Aspose.Page – a step‑by‑step guide that shows how to crop eps, crop eps image
     and trim eps file.
@@ -56,7 +59,7 @@ schemas:
       for discussions, code samples, and troubleshooting tips.
     question: Where can I find additional resources and community support?
   - answer: Yes, you can download a free trial of Aspose.Page from the releases page
-      [Aspose.Page releases page](https://releases.aspose.com/).
+      [Aspose.Page releases page](https://releases.aspose.com/page/java/).
     question: Is there a free trial available for testing?
   - answer: A temporary license can be requested from the licensing portal [temporary
       license request page](https://purchase.aspose.com/temporary-license/).
@@ -68,8 +71,7 @@ tags:
 - Aspose.Page
 - Java EPS processing
 - crop EPS
-title: Comment recadrer des fichiers EPS en Java pour réduire la taille des fichiers
-  EPS
+title: Comment crop les fichiers EPS en Java pour réduire la taille des fichiers EPS
 url: /fr/java/manipulation-eps/crop/
 weight: 10
 ---
@@ -78,34 +80,33 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Comment recadrer les fichiers EPS en Java pour réduire la taille des fichiers EPS
+# Comment recadrer des fichiers EPS en Java pour réduire la taille des fichiers EPS
 
 ## Introduction
-Si vous devez **recadrer des fichiers EPS** de manière programmatique dans une application Java et souhaitez **réduire la taille des fichiers EPS**, vous êtes au bon endroit. Dans ce tutoriel, nous parcourrons l’ensemble du processus de recadrage d’une image EPS à l’aide de la puissante bibliothèque Aspose.Page for Java. À la fin du guide, vous comprendrez pourquoi le recadrage d’EPS est important, verrez le code exact dont vous avez besoin et serez prêt à intégrer la solution dans vos propres projets.
+Si vous devez **recadrer des fichiers EPS** de manière programmatique dans une application Java et que vous souhaitez **réduire la taille des fichiers EPS**, vous êtes au bon endroit. Dans ce tutoriel, nous parcourrons l’ensemble du processus de recadrage d’une image EPS à l’aide de la puissante bibliothèque Aspose.Page pour Java. À la fin du guide, vous comprendrez pourquoi le recadrage d’EPS est important, verrez le code exact dont vous avez besoin et serez prêt à intégrer la solution dans vos propres projets.
 
 ## Réponses rapides
 - **Quelle bibliothèque gère le recadrage EPS en Java ?** Aspose.Page for Java.  
 - **Combien de temps faut‑il pour implémenter un recadrage de base ?** Environ 5‑10 minutes.  
 - **Ai‑je besoin d’une licence pour le développement ?** Un essai gratuit suffit pour l’évaluation ; une licence commerciale est requise pour la production.  
 - **Quelles versions de Java sont prises en charge ?** Java 8 et supérieures.  
-- **Puis‑je définir une boîte englobante personnalisée ?** Oui – vous fournissez les coordonnées dont vous avez besoin.
+- **Puis‑je définir une boîte englobante personnalisée ?** Oui – vous fournissez les coordonnées nécessaires.
 
 ## Qu’est‑ce que le recadrage EPS et pourquoi l’utiliser ?
-**Le recadrage EPS crée une nouvelle boîte englobante qui définit la région visible d’un fichier EPS.**  
-Le recadrage d’un fichier EPS supprime les espaces blancs indésirables et ajuste le graphique à la zone réellement nécessaire, ce qui **réduit directement la taille du fichier EPS** et améliore la cohérence de la mise en page dans les documents en aval tels que les PDF ou les rapports.
+Le recadrage EPS crée une nouvelle boîte englobante qui définit la région visible d’un fichier EPS. Il vous permet de supprimer les espaces blancs inutiles, d’isoler le graphique dont vous avez besoin et, par conséquent, de **réduire la taille du fichier EPS** tout en conservant le contenu visuel intact. En redéfinissant la boîte englobante, vous évitez d’incorporer des marges vides qui gonfleraient autrement le fichier, rendant les PDF ou rapports ultérieurs plus compacts et plus rapides à rendre.
 
 ## Pourquoi recadrer les fichiers EPS ?
-Le recadrage des fichiers EPS vous permet de **réduire la taille du fichier jusqu’à 30 %**, d’éliminer les marges excessives et de standardiser les graphiques pour les pipelines de traitement par lots. C’est particulièrement utile lorsque vous devez intégrer de nombreux actifs EPS dans un seul PDF ou lorsque vous souhaitez accélérer le rendu sur des appareils à faible puissance.
+Recadrer les fichiers EPS vous permet de **réduire la taille du fichier jusqu’à 30 %**, d’éliminer les marges excessives et de standardiser les graphiques pour les pipelines de traitement par lots. Cela est particulièrement précieux lorsque vous devez intégrer des dizaines d’actifs EPS dans un seul PDF, ou lorsque vous livrez des graphiques à des appareils à faible puissance où chaque kilo‑octet compte. La réduction accélère également le transfert réseau et améliore les temps de chargement globaux du document.
 
 ## Prérequis
-Avant de plonger dans le code, assurez‑vous d’avoir :
+Avant de plonger dans le code, assurez‑vous d’avoir :
 
-- La bibliothèque **Aspose.Page for Java** installée – téléchargez‑la depuis la page officielle [Aspose.Page for Java release page](https://releases.aspose.com/page/java/).  
-- Le **Java Development Kit (JDK)** 8 ou supérieur installé sur votre machine.  
+- **Aspose.Page for Java** installé – téléchargez‑le depuis la page officielle [page de publication Aspose.Page pour Java](https://releases.aspose.com/page/java/) ou depuis la page principale des [versions Aspose.Page](https://releases.aspose.com/).  
+- **Kit de développement Java (JDK)** 8 ou ultérieur installé sur votre machine.  
 - **Un dossier** pour stocker votre EPS d’entrée (`input.eps`) et le fichier recadré résultant (`output_crop.eps`).
 
 ## Importer les packages
-Tout d’abord, importez les classes Java nécessaires. Cet extrait reste exactement le même que dans le tutoriel original :
+Tout d’abord, importez les classes Java nécessaires. Cet extrait reste exactement identique à celui du tutoriel original :
 
 ```java
 import java.io.FileInputStream;
@@ -114,7 +115,7 @@ import com.aspose.eps.PsDocument;
 ```
 
 ## Comment recadrer une image EPS en Java
-Chargez votre EPS source, définissez une nouvelle boîte englobante et appelez l’API de recadrage – l’opération complète se réalise en cinq étapes concises.
+Chargez votre EPS source, définissez une nouvelle boîte englobante et appelez l’API de recadrage – l’opération complète s’effectue en cinq étapes concises.
 
 ### Étape 1 : définir le répertoire du document et le flux d’entrée
 ```java
@@ -131,7 +132,7 @@ La classe `PsDocument` représente un fichier EPS en mémoire, vous permettant d
 // Initialize PsDocument object with input stream
 PsDocument doc = new PsDocument(inputEpsStream);
 ```
-L’objet vous donne accès à la boîte englobante originale et à d’autres métadonnées.
+L’objet vous donne accès à la boîte englobante originale ainsi qu’à d’autres métadonnées.
 
 ### Étape 3 : extraire la boîte englobante initiale
 ```java
@@ -147,7 +148,7 @@ FileOutputStream outputEpsStream = new FileOutputStream(dataDir + "output_crop.e
 ```
 Nous ouvrons un flux où l’EPS recadré sera écrit.
 
-### Étape 5 : définir la nouvelle boîte englobante et recadrer
+### Étape 5 : définir une nouvelle boîte englobante et recadrer
 La méthode `cropEps` découpe le document selon une nouvelle boîte englobante et écrit le résultat dans un flux de sortie.  
 ```java
 // Create new bounding box
@@ -159,8 +160,8 @@ Fournissez les quatre coordonnées (x inférieur‑gauche, y inférieur‑gauche
 
 ## Problèmes courants et solutions
 - **Coordonnées incorrectes :** EPS utilise des points (1/72 pouce). Si le recadrage semble erroné, revérifiez la conversion d’unité.  
-- **Erreurs de fichier introuvable :** Assurez‑vous que `dataDir` se termine par le séparateur de chemin approprié (`/` ou `\`).  
-- **Exceptions de licence :** Exécuter le code sans licence valide peut ajouter un filigrane à la sortie. Appliquez votre licence temporaire ou permanente avant l’utilisation en production.
+- **Erreurs de fichier introuvable :** assurez‑vous que `dataDir` se termine par le séparateur de chemin approprié (`/` ou `\`).  
+- **Exceptions de licence :** exécuter le code sans licence valide peut ajouter un filigrane à la sortie. Appliquez votre licence temporaire ou permanente avant l’utilisation en production.
 
 ## Questions fréquemment posées
 
@@ -168,30 +169,30 @@ Fournissez les quatre coordonnées (x inférieur‑gauche, y inférieur‑gauche
 R : Oui, Aspose.Page fonctionne avec Java 8 et toute version ultérieure.
 
 **Q : Puis‑je utiliser Aspose.Page pour des projets commerciaux ?**  
-R : Absolument. Une licence commerciale est requise pour les déploiements en production. Vous pouvez en obtenir une sur la [page d’achat Aspose](https://purchase.aspose.com/buy).
+R : Absolument. Une licence commerciale est requise pour les déploiements en production. Vous pouvez en obtenir une [page d’achat Aspose](https://purchase.aspose.com/buy).
 
 **Q : Où puis‑je trouver des ressources supplémentaires et le support communautaire ?**  
-R : Consultez le [forum officiel Aspose.Page](https://forum.aspose.com/c/page/39) pour les discussions, exemples de code et astuces de dépannage.
+R : Visitez le forum officiel [forum Aspose.Page](https://forum.aspose.com/c/page/39) pour des discussions, des exemples de code et des astuces de dépannage.
 
 **Q : Existe‑t‑il un essai gratuit disponible pour les tests ?**  
-R : Oui, vous pouvez télécharger un essai gratuit d’Aspose.Page depuis la page des versions [Aspose.Page releases page](https://releases.aspose.com/).
+R : Oui, vous pouvez télécharger un essai gratuit d’Aspose.Page depuis la page des releases [page de publication Aspose.Page](https://releases.aspose.com/page/java/).
 
 **Q : Comment obtenir une licence temporaire pour une évaluation à court terme ?**  
-R : Une licence temporaire peut être demandée via le portail de licences [temporary license request page](https://purchase.aspose.com/temporary-license/).
+R : Une licence temporaire peut être demandée via le portail de licences [page de demande de licence temporaire](https://purchase.aspose.com/temporary-license/).
 
 ## Conclusion
-Vous savez maintenant **comment recadrer des fichiers EPS** en Java en utilisant Aspose.Page pour **réduire la taille des fichiers EPS**. En définissant une boîte englobante personnalisée et en invoquant `cropEps`, vous pouvez éliminer les marges indésirables ou isoler des parties spécifiques d’un graphique EPS avec seulement quelques lignes de code. Intégrez cet extrait dans vos pipelines de traitement de documents plus vastes pour automatiser la manipulation d’EPS, **recadrer les images EPS** et **rogner le contenu des fichiers EPS** efficacement.
+Vous savez maintenant **comment recadrer des fichiers EPS** en Java en utilisant Aspose.Page pour **réduire la taille des fichiers EPS**. En définissant une boîte englobante personnalisée et en invoquant `cropEps`, vous pouvez éliminer les marges indésirables ou isoler des parties spécifiques d’un graphique EPS avec seulement quelques lignes de code. Intégrez cet extrait dans vos pipelines de traitement de documents plus larges pour automatiser la manipulation d’EPS, **recadrer les actifs d’image EPS** et **rogner le contenu des fichiers EPS** efficacement.
 
 ---
 
-**Dernière mise à jour :** 2026-09-04  
+**Dernière mise à jour :** 2026-12-25  
 **Testé avec :** Aspose.Page for Java 24.11  
 **Auteur :** Aspose
 
 ## Tutoriels associés
 
-- [Comment redimensionner les fichiers EPS en Java avec Aspose.Page](/page/java/manipulation-eps/resize/)
-- [Convertir EPS en PNG avec Aspose.Page Java (Licence à compteurs)](/page/java/license-management/set-metered-license/)
+- [Comment redimensionner des fichiers EPS en Java avec Aspose.Page](/page/java/manipulation-eps/resize/)
+- [Convertir EPS en PNG avec Aspose.Page Java (licence mesurée)](/page/java/license-management/set-metered-license/)
 - [Tutoriel Aspose Page Java – Ajouter des métadonnées XMP aux fichiers EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

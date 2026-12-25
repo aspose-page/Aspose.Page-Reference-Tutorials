@@ -1,22 +1,25 @@
 ---
-date: 2026-09-04
-description: Aprenda a reduzir o tamanho de arquivos EPS recortando arquivos EPS em
-  Java usando Aspose.Page – um guia passo a passo que mostra como recortar EPS, recortar
-  imagem EPS e aparar o arquivo EPS.
+date: 2026-12-25
+description: Aprenda como reduzir o tamanho de arquivos EPS recortando arquivos EPS
+  em Java usando Aspose.Page – um guia passo a passo que mostra como recortar EPS,
+  recortar imagem EPS e aparar o arquivo EPS.
+images:
+- /java/manipulation-eps/crop/og-image.png
 keywords:
 - reduce eps file size
 - how to crop eps
 - Aspose.Page Java
-- EPS cropping Java
-lastmod: 2026-09-04
+- eps cropping java
+lastmod: 2026-12-25
 linktitle: Recortar arquivo EPS em Java
-og_description: Aprenda a reduzir o tamanho de arquivos EPS recortando arquivos EPS
-  em Java usando Aspose.Page – um guia rápido com código e dicas.
-og_image_alt: 'Guide: cropping EPS files in Java to reduce file size with Aspose.Page'
+og_description: Aprenda como reduzir o tamanho de arquivos EPS recortando arquivos
+  EPS em Java usando Aspose.Page – um guia rápido com código e dicas que ajuda a aparar
+  gráficos e reduzir o tamanho do arquivo de forma eficiente.
+og_image_alt: 'Guide: cropping EPS files in Java to reduce EPS file size with Aspose.Page'
 og_title: Como recortar arquivos EPS em Java para reduzir o tamanho do arquivo EPS
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
+  dateModified: '2026-12-25'
   description: Learn how to reduce EPS file size by cropping EPS files in Java using
     Aspose.Page – a step‑by‑step guide that shows how to crop eps, crop eps image
     and trim eps file.
@@ -55,7 +58,7 @@ schemas:
       for discussions, code samples, and troubleshooting tips.
     question: Where can I find additional resources and community support?
   - answer: Yes, you can download a free trial of Aspose.Page from the releases page
-      [Aspose.Page releases page](https://releases.aspose.com/).
+      [Aspose.Page releases page](https://releases.aspose.com/page/java/).
     question: Is there a free trial available for testing?
   - answer: A temporary license can be requested from the licensing portal [temporary
       license request page](https://purchase.aspose.com/temporary-license/).
@@ -85,21 +88,20 @@ Se você precisa **recortar EPS** programaticamente em uma aplicação Java e de
 - **Qual biblioteca lida com recorte de EPS em Java?** Aspose.Page for Java.  
 - **Quanto tempo leva para implementar um recorte básico?** Aproximadamente 5‑10 minutos.  
 - **Preciso de licença para desenvolvimento?** Um teste gratuito funciona para avaliação; uma licença comercial é necessária para produção.  
-- **Quais versões do Java são suportadas?** Java 8 e superiores.  
-- **Posso definir qualquer caixa delimitadora personalizada?** Sim – você fornece as coordenadas necessárias.
+- **Quais versões do Java são suportadas?** Java 8 e posteriores.  
+- **Posso definir qualquer caixa delimitadora personalizada?** Sim – você fornece as coordenadas que precisar.
 
 ## O que é recorte de EPS e por que usá-lo?
-**O recorte de EPS cria uma nova caixa delimitadora que define a região visível de um arquivo EPS.**  
-Recortar um arquivo EPS remove espaços em branco indesejados e ajusta o gráfico à área que você realmente precisa, o que **reduz diretamente o tamanho do arquivo EPS** e melhora a consistência do layout em documentos subsequentes, como PDFs ou relatórios.
+O recorte de EPS cria uma nova caixa delimitadora que define a região visível de um arquivo EPS. Ele permite remover espaços em branco desnecessários, isolar o gráfico que você precisa e, consequentemente, **reduzir o tamanho do arquivo EPS** mantendo o conteúdo visual intacto. Ao redefinir a caixa delimitadora, você evita incorporar margens vazias que, de outra forma, inflariam o arquivo, tornando PDFs ou relatórios subsequentes mais compactos e rápidos de renderizar.
 
 ## Por que recortar arquivos EPS?
-Recortar arquivos EPS permite **reduzir o tamanho do arquivo em até 30 %**, eliminar margens excessivas e padronizar gráficos para pipelines de processamento em lote. É especialmente útil quando você precisa incorporar muitos recursos EPS em um único PDF ou quando deseja acelerar a renderização em dispositivos de baixa potência.
+Recortar arquivos EPS permite **reduzir o tamanho do arquivo em até 30 %**, eliminar margens excessivas e padronizar gráficos para pipelines de processamento em lote. Isso é especialmente valioso quando você precisa incorporar dezenas de ativos EPS em um único PDF, ou quando está entregando gráficos para dispositivos de baixa potência onde cada kilobyte conta. A redução também acelera a transferência de rede e melhora os tempos de carregamento geral do documento.
 
 ## Pré-requisitos
 Antes de mergulharmos no código, certifique‑se de que você tem:
 
-- Biblioteca **Aspose.Page for Java** instalada – faça o download na página oficial [Aspose.Page for Java release page](https://releases.aspose.com/page/java/).  
-- **Java Development Kit (JDK)** 8 ou superior instalado na sua máquina.  
+- **Aspose.Page for Java** library installed – download it from the official page [página de lançamento do Aspose.Page para Java](https://releases.aspose.com/page/java/) or from the main [página de lançamentos do Aspose.Page](https://releases.aspose.com/).  
+- **Java Development Kit (JDK)** 8 ou posterior instalado em sua máquina.  
 - **Uma pasta** para armazenar seu EPS de entrada (`input.eps`) e o arquivo recortado resultante (`output_crop.eps`).
 
 ## Importar pacotes
@@ -124,7 +126,7 @@ FileInputStream inputEpsStream = new FileInputStream(dataDir + "input.eps");
 Aqui apontamos o código para a pasta que contém nosso arquivo EPS de origem e abrimos um fluxo para lê‑lo.
 
 ### Etapa 2: inicializar objeto PsDocument
-A classe `PsDocument` representa um arquivo EPS na memória, permitindo ler e modificar suas propriedades.  
+A classe `PsDocument` representa um arquivo EPS na memória, permitindo que você leia e modifique suas propriedades.  
 ```java
 // Initialize PsDocument object with input stream
 PsDocument doc = new PsDocument(inputEpsStream);
@@ -136,7 +138,7 @@ O objeto fornece acesso à caixa delimitadora original e a outros metadados.
 // Get initial bounding box of EPS image
 int[] initialBoundingBox = doc.extractEpsBoundingBox();
 ```
-Extrair a caixa delimitadora original fornece as coordenadas da área visível atual – útil para decidir quanto você precisa aparar.
+Extrair a caixa delimitadora original fornece as coordenadas da área visível atual – útil para decidir quanto você precisa cortar.
 
 ### Etapa 4: criar fluxo de saída
 ```java
@@ -158,7 +160,7 @@ Forneça as quatro coordenadas (x inferior‑esquerdo, y inferior‑esquerdo, x 
 ## Problemas comuns e soluções
 - **Coordenadas incorretas:** EPS usa pontos (1/72 polegada). Se o recorte parecer errado, verifique a conversão de unidades.  
 - **Erros de arquivo não encontrado:** Certifique‑se de que `dataDir` termina com o separador de caminho apropriado (`/` ou `\`).  
-- **Exceções de licença:** Executar o código sem uma licença válida pode adicionar uma marca d’água ao resultado. Aplique sua licença temporária ou permanente antes do uso em produção.
+- **Exceções de licença:** Executar o código sem uma licença válida pode adicionar uma marca d'água ao resultado. Aplique sua licença temporária ou permanente antes do uso em produção.
 
 ## Perguntas frequentes
 
@@ -166,32 +168,31 @@ Forneça as quatro coordenadas (x inferior‑esquerdo, y inferior‑esquerdo, x 
 A: Sim, o Aspose.Page funciona com Java 8 e qualquer versão posterior.
 
 **Q: Posso usar o Aspose.Page em projetos comerciais?**  
-A: Absolutamente. Uma licença comercial é necessária para implantações em produção. Você pode obter uma na [Aspose purchase page](https://purchase.aspose.com/buy).
+A: Absolutamente. Uma licença comercial é necessária para implantações em produção. Você pode obter uma [página de compra da Aspose](https://purchase.aspose.com/buy).
 
 **Q: Onde posso encontrar recursos adicionais e suporte da comunidade?**  
-A: Visite o fórum oficial [Aspose.Page forum](https://forum.aspose.com/c/page/39) para discussões, exemplos de código e dicas de solução de problemas.
+A: Visite o oficial [fórum do Aspose.Page](https://forum.aspose.com/c/page/39) para discussões, exemplos de código e dicas de solução de problemas.
 
 **Q: Existe um teste gratuito disponível para avaliação?**  
-A: Sim, você pode baixar um teste gratuito do Aspose.Page na página de lançamentos [Aspose.Page releases page](https://releases.aspose.com/).
+A: Sim, você pode baixar um teste gratuito do Aspose.Page na página de lançamentos [página de lançamentos do Aspose.Page](https://releases.aspose.com/page/java/).
 
 **Q: Como obtenho uma licença temporária para avaliação de curto prazo?**  
-A: Uma licença temporária pode ser solicitada no portal de licenciamento [temporary license request page](https://purchase.aspose.com/temporary-license/).
+A: Uma licença temporária pode ser solicitada no portal de licenciamento [página de solicitação de licença temporária](https://purchase.aspose.com/temporary-license/).
 
 ## Conclusão
-Agora você sabe **como recortar arquivos EPS** em Java usando Aspose.Page para **reduzir o tamanho do arquivo EPS**. Ao definir uma caixa delimitadora personalizada e invocar `cropEps`, você pode aparar margens indesejadas ou isolar partes específicas de um gráfico EPS com apenas algumas linhas de código. Integre este trecho ao seu pipeline de processamento de documentos para automatizar a manipulação de EPS, **recortar ativos de imagem EPS** e **aparar o conteúdo do arquivo EPS** de forma eficiente.
+Agora você sabe **como recortar arquivos EPS** em Java usando Aspose.Page para **reduzir o tamanho do arquivo EPS**. Ao definir uma caixa delimitadora personalizada e invocar `cropEps`, você pode cortar margens indesejadas ou isolar partes específicas de um gráfico EPS com apenas algumas linhas de código. Integre este trecho ao seu pipeline maior de processamento de documentos para automatizar a manipulação de EPS, **recortar ativos de imagem EPS** e **aparar o conteúdo de arquivos EPS** de forma eficiente.
 
 ---
 
-**Last Updated:** 2026-09-04  
+**Last Updated:** 2026-12-25  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose
 
-## Tutoriais Relacionados
+## Tutoriais relacionados
 
 - [Como redimensionar arquivos EPS em Java com Aspose.Page](/page/java/manipulation-eps/resize/)
-- [Converter EPS para PNG com Aspose.Page Java (Licença Metada)](/page/java/license-management/set-metered-license/)
-- [Tutorial Aspose Page Java – Adicionar Metadados XMP a Arquivos EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
-
+- [Converter EPS para PNG com Aspose.Page Java (Licença medida)](/page/java/license-management/set-metered-license/)
+- [Tutorial Aspose Page Java – Adicionar metadados XMP a arquivos EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

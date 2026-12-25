@@ -1,22 +1,25 @@
 ---
-date: 2026-09-04
-description: Naučte se, jak snížit velikost souboru EPS ořezáním souborů EPS v Javě
+date: 2026-12-25
+description: Zjistěte, jak snížit velikost souboru EPS oříznutím souborů EPS v Javě
   pomocí Aspose.Page – podrobný návod, který ukazuje, jak oříznout EPS, oříznout obrázek
   EPS a oříznout soubor EPS.
+images:
+- /java/manipulation-eps/crop/og-image.png
 keywords:
 - reduce eps file size
 - how to crop eps
 - Aspose.Page Java
-- EPS cropping Java
-lastmod: 2026-09-04
+- eps cropping java
+lastmod: 2026-12-25
 linktitle: Oříznout soubor EPS v Javě
-og_description: Naučte se, jak snížit velikost souboru EPS ořezáním souborů EPS v
-  Javě pomocí Aspose.Page – stručný návod s kódem a tipy.
-og_image_alt: 'Guide: cropping EPS files in Java to reduce file size with Aspose.Page'
-og_title: Jak oříznout soubory EPS v Javě pro snížení velikosti souboru EPS
+og_description: Zjistěte, jak snížit velikost souboru EPS oříznutím souborů EPS v
+  Javě pomocí Aspose.Page – rychlý návod s kódem a tipy, který vám pomůže oříznout
+  grafiku a efektivně zmenšit velikost souboru.
+og_image_alt: 'Guide: cropping EPS files in Java to reduce EPS file size with Aspose.Page'
+og_title: Jak oříznout soubory EPS v Javě a snížit velikost souboru EPS
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
+  dateModified: '2026-12-25'
   description: Learn how to reduce EPS file size by cropping EPS files in Java using
     Aspose.Page – a step‑by‑step guide that shows how to crop eps, crop eps image
     and trim eps file.
@@ -55,7 +58,7 @@ schemas:
       for discussions, code samples, and troubleshooting tips.
     question: Where can I find additional resources and community support?
   - answer: Yes, you can download a free trial of Aspose.Page from the releases page
-      [Aspose.Page releases page](https://releases.aspose.com/).
+      [Aspose.Page releases page](https://releases.aspose.com/page/java/).
     question: Is there a free trial available for testing?
   - answer: A temporary license can be requested from the licensing portal [temporary
       license request page](https://purchase.aspose.com/temporary-license/).
@@ -67,7 +70,7 @@ tags:
 - Aspose.Page
 - Java EPS processing
 - crop EPS
-title: Jak oříznout soubory EPS v Javě pro snížení velikosti souboru EPS
+title: Jak oříznout soubory EPS v Javě a snížit velikost souboru EPS
 url: /cs/java/manipulation-eps/crop/
 weight: 10
 ---
@@ -83,22 +86,21 @@ Pokud potřebujete **ořezávat EPS** soubory programově v aplikaci Java a chce
 
 ## Rychlé odpovědi
 - **Jaká knihovna provádí ořezávání EPS v Javě?** Aspose.Page for Java.  
-- **Jak dlouho trvá implementace základního ořezu?** Approximately 5‑10 minutes.  
-- **Potřebuji licenci pro vývoj?** A free trial works for evaluation; a commercial license is required for production.  
-- **Které verze Javy jsou podporovány?** Java 8 and newer.  
-- **Mohu definovat vlastní ohraničující rámeček?** Yes – you provide the coordinates you need.
+- **Jak dlouho trvá implementace základního ořezu?** Přibližně 5‑10 minut.  
+- **Potřebuji licenci pro vývoj?** Bezplatná zkušební verze funguje pro hodnocení; pro produkci je vyžadována komerční licence.  
+- **Jaké verze Javy jsou podporovány?** Java 8 a novější.  
+- **Mohu definovat vlastní ohraničující rámeček?** Ano – poskytnete požadované souřadnice.
 
 ## Co je ořezávání EPS a proč jej používat?
-**Ořezávání EPS vytváří nový ohraničující rámeček, který určuje viditelnou oblast souboru EPS.**  
-Ořezání souboru EPS odstraňuje nežádoucí prázdný prostor a ořezává grafiku na oblast, kterou skutečně potřebujete, což přímo **snižuje velikost souboru EPS** a zlepšuje konzistenci rozvržení v následných dokumentech, jako jsou PDF nebo zprávy.
+Ořezávání EPS vytváří nový ohraničující rámeček, který určuje viditelnou oblast souboru EPS. Umožňuje vám odstranit zbytečné bílé místo, izolovat požadovanou grafiku a tím **snížit velikost souboru EPS**, přičemž vizuální obsah zůstane nezměněn. Předefinováním ohraničujícího rámečku se vyhnete vkládání prázdných okrajů, které by jinak nafoukly soubor, což vede k tomu, že následné PDF nebo zprávy jsou kompaktnější a rychleji se vykreslují.
 
 ## Proč ořezávat soubory EPS?
-Ořezávání souborů EPS vám umožní **zmenšit velikost souboru až o 30 %**, odstranit nadbytečné okraje a standardizovat grafiku pro dávkové zpracování. Je to zvláště užitečné, když potřebujete vložit mnoho EPS zdrojů do jednoho PDF nebo když chcete urychlit vykreslování na zařízeních s nízkým výkonem.
+Ořezávání souborů EPS vám umožní **zmenšit velikost souboru až o 30 %**, odstranit nadbytečné okraje a standardizovat grafiku pro dávkové zpracování. To je zvláště cenné, když potřebujete vložit desítky EPS aktiv do jednoho PDF, nebo když dodáváte grafiku na zařízení s nízkým výkonem, kde každý kilobajt hraje roli. Redukce také urychluje přenos po síti a zlepšuje celkové načítání dokumentů.
 
 ## Požadavky
 Než se ponoříme do kódu, ujistěte se, že máte:
 
-- **Aspose.Page for Java** knihovnu nainstalovanou – stáhněte ji z oficiální stránky [Aspose.Page for Java release page](https://releases.aspose.com/page/java/).  
+- **Aspose.Page for Java** knihovnu nainstalovanou – stáhněte ji z oficiální stránky [Aspose.Page for Java release page](https://releases.aspose.com/page/java/) nebo z hlavní [Aspose.Page releases page](https://releases.aspose.com/).  
 - **Java Development Kit (JDK)** 8 nebo novější nainstalovaný na vašem počítači.  
 - **Složku** pro uložení vstupního EPS (`input.eps`) a výsledného oříznutého souboru (`output_crop.eps`).
 
@@ -136,7 +138,7 @@ Objekt vám poskytuje přístup k původnímu ohraničujícímu rámečku a dal�
 // Get initial bounding box of EPS image
 int[] initialBoundingBox = doc.extractEpsBoundingBox();
 ```
-Extrahování původního ohraničujícího rámečku vám poskytne souřadnice aktuální viditelné oblasti – užitečné pro rozhodnutí, kolik chcete oříznout.
+Extrahování původního ohraničujícího rámečku vám poskytne souřadnice aktuální viditelné oblasti – užitečné pro rozhodnutí, kolik je potřeba oříznout.
 
 ### Krok 4: vytvořit výstupní stream
 ```java
@@ -153,36 +155,36 @@ float[] newBoundingBox = new float[] { 260, 300, 480, 432 };
 // Crop EPS image and save to the output stream
 doc.cropEps(outputEpsStream, newBoundingBox);
 ```
-Zadejte čtyři souřadnice (dolní‑levý x, dolní‑levý y, horní‑pravý x, horní‑pravý y), které definují oblast, kterou chcete zachovat. Metoda provede ořez a zapíše výsledek do `output_crop.eps`.
+Zadejte čtyři souřadnice (dolní‑levý x, dolní‑levý y, horní‑pravý x, horní‑pravý y), které definují oblast, kterou chcete zachovat. Metoda provede ořezání a zapíše výsledek do `output_crop.eps`.
 
 ## Časté problémy a řešení
-- **Nesprávné souřadnice:** EPS používá body (1/72 palce). Pokud ořez vypadá nesprávně, zkontrolujte převod jednotek.  
+- **Nesprávné souřadnice:** EPS používá body (1/72 palce). Pokud ořez vypadá špatně, zkontrolujte převod jednotek.  
 - **Chyby souboru nenalezen:** Ujistěte se, že `dataDir` končí správným oddělovačem cesty (`/` nebo `\`).  
-- **Výjimky licence:** Spuštění kódu bez platné licence může do výstupu přidat vodoznak. Použijte svou dočasnou nebo trvalou licenci před nasazením do výroby.
+- **Výjimky licence:** Spuštění kódu bez platné licence může přidat vodoznak do výstupu. Použijte dočasnou nebo trvalou licenci před nasazením do produkce.
 
 ## Často kladené otázky
 
 **Q: Je Aspose.Page kompatibilní s Java 8?**  
-A: Ano, Aspose.Page funguje s Java 8 a jakoukoliv novější verzí.
+A: Ano, Aspose.Page funguje s Java 8 a jakoukoli novější verzí.
 
 **Q: Mohu používat Aspose.Page pro komerční projekty?**  
-A: Rozhodně. Pro nasazení do výroby je vyžadována komerční licence. Můžete ji získat na [Aspose purchase page](https://purchase.aspose.com/buy).
+A: Rozhodně. Pro produkční nasazení je vyžadována komerční licence. Můžete ji získat na [Aspose purchase page](https://purchase.aspose.com/buy).
 
 **Q: Kde mohu najít další zdroje a podporu komunity?**  
-A: Navštivte oficiální [Aspose.Page forum](https://forum.aspose.com/c/page/39) pro diskuze, ukázky kódu a tipy na řešení problémů.
+A: Navštivte oficiální [Aspose.Page forum](https://forum.aspose.com/c/page/39) pro diskuse, ukázky kódu a tipy na řešení problémů.
 
 **Q: Je k dispozici bezplatná zkušební verze pro testování?**  
-A: Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Page ze stránky vydání [Aspose.Page releases page](https://releases.aspose.com/).
+A: Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Page ze stránky vydání [Aspose.Page releases page](https://releases.aspose.com/page/java/).
 
 **Q: Jak získám dočasnou licenci pro krátkodobé hodnocení?**  
-A: Dočasnou licenci lze požádat prostřednictvím portálu licencí [temporary license request page](https://purchase.aspose.com/temporary-license/).
+A: Dočasnou licenci lze požádat prostřednictvím portálu licencí na [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
 ## Závěr
-Nyní víte, **jak ořezávat soubory EPS** v Javě pomocí Aspose.Page k **snížení velikosti souboru EPS**. Definováním vlastního ohraničujícího rámečku a voláním `cropEps` můžete odstranit nežádoucí okraje nebo izolovat konkrétní části EPS grafiky pomocí několika řádků kódu. Začleňte tento úryvek do svých větších pipeline pro zpracování dokumentů, abyste automatizovali manipulaci s EPS, **ořezávali EPS obrázky** a **zkracovali obsah EPS souborů** efektivně.
+Nyní víte, **jak ořezávat EPS** soubory v Javě pomocí Aspose.Page k **snížení velikosti souboru EPS**. Definováním vlastního ohraničujícího rámečku a voláním `cropEps` můžete oříznout nežádoucí okraje nebo izolovat konkrétní části EPS grafiky pomocí několika řádků kódu. Začleňte tento úryvek do vašich větších pipeline pro zpracování dokumentů, abyste automatizovali manipulaci s EPS, **ořezávali EPS obrázky** a **zkracovali obsah EPS souboru** efektivně.
 
 ---
 
-**Poslední aktualizace:** 2026-09-04  
+**Poslední aktualizace:** 2026-12-25  
 **Testováno s:** Aspose.Page for Java 24.11  
 **Autor:** Aspose
 
@@ -191,7 +193,6 @@ Nyní víte, **jak ořezávat soubory EPS** v Javě pomocí Aspose.Page k **sní
 - [Jak změnit velikost EPS souborů v Javě s Aspose.Page](/page/java/manipulation-eps/resize/)
 - [Převést EPS na PNG pomocí Aspose.Page Java (Měřená licence)](/page/java/license-management/set-metered-license/)
 - [Aspose Page Java tutoriál – Přidat XMP metadata do EPS souborů](/page/java/xmp-metadata-manipulation/add-metadata/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
