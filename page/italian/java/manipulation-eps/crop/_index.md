@@ -1,22 +1,26 @@
 ---
-date: 2026-09-04
+date: 2026-12-25
 description: Scopri come ridurre le dimensioni del file EPS ritagliando i file EPS
   in Java con Aspose.Page – una guida passo‑passo che mostra come ritagliare EPS,
   ritagliare l'immagine EPS e rifinire il file EPS.
+images:
+- /java/manipulation-eps/crop/og-image.png
 keywords:
 - reduce eps file size
-- how to crop eps
+- crop eps java
 - Aspose.Page Java
 - EPS cropping Java
-lastmod: 2026-09-04
+lastmod: 2026-12-25
 linktitle: Ritaglia file EPS in Java
 og_description: Scopri come ridurre le dimensioni del file EPS ritagliando i file
-  EPS in Java con Aspose.Page – una guida rapida con codice e consigli.
-og_image_alt: 'Guide: cropping EPS files in Java to reduce file size with Aspose.Page'
+  EPS in Java con Aspose.Page. Questa guida ti accompagna passo passo attraverso il
+  codice esatto, spiega perché il ritaglio è importante e fornisce consigli per gestire
+  grandi grafiche in modo efficiente.
+og_image_alt: 'Guide: cropping EPS files in Java to reduce EPS file size with Aspose.Page'
 og_title: Come ritagliare i file EPS in Java per ridurre le dimensioni del file EPS
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
+  dateModified: '2026-12-25'
   description: Learn how to reduce EPS file size by cropping EPS files in Java using
     Aspose.Page – a step‑by‑step guide that shows how to crop eps, crop eps image
     and trim eps file.
@@ -41,9 +45,9 @@ schemas:
     text: We open a stream where the cropped EPS will be written.
   - name: define new bounding box and crop
     text: The `cropEps` method trims the document to a new bounding box and writes
-      the result to an output stream. Provide the four coordinates (lower‑left x,
+      the result to `output_crop.eps`. Provide the four coordinates (lower‑left x,
       lower‑left y, upper‑right x, upper‑right y) that define the area you want to
-      keep. The method performs the cropping and writes the result to `output_cr
+      keep. The method performs the cropping and writes the result to `output_crop.eps`.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.Page works with Java 8 and any later version.
@@ -79,30 +83,33 @@ weight: 10
 # Come ritagliare file EPS in Java per ridurre le dimensioni del file EPS
 
 ## Introduzione
-Se hai bisogno di **ritagliare EPS** file programmaticamente in un'applicazione Java e vuoi **ridurre le dimensioni del file EPS**, sei nel posto giusto. In questo tutorial percorreremo l'intero processo di ritaglio di un'immagine EPS utilizzando la potente libreria Aspose.Page per Java. Alla fine della guida comprenderai perché il ritaglio EPS è importante, vedrai il codice esatto di cui hai bisogno e sarai pronto a integrare la soluzione nei tuoi progetti.
+Se hai bisogno di **crop EPS** file programmaticamente in un'applicazione Java e vuoi **reduce EPS file size**, sei nel posto giusto. In questo tutorial percorreremo l'intero processo di ritaglio di un'immagine EPS utilizzando la potente libreria Aspose.Page per Java. Alla fine della guida comprenderai perché il ritaglio EPS è importante, vedrai il codice esatto di cui hai bisogno e sarai pronto a integrare la soluzione nei tuoi progetti.
 
 ## Risposte rapide
 - **Quale libreria gestisce il ritaglio EPS in Java?** Aspose.Page for Java.  
-- **Quanto tempo richiede implementare un ritaglio di base?** Approximately 5‑10 minutes.  
-- **Ho bisogno di una licenza per lo sviluppo?** A free trial works for evaluation; a commercial license is required for production.  
-- **Quali versioni di Java sono supportate?** Java 8 and newer.  
-- **Posso definire un riquadro di delimitazione personalizzato?** Yes – you provide the coordinates you need.
+- **Quanto tempo richiede implementare un ritaglio di base?** Circa 5‑10 minuti.  
+- **Ho bisogno di una licenza per lo sviluppo?** Una versione di prova gratuita è sufficiente per la valutazione; è necessaria una licenza commerciale per la produzione.  
+- **Quali versioni di Java sono supportate?** Java 8 e successive.  
+- **Posso definire un bounding box personalizzato?** Sì – fornisci le coordinate necessarie.  
+- **Quale riduzione di dimensione posso aspettarmi?** Fino al 30 % di file più piccoli quando si elimina lo spazio bianco eccessivo.  
+- **Aspose.Page gestisce file EPS di grandi dimensioni?** Sì, può elaborare documenti fino a 500 MB senza caricare l'intero file in memoria.
 
 ## Cos'è il ritaglio EPS e perché usarlo?
-**Il ritaglio EPS crea un nuovo riquadro di delimitazione che definisce la regione visibile di un file EPS.**  
-Ritagliare un file EPS rimuove gli spazi bianchi indesiderati e taglia la grafica all'area di cui hai realmente bisogno, riducendo direttamente **le dimensioni del file EPS** e migliorando la coerenza del layout nei documenti successivi come PDF o report.
+**EPS cropping crea un nuovo bounding box che definisce la regione visibile di un file EPS.** Rimuove i margini inutilizzati e isola l'area grafica di cui hai effettivamente bisogno. Ridefinendo il bounding box riduci direttamente **reduce EPS file size**, il che velocizza l'elaborazione a valle, abbassa i costi di archiviazione e migliora le prestazioni di rendering su dispositivi a bassa potenza.
 
-## Perché ritagliare i file EPS?
-Ritagliare i file EPS ti consente di **ridurre le dimensioni del file fino al 30 %**, eliminare margini eccessivi e standardizzare le grafiche per le pipeline di elaborazione batch. È particolarmente utile quando devi incorporare molti asset EPS in un unico PDF o quando vuoi velocizzare il rendering su dispositivi a bassa potenza.
+## Perché ritagliare file EPS?
+Ritagliare file EPS ti consente di **shrink file size by up to 30 %**, eliminare i margini in eccesso e standardizzare le grafiche per le pipeline di elaborazione batch. È particolarmente utile quando si incorporano decine di risorse EPS in un unico PDF, si generano documenti pronti per la stampa o si forniscono grafiche a client mobile dove la larghezza di banda è limitata.
+
+## Perché usare Aspose.Page per il ritaglio EPS?
+Aspose.Page per Java supporta **30+ formati vettoriali e raster** (inclusi EPS, PDF, SVG, AI) e può elaborare file fino a **500 MB** senza caricare l'intero documento in memoria. La libreria fornisce un'API unica e fluida che funziona su Windows, Linux e macOS, rendendola una scelta affidabile per soluzioni enterprise cross‑platform.
 
 ## Prerequisiti
-Prima di immergerci nel codice, assicurati di avere:
-
-- Libreria **Aspose.Page for Java** installata – scaricala dalla pagina ufficiale [Aspose.Page for Java release page](https://releases.aspose.com/page/java/).  
+- **Aspose.Page for Java** library installata – scaricala dalla pagina ufficiale [Aspose.Page for Java release page](https://releases.aspose.com/page/java/).  
 - **Java Development Kit (JDK)** 8 o successivo installato sulla tua macchina.  
-- **Una cartella** per memorizzare il tuo EPS di input (`input.eps`) e il file ritagliato risultante (`output_crop.eps`).
+- **Una cartella** per memorizzare il tuo EPS di input (`input.eps`) e il file ritagliato risultante (`output_crop.eps`).  
+- Opzionale: un file di licenza Aspose.Page valido se prevedi di eseguire il codice in produzione.
 
-## Importa i pacchetti
+## Importare i pacchetti
 Per prima cosa, importa le classi Java necessarie. Questo snippet rimane esattamente lo stesso dell'originale tutorial:
 
 ```java
@@ -112,7 +119,10 @@ import com.aspose.eps.PsDocument;
 ```
 
 ## Come ritagliare un'immagine EPS in Java
-Carica il tuo EPS di origine, definisci un nuovo riquadro di delimitazione e chiama l'API di ritaglio – l'intera operazione viene completata in cinque passaggi concisi.
+Carica il tuo EPS di origine, definisci un nuovo bounding box e chiama l'API di ritaglio – l'intera operazione viene completata in cinque passaggi concisi. Il metodo qui sotto legge l'EPS, elimina lo spazio bianco indesiderato e scrive il risultato ritagliato in un nuovo file, mantenendo intatta la qualità vettoriale originale.
+
+## Come ridurre le dimensioni del file EPS ritagliando EPS in Java?
+Ottieni la riduzione delle dimensioni del file caricando l'EPS, estraendo il suo bounding box originale, definendo un box più stretto che esclude i margini vuoti e quindi invocando `cropEps`. L'API riscrive solo la porzione visibile, così il file di output contiene meno comandi di disegno e un'intestazione più piccola, risultando in un file notevolmente più leggero.
 
 ### Passo 1: impostare la directory del documento e lo stream di input
 ```java
@@ -129,14 +139,14 @@ La classe `PsDocument` rappresenta un file EPS in memoria, consentendoti di legg
 // Initialize PsDocument object with input stream
 PsDocument doc = new PsDocument(inputEpsStream);
 ```
-L'oggetto ti dà accesso al riquadro di delimitazione originale e ad altri metadati.
+L'oggetto ti dà accesso al bounding box originale e ad altri metadati.
 
-### Passo 3: estrarre il riquadro di delimitazione iniziale
+### Passo 3: estrarre il bounding box iniziale
 ```java
 // Get initial bounding box of EPS image
 int[] initialBoundingBox = doc.extractEpsBoundingBox();
 ```
-Estrarre il riquadro di delimitazione originale ti fornisce le coordinate dell'area visibile corrente – utile per decidere quanto tagliare.
+Estrarre il bounding box originale ti fornisce le coordinate dell'area visibile corrente – utile per decidere quanto devi ritagliare.
 
 ### Passo 4: creare lo stream di output
 ```java
@@ -145,20 +155,22 @@ FileOutputStream outputEpsStream = new FileOutputStream(dataDir + "output_crop.e
 ```
 Apriamo uno stream dove verrà scritto l'EPS ritagliato.
 
-### Passo 5: definire il nuovo riquadro di delimitazione e ritagliare
-Il metodo `cropEps` taglia il documento a un nuovo riquadro di delimitazione e scrive il risultato in uno stream di output.  
+### Passo 5: definire il nuovo bounding box e ritagliare
+`cropEps` è un metodo che ritaglia il documento a un nuovo bounding box e scrive il risultato in uno stream di output.  
 ```java
 // Create new bounding box
 float[] newBoundingBox = new float[] { 260, 300, 480, 432 };
 // Crop EPS image and save to the output stream
 doc.cropEps(outputEpsStream, newBoundingBox);
 ```
-Fornisci le quattro coordinate (x in basso a sinistra, y in basso a sinistra, x in alto a destra, y in alto a destra) che definiscono l'area da conservare. Il metodo esegue il ritaglio e scrive il risultato in `output_crop.eps`.
+Fornisci le quattro coordinate (x inferiore‑sinistro, y inferiore‑sinistro, x superiore‑destro, y superiore‑destro) che definiscono l'area da mantenere. Il metodo esegue il ritaglio e scrive il risultato in `output_crop.eps`.
 
 ## Problemi comuni e soluzioni
-- **Coordinate errate:** EPS utilizza punti (1/72 pollice). Se il ritaglio sembra sbagliato, ricontrolla la conversione delle unità.  
-- **Errori di file non trovato:** Assicurati che `dataDir` termini con il separatore di percorso appropriato (`/` o `\`).  
-- **Eccezioni di licenza:** Eseguire il codice senza una licenza valida può aggiungere una filigrana all'output. Applica la tua licenza temporanea o permanente prima dell'uso in produzione.
+- **Incorrect coordinates:** EPS utilizza punti (1/72 inch). Se il ritaglio appare errato, ricontrolla la conversione delle unità.  
+- **File not found errors:** Assicurati che `dataDir` termini con il separatore di percorso appropriato (`/` o `\`).  
+- **License exceptions:** Eseguire il codice senza una licenza valida può aggiungere una filigrana all'output. Applica la tua licenza temporanea o permanente prima dell'uso in produzione.  
+- **Large‑file memory usage:** Per file superiori a 200 MB, aumenta la dimensione dell'heap JVM (`-Xmx2g`) per evitare `OutOfMemoryError`.  
+- **Unexpected white space:** Alcuni file EPS contengono commenti nascosti che influenzano il bounding box; usa `PsDocument.getPageInfo().clearComments()` prima del ritaglio se necessario.
 
 ## Domande frequenti
 
@@ -166,32 +178,33 @@ Fornisci le quattro coordinate (x in basso a sinistra, y in basso a sinistra, x 
 A: Sì, Aspose.Page funziona con Java 8 e qualsiasi versione successiva.
 
 **Q: Posso usare Aspose.Page per progetti commerciali?**  
-A: Absolutely. A commercial license is required for production deployments. You can obtain one [Aspose purchase page](https://purchase.aspose.com/buy).
+A: Assolutamente. È necessaria una licenza commerciale per le distribuzioni in produzione. Puoi ottenerne una nella [Aspose purchase page](https://purchase.aspose.com/buy).
 
 **Q: Dove posso trovare risorse aggiuntive e supporto della community?**  
-A: Visit the official [Aspose.Page forum](https://forum.aspose.com/c/page/39) for discussions, code samples, and troubleshooting tips.
+A: Visita il forum ufficiale [Aspose.Page forum](https://forum.aspose.com/c/page/39) per discussioni, esempi di codice e consigli di risoluzione dei problemi.
 
-**Q: È disponibile una prova gratuita per i test?**  
-A: Yes, you can download a free trial of Aspose.Page from the releases page [Aspose.Page releases page](https://releases.aspose.com/).
+**Q: È disponibile una versione di prova gratuita per i test?**  
+A: Sì, puoi scaricare una versione di prova gratuita di Aspose.Page dalla pagina di rilascio [Aspose.Page releases page](https://releases.aspose.com/).
 
 **Q: Come posso ottenere una licenza temporanea per una valutazione a breve termine?**  
-A: A temporary license can be requested from the licensing portal [temporary license request page](https://purchase.aspose.com/temporary-license/).
+A: È possibile richiedere una licenza temporanea dal portale di licenze [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
 ## Conclusione
-Ora sai **come ritagliare file EPS** in Java usando Aspose.Page per **ridurre le dimensioni del file EPS**. Definendo un riquadro di delimitazione personalizzato e invocando `cropEps`, puoi tagliare i margini indesiderati o isolare parti specifiche di una grafica EPS con poche righe di codice. Integra questo snippet nelle tue più ampie pipeline di elaborazione documenti per automatizzare la manipolazione EPS, **ritagliare le immagini EPS** e **tagliare il contenuto del file EPS** in modo efficiente.
+Ora sai **how to crop EPS** file in Java usando Aspose.Page per **reduce EPS file size**. Definendo un bounding box personalizzato e invocando `cropEps`, puoi eliminare i margini indesiderati o isolare parti specifiche di una grafica EPS con poche righe di codice. Integra questo snippet nei tuoi più ampi pipeline di elaborazione documenti per automatizzare la manipolazione EPS, **crop EPS image** asset, e **trim EPS file** contenuto in modo efficiente. Con il supporto esteso di formati e il motore ad alte prestazioni di Aspose.Page, puoi gestire operazioni batch su centinaia di file senza sacrificare velocità o qualità.
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-25  
+**Testato con:** Aspose.Page for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
-- [Come ridimensionare i file EPS in Java con Aspose.Page](/page/java/manipulation-eps/resize/)
-- [Converti EPS in PNG con Aspose.Page Java (licenza a consumo)](/page/java/license-management/set-metered-license/)
-- [Tutorial Aspose Page Java – Aggiungi metadati XMP ai file EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
+- [Come ridimensionare file EPS in Java con Aspose.Page](/page/java/manipulation-eps/resize/)
+- [Converti EPS in PNG con Aspose.Page Java (Licenza a consumo)](/page/java/license-management/set-metered-license/)
+- [Tutorial Aspose Page Java – Aggiungere metadati XMP ai file EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 
+{{< blocks/products/pf/backtop-button >}}
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
