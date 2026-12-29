@@ -78,7 +78,7 @@ Ebben az útmutatóban felfedezzük az Aspose.Page for .NET hihetetlen képessé
 Szabadítsd fel a dokumentumfeldolgozás valódi potenciálját .NET-ben ezzel az útmutatóval. Végigvezetünk a képpel kitöltött glifek hozzáadásának és külföldi képek beillesztésének folyamatán az Aspose.Page for .NET használatával. Emeld dokumentumaid vizuális megjelenését és egyszerűsítsd a munkafolyamatot. [Read More](./add-image-filled-glyph-and-foreign-image/)
 
 ## Oldalak kezelése az Aspose.Page for .NET segítségével
-A hatékony oldalkezelés .NET-ben könnyedén megvalósítható az Aspose.Page segítségével. Merülj el lépésről‑lépésre útmutatónkban, amely az XPS dokumentumok oldalainak kezelésének minden részletét bemutatja. Akár tartalmat szervezel, oldalakat átrendezel, vagy az elrendezést optimalizálod, ez az útmutató a szükséges ismereteket nyújtja a zökkenőmentes eredményekhez. [Read More](./manage‑pages/)
+A hatékony oldalkezelés .NET-ben könnyedén megvalósítható az Aspose.Page segítségével. Merülj el lépésről‑lépésre útmutatónkban, amely az XPS dokumentumok oldalainak kezelésének minden részletét bemutatja. Akár tartalmat szervezel, oldalakat átrendezel, vagy az elrendezést optimalizálod, ez az útmutató a szükséges ismereteket nyújtja a zökkenőmentes eredményekhez. [Read More](./manipulate-pages/)
 
 ## Kereszt‑dokumentum szerkesztési útmutatók
 ### [Glif klón hozzáadása és szín módosítása az Aspose.Page for .NET segítségével](./add-glyph-clone-and-change-color/)
