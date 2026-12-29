@@ -68,10 +68,6 @@ url: /th/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม Metadata ให้กับเอกสาร EPS ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -275,11 +271,3 @@ A: ห่อเวิร์กโฟลว์ด้วยบล็อก `try/ca
 - [ดึง Metadata จากเอกสาร EPS ด้วย Aspose.Page สำหรับ .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [เพิ่มคุณสมบัติเบื้องต้นด้วย Aspose.Page สำหรับ .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [เพิ่ม Namespace ด้วย Aspose.Page สำหรับ .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

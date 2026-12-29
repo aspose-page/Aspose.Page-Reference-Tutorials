@@ -10,10 +10,6 @@ url: /pl/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie tła kafelkowego – Obsługa tekstur
 
 ## Wprowadzenie
@@ -99,13 +95,6 @@ Podsumowując, nasze Samouczki Obsługi Tekstur, koncentrujące się na zastosow
 ## Samouczki obsługi tekstur
 ### [Zastosuj wzór tekstury kafelkowej w PostScript (PS) z Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Ulepsz swoje dokumenty PostScript (PS) za pomocą wzorów tekstur kafelkowych przy użyciu Aspose.Page for .NET. Skorzystaj z naszego przewodnika krok po kroku, aby dodać kreatywny akcent.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

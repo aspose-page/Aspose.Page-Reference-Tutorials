@@ -9,12 +9,6 @@ url: /vi/net/page-manipulation/add-page-to-xps-document/
 weight: 11
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Trang vào Tài liệu XPS với Aspose.Page cho .NET
 
 ## Introduction
@@ -118,10 +112,3 @@ Kết luận, Aspose.Page cho .NET cung cấp giải pháp đơn giản để **
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page for .NET latest release  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

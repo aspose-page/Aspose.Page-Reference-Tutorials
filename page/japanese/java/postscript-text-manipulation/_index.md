@@ -9,10 +9,6 @@ url: /ja/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript にテキストを追加する方法 (Aspose.Page for Java)
 
 ## はじめに
@@ -84,10 +80,3 @@ A: フォントは一度だけロードし、`TextState` オブジェクトを�
 **Last Updated:** 2025-12-12  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

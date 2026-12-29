@@ -9,10 +9,6 @@ url: /ko/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용한 EPS 이미지 크기 조정 방법
 
 ## 소개
@@ -212,10 +208,3 @@ A: 벡터 콘텐츠와 비례하여 스케일링되며, 품질이 유지됩니�
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

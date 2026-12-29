@@ -50,10 +50,6 @@ url: /el/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εκπαιδευτικό asp page postscript – Προσθήκη κύκλου έλλειψης (PS)
 
 ## Εισαγωγή
@@ -218,15 +214,8 @@ document.Save();
 **Δοκιμάστηκε Με:** Aspose.Page 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Aspose.Page .NET – Drawing Shapes](/page/net/drawing-shapes/)
 - [Create postscript document .net – Add Rectangle with Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [How to Create PostScript Document with Aspose.Page for .NET](/page/net/document-creation/create-postscript-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

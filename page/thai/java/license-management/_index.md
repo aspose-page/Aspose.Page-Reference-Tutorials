@@ -66,10 +66,6 @@ url: /th/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าใบอนุญาต Aspose.Page Java สำหรับการแปลง aspose.page xps
 
 ## วิธีตั้งค่าใบอนุญาต – บทนำ
@@ -164,10 +160,10 @@ public class LicenseUtil {
 
 ด้วยการเชี่ยวชาญ **วิธีตั้งค่าใบอนุญาตสำหรับ Aspose.Page Java** แล้ว **แปลง XPS เป็น PDF**, คุณจะได้วิธีที่ทรงพลัง, ยืดหยุ่น, และคุ้มค่าในการจัดการการประมวลผลเอกสารใน Java. ทำตามขั้นตอนข้างต้น, ติดตามการใช้ของคุณ, และคุณจะพร้อมขยายแอปพลิเคชันโดยไม่ต้องกังวลเรื่องข้อจำกัดของใบอนุญาต.
 
-พร้อมเริ่มหรือยัง? {{< relref "set-metered-license/_index.md" >}} และสัมผัสการเปลี่ยนแปลงในการพัฒนา Java ของคุณ. Happy coding!
+พร้อมเริ่มหรือยัง? set-metered-license/ และสัมผัสการเปลี่ยนแปลงในการพัฒนา Java ของคุณ. Happy coding!
 
 ## บทแนะนำการจัดการใบอนุญาต
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 สำรวจการบูรณาการที่ราบรื่นของ Aspose.Page กับ Java. ตั้งค่าใบอนุญาตแบบมิเตอร์ได้อย่างง่ายดายและเพิ่มศักยภาพการประมวลผลเอกสารของคุณ.
 
 ## คำถามที่พบบ่อย
@@ -193,22 +189,8 @@ A: เข้าสู่ระบบบัญชี Aspose ของคุณ, �
 **ทดสอบด้วย:** Aspose.Page for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การแปลง Aspose Page – วิธีแปลง XPS เป็น PDF ใน Java](/page/java/xps-conversion/to-pdf/)
 - [ตั้งค่าใบอนุญาตแบบมิเตอร์](/page/java/license-management/set-metered-license/)
 - [วิธีบีบอัด PDF เมื่อแปลง XPS เป็น PDF ใน Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

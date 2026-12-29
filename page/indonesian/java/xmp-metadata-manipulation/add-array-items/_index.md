@@ -10,10 +10,6 @@ url: /id/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Item Array dalam Metadata XMP menggunakan Java
 
 ## Pendahuluan
@@ -131,10 +127,3 @@ Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.co
 **Terakhir Diperbarui:** 2026-03-05  
 **Diuji Dengan:** Aspose.Page untuk Java (rilis terbaru 2026)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /ko/java/postscript-page-manipulation/add-pages2/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Java 튜토리얼 – PostScript에서 페이지를 추가하면서 사용자 정의 페이지 크기 설정
 
 ## 소개
@@ -184,11 +180,3 @@ Aspose.Page는 문서에 사실상 무제한에 가까운 페이지 수를 추�
 - [Java에서 Aspose.Page로 A4 페이지 크기 설정 및 PostScript 생성 방법](/page/java/document-creation/postscript/)
 - [Aspose.Page Java API를 사용하여 PostScript를 PDF로 변환하는 방법](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page로 Java PostScript에 사각형 그리기](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

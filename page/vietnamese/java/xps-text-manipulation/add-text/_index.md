@@ -13,10 +13,6 @@ url: /vi/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Văn Bản XPS trong Java – Hướng Dẫn Aspose.Page
 
 ## Giới thiệu
@@ -128,10 +124,3 @@ Nhận giấy phép tạm thời [here](https://purchase.aspose.com/temporary-li
 **Cập nhật lần cuối:** 2026-04-24  
 **Kiểm tra với:** Aspose.Page 23.12 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

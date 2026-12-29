@@ -14,10 +14,6 @@ url: /hu/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá XPS szöveget Java‑ban – Aspose.Page útmutató
 
 ## Bevezetés
@@ -131,10 +127,3 @@ Ideiglenes licencet szerezhet [here](https://purchase.aspose.com/temporary-licen
 **Utoljára frissítve:** 2026-04-24  
 **Tesztelve:** Aspose.Page 23.12 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

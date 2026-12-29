@@ -9,10 +9,6 @@ url: /ko/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page 텍스트 조작
 
 ## 소개
@@ -68,13 +64,6 @@ Aspose.Page for .NET의 강력한 기능을 통해 XPS 문서에 유니코드 �
 
 ### [Aspose.Page for .NET을 사용해 XPS 문서에 텍스트 추가](./add-text-to-xps-document/)
 Aspose.Page for .NET을 활용해 XPS 문서에 텍스트를 추가하는 단계별 가이드를 탐색하고, .NET 프로젝트를 손쉽게 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

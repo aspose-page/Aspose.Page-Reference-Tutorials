@@ -9,10 +9,6 @@ url: /ar/net/gradient-fills/add-vertical-gradient-to-xps/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تدرج عمودي إلى XPS باستخدام Aspose.Page لـ .NET
 
 ## مقدمة
@@ -149,10 +145,3 @@ doc.Save(dataDir + "AddVerticalGradient_outXPS.xps");
 **آخر تحديث:** 2026-02-25  
 **تم الاختبار مع:** Aspose.Page for .NET 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

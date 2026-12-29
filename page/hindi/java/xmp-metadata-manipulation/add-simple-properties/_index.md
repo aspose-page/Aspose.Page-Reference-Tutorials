@@ -34,10 +34,6 @@ url: /hi/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके EPS फ़ाइलों में XMP मेटाडेटा जोड़ें
 
 ## परिचय
@@ -177,15 +173,8 @@ A: आप उत्पाद **[here](https://purchase.aspose.com/buy)** से 
 **परीक्षण किया गया:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java का उपयोग करके XMP मेटाडेटा पढ़ने का तरीका – Aspose.Page गाइड](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page XMP ट्यूटोरियल – Java में XMP में नेमस्पेस जोड़ें](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Java का उपयोग करके XMP मेटाडेटा में एरे आइटम जोड़ें](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

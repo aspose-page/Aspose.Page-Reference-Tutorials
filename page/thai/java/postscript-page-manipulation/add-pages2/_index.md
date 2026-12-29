@@ -50,10 +50,6 @@ url: /th/java/postscript-page-manipulation/add-pages2/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Java Tutorial – ตั้งค่าขนาดหน้ากำหนดเองขณะเพิ่มหน้าใน PostScript
 
 ## บทนำ
@@ -187,11 +183,3 @@ Aspose.Page รองรับการเพิ่มจำนวนหน้�
 - [วิธีตั้งค่าขนาดหน้า A4 และสร้าง PostScript ใน Java ด้วย Aspose.Page](/page/java/document-creation/postscript/)
 - [วิธีแปลง PostScript เป็น PDF ด้วย Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [วิธีวาดสี่เหลี่ยมใน Java PostScript ด้วย Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

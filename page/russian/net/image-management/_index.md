@@ -10,10 +10,6 @@ url: /ru/net/image-management/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация изображения EPS – Управление изображениями с Aspose.Page .NET
 
 ## Введение
@@ -85,13 +81,6 @@ A: Используйте свойство `ColorProfile` в `EpsSaveOptions` д
 A: Учебник «Convert Image to EPS Format» демонстрирует прямой рабочий процесс конвертации, полностью обходя создание документа.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Учебные материалы по управлению изображениями
 ### [Add Image to PostScript (PS) Document with Aspose.Page](./add-image-to-postscript-ps-document/)

@@ -44,10 +44,6 @@ url: /zh-hant/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立含 XMP 的 EPS – 使用 Aspose.Page 新增命名值
 
 ## 介紹
@@ -163,11 +159,3 @@ Aspose.Page 支援超過 **50 種 XMP 架構**，且可處理最多 **500 頁** 
 - [使用 Aspose.Page for .NET 為 EPS 文件新增中繼資料](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [使用 Aspose.Page for .NET 變更命名值](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [使用 Aspose.Page for .NET 從 EPS 文件擷取中繼資料](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

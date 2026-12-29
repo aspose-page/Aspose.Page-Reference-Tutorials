@@ -59,10 +59,6 @@ url: /cs/net/document-merging/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení dokumentů
 
 **Aspose.Page for .NET** je .NET knihovna, která poskytuje nativní podporu formátů XPS a PDF, umožňující vysoce věrnou konverzi a sloučení dokumentů.  
@@ -168,15 +164,8 @@ A: Aspose nabízí bezplatnou zkušební verzi pro hodnocení a různé komerčn
 **Testováno s:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Sloučení XPS dokumentů do PDF pomocí Aspose.Page pro .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Vytvořit XPS dokument pomocí Aspose.Page pro .NET](/page/net/document-creation/create-xps-document/)
 - [Upravit XPS dokument pomocí Aspose.Page pro .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/drawing-shapes/add-circle-ellipse-to-xps-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình elip hình tròn vào tài liệu XPS bằng Aspose.Page for .NET
 
 ## Giới thiệu
@@ -120,9 +116,3 @@ Câu trả lời 1: Aspose.Page dành cho .NET xử lý cụ thể thao tác v�
 ### Câu hỏi 5: Tôi có thể mua Aspose.Page cho .NET không?
 
  A5: Có, bạn có thể mua thư viện[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,11 +8,6 @@ url: /zh/net/getting-started/secure-license/
 weight: 13
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 .NET 保护 Aspose.Page 许可证
 
 ## 介绍
@@ -122,13 +117,6 @@ A: 是的，临时许可证有效期有限，通常用于短期测试或评估�
 
 **Q: 我可以将许可证转移到另一台机器吗？**  
 A: 可以，您可以根据需要将许可证转移到其他机器。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

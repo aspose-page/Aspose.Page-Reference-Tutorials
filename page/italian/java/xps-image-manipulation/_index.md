@@ -10,10 +10,6 @@ url: /it/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Aggiungi Immagine XPS – Tutorial di Manipolazione delle Immagini
 
 ## Introduzione
@@ -107,10 +103,3 @@ A: Assolutamente. Chiama `addImage` ripetutamente con rettangoli o impostazioni 
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

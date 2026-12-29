@@ -12,10 +12,6 @@ keywords:
 - Aspose.Page .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Transparent Rectangle using Grid Visual Brush (.NET)
 
 ## Introduction
@@ -174,10 +170,3 @@ A: Explore the comprehensive documentation [here](https://reference.aspose.com/p
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

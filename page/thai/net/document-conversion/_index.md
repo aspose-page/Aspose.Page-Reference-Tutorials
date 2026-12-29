@@ -44,10 +44,6 @@ url: /th/net/document-conversion/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PostScript เป็น PDF ด้วย Aspose.Page – คู่มือ
 
 ## บทนำ
@@ -127,15 +123,8 @@ A: Aspose.Page จะเรนเดอร์ส่วนที่รองร�
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## การสอนที่เกี่ยวข้อง
 
 - [วิธีสร้างเอกสาร PostScript ด้วย Aspose.Page สำหรับ .NET](/page/net/document-creation/create-postscript-document/)
 - [สร้าง PDF PostScript – รวมเอกสาร PostScript เป็น PDF ด้วย Aspose.Page สำหรับ .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [แปลง XPS เป็น PDF ด้วย Aspose.Page สำหรับ .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

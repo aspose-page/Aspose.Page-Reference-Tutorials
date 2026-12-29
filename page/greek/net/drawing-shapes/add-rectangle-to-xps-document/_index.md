@@ -61,10 +61,6 @@ url: /el/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου XPS .NET – Προσθήκη ορθογωνίου με Aspose.Page
 
 ## Εισαγωγή
@@ -186,11 +182,3 @@ A: Επισκεφθείτε το [φόρουμ Aspose.Page](https://forum.aspose
 - [Δημιουργία εγγράφου XPS με Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Σχεδίαση Σχημάτων](/page/net/drawing-shapes/)
 - [Προσθήκη κειμένου σε έγγραφο XPS με Aspose.Page for .NET](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

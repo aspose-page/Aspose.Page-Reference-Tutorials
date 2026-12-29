@@ -66,10 +66,6 @@ url: /ar/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين ترخيص Aspose.Page Java لتحويل aspose.page xps
 
 ## كيفية تعيين الترخيص – مقدمة
@@ -164,10 +160,10 @@ public class LicenseUtil {
 
 من خلال إتقان **كيفية تعيين ترخيص Aspose.Page Java** ثم **تحويل XPS إلى PDF**، تفتح طريقة قوية ومرنة وفعالة من حيث التكلفة لمعالجة المستندات في Java. اتبع الخطوات أعلاه، راقب استخدامك، وستكون جاهزًا لتوسيع تطبيقاتك دون القلق بشأن قيود الترخيص.
 
-هل أنت مستعد للبدء؟ {{< relref "set-metered-license/_index.md" >}} وشاهد التحول في رحلتك لتطوير Java. برمجة سعيدة!
+هل أنت مستعد للبدء؟ set-metered-license/ وشاهد التحول في رحلتك لتطوير Java. برمجة سعيدة!
 
 ## دروس إدارة الترخيص
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 استكشف التكامل السلس بين Aspose.Page و Java. قم بإعداد تراخيص العداد بسهولة وعزز قدرات معالجة المستندات الخاصة بك.
 
 ## الأسئلة المتكررة
@@ -193,22 +189,8 @@ public class LicenseUtil {
 **تم الاختبار مع:** Aspose.Page for Java 24.12  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
-
 ## الدروس ذات الصلة
 
 - [تحويل Aspose Page – كيفية تحويل XPS إلى PDF في Java](/page/java/xps-conversion/to-pdf/)
 - [تعيين ترخيص عداد](/page/java/license-management/set-metered-license/)
 - [كيفية ضغط PDF عند تحويل XPS إلى PDF في Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

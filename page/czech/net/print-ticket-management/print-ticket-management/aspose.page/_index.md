@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/print-ticket-management/print-ticket-management/aspose.page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit existující tiskový lístek pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -123,9 +119,3 @@ Odpověď 2: Ano, Aspose.Page for .NET je kompatibilní s .NET Core a poskytuje 
 ### Q5: Jak mohu získat dočasnou licenci pro Aspose.Page for .NET?
 
  A5: Návštěva[tento odkaz](https://purchase.aspose.com/temporary-license/) získat dočasnou licenci.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

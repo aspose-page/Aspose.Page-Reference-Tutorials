@@ -48,10 +48,6 @@ url: /el/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε μοτίβο hatch σε Java PostScript
 
 ## Εισαγωγή
@@ -210,11 +206,3 @@ A: Επαληθεύστε ότι το ρεύμα εξόδου δείχνει σ�
 - [Δημιουργία μοτίβου υφής σε PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Πώς να προσθέσετε διαβάθμιση: Διαγώνια διαβάθμιση σε Java PostScript χρησιμοποιώντας Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Πώς να μετατρέψετε PostScript σε PDF χρησιμοποιώντας το Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

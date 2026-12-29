@@ -47,10 +47,6 @@ url: /hi/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page के साथ Java वेक्टर द्वारा EPS फ़ाइलों का आकार बदलना कैसे करें
 
 ## परिचय
@@ -181,10 +177,3 @@ A: हाँ, दस्तावेज़ **[Aspose.Page Java API संदर�
 - [Aspose.Page का उपयोग करके EPS री-साइज़ – Java EPS मैनिपुलेशन](/page/java/manipulation-eps/)
 - [Java में EPS फ़ाइलों को क्रॉप कैसे करें – Aspose.Page गाइड](/page/java/manipulation-eps/crop/)
 - [Aspose.Page for Java के साथ आयत को स्केल कैसे करें](/page/java/page-manipulation/transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

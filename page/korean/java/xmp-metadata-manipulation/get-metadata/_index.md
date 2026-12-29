@@ -31,10 +31,6 @@ url: /ko/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 XMP 메타데이터 가져오기
 
 ## Aspose.Page (Java)를 사용하여 XMP를 읽는 방법?
@@ -168,9 +164,3 @@ A: 각 썸네일 항목의 `xmpGImg:data` 속성에서 바이너리 데이터를
 - [Aspose Page Java 튜토리얼 – EPS 파일에 XMP 메타데이터 추가](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page XMP 튜토리얼 – Java를 사용하여 XMP에 네임스페이스 추가](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [aspose page XMP 튜토리얼 – Java를 사용하여 XMP의 명명된 값 변경](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

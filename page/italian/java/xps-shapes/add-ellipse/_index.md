@@ -14,10 +14,6 @@ url: /it/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi ellisse con gradiente radiale con Aspose.Page
 
 ## Introduzione
@@ -154,10 +150,3 @@ A: Sì, unisciti al [forum della community di Aspose.Page](https://forum.aspose.
 **Ultimo aggiornamento:** 2026-04-24  
 **Testato con:** Aspose.Page per Java 24.11 (ultima versione al momento della scrittura)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

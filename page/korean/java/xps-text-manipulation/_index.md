@@ -40,10 +40,6 @@ url: /ko/java/xps-text-manipulation/
 weight: 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS 튜토리얼 – 텍스트 조작
 
 Java XPS 문서의 전체 잠재력을 **aspose page xps tutorial** 로 활용할 준비가 되셨나요? 이 가이드는 Aspose.Page for Java를 사용하여 XPS 파일에 텍스트를 추가, 스타일링 및 관리하는 데 필요한 모든 것을 단계별로 안내합니다. 끝까지 읽으면 문서를 빠르고 자신 있게 향상시킬 수 있습니다.
@@ -115,15 +111,8 @@ A: 위의 “고급 기술 탐색” 및 “성능 최적화” 섹션을 확인
 **테스트 환경:** Aspose.Page for Java 24.10  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Page 이미지 추가 XPS – 이미지 조작 튜토리얼](/page/java/xps-image-manipulation/)
 - [Aspose.Page Java - XPS에 페이지 추가 튜토리얼](/page/java/xps-page-manipulation/add-page/)
 - [Aspose.Page Java를 사용하여 Java에서 XPS를 PDF로 변환](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

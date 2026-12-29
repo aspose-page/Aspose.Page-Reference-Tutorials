@@ -56,10 +56,6 @@ url: /vi/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện hướng dẫn cắt trang java bằng Aspose.Page
 
 ## Giới thiệu
@@ -159,11 +155,3 @@ A: Aspose.Page cho Java hỗ trợ Java 8 và các runtime mới hơn, bao g�
 - [Cách Thu Phóng Hình Chữ Nhật với Aspose.Page cho Java](/page/java/page-manipulation/transformations/)
 - [Cách Chuyển Đổi PostScript sang PDF Sử Dụng Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java Tutorial – đặt kích thước trang tùy chỉnh khi Thêm Trang trong PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

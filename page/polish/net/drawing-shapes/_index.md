@@ -58,10 +58,6 @@ url: /pl/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Rysowanie Kształtów
 
 ## Wprowadzenie
@@ -161,11 +157,3 @@ O: Tak, zarówno API PS, jak i XPS zawierają pędzle gradientowe oraz kompozycj
 - [Jak utworzyć dokument PostScript przy użyciu Aspose.Page dla .NET](/page/net/document-creation/create-postscript-document/)
 - [Dodaj gradient diagonalny do PostScript (PS) przy użyciu Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Zapisz plik PostScript przy użyciu Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

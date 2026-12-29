@@ -56,10 +56,6 @@ url: /it/java/xmp-metadata-manipulation/change-named-value/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come modificare xmp – Modificare il valore denominato in XMP usando Java
 
 ## Risposte rapide
@@ -197,11 +193,3 @@ R: Per acquistare Aspose.Page per Java, visita la [pagina di acquisto](https://p
 - [Come leggere i metadati XMP usando Java – Guida Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [Tutorial Aspose Page Java – Aggiungere metadati XMP ai file EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page modify xmp – Modificare i valori in XMP usando Java](/page/java/xmp-metadata-manipulation/change-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

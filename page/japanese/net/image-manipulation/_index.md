@@ -9,10 +9,6 @@ url: /ja/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した EPS 画像のトリミング方法
 
 ## Introduction
@@ -78,10 +74,3 @@ A: Yes, you can loop through a directory, load each EPS with Aspose.Page, apply 
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

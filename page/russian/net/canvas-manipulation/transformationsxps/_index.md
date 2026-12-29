@@ -81,10 +81,6 @@ url: /ru/net/canvas-manipulation/transformationsxps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовать XPS с помощью Aspose.Page для .NET
 
 ## Введение
@@ -298,10 +294,3 @@ A: Приобретайте напрямую в магазине Aspose: [Aspose
 - [Создать документ XPS с помощью Aspose.Page для .NET](/page/net/document-creation/create-xps-document/)
 - [Как обрезать XPS с помощью Aspose.Page для .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Конвертировать XPS в PDF с помощью Aspose.Page для .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

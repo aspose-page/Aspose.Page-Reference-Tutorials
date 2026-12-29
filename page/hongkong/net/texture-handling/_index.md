@@ -8,10 +8,6 @@ url: /zh-hant/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立平鋪背景 – 紋理處理
 
 ## 介紹
@@ -97,13 +93,6 @@ A: 使用具有 alpha 通道的 PNG 影像；渲染圖案時會保留透明度�
 ## 紋理處理教學
 ### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 使用 Aspose.Page for .NET 為您的 PostScript (PS) 文件加入紋理平鋪圖案。依循我們的步驟式指南，為文件增添創意色彩。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

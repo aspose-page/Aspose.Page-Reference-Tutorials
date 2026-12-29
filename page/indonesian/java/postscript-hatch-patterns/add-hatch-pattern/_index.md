@@ -48,10 +48,6 @@ url: /id/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan pola hatch di Java PostScript
 
 ## Pendahuluan
@@ -212,11 +208,3 @@ A: Pastikan aliran output mengarah ke direktori yang dapat ditulisi dan bahwa `d
 - [Buat Pola Tekstur di PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Cara Menambahkan Gradien: Gradien Diagonal di Java PostScript menggunakan Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Cara Mengonversi PostScript ke PDF Menggunakan Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /es/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo recortar PS y transformar XPS – Manipulación de lienzo
 
 ## Introducción
@@ -145,15 +141,8 @@ A: Para archivos PS/XPS grandes, procesa las páginas individualmente y libera l
 **Probado con:** Aspose.Page para .NET 24.11  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo recortar XPS con Aspose.Page para .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Guardar archivo PostScript con Aspose.Page Transformaciones (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Cómo transformar XPS con Aspose.Page para .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

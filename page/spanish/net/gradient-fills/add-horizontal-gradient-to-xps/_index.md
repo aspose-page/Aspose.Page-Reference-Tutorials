@@ -9,10 +9,6 @@ url: /es/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear degradado XPS – Añadir degradado horizontal a XPS con Aspose.Page para .NET
 
 ## Introducción
@@ -154,13 +150,6 @@ R: Cree el `XpsLinearGradientBrush` una vez, guárdelo en una variable y asígne
 ## Conclusión
 
 Mejorar sus documentos XPS con degradados no solo aumenta el atractivo visual, sino que también brinda una experiencia de usuario más atractiva. Con Aspose.Page para .NET, puede **crear degradados XPS** rápidamente y de forma fiable, dando a sus informes, folletos o libros electrónicos un acabado profesional.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

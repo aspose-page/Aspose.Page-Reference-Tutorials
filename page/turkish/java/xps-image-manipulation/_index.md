@@ -10,10 +10,6 @@ url: /tr/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Görüntü Ekle XPS – Görüntü İşleme Öğreticisi
 
 ## Giriş
@@ -107,10 +103,3 @@ C: Kesinlikle. Farklı dikdörtgenler veya dönüşüm ayarlarıyla `addImage` m
 **Son Güncelleme:** 2026-03-16  
 **Test Edilen:** Aspose.Page for Java 24.12 (latest)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

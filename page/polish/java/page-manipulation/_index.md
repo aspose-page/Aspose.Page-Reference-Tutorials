@@ -58,10 +58,6 @@ url: /pl/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zrobić samouczek przycinania stron w Javie przy użyciu Aspose.Page
 
 ## Wprowadzenie
@@ -163,11 +159,3 @@ O: Aspose.Page dla Javy obsługuje Java 8 i nowsze środowiska uruchomieniowe,
 - [Jak skalować prostokąt przy użyciu Aspose.Page dla Javy](/page/java/page-manipulation/transformations/)
 - [Jak konwertować PostScript na PDF przy użyciu Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Samouczek Aspose.Page Java – ustawianie własnego rozmiaru strony podczas dodawania stron w PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

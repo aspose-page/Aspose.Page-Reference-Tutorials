@@ -9,10 +9,6 @@ url: /sv/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Textmanipulering
 
 ## Introduktion
@@ -68,13 +64,6 @@ Utforska kraften i Aspose.Page för .NET med vår steg‑för‑steg‑guide om 
 
 ### [Lägg till text i XPS-dokument med Aspose.Page för .NET](./add-text-to-xps-document/)
 Utforska en steg‑för‑steg‑guide om att lägga till text i XPS‑dokument med Aspose.Page för .NET. Förbättra dina .NET‑projekt utan ansträngning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

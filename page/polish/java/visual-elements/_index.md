@@ -10,10 +10,6 @@ url: /pl/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać siatkę w Javie przy użyciu Visual Brush
 
 ## Wprowadzenie
@@ -78,13 +74,6 @@ Na koniec zapisz dokument w wybranym formacie (np. PDF). Siatka pojawi się jako
 ## Elementy wizualne - samouczki Java
 ### [Add Grid using Visual Brush in Java](./add-grid/)
 Ulepsz wizualizację dokumentów Java dzięki Aspose.Page! Naucz się dodawać siatki przy użyciu Visual Brush krok po kroku. Podnieś atrakcyjność swojej aplikacji bez wysiłku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Najczęściej zadawane pytania
 

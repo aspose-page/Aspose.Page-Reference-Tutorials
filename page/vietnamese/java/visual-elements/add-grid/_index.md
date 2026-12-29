@@ -9,10 +9,6 @@ url: /vi/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Lưới bằng Visual Brush trong Java
 
 ## Giới thiệu
@@ -136,13 +132,6 @@ Có, bạn có thể truy cập [bản dùng thử miễn phí](https://releases
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Page?
 Nhận [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để thử nghiệm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

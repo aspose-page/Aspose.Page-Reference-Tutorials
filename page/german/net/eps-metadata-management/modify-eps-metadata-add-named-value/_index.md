@@ -47,10 +47,6 @@ url: /de/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPS mit XMP erstellen – benannten Wert mit Aspose.Page hinzufügen
 
 ## Einleitung
@@ -166,11 +162,3 @@ A: Eine temporäre Lizenz ermöglicht Ihnen, das Produkt für einen kurzen Zeitr
 - [Metadaten zu EPS-Dokument mit Aspose.Page für .NET hinzufügen](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Benannten Wert mit Aspose.Page für .NET ändern](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Metadaten aus EPS-Dokument mit Aspose.Page für .NET extrahieren](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

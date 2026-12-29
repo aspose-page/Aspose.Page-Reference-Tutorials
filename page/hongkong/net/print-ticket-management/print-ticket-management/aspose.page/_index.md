@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/print-ticket-management/print-ticket-management/aspose.page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 編輯現有的列印票證
 
 ## 介紹
@@ -123,9 +119,3 @@ A2：是的，Aspose.Page for .NET 與 .NET Core 相容，為您的開發環境�
 ### Q5：如何取得 Aspose.Page for .NET 的臨時授權？
 
 A5：參觀[這個連結](https://purchase.aspose.com/temporary-license/)獲得臨時許可證。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

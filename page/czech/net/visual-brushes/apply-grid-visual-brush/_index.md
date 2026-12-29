@@ -13,10 +13,6 @@ url: /cs/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání průhledného obdélníku pomocí Grid Visual Brush (.NET)
 
 ## Úvod
@@ -175,10 +171,3 @@ A: Prozkoumejte komplexní dokumentaci [zde](https://reference.aspose.com/page/n
 **Poslední aktualizace:** 2026-04-03  
 **Testováno s:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

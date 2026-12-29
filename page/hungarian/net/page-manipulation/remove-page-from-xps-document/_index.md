@@ -10,10 +10,6 @@ url: /hu/net/page-manipulation/remove-page-from-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal eltávolítása XPS dokumentumból az Aspose.Page for .NET segítségével
 
 ## Introduction
@@ -137,10 +133,3 @@ Most már megtanulta, hogyan **remove page xps** dokumentumokat és **delete pag
 **Legutóbb frissítve:** 2026-03-19  
 **Tesztelve a következővel:** Aspose.Page 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /nl/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe rechthoek schalen met Aspose.Page voor Java
 
 ## Inleiding
@@ -215,11 +211,3 @@ A: Ja—stel de juiste renderopties in `PsSaveOptions` in om anti‑aliasing in 
 - [Hoe rechthoek tekenen in Java PostScript met Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Radiale gradient maken in PostScript met Aspose.Page voor Java](/page/java/postscript-gradient-addition/)
 - [Postscript-paginamanipulatie](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

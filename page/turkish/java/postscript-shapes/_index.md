@@ -10,10 +10,6 @@ url: /tr/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page ile PostScript'te Java'da Dikdörtgen Çizme
 
 ## Giriş
@@ -146,10 +142,3 @@ Aspose.Page for Java kullanarak Java PostScript belgelerine canlı dikdörtgenle
 **Son Güncelleme:** 2026-02-20  
 **Test Edilen:** Aspose.Page 24.11 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -81,10 +81,6 @@ url: /vi/java/xmp-metadata-manipulation/add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm giá trị có tên vào siêu dữ liệu XMP bằng Java
 
 ## Giới thiệu
@@ -224,11 +220,3 @@ Trong hướng dẫn này, chúng tôi đã chứng minh cách **Aspose.Page for
 - [Cách Thêm Không Gian Tên XMP trong Tệp EPS Sử Dụng Aspose.Page – Hướng Dẫn Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Thêm Siêu Dữ Liệu XMP vào Tệp EPS Sử Dụng Java](/page/java/xmp-metadata-manipulation/add-simple-properties/)
 - [Đọc XMP bằng Aspose.Page – Hướng Dẫn Java](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

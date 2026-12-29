@@ -11,10 +11,6 @@ url: /hu/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá színátmenetet: Átlós színátmenet a PostScript (PS) fájlhoz az Aspose.Page .NET segítségével
 
 ## Bevezetés
@@ -195,10 +191,3 @@ A: Csatlakozz az Aspose.Page közösséghez a [fórumon](https://forum.aspose.co
 **Utoljára frissítve:** 2026-02-23  
 **Tesztelve:** Aspose.Page for .NET (legújabb stabil kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

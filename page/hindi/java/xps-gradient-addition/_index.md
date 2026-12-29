@@ -40,10 +40,6 @@ url: /hi/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS ट्यूटोरियल – ग्रेडिएंट जोड़ना
 
 ## परिचय
@@ -126,11 +122,3 @@ A: ग्रेडिएंट वेक्टर‑आधारित होत
 - [Java XPS दस्तावेज़ों में छवि कैसे जोड़ें – Aspose.Page के साथ एक सरल गाइड](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS टेक्स्ट जोड़ना - Aspose.Page ट्यूटोरियल](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - XPS में पृष्ठ जोड़ना ट्यूटोरियल](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

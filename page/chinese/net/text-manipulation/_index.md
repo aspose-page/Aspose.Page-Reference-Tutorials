@@ -9,10 +9,6 @@ url: /zh/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page 文本操作
 
 ## 介绍
@@ -68,13 +64,6 @@ Explore the power of Aspose.Page for .NET with our step‑by‑step guide on add
 
 ### [使用 Aspose.Page for .NET 向 XPS 文档添加文本](./add-text-to-xps-document/)
 Explore a step‑by‑step guide on adding text to XPS documents using Aspose.Page for .NET. Enhance your .NET projects effortlessly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -9,10 +9,6 @@ url: /vi/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý vé in
 
 ## Giới thiệu
@@ -95,10 +91,3 @@ A: Tất cả các nền tảng được .NET hỗ trợ (Windows, Linux, macOS)
 **Cập nhật lần cuối:** 2026-03-19  
 **Đã kiểm tra với:** Aspose.Page cho .NET (bản phát hành mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

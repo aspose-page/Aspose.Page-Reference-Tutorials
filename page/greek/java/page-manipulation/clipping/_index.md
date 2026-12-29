@@ -73,10 +73,6 @@ url: /el/java/page-manipulation/clipping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου PostScript Java – αποκοπή στη διαχείριση σελίδων Java
 
 ## Εισαγωγή
@@ -182,13 +178,6 @@ A: Ναι, μπορείτε να αποκτήσετε πρόσβαση στη δ
 **Δοκιμή με:** Aspose.Page for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -236,11 +225,3 @@ document.save();
 - [Πώς να δημιουργήσετε postscript a4 java με Aspose.Page](/page/java/document-creation/postscript/)
 - [Μάθημα αποκοπής σελίδας Java – Aspose.Page](/page/java/page-manipulation/)
 - [Πώς να μετατρέψετε PostScript σε PDF χρησιμοποιώντας το Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

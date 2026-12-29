@@ -47,10 +47,6 @@ url: /hi/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPS को XMP के साथ बनाएं – Aspose.Page का उपयोग करके नामित मान जोड़ें
 
 ## परिचय
@@ -165,11 +161,3 @@ A: अस्थायी लाइसेंस आपको उत्पाद �
 - [Aspose.Page for .NET के साथ EPS दस्तावेज़ में मेटाडाटा जोड़ें](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET के साथ नामित मान बदलें](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Aspose.Page for .NET के साथ EPS दस्तावेज़ से मेटाडाटा निकालें](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

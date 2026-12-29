@@ -53,10 +53,6 @@ url: /el/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κλιμακώσετε το ορθογώνιο με Aspose.Page for Java
 
 ## Εισαγωγή
@@ -214,11 +210,3 @@ A: Ναι—ορίστε τις κατάλληλες επιλογές απόδο
 - [Πώς να σχεδιάσετε ορθογώνιο σε Java PostScript με Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Δημιουργία ακτινικού gradient σε PostScript με Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Διαχείριση σελίδας Postscript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

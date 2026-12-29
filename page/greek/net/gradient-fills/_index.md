@@ -11,10 +11,6 @@ url: /el/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradient Fills
 
 ## Introduction
@@ -78,13 +74,6 @@ A **vertical gradient** blends two or more colors from the top edge of a shape t
 Μάθετε πώς να προσθέσετε ελκυστικά κατακόρυφα gradients σε έγγραφα PostScript (PS) στο .NET χρησιμοποιώντας το Aspose.Page. Αναβαθμίστε τη δημιουργία εγγράφων σας με αυτόν τον βήμα‑βήμα οδηγό.
 ### [Add Vertical Gradient to XPS with Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Μάθετε πώς να ενισχύσετε τα έγγραφα XPS με κατακόρυφα gradients χρησιμοποιώντας το Aspose.Page for .NET. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για αβίαστη ενσωμάτωση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Frequently Asked Questions
 

@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/print-ticket-management/print-ticket-management/aspose.page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία υπάρχοντος εισιτηρίου εκτύπωσης με το Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -123,9 +119,3 @@ A2: Ναι, το Aspose.Page για .NET είναι συμβατό με το .NE
 ### Ε5: Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Page για .NET;
 
  Α5: Επίσκεψη[αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/) για την απόκτηση προσωρινής άδειας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

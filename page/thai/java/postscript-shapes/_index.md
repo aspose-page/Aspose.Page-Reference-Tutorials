@@ -9,10 +9,6 @@ url: /th/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดสี่เหลี่ยมจัตุรัส Java ใน PostScript ด้วย Aspose.Page
 
 ## บทนำ
@@ -150,10 +146,3 @@ A: ลิขสิทธิ์การประเมินชั่วคร�
 **อัปเดตล่าสุด:** 2026-02-20  
 **ทดสอบด้วย:** Aspose.Page 24.11 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

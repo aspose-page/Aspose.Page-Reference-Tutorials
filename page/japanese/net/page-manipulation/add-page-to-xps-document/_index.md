@@ -8,12 +8,6 @@ url: /ja/net/page-manipulation/add-page-to-xps-document/
 weight: 11
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した XPS ドキュメントへのページ追加
 
 ## Introduction
@@ -116,10 +110,3 @@ In conclusion, Aspose.Page for .NET provides a straightforward solution for dyna
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page for .NET latest release  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

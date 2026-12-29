@@ -9,10 +9,6 @@ url: /it/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pennello a Gradiente Lineare C# per Pseudo‑Trasparenza in PostScript (PS)
 
 ## Introduzione
@@ -166,10 +162,3 @@ A: Visita [questo link](https://purchase.aspose.com/temporary-license/) per otte
 **Ultimo Aggiornamento:** 2026-03-29  
 **Testato Con:** Aspose.Page 24.11 for .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

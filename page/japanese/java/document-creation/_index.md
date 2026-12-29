@@ -70,10 +70,6 @@ url: /ja/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ドキュメント作成
 
 ## はじめに
@@ -123,8 +119,8 @@ Aspose.Page for Java は純粋な Java ライブラリで、ベクターベー�
 
 それでは、このシリーズで利用可能なチュートリアルを詳しく見ていきましょう。
 
-- **[Java で PostScript を使用したドキュメント作成]({{< relref "postscript/_index.md" >}})**: 私たちのチュートリアルの基礎であり、このガイドは PostScript ドキュメント作成のハンズオンアプローチを提供します。手順に従って Aspose.Page for Java の微妙な点を理解し、その柔軟性を体感してください。  
-- **[Java で PostScript を使用したドキュメント作成]({{< relref "postscript/_index.md" >}})**: フォント埋め込み、ベクターグラフィック、マルチページレポート生成など、上級トピックをカバーする追加例です。
+- **[Java で PostScript を使用したドキュメント作成](postscript/)**: 私たちのチュートリアルの基礎であり、このガイドは PostScript ドキュメント作成のハンズオンアプローチを提供します。手順に従って Aspose.Page for Java の微妙な点を理解し、その柔軟性を体感してください。
+- **[Java で PostScript を使用したドキュメント作成](postscript/)**: フォント埋め込み、ベクターグラフィック、マルチページレポート生成など、上級トピックをカバーする追加例です。
 
 ## 一般的なユースケース
 
@@ -167,14 +163,6 @@ A: プリンターの PostScript レベルがドキュメントで使用して�
 - [Java で PostScript ページを追加する方法 – Aspose.Page を使ったシームレスガイド](/page/java/postscript-page-manipulation/add-pages1/)
 - [Aspose.Page Java API のライセンス設定方法 – ライセンス管理](/page/java/license-management/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -193,10 +181,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

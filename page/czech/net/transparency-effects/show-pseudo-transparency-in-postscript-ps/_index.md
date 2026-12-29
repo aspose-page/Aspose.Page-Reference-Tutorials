@@ -9,10 +9,6 @@ url: /cs/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lineární štětec s gradientem C# pro pseudo‑průhlednost v PostScriptu (PS)
 
 ## Úvod
@@ -166,10 +162,3 @@ A: Navštivte [this link](https://purchase.aspose.com/temporary-license/) a zís
 **Poslední aktualizace:** 2026-03-29  
 **Testováno s:** Aspose.Page 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

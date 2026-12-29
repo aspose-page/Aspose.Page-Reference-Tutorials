@@ -49,10 +49,6 @@ url: /de/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Schraffurmuster in Java PostScript hinzufügt
 
 ## Einleitung
@@ -211,11 +207,3 @@ A: Stellen Sie sicher, dass der Ausgabestream auf ein beschreibbares Verzeichnis
 - [Texturmuster in PostScript erstellen – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Wie man einen Farbverlauf hinzufügt: Diagonaler Farbverlauf in Java PostScript mit Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Wie man PostScript mit der Aspose.Page Java API zu PDF konvertiert](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

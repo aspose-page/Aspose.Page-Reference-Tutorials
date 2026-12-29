@@ -58,10 +58,6 @@ url: /th/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – วาดรูปร่าง
 
 ## บทนำ
@@ -161,11 +157,3 @@ A: ใช่, ทั้ง API ของ PS และ XPS มีแปรงไ�
 - [วิธีสร้างเอกสาร PostScript ด้วย Aspose.Page สำหรับ .NET](/page/net/document-creation/create-postscript-document/)
 - [เพิ่มไล่สีแนวทแยงไปยัง PostScript (PS) ด้วย Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [บันทึกไฟล์ PostScript ด้วย Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

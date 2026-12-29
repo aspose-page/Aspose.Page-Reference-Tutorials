@@ -34,10 +34,6 @@ url: /cs/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání XMP metadat do EPS souborů pomocí Javy
 
 ## Úvod
@@ -179,15 +175,8 @@ A: Produkt můžete zakoupit **[zde](https://purchase.aspose.com/buy)**.
 **Testováno s:** Aspose.Page pro Javu 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak číst XMP metadata pomocí Javy – Aspose.Page průvodce](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp tutoriál – Přidání jmenného prostoru v XMP pomocí Javy](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Přidání položek pole v XMP metadata pomocí Javy](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

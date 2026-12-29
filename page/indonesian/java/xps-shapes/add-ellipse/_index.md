@@ -14,10 +14,6 @@ url: /id/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambah Elips Gradien Radial dengan Aspose.Page
 
 ## Pendahuluan
@@ -155,10 +151,3 @@ A: Ya, bergabunglah dengan [forum komunitas Aspose.Page](https://forum.aspose.co
 **Terakhir Diperbarui:** 2026-04-24  
 **Diuji Dengan:** Aspose.Page untuk Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

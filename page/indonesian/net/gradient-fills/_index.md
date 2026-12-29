@@ -10,10 +10,6 @@ url: /id/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Isian Gradien
 
 ## Pendahuluan
@@ -77,13 +73,6 @@ Pelajari cara menambahkan gradien horizontal yang menakjubkan ke dokumen XPS And
 Pelajari cara menambahkan gradien vertikal yang menarik secara visual ke dokumen PostScript (PS) dalam .NET menggunakan Aspose.Page. Tingkatkan pembuatan dokumen Anda dengan panduan langkah demi langkah ini.
 ### [Tambahkan Vertical Gradient ke XPS dengan Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Pelajari cara meningkatkan dokumen XPS dengan gradien vertikal menggunakan Aspose.Page for .NET. Ikuti panduan langkah demi langkah kami untuk integrasi yang mulus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Pertanyaan yang Sering Diajukan
 

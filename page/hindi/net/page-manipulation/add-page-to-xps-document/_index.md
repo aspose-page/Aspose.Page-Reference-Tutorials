@@ -10,10 +10,6 @@ url: /hi/net/page-manipulation/add-page-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ XPS दस्तावेज़ में पृष्ठ जोड़ें
 
 ## Introduction
@@ -117,10 +113,3 @@ A5: परीक्षण उद्देश्यों के लिए अस
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page for .NET latest release  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

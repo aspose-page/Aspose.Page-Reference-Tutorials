@@ -38,10 +38,6 @@ url: /el/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου XPS – Επεξεργασία δια‑εγγράφων
 
 ## Εισαγωγή
@@ -120,11 +116,3 @@ A: Ναι—περιηγηθείτε σε έναν φάκελο, φορτώστ�
 - [Προσθήκη Κλώνας Glyph και Αλλαγή Χρώματος με Aspose.Page για .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Προσθήκη Glyph γεμάτου με εικόνα & Ξένης Εικόνας με Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Τροποποίηση Εγγράφου XPS με Aspose.Page για .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

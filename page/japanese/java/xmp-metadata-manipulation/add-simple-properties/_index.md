@@ -34,10 +34,6 @@ url: /ja/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPSファイルにXMPメタデータを追加する（Java）
 
 ## はじめに
@@ -177,15 +173,8 @@ A: 製品は **[here](https://purchase.aspose.com/buy)** から購入できま�
 **テスト環境:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java を使用した XMP メタデータの読み取り方法 – Aspose.Page ガイド](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page XMP チュートリアル – Java で XMP に名前空間を追加](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Java を使用した XMP メタデータへの配列項目の追加](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

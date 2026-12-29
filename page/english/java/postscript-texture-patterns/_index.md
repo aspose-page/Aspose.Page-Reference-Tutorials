@@ -8,10 +8,6 @@ url: /java/postscript-texture-patterns/
 date: 2026-02-20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Texture Pattern in PostScript
 
 ## Introduction
@@ -71,7 +67,7 @@ Call `document.save("output.ps")` to **save PostScript file**. The resulting fil
 
 #### Add texture tiling pattern in java postScript
 Unlock a world of creativity as we guide you through the process of effortlessly adding texture tiling patterns to your PostScript documents. With Aspose.Page for Java, the integration is smooth, providing you with endless possibilities for enhancing your designs.  
-### [Read the full tutorial on adding texture tiling pattern]({{< relref "add-texture-tiling-pattern/_index.md" >}})
+### [Read the full tutorial on adding texture tiling pattern](add-texture-tiling-pattern/)
 
 #### Seamless integration guide
 Our tutorials go beyond the basics, offering a seamless integration guide that ensures you grasp every nuance. We understand that the key to successful implementation lies in detailed instructions, and we've got you covered. From downloading and installing Aspose.Page for Java to the final execution, our step‑by‑step guide guarantees a hassle‑free experience.
@@ -95,7 +91,7 @@ We understand that learning and implementing new features can sometimes be chall
 Ready to elevate your PostScript designs? Dive into our Aspose.Page for Java tutorials on adding texture tiling patterns. Unleash your creativity and transform your documents into visually stunning works of art. With Aspose.Page for Java, the possibilities are endless!
 
 ## Texture and Patterns - PostScript Tutorials
-### [Add texture tiling pattern in Java PostScript]({{< relref "add-texture-tiling-pattern/_index.md" >}})
+### [Add texture tiling pattern in Java PostScript](add-texture-tiling-pattern/)
 Effortlessly add texture tiling patterns to PostScript documents with Aspose.Page for Java. Explore our seamless integration guide for creative possibilities.
 
 ## Frequently asked questions
@@ -120,10 +116,3 @@ A: The official Aspose documentation and the sample projects bundled with the JA
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Page for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

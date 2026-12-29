@@ -74,10 +74,6 @@ url: /zh-hant/java/postscript-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 aspose.page 圖像操作 java 添加圖像
 
 ## 介紹
@@ -201,13 +197,6 @@ A: 您可以在 **[Aspose.Page 購買頁面](https://purchase.aspose.com/buy)** 
 **測試環境：** Aspose.Page for Java 23.11  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
 ```java
 document.closePage();
 document.save();
@@ -218,11 +207,3 @@ document.save();
 - [如何使用 Aspose.Page Java API 將 PostScript 轉換為 PDF](/page/java/postscript-conversion/to-pdf/)
 - [如何在 Java PostScript 中使用 Aspose.Page Java 添加對角漸層](/page/java/postscript-gradient-addition/diagonal/)
 - [如何在 Java PostScript 中使用 Aspose.Page 添加交叉圖案](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

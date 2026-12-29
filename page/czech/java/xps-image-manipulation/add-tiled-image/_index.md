@@ -60,10 +60,6 @@ url: /cs/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit XPS dokument s dlaždicovým obrázkem v Javě
 
 ## Úvod
@@ -177,15 +173,8 @@ Nyní máte kompletní, produkčně připravený postup pro **jak vytvořit XPS*
 **Testováno s:** Aspose.Page for Java 24.12 (latest)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak přidat obrázek do Java XPS dokumentů – Jednoduchý průvodce s Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java – Přidání stránek do XPS tutoriál](/page/java/xps-page-manipulation/add-page/)
 - [Převod XPS na PDF v Javě pomocí Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

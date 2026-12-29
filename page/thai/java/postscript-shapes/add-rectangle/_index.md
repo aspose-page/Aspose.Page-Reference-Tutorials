@@ -9,13 +9,6 @@ url: /th/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดสี่เหลี่ยมใน Java PostScript ด้วย Aspose.Page
 
 ## Introduction
@@ -144,10 +137,3 @@ A: รองรับ API มีเมธอดเช่น `drawEllipse` แล
 **Last Updated:** 2026-02-18  
 **Tested With:** Aspose.Page for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

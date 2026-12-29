@@ -50,10 +50,6 @@ url: /nl/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp page postscript tutorial – Voeg cirkelvormige ellips toe (PS)
 
 ## Inleiding
@@ -218,15 +214,8 @@ Gefeliciteerd! Je hebt de **asp page postscript tutorial** succesvol afgerond vo
 **Getest met:** Aspose.Page 24.11 voor .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Aspose.Page .NET – Vormen tekenen](/page/net/drawing-shapes/)
 - [Postscript‑document maken .net – Rechthoek toevoegen met Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Hoe een PostScript‑document maken met Aspose.Page voor .NET](/page/net/document-creation/create-postscript-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

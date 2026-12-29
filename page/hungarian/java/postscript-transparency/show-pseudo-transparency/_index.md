@@ -44,10 +44,6 @@ url: /hu/java/postscript-transparency/show-pseudo-transparency/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript pszeudo-átlátszóság az Aspose.Page segítségével
 
 ## Bevezetés
@@ -184,11 +180,3 @@ V: Látogassa meg a **[Aspose.Page Forum](https://forum.aspose.com/c/page/39)**.
 - [Radiális gradient létrehozása PostScript-ben az Aspose.Page for Java segítségével](/page/java/postscript-gradient-addition/)
 - [Textúra minta létrehozása PostScript-ben az Aspose.Page for Java segítségével](/page/java/postscript-texture-patterns/)
 - [Hogyan konvertáljunk PostScript-et PDF-be az Aspose.Page Java API használatával](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

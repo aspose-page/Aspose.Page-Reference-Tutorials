@@ -9,10 +9,6 @@ url: /pt/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Grade em Java com Visual Brush
 
 ## Introdução
@@ -77,13 +73,6 @@ Por fim, salve o documento no formato desejado (por exemplo, PDF). A grade apare
 ## Elementos Visuais - Tutoriais Java
 ### [Add Grid using Visual Brush in Java](./add-grid/)
 Melhore os visuais dos documentos Java com Aspose.Page! Aprenda a adicionar grades usando Visual Brush passo a passo. Eleve o apelo da sua aplicação sem esforço.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Perguntas Frequentes
 

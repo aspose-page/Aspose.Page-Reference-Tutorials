@@ -68,10 +68,6 @@ url: /hi/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript में क्लिपिंग पाथ कैसे जोड़ें Aspose.Page for .NET के साथ
 
 ## परिचय
@@ -265,12 +261,3 @@ Aspose.Page मुख्यतः .NET एप्लिकेशनों के 
 - [Aspose.Page for .NET के साथ PostScript दस्तावेज़ कैसे बनाएं](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page ट्रांसफ़ॉर्मेशन (.NET) के साथ PostScript फ़ाइल सहेजें](/page/net/canvas-manipulation/transformationsps/)
 - [PostScript दस्तावेज़ .NET – Aspose.Page के साथ आयत जोड़ें](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

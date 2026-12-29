@@ -10,16 +10,6 @@ url: /hi/net/gradient-fills/
 weight: 27
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रेडिएंट फ़िल्स
 
 ## परिचय
@@ -88,13 +78,6 @@ Aspose.Page का उपयोग करके .NET में PostScript (PS) �
 
 ### [Add Vertical Gradient to XPS with Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Aspose.Page for .NET का उपयोग करके XPS दस्तावेज़ों को वर्टिकल ग्रेडिएंट्स से उन्नत करना सीखें। सहज इंटीग्रेशन के लिए हमारे चरण-दर-चरण गाइड का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

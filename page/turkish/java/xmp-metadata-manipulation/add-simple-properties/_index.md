@@ -34,10 +34,6 @@ url: /tr/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPS Dosyalarına Java Kullanarak XMP Metaverisi Ekleme
 
 ## Giriş
@@ -179,15 +175,8 @@ A: Ürünü **[buradan](https://purchase.aspose.com/buy)** satın alabilirsiniz.
 **Test Edilen:** Aspose.Page for Java 24.12 (yazım zamanındaki en son sürüm)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java Kullanarak XMP Metaverisini Okuma – Aspose.Page Kılavuzu](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp öğreticisi – Java Kullanarak XMP'ye Namespace Ekleme](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Java Kullanarak XMP Metaverisine Dizi Öğeleri Ekleme](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

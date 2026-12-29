@@ -48,10 +48,6 @@ url: /tr/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript'te Linear Gradient Paint Kullanarak Yatay Gradyan Nasıl Eklenir
 
 ## Giriş
@@ -182,11 +178,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [Java'da PostScript Gradyanı Oluştur – Dikey Gradyan Ekle](/page/java/postscript-gradient-addition/vertical/)
 - [Gradyan Ekleme: Java PostScript'te Aspose.Page Java kullanarak Diyagonal Gradyan](/page/java/postscript-gradient-addition/diagonal/)
 - [PostScript Gradyanı Oluştur – Java'da Radyal Gradyan](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

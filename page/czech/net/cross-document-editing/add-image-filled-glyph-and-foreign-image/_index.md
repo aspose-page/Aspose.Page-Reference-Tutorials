@@ -36,10 +36,6 @@ url: /cs/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření XPS dokumentu .NET – Přidání glyphu vyplněného obrázkem a cizího obrázku pomocí Aspose.Page
 
 ## Úvod
@@ -188,15 +184,8 @@ A5: Aspose.Page podporuje více než 25 formátů obrázků, zpracovává soubor
 **Testováno s:** Aspose.Page 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvoření XPS dokumentu – Aspose.Page pro .NET](/page/net/document-creation/)
 - [Přidání obrázku do XPS dokumentu pomocí Aspose.Page pro .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Přidání klonu glyphu a změna barvy pomocí Aspose.Page pro .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

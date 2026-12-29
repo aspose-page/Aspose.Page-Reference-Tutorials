@@ -9,10 +9,6 @@ url: /pt/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Gradiente XPS – Adicionar Gradiente Horizontal ao XPS com Aspose.Page para .NET
 
 ## Introdução
@@ -154,13 +150,6 @@ R: Crie o `XpsLinearGradientBrush` uma única vez, armazene‑o em uma variável
 ## Conclusão
 
 Aprimorar seus documentos XPS com gradientes não só melhora o apelo visual, mas também oferece uma experiência de usuário mais envolvente. Com Aspose.Page para .NET, você pode **criar preenchimentos de gradiente XPS** de forma rápida e confiável, conferindo aos seus relatórios, brochuras ou e‑books um acabamento profissional.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

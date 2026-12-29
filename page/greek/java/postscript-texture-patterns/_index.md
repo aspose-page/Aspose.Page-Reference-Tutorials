@@ -10,10 +10,6 @@ url: /el/java/postscript-texture-patterns/
 weight: 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Μοτίβου Υφής σε PostScript
 
 ## Εισαγωγή
@@ -112,10 +108,3 @@ A: The official Aspose documentation and the sample projects bundled with the JA
 **Τελευταία Ενημέρωση:** 2026-02-20  
 **Δοκιμή Με:** Aspose.Page for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

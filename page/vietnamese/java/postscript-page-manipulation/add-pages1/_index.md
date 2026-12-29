@@ -44,10 +44,6 @@ url: /vi/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm trang postscript java với hướng dẫn Aspose.Page
 
 Trong hướng dẫn này, bạn sẽ học **cách thêm trang postscript java** bằng cách sử dụng API Aspose.Page cho Java. Cho dù bạn cần tạo hoá đơn, vé, hoặc các báo cáo đa trang phức tạp, các bước dưới đây sẽ cho bạn kiểm soát hoàn toàn việc tạo trang, kích thước tùy chỉnh và xử lý hướng.
@@ -177,11 +173,3 @@ Aspose.Page cho Java làm cho **add postscript page java** trở nên đơn gi�
 - [Thao tác Trang Postscript](/page/java/postscript-page-manipulation/)
 - [Cách đặt kích thước trang A4 và tạo PostScript trong Java với Aspose.Page](/page/java/document-creation/postscript/)
 - [Cách vẽ hình chữ nhật trong Java PostScript với Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

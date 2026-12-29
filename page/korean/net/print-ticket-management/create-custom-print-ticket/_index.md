@@ -9,10 +9,6 @@ url: /ko/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 티켓 추가 방법: Aspose.Page for .NET을 사용하여 사용자 정의 인쇄 티켓 만들기
 
 ## Introduction
@@ -126,13 +122,6 @@ A: [documentation](https://reference.aspose.com/page/net/)에서 샘플 프로�
 ## Conclusion
 
 우리는 Aspose.Page for .NET을 사용해 XPS 문서에 **티켓 추가** 지원을 구현하는 방법을 살펴보았습니다. 이 단계를 따라하면 파일에 풍부한 인쇄 지시를 직접 삽입할 수 있어, .NET 애플리케이션 내에서 인쇄 워크플로우를 완전히 제어할 수 있습니다. 필요에 따라 추가 티켓 설정을 실험해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

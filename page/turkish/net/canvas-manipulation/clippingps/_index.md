@@ -68,10 +68,6 @@ url: /tr/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript'e Aspose.Page for .NET ile Kırpma Yolu Nasıl Eklenir
 
 ## Giriş
@@ -265,12 +261,3 @@ A: Topluluk desteği ve tartışmalar için [Aspose.Page forums](https://forum.a
 - [Aspose.Page for .NET ile PostScript Belgesi Nasıl Oluşturulur](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page Transformasyonlarıyla (.NET) PostScript Dosyasını Kaydet](/page/net/canvas-manipulation/transformationsps/)
 - [postscript belgesi .net – Aspose.Page ile Dikdörtgen Ekle](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

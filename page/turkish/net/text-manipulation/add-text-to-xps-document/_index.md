@@ -9,10 +9,6 @@ url: /tr/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS belgesi .NET oluşturma ve Aspose.Page ile metin ekleme
 
 Modern .NET geliştirmede, **create XPS document .NET** dosyalarını programlı olarak oluşturma yeteneği, özellikle yazdırılabilir raporlar, faturalar veya özel grafikler üretmeniz gerektiğinde değerli bir beceridir. Bu öğretici, Aspose.Page'i kullanarak bir XPS belgesine **aspose.page add text** eklemeyi adım adım gösterir ve .NET uygulamanız içinde düzen ve stil üzerinde tam kontrol sağlar.
@@ -131,13 +127,6 @@ C: Evet, farklı koordinatlarla `doc.AddGlyphs` metodunu birden çok kez çağı
 
 **S: Aspose.Page metin döndürmeye izin verir mi?**  
 C: Metni döndürmek veya eğmek için `XpsGlyphs` nesnesine bir dönüşüm matrisi uygulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Son Güncelleme:** 2026-03-21  
 **Test Edilen Sürüm:** Aspose.Page 24.11 for .NET  

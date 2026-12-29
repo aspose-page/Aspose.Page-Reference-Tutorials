@@ -10,10 +10,6 @@ url: /nl/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe EPS‑afbeeldingen te schalen met Aspose.Page voor .NET
 
 ## Inleiding
@@ -213,10 +209,3 @@ A: Ze worden proportioneel geschaald met de vectorinhoud, waardoor de kwaliteit 
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

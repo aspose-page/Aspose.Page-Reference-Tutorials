@@ -10,18 +10,6 @@ url: /es/java/postscript-shapes/
 weight: 34
 ---
 
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar un rectángulo Java en PostScript con Aspose.Page
 
 ## Introducción
@@ -167,10 +155,3 @@ Explora la guía paso a paso para añadir rectángulos vibrantes a documentos Ja
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Page 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

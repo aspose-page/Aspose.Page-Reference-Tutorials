@@ -40,10 +40,6 @@ url: /sv/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS-handledning – Gradienttillägg
 
 ## Introduktion
@@ -127,11 +123,3 @@ A: Gradienter är vektorbaserade, så de lägger till minimal filstorlek och ren
 - [Hur man lägger till bild i Java XPS‑dokument – En enkel guide med Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS‑texttillägg – Aspose.Page‑handledning](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java – Lägg till sidor i XPS‑handledning](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

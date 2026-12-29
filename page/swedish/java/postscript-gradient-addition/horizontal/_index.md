@@ -48,10 +48,6 @@ url: /sv/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till ett horisontellt gradient i Java PostScript med Linear Gradient Paint
 
 ## Introduktion
@@ -182,11 +178,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [Skapa PostScript-gradient i Java – Lägg till vertikal gradient](/page/java/postscript-gradient-addition/vertical/)
 - [Hur man lägger till gradient: Diagonal gradient i Java PostScript med Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Skapa PostScript-gradient – Radiell gradient i Java](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ url: /zh/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中使用 Aspose.Page 向 PostScript (PS) 添加矩形
 
 ## 介绍
@@ -192,14 +188,8 @@ document.Save();
 **测试环境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Page for .NET 创建 PostScript 文档](/page/net/document-creation/create-postscript-document/)
 - [使用 Aspose.Page 向 PostScript (PS) 文档添加图像](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [使用 Aspose.Page 向 PostScript (PS) 文档添加文本](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

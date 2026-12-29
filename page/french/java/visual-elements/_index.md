@@ -10,10 +10,6 @@ url: /fr/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter une grille en Java avec Visual Brush
 
 ## Introduction
@@ -78,13 +74,6 @@ Enfin, enregistrez le document dans le format souhaité (par ex., PDF). La grill
 ## Éléments visuels - Tutoriels Java
 ### [Ajouter une grille avec Visual Brush en Java](./add-grid/)
 Améliorez les visuels de vos documents Java avec Aspose.Page ! Apprenez à ajouter des grilles en utilisant Visual Brush étape par étape. Rehaussez l’attrait de votre application sans effort.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Foire aux questions
 

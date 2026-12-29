@@ -50,10 +50,6 @@ url: /cs/java/postscript-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konverze - PostScript
 
 ## Úvod
@@ -68,13 +64,13 @@ V tomto průvodci objevíte **asp page conversion java**, knihovnu Aspose.Page, 
 - **Mohu zpracovávat mnoho souborů najednou?** Ano – projděte složku a na každý dokument použijte stejné konverzní volání.
 
 ### Užitečné tutoriály
-### [Převést PostScript na obrázek v Javě]({{< relref "to-image/_index.md" >}})
+### [Převést PostScript na obrázek v Javě](to-image/)
 Naučte se, jak vykreslit stránku PostScript jako PNG nebo JPEG obrázek pomocí tříd `Document` a `ImageSaveOptions` knihovny Aspose.Page.
 
-### [Převést PostScript na PDF v Javě]({{< relref "to-pdf/_index.md" >}})
+### [Převést PostScript na PDF v Javě](to-pdf/)
 Postupné instrukce pro export celého PostScript dokumentu do PDF při zachování vektorové grafiky a fontů.
 
-### [Uložit obrázek jako EPS v Javě]({{< relref "save-image-as-eps/_index.md" >}})
+### [Uložit obrázek jako EPS v Javě](save-image-as-eps/)
 Průvodce konverzí vykreslených obrázků nebo stránek do škálovatelných EPS souborů pro tisk ve vysokém rozlišení.
 
 ## Co je asp page conversion java?
@@ -132,13 +128,13 @@ A: Předávejte instanci `LoadOptions` s heslem konstruktoru `Document`; knihovn
 A: Povolením komprese v `PdfSaveOptions` a downsamplováním obrázků, pokud vysoké rozlišení není potřeba.
 
 ## Konverze - postScript tutoriály
-### [Převést PostScript na obrázek v Javě]({{< relref "to-image/_index.md" >}})
+### [Převést PostScript na obrázek v Javě](to-image/)
 Objevte komplexní tutoriál o převodu PostScriptu na obrázky v Javě pomocí Aspose.Page. Obsahuje krok‑za‑krokem návod, FAQ a nezbytné předpoklady.
 
-### [Převést PostScript na PDF v Javě]({{< relref "to-pdf/_index.md" >}})
+### [Převést PostScript na PDF v Javě](to-pdf/)
 Jednoduše převádějte PostScript na PDF v Javě pomocí Aspose.Page. Postupujte podle našeho krok‑za‑krokem návodu pro bezproblémovou integraci. Stáhněte si Aspose.Page nyní!
 
-### [Uložit obrázek jako EPS v Javě]({{< relref "save-image-as-eps/_index.md" >}})
+### [Uložit obrázek jako EPS v Javě](save-image-as-eps/)
 Prozkoumejte sílu Aspose.Page pro Java při snadném ukládání obrázků jako EPS. Zvyšte své grafické a tiskové možnosti s touto všestrannou knihovnou pro Java.
 
 Na závěr, tutoriály Aspose.Page pro Java o konverzi PostScriptu umožňují vývojářům posunout své dovednosti v zpracování dokumentů na novou úroveň. Ponořte se do těchto průvodců a objevte bezproblémovou integraci, FAQ a nezbytné předpoklady, které dělají z Aspose.Page průlom v oblasti programování v Javě. Zvyšte své schopnosti ještě dnes!
@@ -148,11 +144,6 @@ Na závěr, tutoriály Aspose.Page pro Java o konverzi PostScriptu umožňují v
 **Poslední aktualizace:** 2026-10-20  
 **Testováno s:** Aspose.Page for Java 24.11  
 **Autor:** Aspose  
-
-
-
-
-
 
 ```java
 import com.aspose.page.Document;
@@ -183,11 +174,3 @@ public class ConvertPsToImage {
 - [Jak převést PostScript na PDF pomocí Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Převést PS na PNG pomocí Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
 - [Jak nastavit velikost stránky A4 a vytvořit PostScript v Javě s Aspose.Page](/page/java/document-creation/postscript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

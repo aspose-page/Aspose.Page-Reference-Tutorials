@@ -49,10 +49,6 @@ url: /fr/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un motif hachuré en Java PostScript
 
 ## Introduction
@@ -213,11 +209,3 @@ R : Vérifiez que le flux de sortie pointe vers un répertoire accessible en �
 - [Créer un motif de texture en PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Comment ajouter un dégradé : dégradé diagonal en Java PostScript avec Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Comment convertir PostScript en PDF en utilisant l’API Aspose.Page Java](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

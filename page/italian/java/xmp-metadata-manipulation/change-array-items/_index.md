@@ -61,10 +61,6 @@ url: /it/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial aspose.page xmp: Modifica gli elementi dell'array in XMP usando Java
 
 ## Introduzione
@@ -172,8 +168,6 @@ Ora avete padroneggiato il **aspose.page xmp tutorial** per Java e potete modifi
 **Testato con:** Aspose.Page per Java 24.11 (latest at time of writing)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -188,7 +182,3 @@ try {
 - [Aggiungi elementi di array nei metadati XMP usando Java](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp tutorial – Modifica valore nominato in XMP usando Java](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [Come leggere i metadati XMP usando Java – Guida Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

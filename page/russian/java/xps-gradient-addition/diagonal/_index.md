@@ -40,10 +40,6 @@ url: /ru/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить градиент: Диагональный градиент в Java XPS
 
 ## Введение
@@ -168,11 +164,3 @@ A: Только незначительно; определения градие�
 - [Добавление градиента XPS в Aspose Page](/page/java/xps-gradient-addition/)
 - [Добавление текста в Java XPS - учебник Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Как добавить изображение в Java XPS документы – простой гид с Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

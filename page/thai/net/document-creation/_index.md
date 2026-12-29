@@ -41,10 +41,6 @@ url: /th/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขไฟล์ XPS และสร้างเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -138,9 +134,3 @@ A: ไลบรารีจัดการไฟล์ขนาดใหญ่�
 - [สร้างเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/document-creation/create-xps-document/)
 - [เพิ่มข้อความในเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [วิธีรวมเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/document-merging/merge-xps-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

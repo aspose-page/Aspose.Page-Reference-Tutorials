@@ -9,10 +9,6 @@ url: /cs/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit licenci pomocí vloženého zdroje s Aspise.Page pro .NET
 
 ## Úvod
@@ -154,10 +150,3 @@ A: Licenční soubor má obvykle jen několik kilobajtů, takže dopad na veliko
 **Poslední aktualizace:** 2026-02-23  
 **Testováno s:** Aspose.Page 24.12 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

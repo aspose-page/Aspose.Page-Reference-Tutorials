@@ -66,10 +66,6 @@ url: /el/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός άδειας Aspose.Page Java για μετατροπή aspose.page xps
 
 ## Πώς να ορίσετε άδεια – εισαγωγή
@@ -163,10 +159,10 @@ public class LicenseUtil {
 
 Αποκτώντας την εξειδίκευση στο **πώς να ορίσετε μια άδεια για Aspose.Page Java** και στη συνέχεια **να μετατρέψετε XPS σε PDF**, ανοίγετε έναν ισχυρό, ευέλικτο και οικονομικά αποδοτικό τρόπο διαχείρισης επεξεργασίας εγγράφων σε Java. Ακολουθήστε τα παραπάνω βήματα, παρακολουθήστε τη χρήση σας και θα είστε έτοιμοι να κλιμακώσετε τις εφαρμογές σας χωρίς να ανησυχείτε για περιορισμούς αδειοδότησης.
 
-Έτοιμοι να ξεκινήσετε; {{< relref "set-metered-license/_index.md" >}} και γίνετε μάρτυρες της μεταμόρφωσης στην Java ανάπτυξή σας. Καλή προγραμματιστική!
+Έτοιμοι να ξεκινήσετε; set-metered-license/ και γίνετε μάρτυρες της μεταμόρφωσης στην Java ανάπτυξή σας. Καλή προγραμματιστική!
 
 ## Οδηγοί διαχείρισης αδειών
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 Εξερευνήστε την απρόσκοπτη ενσωμάτωση του Aspose.Page με Java. Ρυθμίστε μετρημένες άδειες με ευκολία και ενισχύστε τις δυνατότητες επεξεργασίας εγγράφων σας.
 
 ## Συχνές ερωτήσεις
@@ -192,22 +188,8 @@ A: Συνδεθείτε στον λογαριασμό σας στην Aspose, μ
 **Δοκιμή με:** Aspose.Page for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
 ## Σχετικά tutorials
 
 - [Μετατροπή Aspose Page – Πώς να μετατρέψετε XPS σε PDF σε Java](/page/java/xps-conversion/to-pdf/)
 - [Ορισμός Μετρημένης Άδειας](/page/java/license-management/set-metered-license/)
 - [Πώς να συμπιέσετε PDF κατά τη μετατροπή XPS σε PDF σε Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /tr/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Döşeli arka plan oluşturma – Doku İşleme
 
 ## Giriş
@@ -99,13 +95,6 @@ Sonuç olarak, Aspose.Page for .NET kullanarak PostScript belgelerine doku döş
 ## Doku İşleme Öğreticileri
 ### [PostScript (PS)'e Doku Döşeme Deseni Uygulama (Aspose.Page ile)](./apply-texture-tiling-pattern-to-postscript-ps/)
 Aspose.Page for .NET kullanarak PostScript (PS) belgelerinizi doku döşeme desenleriyle zenginleştirin. Yaratıcı bir dokunuş için adım adım rehberimizi izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

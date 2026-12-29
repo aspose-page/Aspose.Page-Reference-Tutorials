@@ -30,10 +30,6 @@ schemas:
       of XPS pages with different clip shapes to simulate motion.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clip XPS Documents Using Aspose.Page for .NET
 
 ## Introduction
@@ -287,13 +283,6 @@ doc.Save(dataDir + "output2.xps");
 
 ## Related Tutorials
 
-- [Transform XPS with Aspose.Page for .NET]({{< relref "/net/canvas-manipulation/transformationsxps/_index.md" >}})
-- [Add Rectangle to XPS Document with Aspose.Page for .NET]({{< relref "/net/drawing-shapes/add-rectangle-to-xps-document/_index.md" >}})
-- [Convert XPS to PDF with Aspose.Page for .NET]({{< relref "/net/document-conversion/convert-xps-to-pdf/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Transform XPS with Aspose.Page for .NET](../transformationsxps/)
+- [Add Rectangle to XPS Document with Aspose.Page for .NET](../../drawing-shapes/add-rectangle-to-xps-document/)
+- [Convert XPS to PDF with Aspose.Page for .NET](../../document-conversion/convert-xps-to-pdf/)

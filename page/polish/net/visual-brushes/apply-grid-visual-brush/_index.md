@@ -14,10 +14,6 @@ url: /pl/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj przezroczysty prostokąt przy użyciu pędzla wizualnego siatki (.NET)
 
 ## Wprowadzenie
@@ -176,10 +172,3 @@ O: Zapoznaj się ze szczegółową dokumentacją [tutaj](https://reference.aspos
 **Ostatnia aktualizacja:** 2026-04-03  
 **Testowano z:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

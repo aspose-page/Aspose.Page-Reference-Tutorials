@@ -9,10 +9,6 @@ url: /ar/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعبئة التدرجات اللونية
 
 ## المقدمة
@@ -76,13 +72,6 @@ weight: 27
 تعلم كيفية إضافة تدرجات عمودية جذابة إلى مستندات PostScript (PS) في .NET باستخدام Aspose.Page. ارتقِ بإنشاء المستندات من خلال هذا الدليل خطوة بخطوة.
 ### [إضافة تدرج عمودي إلى XPS باستخدام Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 تعلم كيفية تحسين مستندات XPS باستخدام تدرجات عمودية عبر Aspose.Page for .NET. اتبع دليلنا خطوة بخطوة لتكامل سلس.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الأسئلة المتكررة
 

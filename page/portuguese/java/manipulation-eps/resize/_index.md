@@ -47,10 +47,6 @@ url: /pt/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como redimensionar arquivos EPS vetoriais em Java com Aspose.Page
 
 ## Introdução
@@ -182,11 +178,3 @@ Redimensionar por porcentagem escala as dimensões originais proporcionalmente, 
 - [Redimensionar EPS usando Aspose.Page – Manipulação de EPS em Java](/page/java/manipulation-eps/)
 - [Como recortar arquivos EPS em Java – Guia Aspose.Page](/page/java/manipulation-eps/crop/)
 - [Como escalar retângulo com Aspose.Page para Java](/page/java/page-manipulation/transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

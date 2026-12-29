@@ -47,10 +47,6 @@ url: /tr/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java vektör EPS dosyalarını Aspose.Page ile yeniden boyutlandırma
 
 ## Giriş
@@ -180,11 +176,3 @@ C: Evet, belgeler **[Aspose.Page Java API referansı](https://reference.aspose.c
 - [Aspose.Page ile EPS Yeniden Boyutlandırma – Java EPS Manipülasyonu](/page/java/manipulation-eps/)
 - [Java'da EPS Dosyalarını Kırpma – Aspose.Page Rehberi](/page/java/manipulation-eps/crop/)
 - [Aspose.Page for Java ile Dikdörtgen Ölçekleme](/page/java/page-manipulation/transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

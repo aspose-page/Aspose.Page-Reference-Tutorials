@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/print-ticket-management/print-ticket-management/aspose.page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Tiket Cetak yang Ada dengan Aspose.Page untuk .NET
 
 ## Perkenalan
@@ -123,9 +119,3 @@ A2: Ya, Aspose.Page untuk .NET kompatibel dengan .NET Core, memberikan fleksibil
 ### Q5: Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Page untuk .NET?
 
  A5: Kunjungi[Link ini](https://purchase.aspose.com/temporary-license/) untuk mendapatkan izin sementara.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

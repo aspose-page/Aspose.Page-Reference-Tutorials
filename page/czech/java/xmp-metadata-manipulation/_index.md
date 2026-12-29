@@ -9,10 +9,6 @@ url: /cs/java/xmp-metadata-manipulation/
 weight: 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s XMP metadata – Java
 
 S **Aspose.Page for Java** můžete programově **přidávat XMP metadata** do souborů EPS, čímž vašim dokumentům poskytnete bohatší popisy, lepší vyhledatelnost a plnou shodu s průmyslovými standardy. V tomto hubu najdete podrobné návody, které vám ukážou **add xmp metadata java** pro různé scénáře, od jednoduchých vlastností po složité pole.
@@ -80,9 +76,3 @@ Objevte Aspose.Page for Java – snadno upravujte XMP metadata v souborech EPS s
 Vylepšete dokumenty EPS s Aspose.Page for Java. Snadno upravujte XMP metadata pro přizpůsobený a profesionální obsah.
 ### [Získání metadata z XMP pomocí Java](./get-metadata/)
 Odemkněte sílu Aspose.Page for Java a snadno extrahujte XMP metadata. Posuňte analýzu dokumentů s naším krok‑za‑krokem průvodcem!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

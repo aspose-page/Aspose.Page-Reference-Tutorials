@@ -8,10 +8,6 @@ url: /ko/java/postscript-conversion/save-image-as-eps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Page를 사용해 이미지를 EPS로 저장하기
 
 ## 소개
@@ -117,10 +113,3 @@ A: 임시 라이선스를 [here](https://purchase.aspose.com/temporary-license/)
 **마지막 업데이트:** 2026-02-10  
 **테스트 대상:** Aspose.Page 24.12 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

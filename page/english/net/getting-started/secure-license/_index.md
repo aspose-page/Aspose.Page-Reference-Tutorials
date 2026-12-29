@@ -8,10 +8,6 @@ url: /net/getting-started/secure-license/
 date: 2026-02-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Secure Aspose.Page License for .NET
 
 ## Introduction
@@ -125,13 +121,6 @@ A: Yes, a temporary license is valid for a limited duration and is often used fo
 **Q: Can I transfer my license to another machine?**  
 A: Yes, you can transfer your license to another machine as needed.
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-02-23  
@@ -139,10 +128,3 @@ A: Yes, you can transfer your license to another machine as needed.
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

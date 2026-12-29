@@ -31,10 +31,6 @@ url: /zh/net/document-merging/merge-xps-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 合并 XPS 文档
 
 ## 介绍
@@ -131,8 +127,6 @@ A: 当然。该库兼容 .NET Core 3.1 及更高版本，以及 .NET 5/6/7�
 **测试环境：** Aspose.Page for .NET (latest version)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Page.XPS;
 ```
@@ -164,7 +158,3 @@ document.Merge(filesToMerge, outStream);
 - [使用 Aspose.Page for .NET 将 XPS 文档合并为 PDF](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [使用 Aspose.Page for .NET 创建 XPS 文档](/page/net/document-creation/create-xps-document/)
 - [使用 Aspose.Page for .NET 将 XPS 转换为 PDF](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

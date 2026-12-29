@@ -10,10 +10,6 @@ url: /el/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου PostScript .NET με επικάλυψη υφής σε μοτίβο
 
 ## Πώς να δημιουργήσετε έγγραφο PostScript .NET με επικάλυψη υφής σε μοτίβο
@@ -174,10 +170,3 @@ document.Save();
 **Τελευταία Ενημέρωση:** 2026-03-26  
 **Δοκιμή Με:** Aspose.Page 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

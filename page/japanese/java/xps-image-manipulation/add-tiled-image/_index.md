@@ -59,10 +59,6 @@ url: /ja/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # タイル画像を使用したXPSドキュメントの作成方法（Java）
 
 ## はじめに
@@ -178,15 +174,8 @@ doc.save(dataDir + "AddTiledImage_out.xps");
 **テスト環境:** Aspose.Page for Java 24.12（最新）  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java XPS ドキュメントに画像を追加する方法 – Aspose.Page を使ったシンプルガイド](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - XPS にページを追加するチュートリアル](/page/java/xps-page-manipulation/add-page/)
 - [Aspose.Page Java を使用して Java で XPS を PDF に変換する方法](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

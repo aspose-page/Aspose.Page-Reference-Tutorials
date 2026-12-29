@@ -8,10 +8,6 @@ url: /zh/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用嵌入资源在 Aspise.Page for .NET 中设置许可证
 
 ## 介绍
@@ -152,10 +148,3 @@ A: 许可证文件通常只有几千字节，对程序集大小的影响可以�
 **最后更新：** 2026-02-23  
 **测试环境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

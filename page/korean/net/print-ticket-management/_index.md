@@ -9,10 +9,6 @@ url: /ko/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인쇄 티켓 관리
 
 ## 소개
@@ -96,10 +92,3 @@ A: .NET이 지원하는 모든 플랫폼(Windows, Linux, macOS)에서 Aspose.Pag
 **마지막 업데이트:** 2026-03-19  
 **테스트 환경:** Aspose.Page for .NET (latest release)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

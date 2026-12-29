@@ -74,10 +74,6 @@ url: /es/java/postscript-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar aspose.page image manipulation java para agregar una imagen
 
 ## Introducción
@@ -201,13 +197,6 @@ Ahora tiene un ejemplo completo, de extremo a extremo, de **aspose.page image ma
 **Probado con:** Aspose.Page for Java 23.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 document.closePage();
 document.save();
@@ -218,11 +207,3 @@ document.save();
 - [Cómo convertir PostScript a PDF usando Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Cómo agregar degradado: Degradado diagonal en Java PostScript usando Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Cómo agregar patrón de trama en Java PostScript con Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

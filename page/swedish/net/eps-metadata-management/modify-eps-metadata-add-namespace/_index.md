@@ -48,10 +48,6 @@ url: /sv/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Initiera Aspose.Page-dokument och lägg till namnrymd i .NET
 
 ## Introduktion
@@ -229,15 +225,8 @@ A: Skaffa en tillfällig licens på sidan [temporary Aspose.Page license](https:
 **Testad med:** Aspose.Page 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Lägg till metadata till EPS-dokument med Aspose.Page för .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Lägg till enkla egenskaper med Aspose.Page för .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Extrahera metadata från EPS-dokument med Aspose.Page för .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

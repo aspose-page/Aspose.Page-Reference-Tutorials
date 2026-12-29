@@ -10,10 +10,6 @@ url: /nl/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Ticket Toevoegen: Maak Aangepast Print Ticket met Aspose.Page voor .NET
 
 ## Introductie
@@ -127,13 +123,6 @@ A: Verken de [documentation](https://reference.aspose.com/page/net/) voor voorbe
 ## Conclusie
 
 We hebben behandeld **hoe een ticket toe te voegen** ondersteuning aan een XPS‑document met Aspose.Page voor .NET. Door deze stappen te volgen kun je rijke afdrukinstructies direct in je bestanden insluiten, waardoor je volledige controle krijgt over de afdrukworkflow vanuit je .NET‑applicaties. Voel je vrij om extra ticketinstellingen te experimenteren om aan je specifieke afdrukomgeving te voldoen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

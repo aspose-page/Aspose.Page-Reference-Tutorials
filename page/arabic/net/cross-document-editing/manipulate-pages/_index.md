@@ -70,10 +70,6 @@ url: /ar/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج مستندات XPS باستخدام Aspose.Page لـ .NET
 
 ## مقدمة
@@ -193,11 +189,3 @@ doc4.Save(dataDir + "out.xps");
 - [إنشاء مستند XPS – Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [إضافة صفحة إلى مستند XPS باستخدام Aspose.Page for .NET](/page/net/page-manipulation/add-page-to-xps-document/)
 - [دمج مستندات XPS إلى PDF باستخدام Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

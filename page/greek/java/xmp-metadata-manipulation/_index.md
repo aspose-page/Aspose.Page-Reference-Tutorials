@@ -10,12 +10,6 @@ url: /el/java/xmp-metadata-manipulation/
 weight: 42
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Μεταδεδομένων XMP - Java
 
 Με το **Aspose.Page for Java** μπορείτε προγραμματιστικά **να προσθέσετε μεταδεδομένα XMP** σε αρχεία EPS, παρέχοντας στα έγγραφά σας πλουσιότερες περιγραφές, καλύτερη δυνατότητα αναζήτησης και πλήρη συμμόρφωση με τα βιομηχανικά πρότυπα. Σε αυτό το κέντρο θα βρείτε οδηγούς βήμα‑βήμα που δείχνουν πώς να **add xmp metadata java** για μια ποικιλία σεναρίων, από απλές ιδιότητες μέχρι σύνθετους πίνακες.
@@ -83,10 +77,3 @@ weight: 42
 Βελτιώστε τα αρχεία EPS με το Aspose.Page for Java. Αλλάξτε αβίαστα τα μεταδεδομένα XMP για προσαρμοσμένο και επαγγελματικό περιεχόμενο.
 ### [Get Metadata from XMP using Java](./get-metadata/)
 Απελευθερώστε τη δύναμη του Aspose.Page for Java για να εξάγετε τα μεταδεδομένα XMP χωρίς κόπο. Ανεβάστε την ανάλυση εγγράφων με τον οδηγό βήμα‑βήμα μας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /vi/java/xps-text-manipulation/
 weight: 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose Page XPS – Xử lý Văn bản
 
 Bạn đã sẵn sàng khai thác toàn bộ tiềm năng của tài liệu XPS Java của mình với **aspose page xps tutorial**? Hướng dẫn này sẽ đưa bạn qua mọi thứ bạn cần biết để thêm, định dạng và quản lý văn bản trong các tệp XPS bằng Aspose.Page cho Java. Khi hoàn thành, bạn sẽ có thể cải thiện tài liệu của mình một cách nhanh chóng và tự tin.
@@ -114,15 +110,8 @@ A: Kiểm tra các mục “Khám phá Kỹ thuật Nâng cao” và “Tối ư
 **Kiểm tra với:** Aspose.Page for Java 24.10  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Aspose.Page Thêm Hình ảnh XPS – Hướng dẫn Xử lý Hình ảnh](/page/java/xps-image-manipulation/)
 - [Aspose.Page Java - Thêm Trang vào XPS – Hướng dẫn](/page/java/xps-page-manipulation/add-page/)
 - [Chuyển đổi XPS sang PDF trong Java bằng Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

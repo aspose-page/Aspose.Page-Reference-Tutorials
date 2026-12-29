@@ -46,10 +46,6 @@ url: /ko/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET 튜토리얼: XPS 문서 수정
 
 ## 소개
@@ -252,10 +248,3 @@ A: 질문을 올리고 경험을 공유하려면 **[Aspose.Page 포럼](https://
 - [Aspose.Page for .NET을 사용하여 XPS 문서에 텍스트 추가](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Aspose.Page for .NET을 사용하여 XPS 문서에 이미지 추가](/page/net/image-management/add-image-to-xps-document/)
 - [XPS 문서 생성 – Aspose.Page for .NET](/page/net/document-creation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

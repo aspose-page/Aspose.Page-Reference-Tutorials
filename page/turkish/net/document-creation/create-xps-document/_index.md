@@ -47,10 +47,6 @@ url: /tr/net/document-creation/create-xps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page create xps – Aspose.Page for .NET ile XPS Belgesi Oluşturma
 
 ## Giriş
@@ -192,11 +188,3 @@ Artık Aspose.Page for .NET kullanarak **aspose.page create xps** belgeleri içi
 - [Aspose.Page for .NET ile XPS Belgesine Metin Ekle](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Aspose.Page for .NET ile XPS Belgesine Resim Ekle](/page/net/image-management/add-image-to-xps-document/)
 - [Aspose.Page for .NET ile XPS Belgesine Dikdörtgen Ekle](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

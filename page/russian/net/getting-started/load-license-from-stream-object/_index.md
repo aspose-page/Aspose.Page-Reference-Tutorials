@@ -10,10 +10,6 @@ url: /ru/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить лицензию из объекта Stream с Aspose.Page для .NET
 
 ## Введение
@@ -140,10 +136,3 @@ A: Ознакомьтесь с различными вариантами лиц�
 **Последнее обновление:** 2026-02-20  
 **Тестировано с:** Aspose.Page 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /fr/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment réaliser un tutoriel de découpage de page Java avec Aspose.Page
 
 ## Introduction
@@ -163,11 +159,3 @@ A: Aspose.Page pour Java prend en charge Java 8 et les environnements d’exé
 - [Comment mettre à l’échelle un rectangle avec Aspose.Page pour Java](/page/java/page-manipulation/transformations/)
 - [Comment convertir PostScript en PDF avec l’API Java d’Aspose.Page](/page/java/postscript-conversion/to-pdf/)
 - [Tutoriel Java Aspose.Page – définir une taille de page personnalisée lors de l’ajout de pages en PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

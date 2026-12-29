@@ -30,10 +30,6 @@ schemas:
       thumbnail entry and write it to a file.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Metadata from XMP using Java
 
 ## How to read XMP using Aspose.Page (Java)?
@@ -167,9 +163,3 @@ You've now mastered **how to read XMP** metadata using Java and Aspose.Page. By 
 - [Aspose Page Java Tutorial – Add XMP Metadata to EPS Files](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page xmp tutorial – Add Namespace in XMP using Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [aspose page xmp tutorial – Change Named Value in XMP using Java](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

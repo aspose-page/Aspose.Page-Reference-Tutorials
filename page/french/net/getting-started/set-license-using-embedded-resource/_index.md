@@ -11,10 +11,6 @@ url: /fr/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir une licence à l'aide d'une ressource intégrée avec Aspose.Page pour .NET
 
 ## Introduction
@@ -154,10 +150,3 @@ R : Le fichier de licence ne fait généralement que quelques kilo‑octets, d
 **Dernière mise à jour :** 2026-02-23  
 **Testé avec :** Aspose.Page 24.12 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /nl/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose.Page te gebruiken om een getegelde afbeelding toe te voegen aan een XPS-document
 
 ## Inleiding
@@ -126,10 +122,3 @@ Je weet nu **hoe je Aspose** kunt gebruiken om een getegelde afbeelding toe te v
 **Laatst bijgewerkt:** 2026-03-03  
 **Getest met:** Aspose.Page for .NET (latest release)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

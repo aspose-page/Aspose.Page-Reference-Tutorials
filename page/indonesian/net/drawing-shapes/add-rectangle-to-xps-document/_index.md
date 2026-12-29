@@ -61,10 +61,6 @@ url: /id/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen XPS .NET – Tambahkan Persegi Panjang dengan Aspose.Page
 
 ## Pendahuluan
@@ -186,11 +182,3 @@ A: Kunjungi [forum Aspose.Page](https://forum.aspose.com/c/page/39) untuk dukung
 - [Buat Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Menggambar Bentuk](/page/net/drawing-shapes/)
 - [Tambahkan Teks ke Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

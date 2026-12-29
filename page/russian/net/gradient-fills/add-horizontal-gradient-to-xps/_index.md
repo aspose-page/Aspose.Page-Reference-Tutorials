@@ -9,10 +9,6 @@ url: /ru/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание градиента XPS – Добавление горизонтального градиента в XPS с помощью Aspose.Page для .NET
 
 ## Введение
@@ -154,13 +150,6 @@ A5: Временную лицензию можно получить по [это
 ## Заключение
 
 Улучшение ваших документов XPS с помощью градиентов не только повышает визуальную привлекательность, но и делает взаимодействие с пользователем более захватывающим. С Aspose.Page для .NET вы можете **создавать градиентные заливки XPS** быстро и надёжно, придавая вашим отчетам, брошюрам или электронным книгам профессиональный вид.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

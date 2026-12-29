@@ -9,10 +9,6 @@ url: /zh-hant/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for Java 在 PostScript 中加入文字
 
 ## 介紹
@@ -85,10 +81,3 @@ A: 請一次載入字型、重複使用 `TextState` 物件，並避免產生不�
 **最後更新：** 2025-12-12  
 **測試環境：** Aspose.Page for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

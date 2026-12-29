@@ -72,10 +72,6 @@ url: /th/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างเอกสาร Java
 
 ## บทนำ
@@ -125,8 +121,8 @@ Aspose.Page for Java เป็นไลบรารี pure‑Java ที่ท�
 
 ตอนนี้, มาดูรายละเอียดของบทแนะนำที่มีในชุดนี้กัน:
 
-- **[สร้างเอกสารใน Java ด้วย PostScript]({{< relref "postscript/_index.md" >}})**: หัวใจหลักของบทแนะนำของเรา, คู่มือนี้ให้แนวทางปฏิบัติในการสร้างเอกสาร PostScript. ปฏิบัติตามคำแนะนำแบบทีละขั้นตอนเพื่อเข้าใจรายละเอียดของ Aspose.Page for Java และสัมผัสความยืดหยุ่นของมัน.  
-- **[สร้างเอกสารใน Java ด้วย PostScript]({{< relref "postscript/_index.md" >}})**: ตัวอย่างเพิ่มเติมที่ครอบคลุมหัวข้อขั้นสูงเช่นการฝังแบบอักษร, กราฟิกเวกเตอร์, และการสร้างรายงานหลายหน้า.
+- **[สร้างเอกสารใน Java ด้วย PostScript](postscript/)**: หัวใจหลักของบทแนะนำของเรา, คู่มือนี้ให้แนวทางปฏิบัติในการสร้างเอกสาร PostScript. ปฏิบัติตามคำแนะนำแบบทีละขั้นตอนเพื่อเข้าใจรายละเอียดของ Aspose.Page for Java และสัมผัสความยืดหยุ่นของมัน.
+- **[สร้างเอกสารใน Java ด้วย PostScript](postscript/)**: ตัวอย่างเพิ่มเติมที่ครอบคลุมหัวข้อขั้นสูงเช่นการฝังแบบอักษร, กราฟิกเวกเตอร์, และการสร้างรายงานหลายหน้า.
 
 ## กรณีการใช้งานทั่วไป
 
@@ -169,14 +165,6 @@ A: ตรวจสอบว่าระดับ PostScript ของเคร�
 - [วิธีเพิ่มหน้า PostScript ใน Java – คู่มือราบรื่นกับ Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 - [วิธีตั้งค่าใบอนุญาตสำหรับ Aspose.Page Java API – การจัดการใบอนุญาต](/page/java/license-management/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -195,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

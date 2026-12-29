@@ -8,10 +8,6 @@ url: /ja/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでVisual Brushを使用してグリッドを追加する方法
 
 ## はじめに
@@ -76,13 +72,6 @@ Javaで生成されたドキュメントに **グリッドを追加する方法*
 ## ビジュアル要素 - Java チュートリアル
 ### [Java で Visual Brush を使用してグリッドを追加する](./add-grid/)
 Aspose.Page で Java ドキュメントのビジュアルを強化しましょう！Visual Brush を使ってステップバイステップでグリッドを追加する方法を学び、アプリケーションの魅力を手軽に高めることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## よくある質問
 

@@ -10,15 +10,6 @@ url: /hi/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ EPS इमेजेज को कैसे क्रॉप करें
 
 ## परिचय
@@ -158,10 +149,3 @@ A5: दस्तावेज़ के लिए [यहाँ](https://referenc
 **अंतिम अपडेट:** 2026-03-16  
 **टेस्टेड विद:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

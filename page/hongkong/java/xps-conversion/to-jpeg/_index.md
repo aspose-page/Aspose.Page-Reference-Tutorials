@@ -9,10 +9,6 @@ url: /zh-hant/java/xps-conversion/to-jpeg/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Page Java 將 XPS 轉換為 JPEG
 
 ## Introduction to Aspose.Page Java
@@ -143,10 +139,3 @@ A: Yes, you can get a temporary license [here](https://purchase.aspose.com/tempo
 **Last Updated:** 2026-03-13  
 **Tested With:** Aspose.Page 24.11 for Java (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

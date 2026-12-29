@@ -41,10 +41,6 @@ url: /zh/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何裁剪 PS 并转换 XPS – 画布操作
 
 ## 介绍
@@ -142,15 +138,8 @@ A: 对于大型 PS/XPS 文件，建议逐页处理并在每页完成后释放资
 **测试环境：** Aspose.Page for .NET 24.11  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Page for .NET 裁剪 XPS](/page/net/canvas-manipulation/clippingxps/)
 - [使用 Aspose.Page 转换保存 PostScript 文件（.NET）](/page/net/canvas-manipulation/transformationsps/)
 - [如何使用 Aspose.Page for .NET 转换 XPS](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

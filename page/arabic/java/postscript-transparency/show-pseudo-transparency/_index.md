@@ -42,10 +42,6 @@ url: /ar/java/postscript-transparency/show-pseudo-transparency/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الشفافية الزائفة في Java PostScript باستخدام Aspose.Page
 
 ## مقدمة
@@ -187,11 +183,3 @@ document.save();
 - [إنشاء تدرج شعاعي في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [إنشاء نمط نسيج في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [كيفية تحويل PostScript إلى PDF باستخدام Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ weight: 13
 url: /java/xmp-metadata-manipulation/add-namespace/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add XMP Namespace in EPS Files Using Aspose.Page – Java Tutorial
 
 If you need to modify or enrich the metadata of EPS files, this **how to add xmp** tutorial shows you exactly how to add an XMP namespace using Java and Aspose.Page. By the end of the guide you’ll have a reusable pattern for injecting custom metadata into any EPS document.
@@ -152,10 +148,3 @@ Yes, you can engage with the community on the [Aspose.Page forum](https://forum.
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Page for Java 24.10 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

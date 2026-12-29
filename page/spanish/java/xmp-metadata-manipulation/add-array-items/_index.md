@@ -10,10 +10,6 @@ url: /es/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar elementos de matriz en los metadatos XMP usando Java
 
 ## Introducción
@@ -131,10 +127,3 @@ Sí, puedes obtener una licencia temporal [here](https://purchase.aspose.com/tem
 **Última actualización:** 2026-03-05  
 **Probado con:** Aspose.Page for Java (última versión 2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

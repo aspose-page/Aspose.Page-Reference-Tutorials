@@ -9,10 +9,6 @@ url: /id/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kuasa Sapu Gradien Linear C# untuk Pseudo-Transparansi dalam PostScript (PS)
 
 ## Pendahuluan
@@ -166,10 +162,3 @@ A: Kunjungi [tautan ini](https://purchase.aspose.com/temporary-license/) untuk m
 **Terakhir Diperbarui:** 2026-03-29  
 **Diuji dengan:** Aspose.Page 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

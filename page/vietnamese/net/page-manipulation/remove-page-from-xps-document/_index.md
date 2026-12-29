@@ -10,10 +10,6 @@ url: /vi/net/page-manipulation/remove-page-from-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Trang khỏi Tài liệu XPS bằng Aspose.Page cho .NET
 
 ## Introduction
@@ -137,10 +133,3 @@ Bạn đã học cách **remove page xps** tài liệu và **delete page at inde
 **Cập nhật lần cuối:** 2026-03-19  
 **Kiểm tra với:** Aspose.Page 24.12 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

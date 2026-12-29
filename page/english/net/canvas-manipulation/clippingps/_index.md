@@ -67,10 +67,6 @@ schemas:
     answer: Absolutely – create a `Pen` with `DashStyle.Dash` and use `Draw`.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Clipping Path to PostScript with Aspose.Page for .NET
 
 ## Introduction
@@ -264,10 +260,3 @@ A: Visit the [Aspose.Page forums](https://forum.aspose.com/c/page/39) for commun
 - [How to Create PostScript Document with Aspose.Page for .NET](/page/net/document-creation/create-postscript-document/)
 - [Save PostScript file with Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Create postscript document .net – Add Rectangle with Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة النصوص باستخدام Aspose.Page
 
 ## المقدمة
@@ -70,13 +66,6 @@ weight: 32
 
 ### [إضافة نص إلى مستند XPS باستخدام Aspose.Page for .NET](./add-text-to-xps-document/)
 استكشف دليلًا خطوة بخطوة لإضافة نص إلى مستندات XPS باستخدام Aspose.Page for .NET. حسّن مشاريع .NET الخاصة بك بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

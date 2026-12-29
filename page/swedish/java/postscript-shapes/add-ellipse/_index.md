@@ -78,10 +78,6 @@ url: /sv/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man fyller ellips och sätter färg för målning i Java PostScript
 
 ## Introduktion
@@ -221,11 +217,3 @@ Aspose.Page for Java gör det enkelt att **set paint color**, **fill ellipse** o
 - [Hur man ritar rektangel i Java PostScript med Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Hur man lägger till Unicode‑text i Java PostScript med Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Skapa radial gradient i PostScript med Aspose.Page for Java](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

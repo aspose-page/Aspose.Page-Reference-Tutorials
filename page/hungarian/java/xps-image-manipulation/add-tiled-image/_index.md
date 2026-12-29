@@ -60,10 +60,6 @@ url: /hu/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre XPS dokumentumot mozaikos képpel Java-ban
 
 ## Bevezetés
@@ -177,15 +173,8 @@ Most már rendelkezik egy teljes, termelésre kész munkafolyamattal a **XPS dok
 **Tesztelve ezzel:** Aspose.Page for Java 24.12 (latest)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan adjunk hozzá képet Java XPS dokumentumokhoz – Egyszerű útmutató az Aspose.Page használatával](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java – Oldalak hozzáadása XPS-hez oktatóanyag](/page/java/xps-page-manipulation/add-page/)
 - [XPS konvertálása PDF-be Java-ban az Aspose.Page Java használatával](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

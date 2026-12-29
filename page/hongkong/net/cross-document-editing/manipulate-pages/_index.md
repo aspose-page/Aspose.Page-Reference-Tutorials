@@ -68,10 +68,6 @@ url: /zh-hant/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 合併 XPS 文件與 Aspose.Page for .NET
 
 ## 介紹
@@ -193,11 +189,3 @@ doc4.Save(dataDir + "out.xps");
 - [建立 XPS 文件 – Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [使用 Aspose.Page for .NET 為 XPS 文件新增頁面](/page/net/page-manipulation/add-page-to-xps-document/)
 - [將 XPS 文件合併為 PDF – Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

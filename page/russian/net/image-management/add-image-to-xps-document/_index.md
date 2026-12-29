@@ -10,10 +10,6 @@ url: /ru/net/image-management/add-image-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить изображение в XPS документ с помощью Aspose.Page для .NET
 
 ## Введение
@@ -139,10 +135,3 @@ A5: Посетите [Aspose.Page for .NET forum](https://forum.aspose.com/c/pag
 **Последнее обновление:** 2026-02-28  
 **Тестировано с:** Aspose.Page for .NET 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

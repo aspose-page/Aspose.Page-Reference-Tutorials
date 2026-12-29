@@ -78,10 +78,6 @@ url: /hi/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पोस्टस्क्रिप्ट में एलिप्स को भरना और पेंट रंग सेट करना कैसे करें
 
 ## परिचय
@@ -221,11 +217,3 @@ Aspose.Page for Java आपको **set paint color**, **fill ellipse**, और 
 - [जावा पोस्टस्क्रिप्ट में Aspose.Page के साथ आयत कैसे बनाएं](/page/java/postscript-shapes/add-rectangle/)
 - [जावा पोस्टस्क्रिप्ट में Aspose.Page के साथ यूनिकोड टेक्स्ट कैसे जोड़ें](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [जावा के लिए Aspose.Page के साथ पोस्टस्क्रिप्ट में रेडियल ग्रेडिएंट कैसे बनाएं](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

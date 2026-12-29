@@ -10,10 +10,6 @@ url: /de/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Print Ticket Verwaltung
 
 ## Einleitung
@@ -94,10 +90,3 @@ A: Alle von .NET unterstützten Plattformen (Windows, Linux, macOS) können Aspo
 **Zuletzt aktualisiert:** 2026-03-19  
 **Getestet mit:** Aspose.Page für .NET (neueste Version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

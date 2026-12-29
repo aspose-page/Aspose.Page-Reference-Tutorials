@@ -48,10 +48,6 @@ url: /es/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un patrón de trama en Java PostScript
 
 ## Introducción
@@ -210,11 +206,3 @@ A: Verify that the output stream points to a writable directory and that `docume
 - [Crear patrón de textura en PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Cómo agregar degradado: Degradado diagonal en Java PostScript usando Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Cómo convertir PostScript a PDF usando la API de Aspose.Page Java](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

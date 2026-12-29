@@ -37,10 +37,6 @@ url: /ar/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند XPS – التحرير عبر المستندات
 
 ## مقدمة
@@ -123,11 +119,3 @@ weight: 22
 - [إضافة نسخة من Glyph وتغيير اللون باستخدام Aspose.Page لـ .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [إضافة Glyph مملوء بصورة وصورة أجنبية باستخدام Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [تعديل مستند XPS باستخدام Aspose.Page لـ .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

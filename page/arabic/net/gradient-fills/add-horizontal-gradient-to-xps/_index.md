@@ -9,10 +9,6 @@ url: /ar/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تدرج XPS – إضافة تدرج أفقي إلى XPS باستخدام Aspose.Page for .NET
 
 ## المقدمة
@@ -153,13 +149,6 @@ doc.Save(dataDir + "AddHorizontalGradient_outXPS.xps");
 ## الخاتمة
 
 تحسين مستندات XPS الخاصة بك باستخدام التدرجات لا يحسن المظهر البصري فحسب، بل يقدم تجربة مستخدم أكثر جاذبية. باستخدام Aspose.Page for .NET، يمكنك **إنشاء تدرجات XPS** بسرعة وبشكل موثوق، مما يمنح تقاريرك، كتيباتك، أو الكتب الإلكترونية لمسة احترافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -69,10 +69,6 @@ url: /hi/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ EPS दस्तावेज़ में मेटाडेटा कैसे जोड़ें
 
 ## परिचय
@@ -276,10 +272,3 @@ A: वर्कफ़्लो को `try/catch` ब्लॉक में र�
 - [Aspose.Page for .NET के साथ EPS दस्तावेज़ से मेटाडेटा निकालें](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Aspose.Page for .NET के साथ सरल प्रॉपर्टीज़ जोड़ें](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Aspose.Page for .NET के साथ नेमस्पेस जोड़ें](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

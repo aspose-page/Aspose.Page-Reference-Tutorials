@@ -10,10 +10,6 @@ url: /pl/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przyciąć obrazy EPS za pomocą Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -153,10 +149,3 @@ Odp5: Zapoznaj się z dokumentacją [tutaj](https://reference.aspose.com/page/ne
 **Ostatnia aktualizacja:** 2026-03-16  
 **Testowano z:** Aspose.Page 24.11 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

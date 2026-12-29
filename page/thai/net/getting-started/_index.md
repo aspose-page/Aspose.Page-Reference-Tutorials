@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เริ่มต้นใช้งาน
 
 ## การแนะนำ
@@ -44,9 +40,3 @@ url: /th/net/getting-started/
 รักษาความปลอดภัย Aspose.Page ของคุณสำหรับใบอนุญาต .NET ได้อย่างง่ายดายด้วยคำแนะนำทีละขั้นตอนของเรา ปลดล็อกศักยภาพเต็มรูปแบบสำหรับการจัดการเพจอย่างราบรื่นในแอปพลิเคชัน .NET ของคุณ
 ### [ตั้งค่าใบอนุญาตโดยใช้ทรัพยากรแบบฝังด้วย Aspose.Page สำหรับ .NET](./set-license-using-embedded-resource/)
 เรียนรู้วิธีการตั้งค่าใบอนุญาตโดยใช้ทรัพยากรแบบฝังด้วย Aspose.Page สำหรับ .NET ตรวจสอบการปฏิบัติตามข้อกำหนดและปลดล็อกศักยภาพสูงสุดของการประมวลผลเอกสาร
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

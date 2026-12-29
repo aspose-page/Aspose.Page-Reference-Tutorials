@@ -9,10 +9,6 @@ url: /el/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Πολλαπλών Μάσκων Αδιαφάνειας σε Έγγραφο XPS με Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -141,10 +137,3 @@ A: Ενώ το XPS δεν υποστηρίζει animation, μπορείτε ν�
 **Τελευταία ενημέρωση:** 2026-03-26  
 **Δοκιμασμένο με:** Aspose.Page για .NET 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

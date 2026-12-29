@@ -39,10 +39,6 @@ url: /vi/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose Page XPS – Thêm Gradient
 
 ## Giới thiệu
@@ -126,11 +122,3 @@ A: Gradient dựa trên vector, vì vậy chúng chỉ tăng kích thước tệ
 - [Cách Thêm Hình ảnh vào Tài liệu Java XPS – Hướng dẫn đơn giản với Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Thêm Văn bản XPS Java - Hướng dẫn Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - Thêm Trang vào Hướng dẫn XPS](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

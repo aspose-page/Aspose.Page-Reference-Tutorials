@@ -71,10 +71,6 @@ url: /hu/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömbelemek hozzáadása az Aspose.Page EPS metaadatokhoz .NET-ben
 
 ## Bevezetés
@@ -202,11 +198,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Tömbelemek módosítása az Aspose.Page for .NET használatával](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [Egyszerű tulajdonságok hozzáadása az Aspose.Page for .NET használatával](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Névtér hozzáadása az Aspose.Page for .NET használatával](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

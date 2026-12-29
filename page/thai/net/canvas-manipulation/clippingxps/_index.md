@@ -31,10 +31,6 @@ url: /th/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคลิป XPS ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -284,10 +280,3 @@ doc.Save(dataDir + "output2.xps");
 - [วิธีแปลง XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [เพิ่มสี่เหลี่ยมลงในเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [แปลง XPS เป็น PDF ด้วย Aspose.Page สำหรับ .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

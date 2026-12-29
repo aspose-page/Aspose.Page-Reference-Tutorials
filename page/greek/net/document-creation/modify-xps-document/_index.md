@@ -48,10 +48,6 @@ url: /el/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET Tutorial: Τροποποίηση εγγράφου XPS
 
 ## Εισαγωγή
@@ -254,10 +250,3 @@ A: Επισκεφθείτε το **[Aspose.Page forum](https://forum.aspose.com/
 - [Προσθήκη κειμένου σε έγγραφο XPS με Aspose.Page for .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Προσθήκη εικόνας σε έγγραφο XPS με Aspose.Page for .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Δημιουργία εγγράφου XPS – Aspose.Page for .NET](/page/net/document-creation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

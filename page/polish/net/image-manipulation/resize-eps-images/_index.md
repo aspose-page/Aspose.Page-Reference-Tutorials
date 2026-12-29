@@ -10,10 +10,6 @@ url: /pl/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić rozmiar obrazów EPS przy użyciu Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -213,10 +209,3 @@ A: Są one skalowane proporcjonalnie wraz z zawartością wektorową, zachowują
 **Ostatnia aktualizacja:** 2026-03-03  
 **Testowano z:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

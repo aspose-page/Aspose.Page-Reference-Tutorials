@@ -57,10 +57,6 @@ url: /es/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer un tutorial de recorte de página java usando Aspose.Page
 
 ## Introducción
@@ -162,11 +158,3 @@ A: Aspose.Page for Java soporta Java 8 y versiones de tiempo de ejecución má
 - [Cómo escalar un rectángulo con Aspose.Page para Java](/page/java/page-manipulation/transformations/)
 - [Cómo convertir PostScript a PDF usando Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Tutorial de Aspose.Page Java – establecer tamaño de página personalizado al agregar páginas en PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

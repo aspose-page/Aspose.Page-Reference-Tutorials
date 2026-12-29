@@ -8,10 +8,6 @@ url: /zh-hant/net/gradient-fills/add-vertical-gradient-to-xps/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 為 XPS 添加垂直漸層
 
 ## 介紹
@@ -148,10 +144,3 @@ A: 前往 [Aspose.Page forum](https://forum.aspose.com/c/page/39) 取得社群�
 **最後更新：** 2026-02-25  
 **測試環境：** Aspose.Page for .NET 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

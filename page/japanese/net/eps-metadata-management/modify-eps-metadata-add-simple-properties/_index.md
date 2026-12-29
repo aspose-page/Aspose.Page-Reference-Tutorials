@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用して単純なプロパティを追加する
 
 ## 導入
@@ -126,9 +122,3 @@ A3: Aspose.Page for .NET は、整数、日付、倍精度浮動小数点数、�
 ### Q5: Aspose.Page for .NET の無料トライアルはありますか?
 
  A5: はい、無料トライアルにアクセスできます。[ここ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

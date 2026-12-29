@@ -8,10 +8,6 @@ url: /zh-hant/net/page-manipulation/add-page-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page 向 PostScript (PS) 文件新增頁面
 
 ## 簡介
@@ -140,10 +136,3 @@ A5: 加入 [Aspose.Page community forum](https://forum.aspose.com/c/page/39) 與
 **最後更新：** 2026-03-03  
 **測試環境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

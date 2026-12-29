@@ -10,12 +10,6 @@ url: /ru/java/postscript-gradient-addition/
 weight: 25
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать радиальный градиент – Добавление градиентов в PostScript
 
 ## Введение
@@ -115,10 +109,3 @@ weight: 25
 **Последнее обновление:** 2026-02-10  
 **Тестировано с:** Aspose.Page for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

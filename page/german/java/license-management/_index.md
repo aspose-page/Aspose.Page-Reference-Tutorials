@@ -66,10 +66,6 @@ url: /de/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Java-Lizenz für aspose.page XPS-Konvertierung festlegen
 
 ## Wie man die Lizenz festlegt – Einführung
@@ -163,10 +159,10 @@ Sobald die Lizenz aktiv ist, überträgt Aspose automatisch Nutzungsdaten an den
 
 Indem Sie **wie man eine Lizenz für Aspose.Page Java festlegt** und anschließend **XPS zu PDF konvertiert**, erschließen Sie eine leistungsstarke, flexible und kosteneffiziente Methode zur Dokumentenverarbeitung in Java. Befolgen Sie die obigen Schritte, behalten Sie Ihre Nutzung im Auge, und Sie sind bereit, Ihre Anwendungen zu skalieren, ohne sich um Lizenzbeschränkungen sorgen zu müssen.
 
-Bereit, loszulegen? {{< relref "set-metered-license/_index.md" >}} und erleben Sie die Transformation in Ihrer Java‑Entwicklungsreise. Viel Spaß beim Coden!
+Bereit, loszulegen? set-metered-license/ und erleben Sie die Transformation in Ihrer Java‑Entwicklungsreise. Viel Spaß beim Coden!
 
 ## Lizenzverwaltungs‑Tutorials
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 Entdecken Sie die nahtlose Integration von Aspose.Page mit Java. Richten Sie mühelos nutzungsbasierte Lizenzen ein und erweitern Sie Ihre Dokumentenverarbeitungsfähigkeiten.
 
 ## Häufig gestellte Fragen
@@ -192,22 +188,8 @@ A: Melden Sie sich bei Ihrem Aspose‑Konto an, navigieren Sie zum Abschnitt **L
 **Getestet mit:** Aspose.Page für Java 24.12  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
 ## Verwandte Tutorials
 
 - [Aspose Page Conversion – Wie man XPS zu PDF in Java konvertiert](/page/java/xps-conversion/to-pdf/)
 - [Metered Lizenz festlegen](/page/java/license-management/set-metered-license/)
 - [Wie man PDF komprimiert beim Konvertieren von XPS zu PDF in Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

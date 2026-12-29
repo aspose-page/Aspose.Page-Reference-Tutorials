@@ -50,10 +50,6 @@ url: /vi/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thu phóng hình chữ nhật với Aspose.Page cho Java
 
 ## Giới thiệu
@@ -210,11 +206,3 @@ A: Có — đặt các tùy chọn render phù hợp trong `PsSaveOptions` để
 - [Cách vẽ hình chữ nhật trong Java PostScript với Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Tạo Gradient dạng tròn trong PostScript với Aspose.Page cho Java](/page/java/postscript-gradient-addition/)
 - [Thao tác trang Postscript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

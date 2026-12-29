@@ -68,10 +68,6 @@ url: /el/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Διαδρομή Κοπής σε PostScript με Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -265,12 +261,3 @@ document.Save();
 - [Πώς να Δημιουργήσετε Έγγραφο PostScript με Aspose.Page για .NET](/page/net/document-creation/create-postscript-document/)
 - [Αποθήκευση αρχείου PostScript με Μετασχηματισμούς Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Δημιουργία εγγράφου postscript .net – Προσθήκη Ορθογωνίου με Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

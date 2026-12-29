@@ -10,10 +10,6 @@ url: /ru/net/page-manipulation/remove-page-from-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить страницу из XPS-документа с помощью Aspose.Page для .NET
 
 ## Введение
@@ -135,10 +131,3 @@ doc.Save(dataDir + "Sample_out.xps");
 **Последнее обновление:** 2026-03-19  
 **Тестировано с:** Aspose.Page 24.12 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

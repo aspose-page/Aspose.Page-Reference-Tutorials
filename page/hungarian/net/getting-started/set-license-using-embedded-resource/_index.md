@@ -11,10 +11,6 @@ url: /hu/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a licencet beágyazott erőforrással az Aspose.Page for .NET használatával
 
 ## Bevezetés
@@ -156,10 +152,3 @@ A: A licencfájl általában néhány kilobájt, így az assembly méretére gya
 **Utolsó frissítés:** 2026-02-23  
 **Tesztelve:** Aspose.Page 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

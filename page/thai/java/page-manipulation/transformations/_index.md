@@ -50,10 +50,6 @@ url: /th/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการปรับขนาดสี่เหลี่ยมโดยใช้ Aspose.Page for Java
 
 ## บทนำ
@@ -213,11 +209,3 @@ A: รองรับ—ตั้งค่าตัวเลือกการ�
 - [How to Draw Rectangle in Java PostScript with Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Create Radial Gradient in PostScript with Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Postscript Page Manipulation](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

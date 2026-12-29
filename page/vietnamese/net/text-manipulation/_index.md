@@ -10,10 +10,6 @@ url: /vi/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Xử lý Văn bản
 
 ## Giới thiệu
@@ -69,13 +65,6 @@ Khám phá sức mạnh của Aspose.Page cho .NET qua hướng dẫn từng bư
 
 ### [Thêm Văn bản vào Tài liệu XPS bằng Aspose.Page cho .NET](./add-text-to-xps-document/)
 Khám phá hướng dẫn từng bước về việc thêm văn bản vào tài liệu XPS bằng Aspose.Page cho .NET. Nâng cao các dự án .NET của bạn một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -9,10 +9,6 @@ url: /ar/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل الترخيص من كائن Stream باستخدام Aspose.Page لـ .NET
 
 ## المقدمة
@@ -139,10 +135,3 @@ Console.WriteLine("License set successfully.");
 **آخر تحديث:** 2026-02-20  
 **تم الاختبار مع:** Aspose.Page 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

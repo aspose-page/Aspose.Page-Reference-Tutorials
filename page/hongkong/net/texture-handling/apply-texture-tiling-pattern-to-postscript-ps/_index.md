@@ -9,10 +9,6 @@ url: /zh-hant/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立具紋理平鋪的 PostScript .NET 文件
 
 ## 如何在 .NET 中建立具紋理平鋪的 PostScript 文件
@@ -174,10 +170,3 @@ document.Save();
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

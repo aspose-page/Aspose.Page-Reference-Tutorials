@@ -49,10 +49,6 @@ url: /el/java/postscript-transparency/
 weight: 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page tutorial διαφάνειας: προσθήκη διαφάνειας σε Java PostScript
 
 Σε αυτό το tutorial θα μάθετε πώς να **δημιουργήσετε ψευδοδιαφάνεια σε Java** χρησιμοποιώντας το Aspose.Page. Θα δείτε δύο πρακτικές προσεγγίσεις: ενσωμάτωση εικόνων PNG με πραγματικό άλφα και προσομοίωση αδιαφάνειας όταν δεν υπάρχει κανάλι άλφα. Στο τέλος θα μπορείτε να παράγετε ζωντανά αρχεία PostScript και PDF που φαίνονται επαγγελματικά και καλοσχεδιασμένα.
@@ -133,11 +129,3 @@ A: Επισκεφθείτε την τεκμηρίωση Aspose.Page for Java κ�
 - [Δημιουργία Ακτινικού Gradient σε PostScript με Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Δημιουργία Υφής Σχεδίου σε PostScript με Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Μετατροπή PS σε PNG με Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

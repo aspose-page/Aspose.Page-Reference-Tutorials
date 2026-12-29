@@ -78,10 +78,6 @@ url: /el/java/postscript-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το aspose.page image manipulation java για να προσθέσετε εικόνα
 
 ## Εισαγωγή
@@ -205,13 +201,6 @@ A: Μπορείτε να αγοράσετε τη βιβλιοθήκη **[Aspose.
 **Tested With:** Aspose.Page for Java 23.11  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 document.closePage();
 document.save();
@@ -222,11 +211,3 @@ document.save();
 - [Πώς να μετατρέψετε το PostScript σε PDF χρησιμοποιώντας το Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Πώς να προσθέσετε διαβάθμιση: Διαγώνια διαβάθμιση σε Java PostScript χρησιμοποιώντας το Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Πώς να προσθέσετε μοτίβο γραμμών σε Java PostScript με το Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

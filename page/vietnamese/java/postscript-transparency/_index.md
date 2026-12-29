@@ -48,10 +48,6 @@ url: /vi/java/postscript-transparency/
 weight: 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về độ trong suốt Aspose.Page: thêm độ trong suốt trong Java PostScript
 
 Trong hướng dẫn này, bạn sẽ học cách **tạo độ trong suốt giả trong Java** bằng cách sử dụng Aspose.Page. Bạn sẽ thấy hai cách tiếp cận thực tế: nhúng các ảnh PNG có kênh alpha thực và mô phỏng độ mờ khi không có kênh alpha. Khi kết thúc, bạn sẽ có khả năng tạo ra các tệp PostScript và PDF sinh động, trông chuyên nghiệp và tinh tế.
@@ -134,11 +130,3 @@ A: Tham khảo tài liệu Aspose.Page for Java và kho mã ví dụ chính th�
 - [Tạo Gradient hình tròn trong PostScript với Aspose.Page cho Java](/page/java/postscript-gradient-addition/)
 - [Tạo mẫu kết cấu trong PostScript với Aspose.Page cho Java](/page/java/postscript-texture-patterns/)
 - [Chuyển đổi PS sang PNG với Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

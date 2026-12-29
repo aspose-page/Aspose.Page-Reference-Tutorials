@@ -9,10 +9,6 @@ url: /it/java/xps-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un gradiente – Gradiente orizzontale in Java XPS
 
 ## Introduzione
@@ -138,10 +134,3 @@ R: Sì, puoi visitare il [forum Aspose.Page](https://forum.aspose.com/c/page/39)
 **Ultimo aggiornamento:** 2026-03-13  
 **Testato con:** Aspose.Page per Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

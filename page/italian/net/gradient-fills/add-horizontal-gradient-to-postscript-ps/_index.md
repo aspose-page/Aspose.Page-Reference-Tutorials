@@ -10,10 +10,6 @@ url: /it/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un rettangolo a gradiente lineare a PostScript (PS) con Aspose.Page
 
 ## Introduzione
@@ -167,10 +163,3 @@ Congratulazioni! Hai aggiunto con successo un **rettangolo a gradiente lineare**
 **Ultimo aggiornamento:** 2026-02-25  
 **Testato con:** Aspose.Page 24.10 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /sv/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så lägger du till rutnät i Java med Visual Brush
 
 ## Introduktion
@@ -78,13 +74,6 @@ Spara slutligen dokumentet i önskat format (t.ex. PDF). Rutnätet visas som ett
 ## Visuella element - Java‑handledningar
 ### [Lägg till rutnät med Visual Brush i Java](./add-grid/)
 Förbättra Java‑dokumentens visuella uttryck med Aspose.Page! Lär dig att lägga till rutnät med Visual Brush steg‑för‑steg. Höj din applikations attraktionskraft utan ansträngning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Vanliga frågor
 

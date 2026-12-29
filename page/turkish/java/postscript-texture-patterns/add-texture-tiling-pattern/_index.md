@@ -87,10 +87,6 @@ url: /tr/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript'te döşeme için texture paint java nasıl kullanılır
 
 ## Giriş
@@ -241,10 +237,3 @@ document.save();
 - [Aspose.Page for Java ile PostScript'te Doku Deseni Oluştur](/page/java/postscript-texture-patterns/)
 - [Aspose.Page for Java ile PostScript'te Radial Gradient Oluştur](/page/java/postscript-gradient-addition/)
 - [Aspose.Page Şeffaflık Öğreticisi – Java PostScript'te Şeffaflık Ekle](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

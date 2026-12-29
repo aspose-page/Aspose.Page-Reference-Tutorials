@@ -127,10 +127,6 @@ url: /es/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un archivo PostScript en Java con tamaño A4
 
 ## Introducción
@@ -279,10 +275,3 @@ Siguiendo estos pasos ahora sabe **cómo crear un archivo PostScript en Java** y
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

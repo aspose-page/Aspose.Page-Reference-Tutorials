@@ -8,10 +8,6 @@ url: /zh/net/gradient-fills/add-vertical-gradient-to-xps/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 为 XPS 添加垂直渐变
 
 ## 介绍
@@ -148,10 +144,3 @@ doc.Save(dataDir + "AddVerticalGradient_outXPS.xps");
 **最后更新：** 2026-02-25  
 **测试环境：** Aspose.Page for .NET 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

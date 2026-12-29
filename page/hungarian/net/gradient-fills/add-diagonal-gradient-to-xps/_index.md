@@ -9,11 +9,6 @@ url: /hu/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre átlós színátmenetes XPS-t az Aspose.Page for .NET segítségével
 
 ## Introduction
@@ -134,13 +129,6 @@ A: Yes—include an alpha value when creating colors with `CreateColor`.
 ## Conclusion
 
 Az Aspose.Page for .NET egyszerűsíti az XPS dokumentumok átlós színátmenetekkel való gazdagítását. Ez az útmutató végigvezette Önt a szükséges előkészítéstől a végső fájl mentéséig. Kísérletezzen különböző alakzatokkal és színpalettákkal, hogy XPS jelentései, brosúrái vagy számlái igazán kitűnjenek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -9,10 +9,6 @@ url: /ar/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose.Page لإضافة صورة متكررة إلى مستند XPS
 
 ## مقدمة
@@ -124,10 +120,3 @@ doc.Save(dataDir + "AddTiledImage_outXPS.xps");
 **آخر تحديث:** 2026-03-03  
 **تم الاختبار مع:** Aspose.Page for .NET (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

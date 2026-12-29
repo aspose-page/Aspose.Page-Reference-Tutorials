@@ -9,10 +9,6 @@ url: /ru/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание документа с визуальной кистью
 
 ## Введение
@@ -86,10 +82,3 @@ Aspose.Page для .NET — это не просто инструмент; эт�
 **Последнее обновление:** 2026-03-29  
 **Тестировано с:** Aspose.Page 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

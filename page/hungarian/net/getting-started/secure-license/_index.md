@@ -10,17 +10,6 @@ url: /hu/net/getting-started/secure-license/
 weight: 13
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biztonságos Aspose.Page licenc .NET-hez
 
 ## Bevezetés
@@ -130,13 +119,6 @@ A: Igen, a temporális licenc korlátozott időtartamra érvényes, és gyakran 
 
 **Q: Át tudom helyezni a licencet egy másik gépre?**  
 A: Igen, szükség szerint átviheti a licencet egy másik gépre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

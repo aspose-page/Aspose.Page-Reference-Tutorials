@@ -60,10 +60,6 @@ url: /ru/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать XPS документ .NET – добавить прямоугольник с Aspose.Page
 
 ## Введение
@@ -179,11 +175,3 @@ doc.Save(dataDir + "AddRectangleXPS_out.xps");
 - [Создать XPS документ с Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Рисование фигур](/page/net/drawing-shapes/)
 - [Добавить текст в XPS документ с Aspose.Page for .NET](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

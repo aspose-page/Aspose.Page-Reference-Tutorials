@@ -44,10 +44,6 @@ url: /vi/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu PostScript với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -211,15 +207,8 @@ A7: Có, bạn có thể nhúng hồ sơ ICC qua `PsSaveOptions.ColorProfile` n�
 **Kiểm tra với:** Aspose.Page 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo tài liệu postscript .net – Thêm hình chữ nhật với Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Thêm hình ảnh vào tài liệu PostScript (PS) với Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Chuyển đổi PostScript sang PDF với Aspose.Page cho .NET](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

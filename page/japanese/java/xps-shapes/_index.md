@@ -14,10 +14,6 @@ url: /ja/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 図形 - XPS
 
 ## はじめに
@@ -96,10 +92,3 @@ Aspose.Page を使用して Java XPS に矩形を追加する方法を学びま�
 **最終更新日:** 2026-04-24  
 **テスト環境:** Aspose.Page for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

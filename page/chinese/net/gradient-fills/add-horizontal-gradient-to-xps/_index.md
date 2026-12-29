@@ -8,10 +8,6 @@ url: /zh/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 XPS 渐变 – 使用 Aspose.Page for .NET 为 XPS 添加水平渐变
 
 ## 介绍
@@ -152,13 +148,6 @@ A5: 可通过 [此链接](https://purchase.aspose.com/temporary-license/) 获取
 ## 结论
 
 为 XPS 文档添加渐变不仅提升视觉效果，还能提供更具吸引力的用户体验。借助 Aspose.Page for .NET，你可以 **快速且可靠地创建 XPS 渐变** 填充，为报告、宣传册或电子书赋予专业的光彩。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

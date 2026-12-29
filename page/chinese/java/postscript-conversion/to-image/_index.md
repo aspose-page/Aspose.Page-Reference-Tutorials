@@ -48,10 +48,6 @@ url: /zh/java/postscript-conversion/to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page Java API 将 PS 转换为 PNG
 
 ## 介绍
@@ -215,11 +211,3 @@ A: 免费评估许可证可用于测试；生产部署需要商业许可证。
 - [如何使用 Aspose.Page Java API 将 PostScript 转换为 PDF](/page/java/postscript-conversion/to-pdf/)
 - [使用 Aspose.Page for Java 将 PostScript 转换为图像、PDF 与 EPS](/page/java/postscript-conversion/)
 - [如何在 Java 中添加 PostScript 页面 – Aspose.Page 无缝指南](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

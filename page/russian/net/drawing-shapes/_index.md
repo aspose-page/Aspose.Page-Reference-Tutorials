@@ -58,10 +58,6 @@ url: /ru/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Рисование фигур
 
 ## Введение
@@ -161,11 +157,3 @@ A: Да, API как для PS, так и для XPS включают гради�
 - [Как создать PostScript документ с Aspose.Page for .NET](/page/net/document-creation/create-postscript-document/)
 - [Добавить диагональный градиент в PostScript (PS) с Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Сохранить файл PostScript с помощью Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Visual Brush로 그리드 추가하기
 
 ## 소개
@@ -77,13 +73,6 @@ Java로 생성된 문서에 **그리드 추가 방법**을 찾고 있다면, 바
 ## 시각 요소 - Java 튜토리얼
 ### [Java에서 Visual Brush로 그리드 추가하기](./add-grid/)
 Aspose.Page와 함께 Java 문서의 시각 효과를 향상시키세요! Visual Brush를 사용해 그리드를 단계별로 추가하는 방법을 배워, 애플리케이션의 매력을 손쉽게 높일 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 자주 묻는 질문
 

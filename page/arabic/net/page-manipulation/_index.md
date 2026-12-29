@@ -10,10 +10,6 @@ url: /ar/net/page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صفحة postscript .net – معالجة الصفحات
 
 ## المقدمة
@@ -56,13 +52,6 @@ Aspose.Page for .NET تقف كالحل النهائي لتعديل مستندا�
 
 ### [إزالة صفحة من مستند XPS باستخدام Aspose.Page for .NET](./remove-page-from-xps-document/)
 استكشف دليلًا شاملاً حول إزالة الصفحات من مستندات XPS باستخدام Aspose.Page for .NET. تعلم العملية خطوة بخطوة، المتطلبات الأساسية، والأسئلة المتكررة لتعديل المستندات بسلاسة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الأسئلة المتكررة
 

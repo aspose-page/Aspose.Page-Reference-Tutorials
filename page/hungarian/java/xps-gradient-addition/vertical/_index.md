@@ -10,10 +10,6 @@ url: /hu/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adhatunk hozzá függőleges színátmenetet Java XPS-ben
 
 ## Bevezetés
@@ -118,10 +114,3 @@ V: Látogasson el az Aspose.Page közösségi [fórumra](https://forum.aspose.co
 **Utolsó frissítés:** 2025-12-25  
 **Tesztelt verzió:** Aspose.Page for Java 24.12 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

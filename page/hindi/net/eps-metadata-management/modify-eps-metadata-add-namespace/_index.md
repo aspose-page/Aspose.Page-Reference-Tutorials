@@ -49,10 +49,6 @@ url: /hi/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page दस्तावेज़ को प्रारंभ करें और .NET में नेमस्पेस जोड़ें
 
 ## परिचय
@@ -231,15 +227,8 @@ A: परीक्षण उद्देश्यों के लिए [tempor
 **परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Page for .NET के साथ EPS दस्तावेज़ में मेटाडेटा जोड़ें](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET के साथ सरल प्रॉपर्टीज़ जोड़ें](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Aspose.Page for .NET के साथ EPS दस्तावेज़ से मेटाडेटा निकालें](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

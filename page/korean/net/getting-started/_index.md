@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 시작하기
 
 ## 소개
@@ -44,9 +40,3 @@ Aspose.Page를 사용하여 .NET에서 문서 조작을 잠금 해제하세요. 
 단계별 가이드를 통해 Aspose.Page for .NET 라이선스를 손쉽게 보호하세요. .NET 애플리케이션에서 원활한 페이지 조작의 잠재력을 최대한 활용하십시오.
 ### [.NET용 Aspose.Page와 함께 포함된 리소스를 사용하여 라이선스 설정](./set-license-using-embedded-resource/)
 .NET용 Aspose.Page에 포함된 리소스를 사용하여 라이선스를 설정하는 방법을 알아보세요. 규정 준수를 보장하고 문서 처리의 잠재력을 최대한 활용하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

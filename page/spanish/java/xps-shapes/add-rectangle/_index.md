@@ -14,10 +14,6 @@ url: /es/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer color del rectángulo y agregar rectángulo en Java XPS
 
 ## Introducción
@@ -115,10 +111,3 @@ R: Sí, puedes explorar una [prueba gratuita](https://releases.aspose.com/) para
 **Última actualización:** 2026-04-24  
 **Probado con:** Aspose.Page for Java 24.12  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /ar/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مستطيل شفاف باستخدام فرشاة بصرية شبكية (.NET)
 
 ## مقدمة
@@ -175,10 +171,3 @@ doc.Save(dataDir + "AddGrid_out.xps");
 **آخر تحديث:** 2026-04-03  
 **تم الاختبار مع:** Aspose.Page 24.12 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

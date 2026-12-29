@@ -12,10 +12,6 @@ url: /zh/java/xps-transparency/set-opacity-mask/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java XPS 中使用 Aspose.Page Java 设置不透明度遮罩
 
 ## 介绍
@@ -134,10 +130,3 @@ doc.save(dataDir + "OpacityMask_out.xps");
 **最后更新：** 2026-04-30  
 **测试环境：** Aspose.Page Java 24.11（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление элементов массива в XMP‑метаданные с помощью Java
 
 ## Введение
@@ -131,10 +127,3 @@ try {
 **Последнее обновление:** 2026-03-05  
 **Тестировано с:** Aspose.Page for Java (последний релиз 2026)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

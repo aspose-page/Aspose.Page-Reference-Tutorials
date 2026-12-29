@@ -8,10 +8,6 @@ url: /zh/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspise.Page for .NET 从流对象加载许可证
 
 ## 介绍
@@ -138,10 +134,3 @@ A: 请在 **[here](https://purchase.aspose.com/buy)** 探索不同的许可证�
 **最后更新：** 2026-02-20  
 **测试环境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

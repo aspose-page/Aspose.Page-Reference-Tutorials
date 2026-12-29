@@ -46,10 +46,6 @@ url: /ko/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPS를 XMP와 함께 만들기 – Aspose.Page를 사용하여 명명된 값 추가
 
 ## 소개
@@ -165,11 +161,3 @@ A: 임시 라이선스는 제품을 짧은 기간 동안 평가할 수 있게 �
 - [Aspose.Page for .NET을 사용하여 EPS 문서에 메타데이터 추가](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET을 사용하여 명명된 값 변경](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Aspose.Page for .NET을 사용하여 EPS 문서에서 메타데이터 추출](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

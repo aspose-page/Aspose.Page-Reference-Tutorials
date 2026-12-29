@@ -39,10 +39,6 @@ url: /ko/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS 튜토리얼 – 그라디언트 추가
 
 ## 소개
@@ -126,11 +122,3 @@ A: 그라디언트는 벡터 기반이므로 파일 크기 증가가 최소이�
 - [Java XPS 문서에 이미지 추가 방법 – Aspose.Page를 활용한 간단 가이드](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS 텍스트 추가 - Aspose.Page 튜토리얼](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - XPS에 페이지 추가 튜토리얼](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

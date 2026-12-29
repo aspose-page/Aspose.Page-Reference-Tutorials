@@ -32,10 +32,6 @@ url: /it/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni metadati da XMP usando Java
 
 ## Come leggere XMP usando Aspose.Page (Java)?
@@ -169,9 +165,3 @@ Ora hai padroneggiato **come leggere i metadati XMP** usando Java e Aspose.Page.
 - [Aspose Page Java Tutorial – Aggiungi metadati XMP ai file EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page xmp tutorial – Aggiungi namespace in XMP usando Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [aspose page xmp tutorial – Modifica valore nominato in XMP usando Java](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

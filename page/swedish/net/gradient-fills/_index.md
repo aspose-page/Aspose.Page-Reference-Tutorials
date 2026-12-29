@@ -10,10 +10,6 @@ url: /sv/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradientfyllningar
 
 ## Introduktion
@@ -77,13 +73,6 @@ Lär dig hur du lägger till fantastiska horisontella gradienter i dina XPS-doku
 Lär dig hur du lägger till visuellt tilltalande vertikala gradienter i PostScript (PS)-dokument i .NET med Aspose.Page. Höj din dokumentskapelse med denna steg‑för‑steg‑guide.
 ### [Lägg till vertikal gradient i XPS med Aspose.Page för .NET](./add-vertical-gradient-to-xps/)
 Lär dig hur du förbättrar XPS-dokument med vertikala gradienter med Aspose.Page för .NET. Följ vår steg‑för‑steg‑guide för en smidig integration.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Vanliga frågor
 

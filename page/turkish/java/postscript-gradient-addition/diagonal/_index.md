@@ -53,10 +53,6 @@ url: /tr/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript'te Aspose.Page Java ile diyagonal degrade ekleme
 
 ## Giriş
@@ -215,11 +211,3 @@ C: Aspose mühendisleri ve diğer geliştiricilerden yardım almak için toplulu
 - [Aspose.Page for Java ile PostScript'te Radial Degrade Oluşturma](/page/java/postscript-gradient-addition/)
 - [Java PostScript'te Linear Gradient Paint ile Degrade Nasıl Eklenir](/page/java/postscript-gradient-addition/horizontal/)
 - [Java'da PostScript Degrade Oluşturma – Dikey Degrade Ekle](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

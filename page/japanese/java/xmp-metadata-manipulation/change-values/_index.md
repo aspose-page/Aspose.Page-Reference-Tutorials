@@ -33,10 +33,6 @@ url: /ja/java/xmp-metadata-manipulation/change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して XMP の値を変更する
 
 ## はじめに
@@ -176,12 +172,3 @@ A: もちろんです。保存後かつドキュメントを閉じる前に `xmp
 - [Aspose Page Java チュートリアル – EPS ファイルに XMP メタデータを追加する](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [Java を使用して XMP メタデータを読み取る方法 – Aspose.Page ガイド](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp java - Java で XMP の配列項目を変更する](/page/java/xmp-metadata-manipulation/change-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

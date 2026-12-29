@@ -8,10 +8,6 @@ url: /zh/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Visual Brush 添加网格
 
 ## 介绍
@@ -76,13 +72,6 @@ weight: 41
 ## 可视化元素 - Java 教程
 ### [在 Java 中使用 Visual Brush 添加网格](./add-grid/)
 使用 Aspose.Page 增强 Java 文档的视觉效果！学习如何一步步使用 Visual Brush 添加网格，轻松提升应用程序的吸引力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常见问题
 

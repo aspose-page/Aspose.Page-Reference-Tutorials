@@ -37,10 +37,6 @@ url: /ko/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS 문서 만들기 – 교차 문서 편집
 
 ## 소개
@@ -123,11 +119,3 @@ A: 예—폴더를 순회하면서 각 `Document`를 로드하고 원하는 편�
 - [Aspose.Page for .NET으로 글리프 복제본 추가 및 색상 변경](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Aspose.Page .NET으로 이미지 채워진 글리프 및 외부 이미지 추가](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Aspose.Page for .NET으로 XPS 문서 수정](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

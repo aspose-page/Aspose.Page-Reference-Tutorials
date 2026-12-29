@@ -59,10 +59,6 @@ url: /ko/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp 튜토리얼: Java를 사용하여 XMP에서 배열 항목 변경
 
 ## 소개
@@ -170,8 +166,6 @@ A: 아니요. XMP 메타데이터는 그래픽 콘텐츠와 별도로 저장되�
 **테스트 환경:** Aspose.Page for Java 24.11 (작성 시 최신)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -186,7 +180,3 @@ try {
 - [Java를 사용하여 XMP 메타데이터에 배열 항목 추가](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp 튜토리얼 – Java를 사용하여 XMP에서 명명된 값 변경](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [Java를 사용하여 XMP 메타데이터 읽는 방법 – Aspose.Page 가이드](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -8,11 +8,6 @@ url: /zh/java/postscript-gradient-addition/
 weight: 25
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建径向渐变 – PostScript 中的渐变添加
 
 ## 介绍
@@ -112,10 +107,3 @@ A: Aspose 提供永久授权和订阅授权；免费评估授权可用于开发�
 **Last Updated:** 2026-02-10  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

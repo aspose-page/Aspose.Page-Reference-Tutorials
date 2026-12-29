@@ -9,19 +9,6 @@ url: /vi/net/gradient-fills/
 weight: 27
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đổ Gradient
 
 ## Giới thiệu
@@ -85,13 +72,6 @@ Học cách thêm các gradient ngang tuyệt đẹp vào tài liệu XPS của 
 Học cách thêm các gradient dọc hấp dẫn vào tài liệu PostScript (PS) trong .NET bằng Aspose.Page. Nâng cao việc tạo tài liệu của bạn với hướng dẫn từng bước này.
 ### [Thêm Gradient dọc vào XPS với Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Tìm hiểu cách cải thiện tài liệu XPS với gradient dọc bằng Aspose.Page for .NET. Thực hiện theo hướng dẫn từng bước của chúng tôi để tích hợp liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Câu hỏi thường gặp
 

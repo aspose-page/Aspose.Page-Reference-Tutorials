@@ -68,10 +68,6 @@ url: /ko/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript에 클리핑 경로를 추가하는 방법 (Aspose.Page for .NET)
 
 ## 소개
@@ -265,12 +261,3 @@ A: 커뮤니티 지원 및 토론은 [Aspose.Page forums](https://forum.aspose.c
 - [Aspose.Page for .NET을 사용하여 PostScript 문서 만들기](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page 변환(.NET)으로 PostScript 파일 저장](/page/net/canvas-manipulation/transformationsps/)
 - [Aspose.Page로 PostScript 문서 만들기 – 사각형 추가](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

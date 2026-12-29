@@ -9,10 +9,6 @@ url: /ja/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page テキスト操作
 
 ## はじめに
@@ -70,13 +66,6 @@ Aspose.Page for .NET のステップバイステップガイドで、XPS ドキ�
 
 ### [Aspose.Page for .NET を使用した XPS ドキュメントへのテキスト追加](./add-text-to-xps-document/)
 Aspose.Page for .NET を使用して XPS ドキュメントにテキストを追加するステップバイステップガイドをご覧ください。 .NET プロジェクトを手軽に強化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

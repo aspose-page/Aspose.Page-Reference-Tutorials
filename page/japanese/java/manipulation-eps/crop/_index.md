@@ -71,10 +71,6 @@ url: /ja/java/manipulation-eps/crop/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでEPSファイルをトリミングしてサイズを削減する方法
 
 ## はじめに
@@ -190,10 +186,3 @@ A: 一時ライセンスはライセンスポータルの [temporary license req
 - [JavaでAspose.Pageを使用してEPSファイルのサイズ変更方法](/page/java/manipulation-eps/resize/)
 - [Aspose.Page JavaでEPSをPNGに変換する方法（メータードライセンス）](/page/java/license-management/set-metered-license/)
 - [Aspose Page Javaチュートリアル – EPSファイルにXMPメタデータを追加する](/page/java/xmp-metadata-manipulation/add-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

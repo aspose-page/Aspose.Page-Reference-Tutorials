@@ -52,10 +52,6 @@ url: /id/java/postscript-page-manipulation/add-pages2/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Aspose.Page Java – mengatur ukuran halaman khusus saat Menambahkan Halaman dalam PostScript
 
 ## Pendahuluan
@@ -186,11 +182,3 @@ Jelajahi [Dokumentasi Aspose.Page](https://reference.aspose.com/page/java/), ata
 - [Cara mengatur ukuran halaman A4 dan membuat PostScript di Java dengan Aspose.Page](/page/java/document-creation/postscript/)
 - [Cara Mengonversi PostScript ke PDF Menggunakan Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Cara Menggambar Persegi Panjang di PostScript Java dengan Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

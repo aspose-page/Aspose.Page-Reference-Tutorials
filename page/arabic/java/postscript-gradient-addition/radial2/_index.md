@@ -44,10 +44,6 @@ url: /ar/java/postscript-gradient-addition/radial2/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء تدرج لوني في Java PostScript مع تعبئة شعاعية
 
 ## مقدمة
@@ -215,10 +211,3 @@ document.save();
 - [إنشاء تدرج PostScript في Java – إضافة تدرج عمودي](/page/java/postscript-gradient-addition/vertical/)
 - [إنشاء نمط نسيج في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [دروس شفافية Aspose.Page – إضافة شفافية في Java PostScript](/page/java/postscript-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

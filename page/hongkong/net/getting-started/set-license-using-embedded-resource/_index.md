@@ -8,10 +8,6 @@ url: /zh-hant/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用嵌入式資源於 Aspise.Page for .NET 設定授權
 
 ## 介紹
@@ -152,10 +148,3 @@ A: 授權檔案通常只有幾 KB，對組件大小的影響可以忽略不計�
 **最後更新：** 2026-02-23  
 **測試環境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

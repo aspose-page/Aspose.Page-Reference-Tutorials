@@ -87,10 +87,6 @@ url: /cs/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat texture paint java pro dlaždicování v PostScriptu
 
 ## Úvod
@@ -237,10 +233,3 @@ document.save();
 - [Vytvořit texturový vzor v PostScriptu s Aspose.Page pro Java](/page/java/postscript-texture-patterns/)
 - [Vytvořit radiální gradient v PostScriptu s Aspose.Page pro Java](/page/java/postscript-gradient-addition/)
 - [Aspose.Page průvodce průhledností – Přidat průhlednost v Java PostScriptu](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

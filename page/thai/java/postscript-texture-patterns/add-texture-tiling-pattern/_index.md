@@ -86,10 +86,6 @@ url: /th/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ texture paint java สำหรับการทำลายกระเบื้องใน PostScript
 
 ## บทนำ
@@ -236,10 +232,3 @@ document.save();
 - [สร้างรูปแบบเทกซ์เจอร์ใน PostScriptด้วย Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [สร้างการไล่สีรัศมีใน PostScriptด้วย Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [บทแนะนำการทำให้โปร่งใสของ Aspose.Page – เพิ่มความโปร่งใสใน Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /hi/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page गाइड के साथ पोस्टस्क्रिप्ट पेज जावा कैसे जोड़ें
 
 इस ट्यूटोरियल में आप Aspose.Page for Java API का उपयोग करके **how to add postscript page java** सीखेंगे। चाहे आपको इनवॉइस, टिकट, या जटिल मल्टी‑पेज रिपोर्ट बनानी हों, नीचे दिए गए चरण आपको पेज निर्माण, कस्टम डाइमेंशन, और ओरिएंटेशन हैंडलिंग पर पूर्ण नियंत्रण देते हैं।
@@ -176,11 +172,3 @@ Aspose.Page for Java **add postscript page java** को सरल बनात�
 - [Postscript Page Manipulation](/page/java/postscript-page-manipulation/)
 - [How to set A4 page size and create PostScript in Java with Aspose.Page](/page/java/document-creation/postscript/)
 - [How to Draw Rectangle in Java PostScript with Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

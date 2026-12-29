@@ -37,10 +37,6 @@ url: /id/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen XPS – Penyuntingan Lintas Dokumen
 
 ## Pendahuluan
@@ -123,11 +119,3 @@ A: Ya—lakukan loop melalui folder, muat setiap `Document`, terapkan edit yang 
 - [Tambahkan Klon Glyph dan Ubah Warna dengan Aspose.Page untuk .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Tambahkan Glyph Isi Gambar & Gambar Asing dengan Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Modifikasi Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

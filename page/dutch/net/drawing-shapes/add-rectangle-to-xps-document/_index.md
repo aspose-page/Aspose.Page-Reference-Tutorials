@@ -61,10 +61,6 @@ url: /nl/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS-document .NET maken – Rechthoek toevoegen met Aspose.Page
 
 ## Introductie
@@ -187,11 +183,3 @@ A: Bezoek het [Aspose.Page‑forum](https://forum.aspose.com/c/page/39) voor com
 - [XPS-document maken met Aspose.Page voor .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Vormen tekenen](/page/net/drawing-shapes/)
 - [Tekst toevoegen aan XPS-document met Aspose.Page voor .NET](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

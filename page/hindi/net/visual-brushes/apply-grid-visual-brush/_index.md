@@ -13,10 +13,6 @@ url: /hi/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रिड विज़ुअल ब्रश (.NET) का उपयोग करके पारदर्शी आयत जोड़ें
 
 ## परिचय
@@ -175,10 +171,3 @@ A: व्यापक दस्तावेज़ीकरण [यहाँ](htt
 **अंतिम अपडेट:** 2026-04-03  
 **परीक्षित संस्करण:** Aspose.Page 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

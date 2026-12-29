@@ -32,10 +32,6 @@ url: /hi/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ PostScript (PS) में आयत जोड़ें
 
 ## परिचय
@@ -187,15 +183,8 @@ Aspose.Page की `SaveOptions` क्लास का उपयोग कर�
 **परीक्षण किया गया:** Aspose.Page 24.12 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Page for .NET के साथ PostScript दस्तावेज़ कैसे बनाएं](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page के साथ PostScript (PS) दस्तावेज़ में इमेज जोड़ें](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Aspose.Page के साथ PostScript (PS) दस्तावेज़ में टेक्स्ट जोड़ें](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /zh-hant/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 調整 EPS 圖片大小
 
 ## 簡介
@@ -212,10 +208,3 @@ A: 內嵌影像會隨向量內容等比例縮放，仍能保持品質。
 **最後更新：** 2026-03-03  
 **測試環境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

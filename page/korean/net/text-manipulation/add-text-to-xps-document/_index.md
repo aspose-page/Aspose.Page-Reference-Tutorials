@@ -9,10 +9,6 @@ url: /ko/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create XPS document .NET and add text with Aspose.Page
 
 현대 .NET 개발에서 **XPS 문서 .NET** 파일을 프로그래밍 방식으로 **생성**하는 능력은 인쇄 가능한 보고서, 청구서 또는 맞춤형 그래픽을 생성해야 할 때 매우 유용합니다. 이 튜토리얼에서는 Aspose.Page를 사용하여 XPS 문서에 **aspose.page add text**를 추가하는 방법을 단계별로 안내하며, 레이아웃과 스타일을 완벽히 제어할 수 있습니다—모두 .NET 애플리케이션 내에서 수행됩니다.
@@ -133,13 +129,6 @@ A: 예, 서로 다른 좌표를 사용해 `doc.AddGlyphs`를 여러 번 호출�
 A: `XpsGlyphs` 객체에 변환 행렬을 적용하면 텍스트를 회전하거나 기울일 수 있습니다.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **마지막 업데이트:** 2026-03-21  
 **테스트 환경:** Aspose.Page 24.11 for .NET  

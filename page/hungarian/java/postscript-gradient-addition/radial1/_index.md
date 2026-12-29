@@ -81,10 +81,6 @@ url: /hu/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre radiális gradientet Java PostScriptben az Aspose.Page segítségével
 
 ## Bevezetés
@@ -237,11 +233,3 @@ Most már tudja, **hogyan hozhat létre radiális gradientet** egy Java PostScri
 - [Alakzat kitöltése gradienttel: Java PostScript Radiális példa](/page/java/postscript-gradient-addition/radial2/)
 - [PostScript gradient létrehozása Java-ban – Függőleges gradient hozzáadása](/page/java/postscript-gradient-addition/vertical/)
 - [Aspose.Page átlátszóság oktatóanyag – Átlátszóság hozzáadása Java PostScriptben](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

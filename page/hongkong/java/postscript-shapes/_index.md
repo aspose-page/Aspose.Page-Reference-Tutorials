@@ -8,10 +8,6 @@ url: /zh-hant/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PostScript 中使用 Aspose.Page 以 Java 繪製矩形
 
 ## 介紹
@@ -164,10 +160,3 @@ A: 臨時評估授權足以用於開發與測試；正式上線時需購買完�
 **最後更新:** 2026-02-20  
 **測試環境:** Aspose.Page 24.11 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

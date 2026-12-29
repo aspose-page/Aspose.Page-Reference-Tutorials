@@ -53,10 +53,6 @@ url: /pl/java/file-merging/xps-to-xps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak scalić pliki XPS w Javie przy użyciu biblioteki Aspose.Page
 
 W tym samouczku dowiesz się **jak scalić pliki XPS** przy użyciu API Aspose.Page dla Javy. Niezależnie od tego, czy musisz połączyć wiele raportów, prezentacji lub zarchiwizowanych dokumentów w jeden pakiet XPS, poniższe kroki poprowadzą Cię przez czystą, gotową do produkcji implementację, która działa na każdej platformie.
@@ -174,10 +170,3 @@ Masz teraz kompletną, gotową do produkcji metodę **jak scalić XPS** przy uż
 - [Aspose.Page Java - Dodaj strony do samouczka XPS](/page/java/xps-page-manipulation/add-page/)
 - [Przewodnik konwersji XPS Aspose Page](/page/java/xps-conversion/)
 - [konwertuj xps do pdf – scalanie plików w Javie](/page/java/file-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

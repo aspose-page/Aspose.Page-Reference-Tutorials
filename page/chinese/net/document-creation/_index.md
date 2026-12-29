@@ -40,10 +40,6 @@ url: /zh/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 编辑 XPS 文件并使用 Aspose.Page for .NET 创建 XPS 文档
 
 ## 简介
@@ -137,8 +133,3 @@ A: 该库能够高效处理大文件；对于极大的文档，建议使用流�
 - [使用 Aspose.Page for .NET 创建 XPS 文档](/page/net/document-creation/create-xps-document/)
 - [使用 Aspose.Page for .NET 向 XPS 文档添加文本](/page/net/text-manipulation/add-text-to-xps-document/)
 - [如何使用 Aspose.Page for .NET 合并 XPS 文档](/page/net/document-merging/merge-xps-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

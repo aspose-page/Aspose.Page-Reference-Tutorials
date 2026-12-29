@@ -74,10 +74,6 @@ url: /ja/java/postscript-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page 画像操作 Java を使用して画像を追加する方法
 
 ## はじめに
@@ -201,13 +197,6 @@ A: ライブラリは **[Aspose.Page 購入ページ](https://purchase.aspose.co
 **Tested With:** Aspose.Page for Java 23.11  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 document.closePage();
 document.save();
@@ -218,11 +207,3 @@ document.save();
 - [Aspose.Page Java API を使用して PostScript を PDF に変換する方法](/page/java/postscript-conversion/to-pdf/)
 - [グラデーションの追加: Aspose.Page Java を使用した Java PostScript の対角グラデーション](/page/java/postscript-gradient-addition/diagonal/)
 - [Aspose.Page を使用した Java PostScript にハッチパターンを追加する方法](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

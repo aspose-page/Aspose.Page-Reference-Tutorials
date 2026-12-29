@@ -9,10 +9,6 @@ url: /tr/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradient Dolduruları
 
 ## Giriş
@@ -76,13 +72,6 @@ Aspose.Page for .NET kullanarak XPS belgelerinize çarpıcı yatay gradientler e
 Aspose.Page kullanarak PostScript (PS) belgelerine görsel açıdan çekici dikey gradientler eklemeyi öğrenin. Bu adım adım rehberle belge oluşturmanızı yükseltin.
 ### [Aspose.Page for .NET ile XPS üzerine Dikey Gradient Ekle](./add-vertical-gradient-to-xps/)
 Aspose.Page for .NET kullanarak XPS belgelerinizi dikey gradientlerle geliştirmeyi öğrenin. Sorunsuz entegrasyon için adım adım rehberimizi izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Sıkça Sorulan Sorular
 

@@ -9,14 +9,6 @@ url: /zh/net/image-management/
 weight: 28
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 转换图像 EPS – 使用 Aspose.Page .NET 进行图像管理
 
 ## 介绍
@@ -91,13 +83,6 @@ A: 可以，在 `EpsSaveOptions` 上使用 `ColorProfile` 属性嵌入 ICC 配�
 A: “Convert Image to EPS Format” 教程展示了跳过文档创建的直接转换工作流。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 图像管理教程
 ### [Add Image to PostScript (PS) Document with Aspose.Page](./add-image-to-postscript-ps-document/)

@@ -81,10 +81,6 @@ url: /ko/net/document-conversion/convert-xps-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용하여 XPS를 PDF로 변환
 
 ## 소개
@@ -246,14 +242,8 @@ A: 물론입니다 – Aspose.Page for .NET은 .NET Core, .NET 5, .NET 6 및 이
 **테스트 환경:** Aspose.Page 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Page for .NET을 사용하여 XPS 문서를 PDF로 병합](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Aspose.Page for .NET을 사용하여 XPS 문서 만들기](/page/net/document-creation/create-xps-document/)
 - [Aspose Page 변환: 문서 변환 가이드](/page/net/document-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

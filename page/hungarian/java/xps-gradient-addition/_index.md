@@ -40,10 +40,6 @@ url: /hu/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS oktató – Színátmenet hozzáadása
 
 ## Bevezetés
@@ -125,11 +121,3 @@ A: A színátmenetek vektoralapúak, így minimális fájlméret növekedést é
 - [Hogyan adjon hozzá képet Java XPS dokumentumokhoz – Egyszerű útmutató az Aspose.Page segítségével](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS szöveg hozzáadása – Aspose.Page oktató](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java – Oldalak hozzáadása XPS-hez oktató](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

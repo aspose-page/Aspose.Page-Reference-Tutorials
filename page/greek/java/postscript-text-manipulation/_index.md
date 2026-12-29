@@ -10,10 +10,6 @@ url: /el/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Κείμενο σε PostScript με το Aspose.Page για Java
 
 ## Εισαγωγή
@@ -86,10 +82,3 @@ weight: 36
 **Τελευταία Ενημέρωση:** 2025-12-12  
 **Δοκιμασμένο Με:** Aspose.Page for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

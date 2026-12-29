@@ -9,10 +9,6 @@ url: /zh-hant/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PostScript (PS) 中加入對角漸層 – 使用 Aspose.Page .NET
 
 ## 介紹
@@ -193,10 +189,3 @@ A: 可於[論壇](https://forum.aspose.com/c/page/39)與社群互動，取得協
 **最後更新：** 2026-02-23  
 **測試環境：** Aspose.Page for .NET（最新穩定版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

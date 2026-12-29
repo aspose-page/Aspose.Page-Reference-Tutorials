@@ -11,17 +11,6 @@ url: /de/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/
 weight: 10
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie einen Farbverlauf hinzu: Diagonalverlauf zu PostScript (PS) mit Aspose.Page .NET
 
 ## Einführung
@@ -202,10 +191,3 @@ A: Treten Sie mit der Aspose.Page‑Community im [Forum](https://forum.aspose.co
 **Zuletzt aktualisiert:** 2026-02-23  
 **Getestet mit:** Aspose.Page for .NET (neueste stabile Version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

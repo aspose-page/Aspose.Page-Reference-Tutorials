@@ -10,10 +10,6 @@ url: /id/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Amankan Lisensi Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -126,13 +122,6 @@ J: Ya, lisensi sementara berlaku untuk jangka waktu terbatas dan biasanya diguna
 
 **T: Bisakah saya memindahkan lisensi saya ke mesin lain?**  
 J: Ya, Anda dapat memindahkan lisensi ke mesin lain sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

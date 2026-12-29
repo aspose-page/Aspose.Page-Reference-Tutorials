@@ -13,10 +13,6 @@ url: /th/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มข้อความ XPS ใน Java – Aspose.Page Tutorial
 
 ## บทนำ
@@ -130,10 +126,3 @@ A: The code was tested with Aspose.Page 23.12 for Java.
 **อัปเดตล่าสุด:** 2026-04-24  
 **ทดสอบด้วย:** Aspose.Page 23.12 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

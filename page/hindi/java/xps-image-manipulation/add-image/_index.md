@@ -9,10 +9,6 @@ url: /hi/java/xps-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp asp – Aspose.Page के साथ Java XPS दस्तावेज़ों में इमेज जोड़ें
 
 XPS फ़ाइलों में इमेज जोड़ना Java डेवलपर्स के लिए अक्सर आवश्यक होता है जो रिपोर्ट, इनवॉइस, या किसी भी विज़ुअल दस्तावेज़ को समृद्ध करना चाहते हैं। इस ट्यूटोरियल में आप **इमेज कैसे जोड़ें** को XPS दस्तावेज़ में जोड़ना सीखेंगे, Aspose.Page for Java लाइब्रेरी का उपयोग करके, और आप देखेंगे कि **asp asp** दृष्टिकोण प्रक्रिया को विश्वसनीय और तेज़ क्यों बनाता है। हम प्रत्येक चरण को चलेंगे, समझाएंगे कि प्रत्येक पंक्ति क्यों महत्वपूर्ण है, और सामान्य समस्याओं से बचने के लिए व्यावहारिक टिप्स देंगे।
@@ -114,10 +110,3 @@ Aspose.Page for Java विभिन्न इमेज फ़ॉर्मेट
 **Last Updated:** 2026-03-16  
 **परीक्षण किया गया:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

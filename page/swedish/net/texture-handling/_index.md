@@ -10,10 +10,6 @@ url: /sv/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa kaklad bakgrund – Texturhantering
 
 ## Introduktion
@@ -99,13 +95,6 @@ Sammanfattningsvis ger våra Texture Handling‑handledningar, med fokus på app
 ## Texture Handling‑handledningar
 ### [Applicera texture tiling pattern på PostScript (PS) med Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Förbättra dina PostScript (PS)-dokument med texture tiling patterns med Aspose.Page for .NET. Följ vår steg‑för‑steg guide för en kreativ touch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

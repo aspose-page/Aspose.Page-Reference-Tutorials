@@ -32,10 +32,6 @@ url: /tr/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile XPS Kesme
 
 ## Giriş
@@ -287,10 +283,3 @@ doc.Save(dataDir + "output2.xps");
 - [Aspose.Page for .NET ile XPS Nasıl Dönüştürülür](/page/net/canvas-manipulation/transformationsxps/)
 - [Aspose.Page for .NET ile XPS Belgesine Dikdörtgen Ekleme](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Aspose.Page for .NET ile XPS'yi PDF'ye Dönüştürme](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

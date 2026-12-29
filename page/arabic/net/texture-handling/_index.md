@@ -10,10 +10,6 @@ url: /ar/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خلفية متكررة – معالجة القوام
 
 ## المقدمة
@@ -99,13 +95,6 @@ weight: 33
 ## دروس معالجة القوام
 ### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 عزّز مستندات PostScript (PS) الخاصة بك بأنماط تكرار القوام باستخدام Aspose.Page for .NET. اتبع دليلنا خطوة بخطوة لإضفاء لمسة إبداعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

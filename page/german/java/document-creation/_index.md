@@ -74,10 +74,6 @@ url: /de/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-Dokumenterstellung
 
 ## Einführung
@@ -125,8 +121,8 @@ Der Kern dieser Serie ist die Erstellung von PostScript‑Dokumenten. Aspose.Pag
 
 ## Erkunden Sie die Tutorials
 
-- **[Dokument in Java mit PostScript erstellen]({{< relref "postscript/_index.md" >}})**: Der Grundstein unserer Tutorials, dieser Leitfaden bietet einen praxisnahen Ansatz zum Erstellen von PostScript‑Dokumenten. Folgen Sie den Schritt‑für‑Schritt‑Anweisungen, um die Feinheiten von Aspose.Page für Java zu verstehen und seine Flexibilität zu erleben.  
-- **[Dokument in Java mit PostScript erstellen]({{< relref "postscript/_index.md" >}})**: Zusätzliche Beispiele, die fortgeschrittene Themen wie Schriftart‑Einbettung, Vektorgrafiken und die Erstellung mehrseitiger Berichte abdecken.
+- **[Dokument in Java mit PostScript erstellen](postscript/)**: Der Grundstein unserer Tutorials, dieser Leitfaden bietet einen praxisnahen Ansatz zum Erstellen von PostScript‑Dokumenten. Folgen Sie den Schritt‑für‑Schritt‑Anweisungen, um die Feinheiten von Aspose.Page für Java zu verstehen und seine Flexibilität zu erleben.
+- **[Dokument in Java mit PostScript erstellen](postscript/)**: Zusätzliche Beispiele, die fortgeschrittene Themen wie Schriftart‑Einbettung, Vektorgrafiken und die Erstellung mehrseitiger Berichte abdecken.
 
 ## Häufige Anwendungsfälle
 
@@ -169,13 +165,6 @@ A: Stellen Sie sicher, dass das PostScript‑Level des Druckers mit den in Ihrem
 - [Wie man PostScript‑Seiten in Java hinzufügt – Ein nahtloser Leitfaden mit Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)  
 - [Wie man die Lizenz für Aspose.Page Java API festlegt – Lizenzverwaltung](/page/java/license-management/)
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -194,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

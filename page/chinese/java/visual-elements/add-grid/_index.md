@@ -8,10 +8,6 @@ url: /zh/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Visual Brush 添加网格
 
 ## 介绍
@@ -135,13 +131,6 @@ doc.save(dataDir + "AddGrid_out.xps");
 
 ### 如何获取 Aspose.Page 的临时许可证？
 可获取 [temporary license](https://purchase.aspose.com/temporary-license/) 用于测试目的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

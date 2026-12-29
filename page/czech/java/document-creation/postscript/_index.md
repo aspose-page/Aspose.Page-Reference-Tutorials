@@ -127,10 +127,6 @@ url: /cs/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit soubor PostScript v Javě s velikostí A4
 
 ## Úvod
@@ -279,10 +275,3 @@ Postupem podle těchto kroků nyní umíte **vytvořit soubor PostScript v Javě
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

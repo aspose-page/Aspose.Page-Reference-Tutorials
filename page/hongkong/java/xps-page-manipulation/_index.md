@@ -50,10 +50,6 @@ url: /zh-hant/java/xps-page-manipulation/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 頁面操作 - XPS
 
 ## 介紹
@@ -153,11 +149,3 @@ Aspose.Page for Java 透過單一 Maven 套件 (`com.aspose:aspose-page`) 整合
 - [如何在 Java XPS 文件中加入圖像 – Aspose.Page 簡易指南](/page/java/xps-image-manipulation/add-image/)
 - [如何在 Java 中使用 Aspose.Page 合併 XPS 檔案](/page/java/file-merging/xps-to-xps/)
 - [使用 Aspose.Page Java 將 XPS 轉換為 PDF](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

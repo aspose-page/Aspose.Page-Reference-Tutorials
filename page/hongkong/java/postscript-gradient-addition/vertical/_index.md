@@ -88,10 +88,6 @@ url: /zh-hant/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PostScript 漸層 Java – 垂直漸層
 
 ## 介紹
@@ -257,11 +253,3 @@ A: 在執行時計算矩形尺寸，並將這些值傳遞給 `Rectangle2D` 與 `
 - [在 PostScript 中使用 Aspose.Page for Java 建立徑向漸層](/page/java/postscript-gradient-addition/)
 - [如何使用 Aspose.Page Java API 將 PostScript 轉換為 PDF](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page 透明度教學 – 在 Java PostScript 中加入透明度](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Page를 사용하여 간단한 속성 추가
 
 ## 소개
@@ -126,9 +122,3 @@ A3: .NET용 Aspose.Page는 정수, 날짜, 복식 및 문자열을 포함하여 
 ### Q5: Aspose.Page for .NET에 대한 무료 평가판이 있습니까?
 
  A5: 예, 무료 평가판에 액세스할 수 있습니다.[여기](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ url: /vi/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cắt PS và Biến Đổi XPS – Thao Tác Canvas
 
 ## Giới thiệu
@@ -144,15 +140,8 @@ Biến đổi tài liệu XPS một cách dễ dàng với Aspose.Page cho .NET.
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các Hướng Dẫn Liên Quan
 
 - [Cách Cắt XPS với Aspose.Page cho .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Lưu tệp PostScript với Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Cách Biến Đổi XPS với Aspose.Page cho .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -47,10 +47,6 @@ url: /de/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man EPS-Dateien in Java vektoriell mit Aspose.Page skaliert
 
 ## Einleitung
@@ -180,10 +176,3 @@ A: Ja, prüfen Sie die Dokumentation **[Aspose.Page Java API reference](https://
 - [EPS mit Aspose.Page skalieren – Java EPS Manipulation](/page/java/manipulation-eps/)
 - [Wie man EPS-Dateien in Java zuschneidet – Aspose.Page Leitfaden](/page/java/manipulation-eps/crop/)
 - [Wie man Rechtecke mit Aspose.Page für Java skaliert](/page/java/page-manipulation/transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

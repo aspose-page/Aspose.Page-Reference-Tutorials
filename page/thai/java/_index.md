@@ -69,10 +69,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PostScript เป็น PDF ใน Java ด้วย Aspose.Page
 
 ## บทนำ
@@ -270,10 +266,3 @@ A: Aspose มีไลเซนส์แบบถาวร, แผนการ�
 - [วิธีเพิ่มหน้ากระดาษ PostScript ใน Java – คู่มือที่ราบรื่นด้วย Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 
 ทรัพยากรเพิ่มเติม: [PostScript Conversion](./postscript-conversion/), [XPS Conversion](./xps-conversion/), [Java Document Creation](./document-creation/), [EPS Manipulation in Java](./manipulation-eps/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

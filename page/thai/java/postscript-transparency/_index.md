@@ -47,10 +47,6 @@ url: /th/java/postscript-transparency/
 weight: 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทเรียนการทำให้โปร่งใสด้วย Aspose.Page: การเพิ่มความโปร่งใสใน Java PostScript
 
 ในบทเรียนนี้คุณจะได้เรียนรู้วิธี **สร้างความโปร่งใสแบบเทียมใน Java** ด้วย Aspose.Page คุณจะได้เห็นสองวิธีการที่ใช้งานได้จริง: การฝังภาพ PNG ที่มีช่องอัลฟาแบบจริงและการจำลองความทึบเมื่อไม่มีช่องอัลฟา ในตอนท้ายคุณจะสามารถสร้างไฟล์ PostScript และ PDF ที่มีสีสันสดใส ดูเรียบหรูและเป็นมืออาชีพได้
@@ -133,11 +129,3 @@ A: เยี่ยมชมเอกสาร Aspose.Page for Java และค�
 - [สร้างการไล่สีรัศมีใน PostScript ด้วย Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [สร้างลวดลายเทกซ์เจอร์ใน PostScript ด้วย Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [แปลง PS เป็น PNG ด้วย Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

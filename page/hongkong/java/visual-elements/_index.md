@@ -8,10 +8,6 @@ url: /zh-hant/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Visual Brush 添加格線
 
 ## 簡介
@@ -76,13 +72,6 @@ weight: 41
 ## 視覺元素 - Java 教學
 ### [在 Java 中使用 Visual Brush 添加格線](./add-grid/)
 提升 Java 文件的視覺效果，使用 Aspose.Page！一步步學會使用 Visual Brush 添加格線，輕鬆提升應用程式的吸引力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常見問題
 

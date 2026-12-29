@@ -9,10 +9,6 @@ url: /ar/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مستطيل تدرج خطي إلى PostScript (PS) باستخدام Aspose.Page
 
 ## المقدمة
@@ -166,10 +162,3 @@ using (Stream outPsStream = new FileStream(dataDir + "HorizontalGradient_outPS.p
 **آخر تحديث:** 2026-02-25  
 **تم الاختبار مع:** Aspose.Page 24.10 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

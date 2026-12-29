@@ -48,10 +48,6 @@ url: /de/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen horizontalen Farbverlauf in Java PostScript mit Linear Gradient Paint hinzufügt
 
 ## Einführung
@@ -182,10 +178,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [PostScript-Farbverlauf in Java erstellen – Vertikalen Farbverlauf hinzufügen](/page/java/postscript-gradient-addition/vertical/)
 - [Wie man einen Farbverlauf hinzufügt: Diagonaler Farbverlauf in Java PostScript mit Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [PostScript-Farbverlauf erstellen – Radialer Farbverlauf in Java](/page/java/postscript-gradient-addition/radial1/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

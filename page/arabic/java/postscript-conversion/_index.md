@@ -50,10 +50,6 @@ url: /ar/java/postscript-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل - PostScript
 
 ## مقدمة
@@ -68,13 +64,13 @@ weight: 21
 - **هل يمكنني معالجة ملفات متعددة في آن واحد؟** نعم—قم بالتكرار عبر مجلد وتطبيق نفس استدعاءات التحويل على كل مستند.
 
 ### دروس مفيدة
-### [تحويل PostScript إلى صورة في جافا]({{< relref "to-image/_index.md" >}})
+### [تحويل PostScript إلى صورة في جافا](to-image/)
 تعلم كيفية عرض صفحة PostScript كصورة PNG أو JPEG باستخدام فئات `Document` و `ImageSaveOptions` في Aspose.Page.
 
-### [تحويل PostScript إلى PDF في جافا]({{< relref "to-pdf/_index.md" >}})
+### [تحويل PostScript إلى PDF في جافا](to-pdf/)
 إرشادات خطوة بخطوة لتصدير مستند PostScript كامل إلى PDF مع الحفاظ على الرسومات المتجهة والخطوط.
 
-### [حفظ الصورة كـ EPS في جافا]({{< relref "save-image-as-eps/_index.md" >}})
+### [حفظ الصورة كـ EPS في جافا](save-image-as-eps/)
 دليل لتحويل الصور أو الصفحات المرسومة إلى ملفات EPS قابلة للتوسيع للطباعة عالية الدقة.
 
 ## ما هو asp page conversion java؟
@@ -134,13 +130,13 @@ Aspose.Page تدعم تحويل **أكثر من 30 ميزة على مستوى ا
 
 ## دروس التحويل - postScript
 
-### [تحويل PostScript إلى صورة في جافا]({{< relref "to-image/_index.md" >}})
+### [تحويل PostScript إلى صورة في جافا](to-image/)
 اكتشف دليلًا شاملًا حول تحويل PostScript إلى صور في جافا باستخدام Aspose.Page. دليل خطوة بخطوة، أسئلة شائعة، ومتطلبات أساسية مضمونة.
 
-### [تحويل PostScript إلى PDF في جافا]({{< relref "to-pdf/_index.md" >}})
+### [تحويل PostScript إلى PDF في جافا](to-pdf/)
 حوّل PostScript إلى PDF في جافا بسهولة باستخدام Aspose.Page. اتبع دليلنا خطوة بخطوة للتكامل السلس. حمّل Aspose.Page الآن!
 
-### [حفظ الصورة كـ EPS في جافا]({{< relref "save-image-as-eps/_index.md" >}})
+### [حفظ الصورة كـ EPS في جافا](save-image-as-eps/)
 استكشف قوة Aspose.Page لجافا في حفظ الصور كـ EPS بسهولة. عزّز قدراتك الرسومية والطباعة بهذه المكتبة المتعددة الاستخدامات.
 
 في الختام، تمكّن دروس Aspose.Page لجافا حول تحويل PostScript المطورين من رفع مهارات معالجة المستندات إلى مستويات جديدة. استكشف هذه الأدلة، واكتشف التكامل السلس، والأسئلة المتكررة، والمتطلبات الأساسية التي تجعل Aspose.Page محرك تغيير في عالم برمجة جافا. ارتق بقدراتك اليوم!
@@ -150,11 +146,6 @@ Aspose.Page تدعم تحويل **أكثر من 30 ميزة على مستوى ا
 **آخر تحديث:** 2026-10-20  
 **تم الاختبار مع:** Aspose.Page for Java 24.11  
 **المؤلف:** Aspose  
-
-
-
-
-
 
 ```java
 import com.aspose.page.Document;
@@ -185,11 +176,3 @@ public class ConvertPsToImage {
 - [كيفية تحويل PostScript إلى PDF باستخدام Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [تحويل PS إلى PNG باستخدام Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
 - [كيفية ضبط حجم صفحة A4 وإنشاء PostScript في جافا باستخدام Aspose.Page](/page/java/document-creation/postscript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

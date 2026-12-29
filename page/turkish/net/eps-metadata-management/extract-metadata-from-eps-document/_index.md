@@ -54,10 +54,6 @@ url: /tr/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile EPS Belgesinden Metaveriyi Çıkarın
 
 ## Giriş
@@ -228,15 +224,8 @@ C: Evet, kütüphane .NET Core 3.1, .NET 5, .NET 6 ve sonraki sürümler
 **Test Edilen:** Aspose.Page for .NET 24.10  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Page for .NET ile EPS Belgesine Metaveri Ekle](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET ile Ad Alanı Ekle](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [Aspose.Page for .NET ile Basit Özellikler Ekle](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

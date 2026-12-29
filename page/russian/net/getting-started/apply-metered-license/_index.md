@@ -11,10 +11,6 @@ url: /ru/net/getting-started/apply-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование EPS в PNG и применение лицензии с измерением в Aspose.Page для .NET
 
 ## Введение
@@ -146,10 +142,3 @@ using (FileStream fos = File.OpenWrite(dataDir + "eps_out.png"))
 **Последнее обновление:** 28.01.2026
 **Протестировано с:** Aspose.Page 24.12 для .NET
 **Автор:** Aspose 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

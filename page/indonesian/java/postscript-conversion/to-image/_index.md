@@ -50,10 +50,6 @@ url: /id/java/postscript-conversion/to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PS ke PNG dengan Aspose.Page Java API
 
 ## Pendahuluan
@@ -214,11 +210,3 @@ Anda kini memiliki resep lengkap dan siap produksi untuk **mengonversi ps ke png
 - [Cara Mengonversi PostScript ke PDF Menggunakan Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Mengonversi PostScript ke Gambar, PDF & EPS dengan Aspose.Page untuk Java](/page/java/postscript-conversion/)
 - [Cara Menambahkan Halaman PostScript di Java – Panduan Tanpa Hambatan dengan Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

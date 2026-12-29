@@ -50,10 +50,6 @@ url: /cs/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak škálovat obdélník pomocí Aspose.Page pro Java
 
 ## Úvod
@@ -212,11 +208,3 @@ A: Yes—set the appropriate rendering options in `PsSaveOptions` to enable anti
 - [Jak nakreslit obdélník v Java PostScript pomocí Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Vytvořit radiální gradient v PostScript pomocí Aspose.Page pro Java](/page/java/postscript-gradient-addition/)
 - [Manipulace se stránkou PostScript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

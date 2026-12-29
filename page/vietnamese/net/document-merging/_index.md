@@ -59,10 +59,6 @@ url: /vi/net/document-merging/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hợp nhất Tài liệu
 
 **Aspose.Page for .NET** là một thư viện .NET cung cấp hỗ trợ gốc cho các định dạng XPS và PDF, cho phép chuyển đổi và hợp nhất tài liệu với độ chính xác cao.  
@@ -168,15 +164,8 @@ A: Aspose cung cấp bản dùng thử miễn phí để đánh giá và các m�
 **Kiểm tra với:** Aspose.Page 24.12 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Hợp nhất tài liệu XPS thành PDF với Aspose.Page cho .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Tạo tài liệu XPS với Aspose.Page cho .NET](/page/net/document-creation/create-xps-document/)
 - [Chỉnh sửa tài liệu XPS với Aspose.Page cho .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

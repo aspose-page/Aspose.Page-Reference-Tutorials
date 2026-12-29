@@ -70,10 +70,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PostScript sang PDF trong Java bằng Aspose.Page
 
 ## Giới thiệu
@@ -274,10 +270,3 @@ A: Aspose cung cấp giấy phép vĩnh viễn, các gói thuê bao và giấy p
 - [Cách Thêm Trang PostScript trong Java – Hướng dẫn liền mạch với Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 
 Tài nguyên bổ sung: [Chuyển đổi PostScript](./postscript-conversion/), [Chuyển đổi XPS](./xps-conversion/), [Tạo tài liệu Java](./document-creation/), [Thao tác EPS trong Java](./manipulation-eps/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

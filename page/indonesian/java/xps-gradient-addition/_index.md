@@ -40,10 +40,6 @@ url: /id/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Aspose Page XPS – Penambahan Gradien
 
 ## Pendahuluan
@@ -125,10 +121,3 @@ A: Gradien berbasis vektor, sehingga menambah ukuran file minimal dan merender d
 - [Cara Menambahkan Gambar ke Dokumen Java XPS – Panduan Sederhana dengan Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Penambahan Teks Java XPS - Tutorial Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - Tutorial Menambahkan Halaman ke XPS](/page/java/xps-page-manipulation/add-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

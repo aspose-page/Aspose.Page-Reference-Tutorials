@@ -74,10 +74,6 @@ url: /zh/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 交叉线图案 - PostScript
 
 ## 介绍
@@ -165,11 +161,3 @@ A: 您可以先将文档渲染为 PDF 或图像格式；视觉效果将保持一
 - [在 Java 中生成 PostScript 文件 – 使用 Aspose.Page 的 Java 文档创建](/page/java/document-creation/)
 - [使用 Aspose.Page 在 Java PostScript 中添加交叉线图案](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [使用 Aspose.Page for Java 在 PostScript 中创建纹理图案](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

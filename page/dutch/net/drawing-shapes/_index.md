@@ -58,10 +58,6 @@ url: /nl/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Vormen tekenen
 
 ## Introductie
@@ -159,11 +155,3 @@ Verbeter documentcreatie met Aspose.Page voor .NET. Leer in deze stap‑voor‑s
 - [Hoe maak je een PostScript‑document met Aspose.Page voor .NET](/page/net/document-creation/create-postscript-document/)
 - [Voeg diagonale gradient toe aan PostScript (PS) met Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Sla PostScript‑bestand op met Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

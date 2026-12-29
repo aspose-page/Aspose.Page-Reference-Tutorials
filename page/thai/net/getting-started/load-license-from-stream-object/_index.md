@@ -9,10 +9,6 @@ url: /th/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดใบอนุญาตจากอ็อบเจ็กต์ Stream ด้วย Aspose.Page สำหรับ .NET
 
 ## Introduction
@@ -137,10 +133,3 @@ Console.WriteLine("License set successfully.");
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

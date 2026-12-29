@@ -10,10 +10,6 @@ url: /pt/net/page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar página postscript .net – Manipulação de Página
 
 ## Introdução
@@ -56,13 +52,6 @@ Aprimore suas aplicações .NET aprendendo como adicionar páginas a documentos 
 
 ### [Remove Page from XPS Document with Aspose.Page for .NET](./remove-page-from-xps-document/)
 Explore um tutorial abrangente sobre remoção de páginas de documentos XPS usando Aspose.Page para .NET. Aprenda o processo passo a passo, pré‑requisitos e FAQs para manipulação fluida de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Perguntas Frequentes
 

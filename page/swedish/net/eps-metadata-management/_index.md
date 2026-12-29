@@ -20,10 +20,6 @@ url: /sv/net/eps-metadata-management/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspas e.page eps metadata – EPS-metadatahantering
 
 ## Introduktion
@@ -98,14 +94,8 @@ Förbättra EPS-dokumentorganisationen med Aspose.Page for .NET. Lägg till meta
 **Testad med:** Aspose.Page 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Lägg till metadata i EPS-dokument med Aspose.Page for .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Extrahera metadata från EPS-dokument med Aspose.Page for .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Lägg till enkla egenskaper med Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

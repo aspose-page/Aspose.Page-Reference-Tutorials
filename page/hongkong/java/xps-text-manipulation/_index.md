@@ -40,10 +40,6 @@ url: /zh-hant/java/xps-text-manipulation/
 weight: 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS 教程 – 文字操作
 
 您是否已準備好發揮 Java XPS 文件的全部潛能？本 **aspose page xps tutorial** 將引導您了解如何在 XPS 檔案中新增、樣式化與管理文字，使用 Aspose.Page for Java。完成後，您將能快速且自信地提升文件品質。
@@ -116,15 +112,8 @@ Aspose.Page for Java 讓開發者輕鬆操作 XPS 文件。無論您是資深開
 **Tested With:** Aspose.Page for Java 24.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Aspose.Page 新增影像 XPS – 影像操作教學](/page/java/xps-image-manipulation/)
 - [Aspose.Page Java - 新增頁面至 XPS 教學](/page/java/xps-page-manipulation/add-page/)
 - [使用 Aspose.Page Java 將 XPS 轉換為 PDF](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

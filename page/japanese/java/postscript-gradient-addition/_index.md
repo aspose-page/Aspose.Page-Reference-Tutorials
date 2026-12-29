@@ -8,10 +8,6 @@ url: /ja/java/postscript-gradient-addition/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ラジアルグラデーションの作成方法 – PostScriptでのグラデーション追加
 
 ## はじめに
@@ -122,10 +118,3 @@ A: Aspose は永久ライセンスとサブスクリプションライセンス�
 **最終更新日:** 2026-02-10  
 **テスト環境:** Aspose.Page for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

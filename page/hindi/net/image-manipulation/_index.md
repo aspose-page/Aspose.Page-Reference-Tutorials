@@ -9,10 +9,6 @@ url: /hi/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ EPS इमेजेज को क्रॉप कैसे करें
 
 ## परिचय
@@ -78,10 +74,3 @@ A: हाँ, आप एक डायरेक्टरी में लूप �
 **अंतिम अपडेट:** 2026-02-28  
 **परीक्षण किया गया:** Aspose.Page for .NET 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

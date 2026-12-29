@@ -58,10 +58,6 @@ url: /hi/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – आकृतियों का चित्रण
 
 ## परिचय
@@ -161,11 +157,3 @@ A: हाँ, दोनों PS और XPS API में ग्रेडिए�
 - [Aspose.Page for .NET के साथ PostScript दस्तावेज़ कैसे बनाएं](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page .NET के साथ PostScript (PS) में डायगोनल ग्रेडिएंट जोड़ें](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Aspose.Page Transformations (.NET) के साथ PostScript फ़ाइल सहेजें](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

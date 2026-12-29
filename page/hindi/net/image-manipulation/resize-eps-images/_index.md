@@ -9,10 +9,6 @@ url: /hi/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ EPS इमेजेज़ को रिसाइज़ कैसे करें
 
 ## परिचय
@@ -212,10 +208,3 @@ A5: समुदाय से जुड़ने और सहायता प�
 **अंतिम अपडेट:** 2026-03-03  
 **टेस्ट किया गया संस्करण:** Aspose.Page 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

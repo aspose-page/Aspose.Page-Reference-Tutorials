@@ -9,10 +9,6 @@ url: /ar/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة شبكة باستخدام فرشاة بصرية في Java
 
 ## المقدمة
@@ -136,13 +132,6 @@ doc.save(dataDir + "AddGrid_out.xps");
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Page؟
 احصل على [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) لأغراض الاختبار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

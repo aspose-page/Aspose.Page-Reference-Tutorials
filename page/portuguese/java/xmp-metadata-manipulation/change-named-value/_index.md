@@ -56,10 +56,6 @@ url: /pt/java/xmp-metadata-manipulation/change-named-value/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como editar XMP – Alterar Valor Nomeado em XMP usando Java
 
 Nos fluxos de trabalho modernos de documentos, **Aspose.Page for Java** facilita a leitura, edição e gravação de metadados XMP dentro de arquivos EPS. **Este tutorial mostra como editar metadados XMP** em documentos EPS usando a API Aspose.Page, para que você possa manter as informações do seu documento precisas, pesquisáveis e em conformidade com os padrões da indústria. Seja atualizando dimensões da página, informações do autor ou tags personalizadas, os passos abaixo orientam o processo em Java.
@@ -199,11 +195,3 @@ R: Para comprar Aspose.Page for Java, visite a [página de compra](https://purch
 - [Como ler metadados XMP usando Java – Guia Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [Tutorial Aspose Page Java – Adicionar metadados XMP a arquivos EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page modificar xmp – Alterar valores em XMP usando Java](/page/java/xmp-metadata-manipulation/change-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

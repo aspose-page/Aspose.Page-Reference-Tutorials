@@ -44,10 +44,6 @@ url: /id/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memotong PS dan Mengubah XPS – Manipulasi Kanvas
 
 ## Pendahuluan
@@ -145,15 +141,8 @@ A: Untuk file PS/XPS yang besar, proses halaman secara individual dan lepaskan s
 **Diuji Dengan:** Aspose.Page for .NET 24.11  
 **Penulis:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Memotong XPS dengan Aspose.Page untuk .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Simpan file PostScript dengan Transformasi Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Cara Mengubah XPS dengan Aspose.Page untuk .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

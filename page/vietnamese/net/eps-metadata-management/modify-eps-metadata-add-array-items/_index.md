@@ -71,10 +71,6 @@ url: /vi/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các mục mảng với siêu dữ liệu EPS của Aspose.Page trong .NET
 
 ## Giới thiệu
@@ -202,11 +198,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Thay đổi các mục mảng với Aspose.Page cho .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [Thêm thuộc tính đơn giản với Aspose.Page cho .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Thêm không gian tên với Aspose.Page cho .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

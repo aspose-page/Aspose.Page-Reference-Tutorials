@@ -9,10 +9,6 @@ url: /th/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร Visual Brush
 
 ## บทนำ
@@ -86,10 +82,3 @@ Aspose.Page สำหรับ .NET ไม่ได้เป็นเพีย�
 **อัปเดตล่าสุด:** 2026-03-29  
 **ทดสอบกับ:** Aspose.Page 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

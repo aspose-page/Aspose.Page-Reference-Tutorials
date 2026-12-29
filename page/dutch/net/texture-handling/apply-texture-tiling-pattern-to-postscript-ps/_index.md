@@ -10,10 +10,6 @@ url: /nl/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PostScript .NET‑document met textuur‑tegelpatroon
 
 ## Hoe maak je een PostScript‑document .NET met textuur‑tegelpatroon
@@ -175,10 +171,3 @@ Je weet nu hoe je een **PostScript‑document .NET** maakt en een textuur‑tege
 **Laatst bijgewerkt:** 2026-03-26  
 **Getest met:** Aspose.Page 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

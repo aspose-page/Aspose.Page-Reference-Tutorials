@@ -44,10 +44,6 @@ url: /ja/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでベクトルリサイズ EPS ファイルを Aspose.Page で行う方法
 
 ## はじめに
@@ -179,10 +175,3 @@ A: はい、ドキュメント **[Aspose.Page Java API reference](https://refere
 - [Aspose.Page を使用した EPS のリサイズ – Java EPS 操作](/page/java/manipulation-eps/)
 - [Java で EPS ファイルをトリミングする方法 – Aspose.Page ガイド](/page/java/manipulation-eps/crop/)
 - [Aspose.Page for Java で矩形をスケーリングする方法](/page/java/page-manipulation/transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

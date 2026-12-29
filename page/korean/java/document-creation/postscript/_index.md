@@ -125,10 +125,6 @@ url: /ko/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 A4 크기로 PostScript 파일 만드는 방법
 
 ## 소개
@@ -277,10 +273,3 @@ A: 물론입니다—Step 6에서 `multiPaged`를 `true`로 설정하고 각 �
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

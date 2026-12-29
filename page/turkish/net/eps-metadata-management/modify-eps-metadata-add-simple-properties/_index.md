@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile Basit Özellikler Ekleme
 
 ## giriiş
@@ -126,9 +122,3 @@ Cevap3: Aspose.Page for .NET, tamsayılar, tarihler, çiftler ve dizeler dahil o
 ### S5: Aspose.Page for .NET'in ücretsiz deneme sürümü mevcut mu?
 
  C5: Evet, ücretsiz deneme sürümüne erişebilirsiniz[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

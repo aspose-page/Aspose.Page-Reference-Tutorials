@@ -9,11 +9,6 @@ url: /tr/java/xmp-metadata-manipulation/add-metadata/
 weight: 11
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP'yi Java ile Ekleyin
 
 ## Giriş
@@ -164,10 +159,3 @@ C: Kesinlikle – `xmp.put(key, value)` kullanarak yeni girişler ekleyebilir ve
 **Son Güncelleme:** 2026-03-08  
 **Test Edilen Sürüm:** Aspose.Page for Java 24.12 (en son)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

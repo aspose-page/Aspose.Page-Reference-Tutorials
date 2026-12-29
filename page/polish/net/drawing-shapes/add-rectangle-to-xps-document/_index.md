@@ -61,10 +61,6 @@ url: /pl/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument XPS .NET – Dodaj prostokąt za pomocą Aspose.Page
 
 ## Wprowadzenie
@@ -186,11 +182,3 @@ A: Odwiedź [forum Aspose.Page](https://forum.aspose.com/c/page/39), aby uzyska�
 - [Utwórz dokument XPS przy użyciu Aspose.Page dla .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Rysowanie kształtów](/page/net/drawing-shapes/)
 - [Dodaj tekst do dokumentu XPS przy użyciu Aspose.Page dla .NET](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

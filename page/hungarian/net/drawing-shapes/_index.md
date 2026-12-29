@@ -59,10 +59,6 @@ url: /hu/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Alakzatok rajzolása
 
 ## Bevezetés
@@ -162,11 +158,3 @@ Fejleszd a dokumentumkészítést az Aspose.Page .NET segítségével. Tanuld me
 - [Hogyan hozzunk létre PostScript dokumentumot az Aspose.Page .NET használatával](/page/net/document-creation/create-postscript-document/)
 - [Átlós gradient hozzáadása PostScript (PS) fájlhoz az Aspose.Page .NET használatával](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [PostScript fájl mentése Aspose.Page átalakításokkal (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ url: /zh-hant/net/eps-metadata-management/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspas e.page eps metadata – EPS 中繼資料管理
 
 ## 介紹
@@ -98,14 +94,8 @@ weight: 36
 **測試版本:** Aspose.Page 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Page for .NET 為 EPS 文件新增中繼資料](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [使用 Aspose.Page for .NET 從 EPS 文件擷取中繼資料](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [使用 Aspose.Page for .NET 新增簡單屬性](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

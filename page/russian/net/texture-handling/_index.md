@@ -10,10 +10,6 @@ url: /ru/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать мозаичный фон – Обработка текстур
 
 ## Введение
@@ -99,13 +95,6 @@ A: Используйте PNG‑изображения с альфа‑кана�
 ## Руководства по работе с текстурами
 ### [Применить текстурный мозаичный узор к PostScript (PS) с Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Улучшите свои PostScript (PS) документы с помощью текстурных мозаичных узоров, используя Aspose.Page for .NET. Следуйте нашему пошаговому руководству для творческого подхода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

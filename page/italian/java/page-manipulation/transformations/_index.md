@@ -52,10 +52,6 @@ url: /it/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ridimensionare un rettangolo con Aspose.Page per Java
 
 ## Introduzione
@@ -215,11 +211,3 @@ Visita il [forum Aspose.Page per Java](https://forum.aspose.com/c/page/39) per d
 - [Come disegnare un rettangolo in Java PostScript con Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Crea gradiente radiale in PostScript con Aspose.Page per Java](/page/java/postscript-gradient-addition/)
 - [Manipolazione di pagine PostScript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /hi/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रैडियल ग्रेडिएंट एलिप्स जोड़ें Aspose.Page के साथ
 
 ## परिचय
@@ -155,10 +151,3 @@ A: हाँ, अन्य डेवलपर्स के साथ जुड�
 **अंतिम अपडेट:** 2026-04-24  
 **परीक्षित संस्करण:** Aspose.Page for Java 24.11 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

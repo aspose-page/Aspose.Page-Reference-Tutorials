@@ -44,10 +44,6 @@ url: /vi/java/postscript-transparency/show-pseudo-transparency/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript giả trong suốt với Aspose.Page
 
 ## Giới thiệu
@@ -189,11 +185,3 @@ A: Truy cập **[Aspose.Page Forum](https://forum.aspose.com/c/page/39)**.
 - [Tạo Gradient Hình Tròn trong PostScript với Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Tạo Mẫu Kết Cấu trong PostScript với Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Cách Chuyển Đổi PostScript sang PDF bằng Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

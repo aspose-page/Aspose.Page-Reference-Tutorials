@@ -90,10 +90,6 @@ url: /cs/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření postscript gradientu v Javě – vertikální gradient
 
 ## Úvod
@@ -258,11 +254,3 @@ A: Vypočítejte rozměry obdélníku za běhu a předávejte tyto hodnoty jak d
 - [Vytvořit radiální gradient v PostScriptu s Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Jak převést PostScript na PDF pomocí Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Tutorial průhlednosti – Přidat průhlednost v Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

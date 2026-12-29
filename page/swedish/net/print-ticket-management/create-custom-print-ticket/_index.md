@@ -10,10 +10,6 @@ url: /sv/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till biljett: Skapa anpassad utskriftsbiljett med Aspose.Page för .NET
 
 ## Introduction
@@ -127,13 +123,6 @@ A: Utforska [dokumentationen](https://reference.aspose.com/page/net/) för exemp
 ## Conclusion
 
 Vi har gått igenom **how to add ticket**‑stöd för ett XPS‑dokument med Aspose.Page för .NET. Genom att följa dessa steg kan du bädda in rika utskriftsinstruktioner direkt i dina filer, vilket ger dig full kontroll över utskriftsflödet från dina .NET‑applikationer. Känn dig fri att experimentera med ytterligare biljettinställningar för att matcha din specifika utskriftsmiljö.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -9,10 +9,6 @@ url: /tr/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Görsel Fırça ile Izgara Nasıl Eklenir
 
 ## Giriş
@@ -77,13 +73,6 @@ Son olarak, belgeyi istediğiniz formatta (ör. PDF) kaydedin. Izgara, daha sonr
 ## Görsel Öğeler - Java Öğreticileri
 ### [Java'da Visual Brush ile Izgara Ekle](./add-grid/)
 Aspose.Page ile Java belge görsellerini geliştirin! Visual Brush kullanarak adım‑adım ızgara eklemeyi öğrenin. Uygulamanızın çekiciliğini zahmetsizce artırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Sıkça Sorulan Sorular
 

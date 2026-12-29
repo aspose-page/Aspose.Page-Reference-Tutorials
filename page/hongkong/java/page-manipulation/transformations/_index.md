@@ -50,10 +50,6 @@ url: /zh-hant/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for Java 縮放矩形
 
 ## 簡介
@@ -209,11 +205,3 @@ A: 支援——在 `PsSaveOptions` 中設定相應的渲染選項即可啟用抗
 - [如何在 Java PostScript 中使用 Aspose.Page 繪製矩形](/page/java/postscript-shapes/add-rectangle/)
 - [在 PostScript 中使用 Aspose.Page for Java 建立徑向漸層](/page/java/postscript-gradient-addition/)
 - [PostScript 頁面操作](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

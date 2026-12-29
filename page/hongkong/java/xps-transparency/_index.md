@@ -61,10 +61,6 @@ url: /zh-hant/java/xps-transparency/
 weight: 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透明度 - XPS
 
 ## 介紹
@@ -171,9 +167,3 @@ A: 目前（截至 2026 年）的最新穩定版完整支援透明度功能。�
 - [使用 Aspose.Page 在 Java XPS 中設定不透明遮罩](/page/java/xps-transparency/set-opacity-mask/)
 - [如何在 Java XPS 文件中加入影像 – Aspose.Page 簡易指南](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - 新增頁面至 XPS 教程](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

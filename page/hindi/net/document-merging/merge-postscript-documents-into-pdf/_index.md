@@ -77,10 +77,6 @@ url: /hi/net/document-merging/merge-postscript-documents-into-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पोस्टस्क्रिप्ट से पीडीएफ बनाएं – Aspose.Page for .NET के साथ दस्तावेज़ों को मिलाएँ
 
 ## परिचय
@@ -227,10 +223,3 @@ A: एक अस्थायी लाइसेंस प्राप्त क�
 - [Aspose.Page for .NET का उपयोग करके PostScript को PDF में कैसे बदलें](/page/net/)
 - [Aspose.Page for .NET का उपयोग करके PostScript दस्तावेज़ में पेज कैसे जोड़ें](/page/net/page-manipulation/)
 - [Aspose.Page for .NET के साथ XPS को PDF में बदलें](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

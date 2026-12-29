@@ -8,10 +8,6 @@ url: /zh-hant/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 裁剪 EPS 圖像
 
 ## 介紹
@@ -77,10 +73,3 @@ Aspose.Page for .NET 確保每個維度的精確度。無論您使用點、英�
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

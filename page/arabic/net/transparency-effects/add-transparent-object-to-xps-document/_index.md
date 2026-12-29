@@ -9,10 +9,6 @@ url: /ar/net/transparency-effects/add-transparent-object-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير XPS إلى PDF – إضافة كائن شفاف باستخدام Aspose.Page
 
 ## المقدمة
@@ -179,8 +175,3 @@ A7: نعم، يمكنك تكرار مجموعة من ملفات XPS واستدع
 **آخر تحديث:** 2026-03-29  
 **تم الاختبار مع:** Aspose.Page 24.12 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

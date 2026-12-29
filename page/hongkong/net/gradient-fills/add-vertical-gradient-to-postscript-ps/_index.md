@@ -8,13 +8,6 @@ url: /zh-hant/net/gradient-fills/add-vertical-gradient-to-postscript-ps/
 weight: 14
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# 線性漸層筆刷 – 使用 Aspose.Page 為 PostScript (PS) 新增垂直漸層
 
 ## 介紹
@@ -182,10 +175,3 @@ A：當然有！前往 [Aspose.Page forum](https://forum.aspose.com/c/page/39) �
 **最後更新：** 2026-02-25  
 **測試環境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /zh/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java PostScript 中使用线性渐变画笔添加水平渐变
 
 ## 介绍
@@ -180,11 +176,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [在 Java 中创建 PostScript 渐变 – 添加垂直渐变](/page/java/postscript-gradient-addition/vertical/)
 - [如何在 Java PostScript 中使用 Aspose.Page Java 添加渐变：对角线渐变](/page/java/postscript-gradient-addition/diagonal/)
 - [创建 PostScript 渐变 – Java 中的径向渐变](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ url: /tr/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PS'yi Kırpma ve XPS'yi Dönüştürme – Kanvas Manipülasyonu
 
 ## Giriş
@@ -144,15 +140,8 @@ C: Büyük PS/XPS dosyaları için sayfaları tek tek işleyin ve her sayfadan s
 **Test Edilen:** Aspose.Page for .NET 24.11  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Page for .NET ile XPS Kırpma](/page/net/canvas-manipulation/clippingxps/)
 - [Aspose.Page Transformations (.NET) ile PostScript dosyasını kaydetme](/page/net/canvas-manipulation/transformationsps/)
 - [Aspose.Page for .NET ile XPS Dönüştürme](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

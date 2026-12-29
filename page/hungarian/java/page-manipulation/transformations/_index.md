@@ -53,10 +53,6 @@ url: /hu/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezzenek téglalapot az Aspose.Page for Java segítségével
 
 ## Bevezetés
@@ -214,11 +210,3 @@ A: Igen—állítsd be a megfelelő renderelési beállításokat a `PsSaveOptio
 - [Hogyan rajzoljunk téglalapot Java PostScript-ben az Aspose.Page segítségével](/page/java/postscript-shapes/add-rectangle/)
 - [Hogyan hozzunk létre radiális gradientet PostScript-ben az Aspose.Page for Java segítségével](/page/java/postscript-gradient-addition/)
 - [PostScript oldal manipuláció](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

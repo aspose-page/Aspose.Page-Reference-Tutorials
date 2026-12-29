@@ -80,10 +80,6 @@ url: /tr/java/xmp-metadata-manipulation/add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak XMP meta verisine adlandırılmış değer ekleme
 
 ## Giriş
@@ -223,11 +219,3 @@ Bu rehberde **Aspose.Page for Java** kullanarak **EPS dosyalarında XMP meta ver
 - [How to Add XMP Namespace in EPS Files Using Aspose.Page – Java Tutorial](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Add XMP Metadata to EPS Files Using Java](/page/java/xmp-metadata-manipulation/add-simple-properties/)
 - [Read XMP using Aspose.Page – Java Guide](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

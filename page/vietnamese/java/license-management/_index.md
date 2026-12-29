@@ -66,10 +66,6 @@ url: /vi/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt giấy phép Aspose.Page Java cho chuyển đổi aspose.page xps
 
 ## Cách đặt giấy phép – giới thiệu
@@ -164,10 +160,10 @@ Khi giấy phép đã hoạt động, Aspose tự động truyền dữ liệu s
 
 Bằng cách nắm vững **cách đặt giấy phép cho Aspose.Page Java** và sau đó **chuyển đổi XPS sang PDF**, bạn mở ra một cách mạnh mẽ, linh hoạt và tiết kiệm chi phí để xử lý tài liệu trong Java. Thực hiện các bước trên, theo dõi việc sử dụng, và bạn sẽ sẵn sàng mở rộng ứng dụng mà không lo lắng về các ràng buộc về giấy phép.
 
-Sẵn sàng bắt đầu? {{< relref "set-metered-license/_index.md" >}} và chứng kiến sự chuyển đổi trong hành trình phát triển Java của bạn. Chúc lập trình vui vẻ!
+Sẵn sàng bắt đầu? set-metered-license/ và chứng kiến sự chuyển đổi trong hành trình phát triển Java của bạn. Chúc lập trình vui vẻ!
 
 ## Các hướng dẫn quản lý giấy phép
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 Khám phá sự tích hợp liền mạch của Aspose.Page với Java. Thiết lập giấy phép đo lường một cách dễ dàng và nâng cao khả năng xử lý tài liệu của bạn.
 
 ## Câu hỏi thường gặp
@@ -191,22 +187,8 @@ A: Đăng nhập vào tài khoản Aspose, chuyển đến phần **Licensing**,
 **Kiểm tra với:** Aspose.Page for Java 24.12  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
 ## Các hướng dẫn liên quan
 
 - [Chuyển đổi Aspose Page – Cách chuyển đổi XPS sang PDF trong Java](/page/java/xps-conversion/to-pdf/)
 - [Đặt giấy phép đo lường](/page/java/license-management/set-metered-license/)
 - [Cách nén PDF khi chuyển đổi XPS sang PDF trong Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

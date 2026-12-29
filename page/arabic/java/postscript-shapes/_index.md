@@ -9,10 +9,6 @@ url: /ar/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم مستطيل Java في PostScript باستخدام Aspose.Page
 
 ## المقدمة
@@ -149,10 +145,3 @@ weight: 34
 **آخر تحديث:** 2026-02-20  
 **تم الاختبار مع:** Aspose.Page 24.11 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

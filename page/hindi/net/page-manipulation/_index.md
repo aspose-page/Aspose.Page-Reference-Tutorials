@@ -10,16 +10,6 @@ url: /hi/net/page-manipulation/
 weight: 29
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add page postscript .net – पृष्ठ हेरफेर
 
 ## परिचय
@@ -62,13 +52,6 @@ Aspose.Page for .NET के साथ XPS दस्तावेज़ों म�
 
 ### [Aspose.Page for .NET के साथ XPS दस्तावेज़ से पृष्ठ हटाएँ](./remove-page-from-xps-document/)
 Aspose.Page for .NET का उपयोग करके XPS दस्तावेज़ों से पृष्ठ हटाने पर एक व्यापक ट्यूटोरियल का अन्वेषण करें। सहज दस्तावेज़ हेरफेर के लिए चरण‑दर‑चरण प्रक्रिया, पूर्वशर्तें और FAQs सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

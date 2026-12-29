@@ -82,10 +82,6 @@ url: /vi/java/license-management/set-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng chuyển đổi Aspose.Page eps sang png trong Java
 
 ## Giới thiệu
@@ -259,10 +255,3 @@ A: Có, cấu hình `ImageSaveOptions` (ví dụ, `options.setCompressionLevel(9
 - [Cách đặt giấy phép cho Aspose.Page Java API – Quản lý giấy phép](/page/java/license-management/)
 - [Chuyển đổi PS sang PNG với Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
 - [Thay đổi kích thước EPS bằng Aspose.Page – Manipulation EPS Java](/page/java/manipulation-eps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

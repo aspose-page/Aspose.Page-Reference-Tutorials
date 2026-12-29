@@ -9,11 +9,6 @@ url: /es/java/xps-gradient-addition/horizontal/
 weight: 11
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un degradado – Degradado horizontal en Java XPS
 
 ## Introducción
@@ -139,10 +134,3 @@ R: Sí, puede visitar el [foro de Aspose.Page](https://forum.aspose.com/c/page/3
 **Última actualización:** 2026-03-13  
 **Probado con:** Aspose.Page for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

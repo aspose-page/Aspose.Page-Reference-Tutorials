@@ -78,10 +78,6 @@ url: /id/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengisi elips dan mengatur warna cat dalam Java PostScript
 
 ## Pendahuluan
@@ -221,11 +217,3 @@ Aspose.Page untuk Java memudahkan **set paint color**, **fill ellipse**, dan **d
 - [Cara Menggambar Persegi Panjang di Java PostScript dengan Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Cara Menambahkan Teks Unicode di Java PostScript dengan Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Membuat Gradien Radial di PostScript dengan Aspose.Page untuk Java](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

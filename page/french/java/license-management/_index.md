@@ -67,10 +67,6 @@ url: /fr/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la licence Aspose.Page Java pour la conversion aspose.page xps
 
 ## Comment définir la licence – introduction
@@ -165,10 +161,10 @@ Une fois la licence active, Aspose transmet automatiquement les données d'utili
 
 En maîtrisant **comment définir une licence pour Aspose.Page Java** puis **convertir XPS en PDF**, vous débloquez une méthode puissante, flexible et rentable pour gérer le traitement de documents en Java. Suivez les étapes ci‑dessus, surveillez votre utilisation, et vous serez prêt à faire évoluer vos applications sans vous soucier des contraintes de licence.
 
-Prêt à commencer ? {{< relref "set-metered-license/_index.md" >}} et constatez la transformation dans votre parcours de développement Java. Bon codage !
+Prêt à commencer ? set-metered-license/ et constatez la transformation dans votre parcours de développement Java. Bon codage !
 
 ## Tutoriels de gestion de licence
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 Explorez l'intégration transparente d'Aspose.Page avec Java. Configurez des licences à compteurs sans effort et améliorez vos capacités de traitement de documents.
 
 ## Questions fréquemment posées
@@ -192,22 +188,8 @@ A : Connectez‑vous à votre compte Aspose, accédez à la section **Licensin
 **Testé avec**: Aspose.Page for Java 24.12  
 **Auteur**: Aspose  
 
-
-
-
-
-
-
-
 ## Tutoriels associés
 
 - [Conversion Aspose Page – Comment convertir XPS en PDF en Java](/page/java/xps-conversion/to-pdf/)
 - [Définir une licence à compteurs](/page/java/license-management/set-metered-license/)
 - [Comment compresser le PDF lors de la conversion de XPS en PDF en Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

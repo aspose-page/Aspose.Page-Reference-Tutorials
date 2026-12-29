@@ -44,10 +44,6 @@ url: /ru/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать документ PostScript с помощью Aspose.Page для .NET
 
 ## Введение
@@ -209,15 +205,8 @@ A7: Да, вы можете встраивать ICC‑профили через
 **Тестировано с:** Aspose.Page 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать документ postscript .net – Добавить прямоугольник с Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Добавить изображение в документ PostScript (PS) с Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Конвертировать PostScript в PDF с Aspose.Page для .NET](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

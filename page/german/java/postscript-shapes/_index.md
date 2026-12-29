@@ -10,12 +10,6 @@ url: /de/java/postscript-shapes/
 weight: 34
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Rechtecke in Java in PostScript mit Aspose.Page zeichnet
 
 ## Einführung
@@ -167,10 +161,3 @@ Entdecken Sie die Schritt‑für‑Schritt‑Anleitung zum Hinzufügen lebendige
 **Zuletzt aktualisiert:** 2026-02-20  
 **Getestet mit:** Aspose.Page 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

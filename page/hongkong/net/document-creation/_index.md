@@ -40,10 +40,6 @@ url: /zh-hant/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 編輯 XPS 檔案並使用 Aspose.Page for .NET 建立 XPS 文件
 
 ## 簡介
@@ -137,9 +133,3 @@ A: 函式庫能有效處理大型檔案；若文件極為龐大，建議使用�
 - [使用 Aspose.Page for .NET 建立 XPS 文件](/page/net/document-creation/create-xps-document/)
 - [使用 Aspose.Page for .NET 向 XPS 文件加入文字](/page/net/text-manipulation/add-text-to-xps-document/)
 - [如何使用 Aspose.Page for .NET 合併 XPS 文件](/page/net/document-merging/merge-xps-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

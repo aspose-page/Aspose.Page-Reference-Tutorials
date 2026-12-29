@@ -37,10 +37,6 @@ url: /fr/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document XPS – Édition inter‑documents
 
 ## Introduction
@@ -121,11 +117,3 @@ Explorez chaque tutoriel en détail et maîtrisez l’art de l’édition inter�
 - [Ajouter un clone de glyphe et changer la couleur avec Aspose.Page pour .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Ajouter un glyphe rempli d'image et une image étrangère avec Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Modifier un document XPS avec Aspose.Page pour .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

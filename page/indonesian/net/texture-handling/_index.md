@@ -10,10 +10,6 @@ url: /id/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat latar belakang berulang – Penanganan Tekstur
 
 ## Pendahuluan
@@ -99,13 +95,6 @@ Sebagai kesimpulan, Tutorial Penanganan Tekstur kami, yang berfokus pada penerap
 ## Tutorial Penanganan Tekstur
 ### [Terapkan Pola Pengulangan Tekstur ke PostScript (PS) dengan Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Tingkatkan dokumen PostScript (PS) Anda dengan pola pengulangan tekstur menggunakan Aspose.Page untuk .NET. Ikuti panduan langkah demi langkah kami untuk sentuhan kreatif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

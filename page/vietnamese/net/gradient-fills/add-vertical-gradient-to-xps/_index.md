@@ -9,11 +9,6 @@ url: /vi/net/gradient-fills/add-vertical-gradient-to-xps/
 weight: 15
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Gradient Dọc vào XPS với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -150,10 +145,3 @@ Bây giờ bạn đã biết cách **tạo tài liệu XPS**, **áp dụng gradi
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

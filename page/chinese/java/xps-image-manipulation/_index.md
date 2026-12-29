@@ -8,12 +8,6 @@ url: /zh/java/xps-image-manipulation/
 weight: 29
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page 添加图像 XPS – 图像处理教程
 
 ## 介绍
@@ -107,10 +101,3 @@ A: 当然。对不同的矩形或变换设置多次调用 `addImage` 即可。
 **最后更新:** 2026-03-16  
 **测试环境:** Aspose.Page for Java 24.12 (latest)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

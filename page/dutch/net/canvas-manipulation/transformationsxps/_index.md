@@ -81,10 +81,6 @@ url: /nl/net/canvas-manipulation/transformationsxps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe XPS te Transformeren met Aspose.Page voor .NET
 
 ## Introductie
@@ -298,10 +294,3 @@ A: Koop direct via de Aspose‑winkel: [Aspose.Page Buy](https://purchase.aspose
 - [Maak XPS‑document met Aspose.Page voor .NET](/page/net/document-creation/create-xps-document/)
 - [Hoe XPS te knippen met Aspose.Page voor .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Converteer XPS naar PDF met Aspose.Page voor .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

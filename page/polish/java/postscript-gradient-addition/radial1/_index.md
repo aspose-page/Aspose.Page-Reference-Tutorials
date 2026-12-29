@@ -80,10 +80,6 @@ url: /pl/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć gradient promienisty w Java PostScript przy użyciu Aspose.Page
 
 ## Wprowadzenie
@@ -238,11 +234,3 @@ Teraz wiesz **jak utworzyć gradient promienisty** w dokumencie Java PostScript 
 - [Wypełnij kształt gradientem: Przykład radialny Java PostScript](/page/java/postscript-gradient-addition/radial2/)
 - [Utwórz gradient PostScript w Java — Dodaj gradient pionowy](/page/java/postscript-gradient-addition/vertical/)
 - [Samouczek przezroczystości Aspose.Page — Dodaj przezroczystość w Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

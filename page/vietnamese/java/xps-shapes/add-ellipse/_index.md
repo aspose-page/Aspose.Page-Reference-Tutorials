@@ -14,10 +14,6 @@ url: /vi/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Hình Elip Đường Viền Gradient Tia với Aspose.Page
 
 ## Giới thiệu
@@ -154,10 +150,3 @@ A: Có, tham gia [diễn đàn cộng đồng Aspose.Page](https://forum.aspose.
 **Cập nhật lần cuối:** 2026-04-24  
 **Đã kiểm tra với:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

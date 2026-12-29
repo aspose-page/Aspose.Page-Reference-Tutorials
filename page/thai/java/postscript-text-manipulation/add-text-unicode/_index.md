@@ -52,10 +52,6 @@ url: /th/java/postscript-text-manipulation/add-text-unicode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มข้อความ Unicode ใน Java PostScript ด้วย Aspose.Page
 
 ## บทนำ
@@ -156,15 +152,8 @@ doc.save(dataDir + "AddEncodingText_out.xps");
 **Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีเพิ่มข้อความใน PostScript ด้วย Aspose.Page สำหรับ Java](/page/java/postscript-text-manipulation/)
 - [ตั้งค่าสีข้อความ Java ด้วย Aspose.Page – คู่มือการจัดการข้อความ](/page/java/postscript-text-manipulation/add-text/)
 - [เพิ่มหน้า PostScript Java – คู่มือครบวงจรด้วย Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

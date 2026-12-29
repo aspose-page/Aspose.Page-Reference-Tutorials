@@ -10,10 +10,6 @@ url: /fr/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un arrière-plan en mosaïque – Gestion des textures
 
 ## Introduction
@@ -99,13 +95,6 @@ En résumé, nos tutoriels sur la gestion des textures, axés sur l’applicatio
 ## Tutoriels sur la gestion des textures
 ### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Améliorez vos documents PostScript (PS) avec des motifs de mosaïque de texture en utilisant Aspose.Page for .NET. Suivez notre guide étape par étape pour une touche créative.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

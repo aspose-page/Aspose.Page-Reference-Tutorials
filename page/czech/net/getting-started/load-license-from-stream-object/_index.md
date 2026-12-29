@@ -10,10 +10,6 @@ url: /cs/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst licenci ze stream objektu s Aspise.Page pro .NET
 
 ## Úvod
@@ -138,10 +134,3 @@ A: Prozkoumejte různé licenční možnosti a upgradujte **[zde](https://purcha
 **Poslední aktualizace:** 2026-02-20  
 **Testováno s:** Aspose.Page 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

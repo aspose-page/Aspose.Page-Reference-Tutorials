@@ -11,10 +11,6 @@ url: /tr/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript'te Aspose.Page ile Dikdörtgen Çizme
 
 ## Giriş
@@ -143,10 +139,3 @@ Bu rehberde **dikdörtgen çizme** işlemini Java PostScript belgesinde nasıl g
 **Son Güncelleme:** 2026-02-18  
 **Test Edilen Versiyon:** Aspose.Page for Java 24.12 (en yeni)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

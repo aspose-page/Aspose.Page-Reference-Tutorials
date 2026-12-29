@@ -40,10 +40,6 @@ url: /nl/net/document-merging/merge-xps-documents-into-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer XPS naar PDF met Aspose.Page voor .NET
 
 ## Inleiding
@@ -212,13 +208,7 @@ U heeft nu een volledige, productie‑klare workflow om **XPS naar PDF** te conv
 **Getest met:** Aspose.Page 23.12 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [XPS‑document maken met Aspose.Page voor .NET](/page/net/document-creation/create-xps-document/)
 - [XPS‑document wijzigen met Aspose.Page voor .NET](/page/net/document-creation/modify-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

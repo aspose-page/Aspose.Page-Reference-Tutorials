@@ -7,10 +7,6 @@ weight: 20
 url: /zh-hant/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 入門
 
 ## 介紹
@@ -44,9 +40,3 @@ url: /zh-hant/net/getting-started/
 透過我們的逐步指南輕鬆保護您的 Aspose.Page for .NET 授權。釋放 .NET 應用程式中無縫頁面操作的全部潛力。
 ### [使用 Aspose.Page for .NET 的嵌入式資源設定許可證](./set-license-using-embedded-resource/)
 了解如何透過 Aspose.Page for .NET 使用嵌入式資源設定授權。確保合規性並釋放文件處理的全部潛力。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

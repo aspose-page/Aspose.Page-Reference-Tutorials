@@ -36,10 +36,6 @@ url: /es/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento XPS .NET – Añadir glifo rellenado con imagen e imagen externa con Aspose.Page
 
 ## Introducción
@@ -190,14 +186,8 @@ R5: Aspose.Page admite más de 25 formatos de imagen, procesa archivos de hasta 
 **Probado con:** Aspose.Page 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Crear documento XPS – Aspose.Page for .NET](/page/net/document-creation/)
 - [Añadir imagen a documento XPS con Aspose.Page for .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Añadir clon de glifo y cambiar color con Aspose.Page for .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

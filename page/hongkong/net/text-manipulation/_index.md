@@ -9,10 +9,6 @@ url: /zh-hant/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page 文字操作
 
 ## 簡介
@@ -70,13 +66,6 @@ Aspose.Page 的文字操作功能讓您能以程式方式放置字串、控制�
 
 ### [使用 Aspose.Page for .NET 向 XPS 文件新增文字](./add-text-to-xps-document/)
 探索使用 Aspose.Page for .NET 向 XPS 文件新增文字的逐步指南，輕鬆提升您的 .NET 專案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

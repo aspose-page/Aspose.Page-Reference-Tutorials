@@ -9,10 +9,6 @@ url: /cs/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat mřížku pomocí Visual Brush v Javě
 
 ## Introduction
@@ -136,13 +132,6 @@ Ano, můžete získat [free trial](https://releases.aspose.com/) a prozkoumat fu
 
 ### How can I obtain a temporary license for Aspose.Page?
 Získejte [temporary license](https://purchase.aspose.com/temporary-license/) pro testovací účely.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

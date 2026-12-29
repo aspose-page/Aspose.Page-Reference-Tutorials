@@ -14,10 +14,6 @@ url: /cs/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání elipsy s radiálním gradientem pomocí Aspose.Page
 
 ## Úvod
@@ -155,10 +151,3 @@ A: Ano, připojte se k [Aspose.Page community forum](https://forum.aspose.com/c/
 **Poslední aktualizace:** 2026-04-24  
 **Testováno s:** Aspose.Page for Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

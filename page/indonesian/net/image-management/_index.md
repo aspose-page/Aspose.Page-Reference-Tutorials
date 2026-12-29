@@ -10,10 +10,6 @@ url: /id/net/image-management/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Image EPS – Manajemen Gambar dengan Aspose.Page .NET
 
 ## Pendahuluan
@@ -85,13 +81,6 @@ A: Gunakan properti `ColorProfile` pada `EpsSaveOptions` untuk menyematkan profi
 A: Tutorial “Convert Image to EPS Format” menunjukkan alur kerja konversi langsung yang melewati pembuatan dokumen sepenuhnya.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Tutorial Manajemen Gambar
 ### [Tambahkan Gambar ke Dokumen PostScript (PS) dengan Aspose.Page](./add-image-to-postscript-ps-document/)

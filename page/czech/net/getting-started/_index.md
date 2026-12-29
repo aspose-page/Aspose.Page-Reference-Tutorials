@@ -7,10 +7,6 @@ weight: 20
 url: /cs/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Začínáme
 
 ## Úvod
@@ -44,9 +40,3 @@ Odemkněte manipulaci s dokumenty v .NET pomocí Aspose.Page. Postupujte podle n
 Zabezpečte svou licenci Aspose.Page for .NET bez námahy pomocí našeho podrobného průvodce. Odemkněte plný potenciál bezproblémové manipulace se stránkami ve vašich aplikacích .NET.
 ### [Nastavte licenci pomocí Embedded Resource s Aspose.Page for .NET](./set-license-using-embedded-resource/)
 Naučte se, jak nastavit licenci pomocí vložených prostředků s Aspose.Page for .NET. Zajistěte soulad a odemkněte plný potenciál zpracování dokumentů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

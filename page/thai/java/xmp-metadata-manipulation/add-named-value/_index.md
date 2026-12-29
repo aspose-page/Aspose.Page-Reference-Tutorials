@@ -80,10 +80,6 @@ url: /th/java/xmp-metadata-manipulation/add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มค่าแบบมีชื่อในเมตาดาต้า XMP ด้วย Java
 
 ## คำนำ
@@ -223,11 +219,3 @@ A: แน่นอน, Aspose.Page for Java ถูกออกแบบให้
 - [วิธีเพิ่มเนมสเปซ XMP ในไฟล์ EPS ด้วย Aspose.Page – คู่มือ Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [เพิ่มเมตาดาต้า XMP ไปยังไฟล์ EPS ด้วย Java](/page/java/xmp-metadata-manipulation/add-simple-properties/)
 - [อ่าน XMP ด้วย Aspose.Page – คู่มือ Java](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

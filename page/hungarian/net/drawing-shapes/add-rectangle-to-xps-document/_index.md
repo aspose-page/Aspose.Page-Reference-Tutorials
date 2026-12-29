@@ -62,10 +62,6 @@ url: /hu/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS dokumentum létrehozása .NET – Téglalap hozzáadása az Aspose.Page segítségével
 
 ## Bevezetés
@@ -185,11 +181,3 @@ A: Látogassa meg az [Aspose.Page fórumot](https://forum.aspose.com/c/page/39) 
 - [XPS dokumentum létrehozása az Aspose.Page for .NET segítségével](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Alakzatok rajzolása](/page/net/drawing-shapes/)
 - [Szöveg hozzáadása XPS dokumentumhoz az Aspose.Page for .NET segítségével](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

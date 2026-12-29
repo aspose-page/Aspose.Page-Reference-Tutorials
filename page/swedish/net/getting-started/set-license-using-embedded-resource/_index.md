@@ -9,11 +9,6 @@ url: /sv/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anger licens med inbäddad resurs med Aspose.Page för .NET
 
 ## Introduktion
@@ -155,10 +150,3 @@ A: Licensfilen är vanligtvis några kilobyte, så påverkan på assembly‑stor
 **Senast uppdaterad:** 2026-02-23  
 **Testad med:** Aspose.Page 24.12 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

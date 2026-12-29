@@ -53,10 +53,6 @@ url: /pl/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skalować prostokąt przy użyciu Aspose.Page dla Javy
 
 ## Wprowadzenie
@@ -215,11 +211,3 @@ A: Tak — ustaw odpowiednie opcje renderowania w `PsSaveOptions`, aby włączy�
 - [Jak narysować prostokąt w Java PostScript przy użyciu Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Utwórz gradient promienisty w PostScript przy użyciu Aspose.Page dla Javy](/page/java/postscript-gradient-addition/)
 - [Manipulacja stroną PostScript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

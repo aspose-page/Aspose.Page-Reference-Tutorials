@@ -54,10 +54,6 @@ url: /hu/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metaadatok kinyerése EPS dokumentumból az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -229,15 +225,8 @@ A: Igen, a könyvtár teljes mértékben kompatibilis a .NET Core 3.1, .NET�
 **Tesztelve a következővel:** Aspose.Page for .NET 24.10  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [Metaadatok hozzáadása EPS dokumentumhoz az Aspose.Page for .NET segítségével](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Névtér hozzáadása az Aspose.Page for .NET segítségével](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [Egyszerű tulajdonságok hozzáadása az Aspose.Page for .NET segítségével](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

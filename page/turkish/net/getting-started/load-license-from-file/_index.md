@@ -9,10 +9,6 @@ url: /tr/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyadan Lisans Yükleme Aspose.Page for .NET ile
 
 ## Giriş
@@ -129,10 +125,3 @@ Artık C# içinde Aspose.Page için **lisans dosyalarını nasıl yükleyeceğin
 **Yazar:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

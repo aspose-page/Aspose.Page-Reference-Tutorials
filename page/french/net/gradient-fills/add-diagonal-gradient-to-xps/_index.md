@@ -9,12 +9,6 @@ url: /fr/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un XPS à gradient diagonal avec Aspose.Page pour .NET
 
 ## Introduction
@@ -135,13 +129,6 @@ R : Oui—incluez une valeur alpha lors de la création des couleurs avec `Cre
 ## Conclusion
 
 Aspose.Page pour .NET simplifie le processus d’enrichissement des documents XPS avec des gradients diagonaux. Ce guide vous a accompagné depuis la configuration des prérequis jusqu’à l’enregistrement du fichier final. Continuez à expérimenter avec différentes formes et palettes de couleurs pour que vos rapports, brochures ou factures XPS se démarquent réellement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

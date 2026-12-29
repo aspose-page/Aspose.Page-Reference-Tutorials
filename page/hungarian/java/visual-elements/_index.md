@@ -10,10 +10,6 @@ url: /hu/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá rácsot Java-ban Visual Brush használatával
 
 ## Bevezetés
@@ -78,13 +74,6 @@ Végül mentsd el a dokumentumot a kívánt formátumban (pl. PDF). A rács hát
 ## Vizuális elemek – Java oktatóanyagok
 ### [Rács hozzáadása Visual Brush használatával Java-ban](./add-grid/)
 Fejleszd a Java dokumentumok megjelenését az Aspose.Page‑el! Tanuld meg lépésről‑lépésre a rácsok hozzáadását Visual Brush segítségével. Emeld alkalmazásod vonzerejét egyszerűen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Gyakran feltett kérdések
 

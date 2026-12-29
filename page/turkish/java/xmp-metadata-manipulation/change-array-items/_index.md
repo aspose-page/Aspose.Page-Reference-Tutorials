@@ -60,10 +60,6 @@ url: /tr/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp öğreticisi: XMP'de Dizi Öğelerini Java Kullanarak Değiştirme
 
 ## Giriş
@@ -171,8 +167,6 @@ Artık Java için **aspose.page xmp tutorial**'ı ustalıkla kullanabiliyor ve E
 **Test Edilen:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -187,7 +181,3 @@ try {
 - [Java Kullanarak XMP Meta Verisine Dizi Öğeleri Ekle](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp tutorial – Java Kullanarak XMP'de Adlandırılmış Değeri Değiştir](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [Java Kullanarak XMP Meta Verisini Okuma – Aspose.Page Kılavuzu](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

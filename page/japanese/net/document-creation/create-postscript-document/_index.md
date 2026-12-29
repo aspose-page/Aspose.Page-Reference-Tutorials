@@ -42,10 +42,6 @@ url: /ja/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した PostScript ドキュメントの作成方法
 
 ## はじめに
@@ -216,15 +212,8 @@ A7: はい、必要に応じて `PsSaveOptions.ColorProfile` を使用して ICC
 **テスト環境:** Aspose.Page 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [postscript ドキュメント .net の作成 – Aspose.Page で矩形を追加](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Aspose.Page を使用した PostScript (PS) ドキュメントへの画像追加](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Aspose.Page for .NET を使用した PostScript から PDF への変換](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

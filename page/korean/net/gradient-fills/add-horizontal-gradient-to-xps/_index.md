@@ -9,10 +9,6 @@ url: /ko/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS 그라디언트 만들기 – Aspose.Page for .NET으로 XPS에 수평 그라디언트 추가
 
 ## Introduction
@@ -154,13 +150,6 @@ A: Create the `XpsLinearGradientBrush` once, store it in a variable, and assign 
 ## Conclusion
 
 그라디언트를 활용하면 XPS 문서의 시각적 매력이 크게 향상되고 사용자 경험도 더욱 풍부해집니다. Aspose.Page for .NET을 사용하면 **XPS 그라디언트** 채우기를 빠르고 안정적으로 만들 수 있어 보고서, 브로셔, 전자책 등에 전문적인 마무리를 제공할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -9,10 +9,6 @@ url: /vi/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bút chổi gradient tuyến tính C# cho Pseudo-Transparency trong PostScript (PS)
 
 ## Giới thiệu
@@ -164,10 +160,3 @@ A: Truy cập [liên kết này](https://purchase.aspose.com/temporary-license/)
 **Cập nhật lần cuối:** 2026-03-29  
 **Kiểm tra với:** Aspose.Page 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

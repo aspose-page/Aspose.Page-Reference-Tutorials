@@ -11,10 +11,6 @@ url: /vi/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Hình Chữ Nhật trong Java PostScript với Aspose.Page
 
 ## Giới thiệu
@@ -143,10 +139,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày **cách vẽ hình chữ
 **Cập nhật lần cuối:** 2026-02-18  
 **Kiểm tra với:** Aspose.Page for Java 24.12 (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

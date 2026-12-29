@@ -10,12 +10,6 @@ url: /sv/net/getting-started/secure-license/
 weight: 13
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Säker Aspose.Page-licens för .NET
 
 ## Introduktion
@@ -125,13 +119,6 @@ A: Ja, en tillfällig licens är giltig under en begränsad period och används 
 
 **Q: Kan jag överföra min licens till en annan maskin?**  
 A: Ja, du kan överföra din licens till en annan maskin vid behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -10,10 +10,6 @@ url: /hi/java/manipulation-eps/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page का उपयोग करके EPS का आकार बदलें – Java EPS हेरफेर
 
 आधुनिक Java अनुप्रयोगों में, **resize EPS using Aspose.Page** एक शक्तिशाली तकनीक है जो वेक्टर ग्राफिक्स को तुरंत संभालती है। चाहे आप रिपोर्टिंग इंजन, प्रिंट‑प्रि‑प्रोसेसिंग पाइपलाइन, या कस्टम ग्राफिक्स एडिटर बना रहे हों, JVM को छोड़े बिना EPS फ़ाइलों को समायोजित करने से समय बचता है और बाहरी निर्भरताएँ कम होती हैं। यह ट्यूटोरियल आपको आवश्यक चरणों—क्रॉपिंग, रिसाइज़िंग, और सेविंग—के माध्यम से ले जाता है, ताकि आप EPS हेरफेर को आत्मविश्वास और कुशलता से लागू कर सकें।
@@ -100,10 +96,3 @@ A: `Page` क्लास `Closeable` को इम्प्लीमेंट �
 **अंतिम अपडेट:** 2026-02-05  
 **परीक्षण किया गया:** Aspose.Page for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

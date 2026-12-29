@@ -52,10 +52,6 @@ url: /zh/java/postscript-text-manipulation/add-text-unicode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java PostScript 中使用 Aspose.Page 添加 Unicode 文本
 
 ## 介绍
@@ -156,14 +152,8 @@ A: API 支持任何 TrueType 或 OpenType 字体的 Regular、Bold、Italic 和 
 **测试环境：** Aspose.Page for Java 23.12（撰写时的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 PostScript 中使用 Aspose.Page for Java 添加文本](/page/java/postscript-text-manipulation/)
 - [使用 Aspose.Page 设置 Java 文本颜色 – 文本操作指南](/page/java/postscript-text-manipulation/add-text/)
 - [使用 Aspose.Page 添加 PostScript 页面（Java） – 无缝指南](/page/java/postscript-page-manipulation/add-pages1/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

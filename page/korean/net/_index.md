@@ -38,10 +38,6 @@ url: /ko/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript를 PDF로 변환하는 방법 (Aspose.Page for .NET)
 
 ## 소개
@@ -222,9 +218,3 @@ A: 서버에 필요한 폰트가 설치되어 있는지 확인하거나 저장�
 - [Merge PostScript Documents into PDF with Aspose.Page for .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Add Rectangle to PostScript (PS) with Aspose.Page for .NET](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Add Horizontal Gradient to PostScript (PS) with Aspose.Page](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

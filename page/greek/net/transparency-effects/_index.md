@@ -10,10 +10,6 @@ url: /el/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφέ Διαφάνειας
 
 ## Εισαγωγή
@@ -84,10 +80,3 @@ A: Επισκεφθείτε την τεκμηρίωση του Aspose.Page κα�
 **Τελευταία Ενημέρωση:** 2026-03-24  
 **Δοκιμάστηκε Με:** Aspose.Page 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

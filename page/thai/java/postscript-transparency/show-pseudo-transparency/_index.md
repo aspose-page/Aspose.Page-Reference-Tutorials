@@ -42,10 +42,6 @@ url: /th/java/postscript-transparency/show-pseudo-transparency/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript pseudo-transparency ด้วย Aspose.Page
 
 ## บทนำ
@@ -187,11 +183,3 @@ A: เยี่ยมชม **[Aspose.Page Forum](https://forum.aspose.com/c/pag
 - [สร้างไล่สีรัศมีใน PostScript ด้วย Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [สร้างลวดลายเทกซ์เจอร์ใน PostScript ด้วย Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [วิธีแปลง PostScript เป็น PDF ด้วย Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

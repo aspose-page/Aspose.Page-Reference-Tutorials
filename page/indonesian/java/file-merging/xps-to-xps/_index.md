@@ -53,10 +53,6 @@ url: /id/java/file-merging/xps-to-xps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggabungkan file XPS di Java dengan pustaka Aspose.Page
 
 Dalam tutorial ini Anda akan belajar **cara menggabungkan file XPS** menggunakan API Aspose.Page untuk Java. Baik Anda perlu menggabungkan beberapa laporan, presentasi, atau dokumen arsip menjadi satu paket XPS, langkah‑langkah di bawah ini akan memandu Anda melalui implementasi bersih yang siap produksi dan dapat berjalan di platform apa pun.
@@ -174,10 +170,3 @@ Anda kini memiliki metode lengkap yang siap produksi untuk **cara menggabungkan 
 - [Aspose.Page Java - Tambah Halaman ke XPS Tutorial](/page/java/xps-page-manipulation/add-page/)
 - [Panduan Konversi XPS Aspose Page](/page/java/xps-conversion/)
 - [konversi xps ke pdf – Penggabungan File di Java](/page/java/file-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

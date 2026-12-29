@@ -9,10 +9,6 @@ url: /hu/java/xps-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp asp – Kép hozzáadása Java XPS dokumentumokhoz az Aspose.Page segítségével
 
 A képek XPS fájlokba való beillesztése gyakori igény a Java fejlesztők körében, akik jelentéseket, számlákat vagy bármilyen vizuális dokumentumot szeretnének gazdagabbá tenni. Ebben az útmutatóban megtanulod, **hogyan adjunk képet** egy XPS dokumentumhoz a hatékony Aspose.Page for Java könyvtár segítségével, és megérted, miért teszi a **asp asp** megközelítés a folyamatot megbízhatóvá és gyorssá. Lépésről lépésre végigvezetünk, elmagyarázzuk, miért fontos minden sor, és gyakorlati tippeket adunk a gyakori hibák elkerüléséhez.
@@ -115,10 +111,3 @@ Látogasd meg az [Aspose.Page fórumot](https://forum.aspose.com/c/page/39), aho
 **Utolsó frissítés:** 2026-03-16  
 **Tesztelt verzió:** Aspose.Page for Java 23.12 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

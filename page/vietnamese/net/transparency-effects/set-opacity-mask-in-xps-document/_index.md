@@ -10,10 +10,6 @@ url: /vi/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Nhiều Mặt Nạ Độ Trong Suốt trong Tài Liệu XPS bằng Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -142,10 +138,3 @@ A: Mặc dù XPS không hỗ trợ hoạt ảnh, bạn có thể tạo một lo�
 **Cập nhật lần cuối:** 2026-03-26  
 **Được kiểm tra với:** Aspose.Page cho .NET 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

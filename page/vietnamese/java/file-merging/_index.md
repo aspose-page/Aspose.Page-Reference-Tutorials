@@ -68,13 +68,6 @@ url: /vi/java/file-merging/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # hợp nhất tệp pdf java – chuyển đổi XPS sang PDF và hợp nhất tệp trong Java
 
 ## Giới thiệu
@@ -180,16 +173,9 @@ Aspose.Page cho Java cho phép bạn **merge PDF files java**, chuyển đổi X
 
 ## Các hướng dẫn liên quan
 
-- [Cách hợp nhất tệp XPS trong Java – cách hợp nhất xps với Aspose.Page]({{< relref "./xps-to-xps/_index.md" >}})
-- [Hướng dẫn Aspose Page Java - Chuyển đổi PostScript sang PDF]({{< relref "../postscript-conversion/to-pdf/_index.md" >}})
-- [java tạo tệp postscript – Tạo tài liệu Java với Aspose.Page]({{< relref "../document-creation/_index.md" >}})
-
-
-
-
-
-
-
+- [Cách hợp nhất tệp XPS trong Java – cách hợp nhất xps với Aspose.Page](./xps-to-xps/)
+- [Hướng dẫn Aspose Page Java - Chuyển đổi PostScript sang PDF](../postscript-conversion/to-pdf/)
+- [java tạo tệp postscript – Tạo tài liệu Java với Aspose.Page](../document-creation/)
 
 ```java
 // Load the XPS document
@@ -198,10 +184,3 @@ PageDocument doc = PageDocument.load("input.xps");
 // Save it as PDF
 doc.save("output.pdf", SaveFormat.Pdf);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

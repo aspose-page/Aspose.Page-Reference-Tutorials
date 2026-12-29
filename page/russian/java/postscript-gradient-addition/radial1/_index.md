@@ -80,10 +80,6 @@ url: /ru/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать радиальный градиент в Java PostScript с Aspose.Page
 
 ## Введение
@@ -237,10 +233,3 @@ A: Присоединяйтесь к форуму сообщества Aspose.Pa
 - [Заполнить форму градиентом: пример радиального градиента Java PostScript](/page/java/postscript-gradient-addition/radial2/)
 - [Создать градиент PostScript в Java — добавить вертикальный градиент](/page/java/postscript-gradient-addition/vertical/)
 - [Учебник по прозрачности Aspose.Page — добавить прозрачность в Java PostScript](/page/java/postscript-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

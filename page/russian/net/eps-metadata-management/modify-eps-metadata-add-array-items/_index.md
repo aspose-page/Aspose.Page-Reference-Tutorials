@@ -71,10 +71,6 @@ url: /ru/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить элементы массива в метаданные EPS с помощью Aspose.Page в .NET
 
 ## Введение
@@ -202,11 +198,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Изменить элементы массива с помощью Aspose.Page для .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [Добавить простые свойства с помощью Aspose.Page для .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Добавить пространство имён с помощью Aspose.Page для .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

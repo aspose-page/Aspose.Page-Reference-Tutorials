@@ -9,10 +9,6 @@ url: /el/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πινέλο Γραμμικού Διαβάθμισης C# για Ψευδο-Διαφάνεια σε PostScript (PS)
 
 ## Εισαγωγή
@@ -166,10 +162,3 @@ A: Επισκεφθείτε [this link](https://purchase.aspose.com/temporary-li
 **Τελευταία ενημέρωση:** 2026-03-29  
 **Δοκιμάστηκε με:** Aspose.Page 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

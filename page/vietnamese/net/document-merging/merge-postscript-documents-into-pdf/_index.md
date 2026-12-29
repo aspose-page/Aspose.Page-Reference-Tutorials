@@ -77,10 +77,6 @@ url: /vi/net/document-merging/merge-postscript-documents-into-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo pdf từ postscript – hợp nhất tài liệu với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -226,10 +222,3 @@ A: Mua giấy phép tạm thời [temporary license purchase](https://purchase.a
 - [Cách chuyển đổi PostScript sang PDF bằng Aspose.Page cho .NET](/page/net/)
 - [Cách thêm một trang vào tài liệu PostScript bằng Aspose.Page cho .NET](/page/net/page-manipulation/)
 - [Chuyển đổi XPS sang PDF với Aspose.Page cho .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

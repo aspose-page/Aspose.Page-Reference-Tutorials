@@ -43,10 +43,6 @@ url: /hu/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vágjunk le PS-t és alakítsuk át az XPS-t – Vászonmanipuláció
 
 ## Bevezetés
@@ -142,15 +138,8 @@ A: Nagy PS/XPS fájlok esetén érdemes oldalanként feldolgozni, és minden old
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan vágjunk le XPS‑t az Aspose.Page for .NET segítségével](/page/net/canvas-manipulation/clippingxps/)
 - [PostScript fájl mentése Aspose.Page transzformációkkal (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Hogyan alakítsuk át az XPS‑t az Aspose.Page for .NET segítségével](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

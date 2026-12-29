@@ -10,10 +10,6 @@ url: /el/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε άδεια από αντικείμενο Stream με Aspise.Page για .NET
 
 ## Εισαγωγή
@@ -140,10 +136,3 @@ Console.WriteLine("License set successfully.");
 **Τελευταία Ενημέρωση:** 2026-02-20  
 **Δοκιμάστηκε Με:** Aspose.Page 24.11 για .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

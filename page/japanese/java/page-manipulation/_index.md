@@ -56,10 +56,6 @@ url: /ja/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page を使用した Java ページクリッピングチュートリアルのやり方
 
 ## はじめに
@@ -159,11 +155,3 @@ Aspose.Page for Java を使用して Java で高度なページ変換を実行�
 - [Aspose.Page for Java で矩形をスケールする方法](/page/java/page-manipulation/transformations/)
 - [Aspose.Page Java API を使用して PostScript を PDF に変換する方法](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java チュートリアル – PostScript でページを追加しながらカスタムページサイズを設定する](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

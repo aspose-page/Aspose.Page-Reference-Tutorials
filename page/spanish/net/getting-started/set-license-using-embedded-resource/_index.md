@@ -11,10 +11,6 @@ url: /es/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la licencia usando un recurso incrustado con Aspose.Page para .NET
 
 ## Introducción
@@ -156,10 +152,3 @@ Repite estos pasos en tu aplicación para asegurarte de que Aspose.Page esté co
 **Última actualización:** 2026-02-23  
 **Probado con:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /ja/net/canvas-manipulation/transformationsxps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した XPS の変換方法
 
 ## はじめに
@@ -299,10 +295,3 @@ doc.Save(dataDir + "output1.xps");
 - [Aspose.Page for .NET を使用した XPS ドキュメントの作成](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET で XPS をクリップする方法](/page/net/canvas-manipulation/clippingxps/)
 - [Aspose.Page for .NET を使用した XPS から PDF への変換](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

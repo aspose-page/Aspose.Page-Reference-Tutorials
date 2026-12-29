@@ -9,10 +9,6 @@ url: /ko/net/transparency-effects/add-transparent-image-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 투명 이미지가 포함된 .NET PostScript 문서 만들기 (Aspose.Page)
 
 ## Introduction
@@ -177,10 +173,3 @@ A: 없습니다. `0`(완전 투명)부터 `255`(완전 불투명)까지 원하�
 **마지막 업데이트:** 2026-03-26  
 **테스트 환경:** Aspose.Page 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

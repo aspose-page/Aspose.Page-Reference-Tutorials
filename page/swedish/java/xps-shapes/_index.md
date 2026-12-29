@@ -15,10 +15,6 @@ url: /sv/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Former - XPS
 
 ## Introduktion
@@ -97,10 +93,3 @@ Lär dig hur du lägger till rektanglar i Java XPS med Aspose.Page. Följ vår s
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

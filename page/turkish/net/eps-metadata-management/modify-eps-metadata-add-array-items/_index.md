@@ -71,10 +71,6 @@ url: /tr/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page EPS metadata ile .NET'te dizi öğeleri ekleme
 
 ## Giriş
@@ -205,11 +201,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Aspose.Page for .NET ile Dizi Öğelerini Değiştir](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [Aspose.Page for .NET ile Basit Özellikler Ekle](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Aspose.Page for .NET ile Ad Alanı Ekle](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

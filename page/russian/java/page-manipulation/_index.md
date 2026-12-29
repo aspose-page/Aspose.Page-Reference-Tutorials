@@ -57,10 +57,6 @@ url: /ru/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить учебник по обрезке страниц Java с использованием Aspose.Page
 
 ## Введение
@@ -162,11 +158,3 @@ A: Aspose.Page for Java поддерживает Java 8 и более новы
 - [Как масштабировать прямоугольник с Aspose.Page для Java](/page/java/page-manipulation/transformations/)
 - [Как конвертировать PostScript в PDF с помощью Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Учебник Aspose.Page Java – установить пользовательский размер страницы при добавлении страниц в PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

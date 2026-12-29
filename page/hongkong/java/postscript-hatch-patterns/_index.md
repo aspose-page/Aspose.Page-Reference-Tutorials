@@ -72,10 +72,6 @@ url: /zh-hant/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 交叉陰影圖樣 - PostScript
 
 ## 簡介
@@ -163,10 +159,3 @@ A: 您可以先將文件轉換為 PDF 或影像格式；視覺外觀將保持相
 - [在 Java 中產生 PostScript 檔案 – 使用 Aspose.Page 的 Java 文件建立](/page/java/document-creation/)
 - [如何在 Java PostScript 中使用 Aspose.Page 新增交叉陰影圖樣](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [在 PostScript 中使用 Aspose.Page for Java 建立紋理圖樣](/page/java/postscript-texture-patterns/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

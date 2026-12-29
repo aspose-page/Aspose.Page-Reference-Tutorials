@@ -13,10 +13,6 @@ url: /vi/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Hình Chữ Nhật Trong Suốt bằng Grid Visual Brush (.NET)
 
 ## Giới thiệu
@@ -175,10 +171,3 @@ A: Khám phá tài liệu đầy đủ [tại đây](https://reference.aspose.co
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

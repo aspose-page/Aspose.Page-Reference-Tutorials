@@ -10,10 +10,6 @@ url: /hu/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsük be a licencet fájlból az Aspose.Page for .NET használatával
 
 ## Bevezetés
@@ -132,10 +128,3 @@ Most már **tudod, hogyan tölts be licencfájlokat** az Aspose.Page-hez C#‑ba
 **Szerző:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

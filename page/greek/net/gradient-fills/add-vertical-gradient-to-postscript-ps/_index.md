@@ -11,10 +11,6 @@ url: /el/net/gradient-fills/add-vertical-gradient-to-postscript-ps/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# Linear Gradient Brush – Προσθήκη Κατακόρυφου Gradient σε PostScript (PS) με Aspose.Page
 
 ## Εισαγωγή
@@ -180,10 +176,3 @@ A: Φυσικά! Μεταβείτε στο [Aspose.Page forum](https://forum.asp
 **Τελευταία ενημέρωση:** 2026-02-25  
 **Δοκιμή με:** Aspose.Page 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

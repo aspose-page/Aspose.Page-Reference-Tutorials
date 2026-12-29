@@ -79,10 +79,6 @@ url: /th/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างการไล่สีแบบรัศมีใน Java PostScript ด้วย Aspose.Page
 
 ## บทนำ
@@ -238,10 +234,3 @@ A: เข้าร่วมฟอรั่มชุมชน Aspose.Page ที�
 - [เติมรูปทรงด้วยการไล่สี: ตัวอย่าง Java PostScript Radial](/page/java/postscript-gradient-addition/radial2/)
 - [สร้างการไล่สี PostScript ใน Java – เพิ่มการไล่สีแนวตั้ง](/page/java/postscript-gradient-addition/vertical/)
 - [บทแนะนำการทำให้โปร่งใสใน Aspose.Page – เพิ่มความโปร่งใสใน Java PostScript](/page/java/postscript-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

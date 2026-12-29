@@ -8,10 +8,6 @@ url: /zh/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Page for .NET 中从文件加载许可证
 
 ## 介绍
@@ -130,10 +126,3 @@ A5：访问 **[Aspose.Page 论坛](https://forum.aspose.com/c/page/39) ** 获取
 **作者：** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

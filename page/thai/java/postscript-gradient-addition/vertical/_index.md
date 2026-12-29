@@ -88,10 +88,6 @@ url: /th/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง postscript gradient java – gradient แนวตั้ง
 
 ## บทนำ
@@ -256,11 +252,3 @@ A: คำนวณขนาดสี่เหลี่ยมในเวลา�
 - [สร้าง Radial Gradient ใน PostScript ด้วย Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [วิธีแปลง PostScript เป็น PDF ด้วย Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Transparency Tutorial – เพิ่ม Transparency ใน Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

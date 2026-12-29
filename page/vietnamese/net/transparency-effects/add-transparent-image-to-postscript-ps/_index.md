@@ -10,10 +10,6 @@ url: /vi/net/transparency-effects/add-transparent-image-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PostScript .NET với hình ảnh trong suốt (Aspose.Page)
 
 ## Giới thiệu
@@ -178,10 +174,3 @@ Chúng tôi đã trình bày cách **tạo tài liệu PostScript .NET** và nh�
 **Cập nhật lần cuối:** 2026-03-26  
 **Đã kiểm tra với:** Aspose.Page 24.12 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

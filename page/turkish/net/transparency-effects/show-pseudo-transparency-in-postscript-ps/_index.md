@@ -9,10 +9,6 @@ url: /tr/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript (PS) İçin Pseudo-Şeffaflıkta Linear Gradient Brush C#
 
 ## Giriş
@@ -166,10 +162,3 @@ C: Aspose.Page için geçici lisans almak üzere [bu linki](https://purchase.asp
 **Son Güncelleme:** 2026-03-29  
 **Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

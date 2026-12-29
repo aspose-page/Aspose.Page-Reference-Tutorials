@@ -9,10 +9,6 @@ url: /pt/net/text-manipulation/add-text-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Preencher Texto em Documentos PostScript (PS) com Aspose.Page
 
 ## Introdução
@@ -159,13 +155,6 @@ A: Certamente — basta alterar os valores numéricos X/Y nas chamadas `FillText
 
 **Q: Onde posso buscar assistência para dúvidas relacionadas ao Aspose.Page?**  
 A: Visite o [Aspose.Page Forum](https://forum.aspose.com/c/page/39) para conectar‑se com a comunidade e obter ajuda de especialistas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

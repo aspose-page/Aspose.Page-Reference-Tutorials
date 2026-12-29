@@ -67,13 +67,6 @@ url: /zh/java/file-merging/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # 在 Java 中合并 PDF 文件 – 将 XPS 转换为 PDF 并进行文件合并
 
 ## 介绍
@@ -181,16 +174,9 @@ Aspose.Page for Java 使您能够**merge PDF files java**、将 XPS 转换为 PD
 
 ## 相关教程
 
-- [如何在 Java 中合并 XPS 文件 – 使用 Aspose.Page 合并 XPS]({{< relref "./xps-to-xps/_index.md" >}})
-- [Aspose Page Java 教程 – 将 PostScript 转换为 PDF]({{< relref "../postscript-conversion/to-pdf/_index.md" >}})
-- [java 创建 postscript 文件 – 使用 Aspose.Page 的 Java 文档创建]({{< relref "../document-creation/_index.md" >}})
-
-
-
-
-
-
-
+- [如何在 Java 中合并 XPS 文件 – 使用 Aspose.Page 合并 XPS](./xps-to-xps/)
+- [Aspose Page Java 教程 – 将 PostScript 转换为 PDF](../postscript-conversion/to-pdf/)
+- [java 创建 postscript 文件 – 使用 Aspose.Page 的 Java 文档创建](../document-creation/)
 
 ```java
 // Load the XPS document
@@ -199,10 +185,3 @@ PageDocument doc = PageDocument.load("input.xps");
 // Save it as PDF
 doc.save("output.pdf", SaveFormat.Pdf);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

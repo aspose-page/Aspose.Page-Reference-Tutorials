@@ -39,10 +39,6 @@ url: /nl/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – Hoe documenten samenvoegen met .NET & Java
 
 Welkom bij de **Aspose.Page Tutorials Listing**, uw alles‑in‑één hub om **hoe documenten samen te voegen met Aspose.Page** onder .NET- en Java-platformen onder de knie te krijgen. Of u nu een eenvoudig rapport of een complexe meer‑pagina catalogus bouwt, deze stap‑voor‑stap handleidingen laten u zien hoe u PDF's, PostScript, XPS en EPS‑bestanden combineert, verlopen of afbeeldingen toevoegt, en tekst fijnstemt — terwijl u volledige controle over de render‑pipeline behoudt.
@@ -70,9 +66,8 @@ Aspose.Page stelt u in staat om documenten in het geheugen samen te voegen in mi
 Laad uw bronbestanden, pas eventueel graphics of tekstaanpassingen toe, en roep vervolgens de `DocumentMerger`‑API aan om één enkel output‑document te produceren — alles in een paar regels C#‑code.  
 `DocumentMerger` is een klasse die meerdere Aspose.Page‑documenten samenvoegt tot één output‑bestand. Aspose.Page voor .NET maakt de samenvoegbewerking eenvoudig, waarbij paginavernieuwing, resource‑deduplicatie en formaatbehoud automatisch worden afgehandeld.
 
-{{% alert color="primary" %}}
-Ontdek de overvloed aan mogelijkheden met onze Aspose.Page‑tutorials voor .NET. Of u nu een beginner of een ervaren gebruiker bent, onze uitgebreide handleidingen stellen u in staat het volledige potentieel van dit robuuste hulpmiddel te benutten. Van fundamentele stappen zoals aan de slag gaan en canvas‑manipulatie tot geavanceerde technieken in cross‑documentbewerking en afbeeldingsbeheer, onze tutorials dekken alles. Duik in de wereld van documentcreatie, -manipulatie en -verbetering met gemak. Verhoog uw vaardigheden en stroomlijn uw documentverwerkingsworkflow met Aspose.Page voor .NET, waardoor elke stap efficiënt en effectief is.
-{{% /alert %}}
+> [!NOTE]
+> Ontdek de overvloed aan mogelijkheden met onze Aspose.Page‑tutorials voor .NET. Of u nu een beginner of een ervaren gebruiker bent, onze uitgebreide handleidingen stellen u in staat het volledige potentieel van dit robuuste hulpmiddel te benutten. Van fundamentele stappen zoals aan de slag gaan en canvas‑manipulatie tot geavanceerde technieken in cross‑documentbewerking en afbeeldingsbeheer, onze tutorials dekken alles. Duik in de wereld van documentcreatie, -manipulatie en -verbetering met gemak. Verhoog uw vaardigheden en stroomlijn uw documentverwerkingsworkflow met Aspose.Page voor .NET, waardoor elke stap efficiënt en effectief is.
 
 Dit zijn links naar enkele nuttige bronnen:
 
@@ -98,9 +93,8 @@ Dit zijn links naar enkele nuttige bronnen:
 In Java maakt u een `DocumentMerger`‑object aan, voert u de bronbestanden in, en roept u `merge()` aan om een gecombineerd PDF‑ of XPS‑bestand te verkrijgen.  
 `DocumentMerger` is een klasse die meerdere Aspose.Page‑documenten samenvoegt tot één output‑bestand. De API lost automatisch font‑embedding, afbeeldingsresources en paginaniveau‑metadata op, waardoor een enkel output‑bestand ontstaat dat de visuele getrouwheid van elk bron‑document behoudt.
 
-{{% alert color="primary" %}}
-Ontgrendel de grenzeloze mogelijkheden van Java‑documentmanipulatie met Aspose.Page‑tutorials. Of u nu een doorgewinterde ontwikkelaar bent of net begint, onze uitgebreide gidsen stellen u in staat ingewikkelde technieken onder de knie te krijgen, van basis‑paginamanipulatie tot geavanceerde conversies. Duik in de wereld van Aspose.Page voor Java en verbeter moeiteloos uw documentverwerkingsvaardigheden. Maak visueel verbluffende documenten met gemak, verken alles van het aanpassen van paginacomponenten tot naadloze formaatconversies. Verhoog uw Java‑programmeervaardigheden met onze gebruiksvriendelijke tutorials, ontworpen om complexe taken simpel te maken. Ontdek de kunst van efficiënt documentcreëren en -manipuleren – uw reis begint hier met Aspose.Page voor Java.
-{{% /alert %}}
+> [!NOTE]
+> Ontgrendel de grenzeloze mogelijkheden van Java‑documentmanipulatie met Aspose.Page‑tutorials. Of u nu een doorgewinterde ontwikkelaar bent of net begint, onze uitgebreide gidsen stellen u in staat ingewikkelde technieken onder de knie te krijgen, van basis‑paginamanipulatie tot geavanceerde conversies. Duik in de wereld van Aspose.Page voor Java en verbeter moeiteloos uw documentverwerkingsvaardigheden. Maak visueel verbluffende documenten met gemak, verken alles van het aanpassen van paginacomponenten tot naadloze formaatconversies. Verhoog uw Java‑programmeervaardigheden met onze gebruiksvriendelijke tutorials, ontworpen om complexe taken simpel te maken. Ontdek de kunst van efficiënt documentcreëren en -manipuleren – uw reis begint hier met Aspose.Page voor Java.
 
 Dit zijn links naar enkele nuttige bronnen:
 
@@ -162,9 +156,3 @@ A: De bibliotheek is ontworpen voor grote bestanden; echter, het geheugenverbrui
 **Laatst bijgewerkt:** 2026-06-20  
 **Getest met:** Aspose.Page 24.11 for .NET & Java  
 **Auteur:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -90,10 +90,6 @@ url: /pl/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz gradient postscript w Java – gradient pionowy
 
 ## Wprowadzenie
@@ -259,11 +255,3 @@ Oblicz wymiary prostokąta w czasie wykonywania i przekaż te wartości zarówno
 - [Utwórz gradient radialny w PostScript przy użyciu Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Jak skonwertować PostScript do PDF przy użyciu Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Samouczek przezroczystości Aspose.Page – Dodaj przezroczystość w Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

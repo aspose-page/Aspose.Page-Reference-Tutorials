@@ -47,10 +47,6 @@ url: /pl/net/document-creation/create-xps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page create xps – Tworzenie dokumentu XPS przy użyciu Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -190,11 +186,3 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy dla dokumentów **aspo
 - [Dodaj tekst do dokumentu XPS przy użyciu Aspose.Page dla .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Dodaj obraz do dokumentu XPS przy użyciu Aspose.Page dla .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Dodaj prostokąt do dokumentu XPS przy użyciu Aspose.Page dla .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

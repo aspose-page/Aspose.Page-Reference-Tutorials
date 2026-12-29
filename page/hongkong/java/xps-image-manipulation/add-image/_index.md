@@ -8,10 +8,6 @@ url: /zh-hant/java/xps-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java XPS 文件中加入圖片（使用 Aspose.Page）
 
 在 XPS 檔案中加入圖片是許多 Java 開發人員需要的常見需求，無論是豐富報表、發票或任何視覺文件。本教學將示範 **如何加入圖片** 到 XPS 文件，使用功能強大的 Aspose.Page for Java 函式庫。我們會一步步說明每行程式碼的意義，並提供避免常見問題的技巧。
@@ -103,10 +99,3 @@ Aspose.Page for Java 支援多種圖片格式，包括 TIFF、JPEG、PNG 與 GIF
 **最後更新：** 2025-12-28  
 **測試環境：** Aspose.Page for Java 23.12（撰寫時最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

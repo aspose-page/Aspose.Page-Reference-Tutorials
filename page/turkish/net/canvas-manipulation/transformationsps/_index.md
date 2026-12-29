@@ -53,10 +53,6 @@ url: /tr/net/canvas-manipulation/transformationsps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page ile ASP.NET PostScript Belgesi Oluşturma
 
 ## Giriş
@@ -204,8 +200,6 @@ C: Topluluk yardımı için [Aspose.Page forum](https://forum.aspose.com/c/page/
 **Test Edilen:** Aspose.Page 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 // The path to the documents directory.
 string dataDir = "Your Document Directory";
@@ -244,8 +238,3 @@ using (Stream outPsStream = new FileStream(dataDir + "Transformations_outPS.ps",
 - [Postscript belgesi .net oluşturma – Aspose.Page ile Dikdörtgen Ekle](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Aspose.Page ile PostScript (PS) Belgesine Resim Ekle](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Aspose.Page ile PostScript (PS) Belgesine Sayfa Ekle](/page/net/page-manipulation/add-page-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

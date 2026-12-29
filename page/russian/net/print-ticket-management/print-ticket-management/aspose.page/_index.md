@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/print-ticket-management/print-ticket-management/aspose.page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отредактируйте существующий билет на печать с помощью Aspose.Page для .NET
 
 ## Введение
@@ -123,9 +119,3 @@ xDocs.Save(dir + "output3.xps");
 ### Вопрос 5: Как я могу получить временную лицензию на Aspose.Page для .NET?
 
  А5: Посетите[эта ссылка](https://purchase.aspose.com/temporary-license/) получить временную лицензию.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /ko/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 해치 패턴 - 포스트스크립트
 
 ## 소개
@@ -165,11 +161,3 @@ A: 문서를 먼저 PDF 또는 이미지 형식으로 렌더링하면 시각적 
 - [Java에서 PostScript 파일 생성 – Aspose.Page를 이용한 Java 문서 생성](/page/java/document-creation/)
 - [Aspose.Page와 함께 Java PostScript에 해치 패턴 추가하는 방법](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Aspose.Page for Java를 사용한 PostScript 텍스처 패턴 만들기](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/java/xps-conversion/to-jpeg/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать XPS в JPEG на Java с помощью Aspose.Page Java
 
 ## Введение в Aspose.Page Java
@@ -144,10 +140,3 @@ A: Да, временную лицензию можно получить [зде
 **Last Updated:** 2026-03-13  
 **Tested With:** Aspose.Page 24.11 for Java (последняя на момент написания)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

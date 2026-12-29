@@ -71,10 +71,6 @@ url: /vi/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hợp nhất tài liệu XPS với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -198,11 +194,3 @@ Tệp XPS đã hợp nhất cuối cùng (`out.xps`) sẽ được ghi vào cùn
 - [Create XPS Document – Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Add Page to XPS Document with Aspose.Page for .NET](/page/net/page-manipulation/add-page-to-xps-document/)
 - [Merge XPS Documents into PDF with Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

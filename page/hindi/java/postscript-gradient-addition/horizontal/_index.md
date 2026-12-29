@@ -48,10 +48,6 @@ url: /hi/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript में Linear Gradient Paint का उपयोग करके क्षैतिज ग्रेडिएंट कैसे जोड़ें
 
 ## परिचय
@@ -180,11 +176,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [Java में PostScript ग्रेडिएंट बनाएं – वर्टिकल ग्रेडिएंट जोड़ें](/page/java/postscript-gradient-addition/vertical/)
 - [कैसे जोड़ें ग्रेडिएंट: Java PostScript में डायगोनल ग्रेडिएंट Aspose.Page Java का उपयोग करके](/page/java/postscript-gradient-addition/diagonal/)
 - [PostScript ग्रेडिएंट बनाएं – Java में रेडियल ग्रेडिएंट](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

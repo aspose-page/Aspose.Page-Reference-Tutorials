@@ -13,10 +13,6 @@ url: /ru/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить текст XPS в Java – Aspose.Page Tutorial
 
 ## Введение
@@ -130,10 +126,3 @@ doc.save(dataDir + "AddText_out.xps");
 **Последнее обновление:** 2026-04-24  
 **Тестировано с:** Aspose.Page 23.12 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

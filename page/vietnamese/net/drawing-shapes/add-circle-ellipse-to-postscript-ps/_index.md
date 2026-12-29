@@ -50,10 +50,6 @@ url: /vi/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn asp page postscript – Thêm hình elip tròn (PS)
 
 ## Giới thiệu
@@ -221,15 +217,8 @@ Chúc mừng! Bạn đã hoàn thành thành công **asp page postscript tutoria
 **Kiểm tra với:** Aspose.Page 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Aspose.Page .NET – Vẽ hình dạng](/page/net/drawing-shapes/)
 - [Tạo tài liệu postscript .net – Thêm hình chữ nhật với Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Cách tạo tài liệu PostScript với Aspose.Page cho .NET](/page/net/document-creation/create-postscript-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

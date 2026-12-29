@@ -9,10 +9,6 @@ url: /ko/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page 이미지 추가 XPS – 이미지 조작 튜토리얼
 
 ## 소개
@@ -106,10 +102,3 @@ A: 물론 가능합니다. 서로 다른 사각형이나 변환 설정을 사용
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

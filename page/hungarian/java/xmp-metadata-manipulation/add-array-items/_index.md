@@ -10,10 +10,6 @@ url: /hu/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömbelemek hozzáadása XMP metaadatokhoz Java-val
 
 ## Bevezetés
@@ -131,10 +127,3 @@ Igen, ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) 
 **Utoljára frissítve:** 2026-03-05  
 **Tesztelve:** Aspose.Page for Java (legújabb 2026-os kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

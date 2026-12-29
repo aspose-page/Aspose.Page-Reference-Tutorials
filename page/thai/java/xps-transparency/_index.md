@@ -62,10 +62,6 @@ url: /th/java/xps-transparency/
 weight: 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความโปร่งใส - XPS
 
 ## บทนำ
@@ -167,9 +163,3 @@ A: รุ่นเสถียรล่าสุด (ณ ปี 2026) รอง�
 - [ตั้งมาสก์ความทึบแสงใน Java XPS ด้วย Aspose.Page](/page/java/xps-transparency/set-opacity-mask/)
 - [วิธีเพิ่มภาพลงในเอกสาร Java XPS – คู่มืออย่างง่ายกับ Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - เพิ่มหน้าใน XPS คู่มือ](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

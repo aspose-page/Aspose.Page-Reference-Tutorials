@@ -76,10 +76,6 @@ url: /hu/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereszteződés minták - postscript
 
 ## Bevezetés
@@ -167,11 +163,3 @@ A: Először renderelheted a dokumentumot PDF vagy kép formátumba; a vizuális
 - [PostScript fájlok generálása Java-ban – Java dokumentum létrehozás Aspose.Page használatával](/page/java/document-creation/)
 - [Hogyan adjunk hozzá Hatch mintát Java PostScript-ben az Aspose.Page segítségével](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Textúra minta létrehozása PostScript-ben az Aspose.Page for Java használatával](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

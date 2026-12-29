@@ -13,10 +13,6 @@ url: /nl/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg Transparante Rechthoek toe met Grid Visual Brush (.NET)
 
 ## Introductie
@@ -173,10 +169,3 @@ A: Verken de uitgebreide documentatie [hier](https://reference.aspose.com/page/n
 **Laatst bijgewerkt:** 2026-04-03  
 **Getest met:** Aspose.Page 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

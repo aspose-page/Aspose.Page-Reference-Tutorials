@@ -9,10 +9,6 @@ url: /nl/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe EPS-afbeeldingen bijsnijden met Aspose.Page voor .NET
 
 ## Introductie
@@ -78,10 +74,3 @@ A: Ja, je kunt door een map itereren, elk EPS‑bestand laden met Aspose.Page, d
 **Laatst bijgewerkt:** 2026-02-28  
 **Getest met:** Aspose.Page for .NET 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

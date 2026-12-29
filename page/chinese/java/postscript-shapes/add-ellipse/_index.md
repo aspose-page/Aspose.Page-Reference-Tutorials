@@ -76,10 +76,6 @@ url: /zh/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java PostScript 中填充椭圆并设置绘图颜色
 
 ## 介绍
@@ -219,11 +215,3 @@ Aspose.Page for Java 使**设置绘图颜色**、**填充椭圆**和**绘制椭�
 - [如何使用 Aspose.Page 在 Java PostScript 中绘制矩形](/page/java/postscript-shapes/add-rectangle/)
 - [如何在 Java PostScript 中使用 Aspose.Page 添加 Unicode 文本](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [在 PostScript 中使用 Aspose.Page for Java 创建径向渐变](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

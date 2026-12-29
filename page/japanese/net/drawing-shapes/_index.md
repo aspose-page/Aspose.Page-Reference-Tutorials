@@ -58,10 +58,6 @@ url: /ja/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – シェイプの描画
 
 ## 概要
@@ -159,10 +155,3 @@ A: はい、PS と XPS の両方の API にはリッチな視覚効果のため�
 - [Aspose.Page for .NET で PostScript ドキュメントを作成する方法](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page .NET で PostScript (PS) に対角グラデーションを追加](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Aspose.Page 変換で PostScript ファイルを保存 (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /th/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร XPS – การแก้ไขข้ามเอกสาร
 
 ## บทนำ
@@ -123,11 +119,3 @@ A: มี — วนลูปผ่านโฟลเดอร์, โหลด�
 - [Add Glyph Clone and Change Color with Aspose.Page for .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Add Image Filled Glyph & Foreign Image with Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Modify XPS Document with Aspose.Page for .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

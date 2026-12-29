@@ -70,10 +70,6 @@ url: /sv/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga XPS-dokument med Aspose.Page för .NET
 
 ## Introduktion
@@ -197,11 +193,3 @@ A: Aspose.Page stödjer för närvarande inte krypterade XPS‑filer; du måste 
 - [Skapa XPS-dokument – Aspose.Page för .NET](/page/net/document-creation/create-xps-document/)
 - [Lägg till sida i XPS-dokument med Aspose.Page för .NET](/page/net/page-manipulation/add-page-to-xps-document/)
 - [Sammanfoga XPS-dokument till PDF med Aspose.Page för .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

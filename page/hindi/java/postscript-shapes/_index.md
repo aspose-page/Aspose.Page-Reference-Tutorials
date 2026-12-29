@@ -10,10 +10,6 @@ url: /hi/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page के साथ PostScript में Java में आयत कैसे बनाएं
 
 ## Introduction
@@ -161,10 +157,3 @@ Aspose.Page for Java का उपयोग करके Java PostScript दस�
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Page 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

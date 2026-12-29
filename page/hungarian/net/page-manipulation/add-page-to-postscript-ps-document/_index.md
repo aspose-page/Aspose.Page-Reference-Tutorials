@@ -10,10 +10,6 @@ url: /hu/net/page-manipulation/add-page-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal hozzáadása PostScript (PS) dokumentumhoz az Aspose.Page segítségével
 
 ## Bevezetés
@@ -142,10 +138,3 @@ A5: Csatlakozzon az [Aspose.Page közösségi fórumhoz](https://forum.aspose.co
 **Utoljára frissítve:** 2026-03-03  
 **Tesztelve a következővel:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

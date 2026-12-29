@@ -8,10 +8,6 @@ url: /net/text-manipulation/
 date: 2026-03-19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Text Manipulation
 
 ## Introduction
@@ -90,7 +86,6 @@ Explore a step‑by‑step guide on adding text to XPS documents using Aspose.Pa
 
 ---
 
-
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
@@ -113,10 +108,3 @@ Explore a step‑by‑step guide on adding text to XPS documents using Aspose.Pa
 
 **Q:** *Do I need to manage fonts manually?*  
 **A:** Aspose.Page can embed system fonts automatically, but you can also supply custom font files for consistent rendering across platforms.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ko/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용하여 EPS 문서에 메타데이터 추가하기
 
 ## 소개
@@ -271,11 +267,3 @@ A: 워크플로를 `try/catch` 블록으로 감싸고 `Aspose.Page.Exception` �
 - [Aspose.Page for .NET을 사용하여 EPS 문서에서 메타데이터 추출](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Aspose.Page for .NET을 사용하여 간단한 속성 추가](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Aspose.Page for .NET을 사용하여 네임스페이스 추가](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

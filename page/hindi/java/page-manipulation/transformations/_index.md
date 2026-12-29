@@ -50,10 +50,6 @@ url: /hi/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for Java के साथ आयत को स्केल करना
 
 ## परिचय
@@ -213,11 +209,3 @@ Aspose.Page मुख्यतः PostScript और XPS फ़ॉर्मेट
 - [Aspose.Page के साथ Java PostScript में आयत कैसे ड्रॉ करें](/page/java/postscript-shapes/add-rectangle/)
 - [Aspose.Page for Java के साथ PostScript में रेडियल ग्रेडिएंट बनाएं](/page/java/postscript-gradient-addition/)
 - [PostScript पेज मैनिपुलेशन](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

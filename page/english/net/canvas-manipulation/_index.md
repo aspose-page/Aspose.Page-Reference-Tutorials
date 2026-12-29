@@ -41,10 +41,6 @@ schemas:
       after each page to keep memory usage low.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Clip PS and Transform XPS – Canvas Manipulation
 
 ## Introduction
@@ -161,17 +157,8 @@ A: For large PS/XPS files, process pages individually and release resources afte
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose
 
-
-
 ## Related Tutorials
 
 - [How to Clip XPS with Aspose.Page for .NET](clippingxps)
 - [Save PostScript file with Aspose.Page Transformations (.NET)](transformationsps)
 - [How to Transform XPS with Aspose.Page for .NET](transformationsxps)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

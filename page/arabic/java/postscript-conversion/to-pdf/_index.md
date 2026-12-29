@@ -10,10 +10,6 @@ url: /ar/java/postscript-conversion/to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # برنامج Aspose Page Java: تحويل PostScript إلى PDF
 
 ## المقدمة
@@ -188,10 +184,3 @@ Aspose.Page for Java متوافق مع بيئات تطوير Java القياسي
 **آخر تحديث:** 2026-02-10  
 **تم الاختبار مع:** Aspose.Page for Java 24.11 (أحدث نسخة وقت كتابة الدليل)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

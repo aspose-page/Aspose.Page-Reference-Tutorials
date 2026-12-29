@@ -74,10 +74,6 @@ url: /fr/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création de documents Java
 
 ## Introduction
@@ -127,8 +123,8 @@ Le cœur de cette série est la création de documents PostScript. Aspose.Page v
 
 Voyons maintenant de plus près les tutoriels disponibles dans cette série :
 
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})** : La pierre angulaire de nos tutoriels, ce guide propose une approche pratique pour créer des documents PostScript. Suivez les instructions étape par étape pour comprendre les subtilités d’Aspose.Page pour Java et constater sa flexibilité.  
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})** : Exemples supplémentaires couvrant des sujets avancés tels que l’intégration de polices, les graphiques vectoriels et la génération de rapports multi‑pages.
+- **[Create Document in Java with PostScript](postscript/)** : La pierre angulaire de nos tutoriels, ce guide propose une approche pratique pour créer des documents PostScript. Suivez les instructions étape par étape pour comprendre les subtilités d’Aspose.Page pour Java et constater sa flexibilité.
+- **[Create Document in Java with PostScript](postscript/)** : Exemples supplémentaires couvrant des sujets avancés tels que l’intégration de polices, les graphiques vectoriels et la génération de rapports multi‑pages.
 
 ## Cas d’utilisation courants
 
@@ -189,10 +185,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

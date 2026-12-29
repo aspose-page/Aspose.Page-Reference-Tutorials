@@ -9,10 +9,6 @@ url: /tr/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile Gömülü Kaynak Kullanarak Lisans Nasıl Ayarlanır
 
 ## Giriş
@@ -154,10 +150,3 @@ C: Lisans dosyası genellikle birkaç kilobayttır, bu yüzden derleme boyutuna 
 **Son Güncelleme:** 2026-02-23  
 **Test Edilen:** Aspose.Page 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

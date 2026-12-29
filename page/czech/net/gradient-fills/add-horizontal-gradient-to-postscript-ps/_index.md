@@ -10,10 +10,6 @@ url: /cs/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání lineárního gradientního obdélníku do PostScriptu (PS) pomocí Aspose.Page
 
 ## Úvod
@@ -167,10 +163,3 @@ Gratulujeme! Úspěšně jste přidali **lineární gradientní obdélník** do 
 **Poslední aktualizace:** 2026-02-25  
 **Testováno s:** Aspose.Page 24.10 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

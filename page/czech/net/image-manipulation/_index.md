@@ -9,10 +9,6 @@ url: /cs/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak oříznout EPS obrázky pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -78,10 +74,3 @@ A: Ano, můžete projít adresář, načíst každý EPS pomocí Aspose.Page, ap
 **Poslední aktualizace:** 2026-02-28  
 **Testováno s:** Aspose.Page for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

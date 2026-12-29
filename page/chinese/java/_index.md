@@ -68,10 +68,6 @@ url: /zh/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PostScript 转换为 PDF（使用 Java 和 Aspose.Page）
 
 ## 介绍
@@ -271,10 +267,3 @@ Aspose.Page 提供零依赖的引擎，能够以 100 % 的视觉保真度再�
 - [如何在 Java 中添加 PostScript 页面 – Aspose.Page 的无缝指南](/page/java/postscript-page-manipulation/add-pages1/)
 
 附加资源: [PostScript Conversion](./postscript-conversion/), [XPS Conversion](./xps-conversion/), [Java Document Creation](./document-creation/), [EPS Manipulation in Java](./manipulation-eps/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

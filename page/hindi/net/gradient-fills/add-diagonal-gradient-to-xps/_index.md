@@ -9,10 +9,6 @@ url: /hi/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ डायगोनल ग्रेडिएंट XPS बनाएं
 
 ## परिचय
@@ -133,13 +129,6 @@ doc.Save(dataDir + "AddDiagonalGradient_outXPS.xps");
 ## निष्कर्ष
 
 Aspose.Page for .NET XPS दस्तावेज़ों में डायगोनल ग्रेडिएंट जोड़ने की प्रक्रिया को सरल बनाता है। इस गाइड में हमने प्री‑रिक्विज़िट सेटअप से लेकर अंतिम फ़ाइल सहेजने तक सभी चरणों को कवर किया। विभिन्न आकारों और रंग पैलेट्स के साथ प्रयोग जारी रखें ताकि आपके XPS रिपोर्ट, ब्रोशर या इनवॉइस वास्तव में अलग दिखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

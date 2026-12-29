@@ -81,10 +81,6 @@ url: /pl/java/xmp-metadata-manipulation/add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj wartość nazwaną w metadanych XMP przy użyciu Javy
 
 ## Wprowadzenie
@@ -224,11 +220,3 @@ W tym przewodniku pokazaliśmy, jak **Aspose.Page for Java** ułatwia **dodawani
 - [Jak dodać przestrzeń nazw XMP w plikach EPS przy użyciu Aspose.Page – Samouczek Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Dodaj metadane XMP do plików EPS przy użyciu Javy](/page/java/xmp-metadata-manipulation/add-simple-properties/)
 - [Odczytaj XMP przy użyciu Aspose.Page – Przewodnik Java](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

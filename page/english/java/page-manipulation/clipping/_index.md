@@ -74,10 +74,6 @@ url: /java/page-manipulation/clipping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PostScript file Java – clipping in Java page manipulation
 
 ## Introduction
@@ -185,13 +181,6 @@ By mastering **create postscript file java**, **how to clip shapes**, **set stro
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -239,11 +228,3 @@ document.save();
 - [How to create postscript a4 java with Aspose.Page](/page/java/document-creation/postscript/)
 - [Java Page Clipping Tutorial – Aspose.Page](/page/java/page-manipulation/)
 - [How to Convert PostScript to PDF Using Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

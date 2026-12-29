@@ -10,10 +10,6 @@ url: /vi/java/postscript-conversion/to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose Page Java: Chuyển đổi PostScript sang PDF
 
 ## Giới thiệu
@@ -188,10 +184,3 @@ A: Phiên bản mới nhất luôn có trên trang tải về chính thức đã
 **Last Updated:** 2026-02-10  
 **Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

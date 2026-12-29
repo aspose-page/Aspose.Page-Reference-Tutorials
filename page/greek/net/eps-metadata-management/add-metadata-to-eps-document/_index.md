@@ -70,10 +70,6 @@ url: /el/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε μεταδεδομένα σε έγγραφο EPS με το Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -277,11 +273,3 @@ document.Save("output_with_metadata.eps");
 - [Ανάκτηση μεταδεδομένων από έγγραφο EPS με το Aspose.Page για .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Προσθήκη απλών ιδιοτήτων με το Aspose.Page για .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Προσθήκη ονομασίας χώρου με το Aspose.Page για .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

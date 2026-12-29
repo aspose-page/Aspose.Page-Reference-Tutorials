@@ -12,10 +12,6 @@ url: /zh/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java XPS 中设置矩形颜色并添加矩形
 
 ## 介绍
@@ -117,10 +113,3 @@ A: 可以，您可以探索 [免费试用](https://releases.aspose.com/) 来评�
 **作者：** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

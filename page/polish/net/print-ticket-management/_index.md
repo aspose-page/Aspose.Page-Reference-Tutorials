@@ -10,10 +10,6 @@ url: /pl/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie Biletami Druku
 
 ## Wprowadzenie
@@ -96,10 +92,3 @@ A: Wszystkie platformy wspierane przez .NET (Windows, Linux, macOS) mogą korzys
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Page for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

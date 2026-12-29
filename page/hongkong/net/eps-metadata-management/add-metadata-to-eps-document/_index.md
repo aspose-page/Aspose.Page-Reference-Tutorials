@@ -67,10 +67,6 @@ url: /zh-hant/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 為 EPS 文件加入元資料
 
 ## 介紹
@@ -274,11 +270,3 @@ document.Save("output_with_metadata.eps");
 - [使用 Aspose.Page for .NET 從 EPS 文件提取元資料](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [使用 Aspose.Page for .NET 新增簡易屬性](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [使用 Aspose.Page for .NET 新增命名空間](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

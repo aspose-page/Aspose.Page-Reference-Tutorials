@@ -52,10 +52,6 @@ url: /tr/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for Java ile dikdörtgeni ölçeklendirme
 
 ## Giriş
@@ -214,11 +210,3 @@ C: Evet—anti‑aliasing'i etkinleştirmek için `PsSaveOptions` içinde uygun 
 - [Java PostScript'te Aspose.Page ile Dikdörtgen Çizme](/page/java/postscript-shapes/add-rectangle/)
 - [Aspose.Page for Java ile PostScript'te Radyal Gradyan Oluşturma](/page/java/postscript-gradient-addition/)
 - [Postscript Sayfa Manipülasyonu](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

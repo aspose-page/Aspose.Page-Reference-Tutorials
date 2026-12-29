@@ -90,10 +90,6 @@ url: /ru/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать градиент PostScript Java – вертикальный градиент
 
 ## Введение
@@ -258,11 +254,3 @@ A: Вычислите размеры прямоугольника во врем�
 - [Создать радиальный градиент в PostScript с Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Как конвертировать PostScript в PDF с помощью Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Учебник по прозрачности Aspose.Page – Добавить прозрачность в Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

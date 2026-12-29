@@ -10,10 +10,6 @@ url: /sv/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PostScript .NET-dokument med texturupprepning
 
 ## Hur man skapar PostScript-dokument .NET med texturupprepning
@@ -175,10 +171,3 @@ Du vet nu hur du **skapar PostScript-dokument .NET** och tillämpar ett texturup
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

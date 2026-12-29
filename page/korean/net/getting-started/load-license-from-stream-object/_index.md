@@ -9,10 +9,6 @@ url: /ko/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림 객체에서 Aspose.Page for .NET 라이선스를 로드하는 방법
 
 ## 소개
@@ -139,10 +135,3 @@ A: 다양한 라이선스 옵션을 확인하고 **[여기](https://purchase.asp
 **마지막 업데이트:** 2026-02-20  
 **테스트 환경:** Aspose.Page 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

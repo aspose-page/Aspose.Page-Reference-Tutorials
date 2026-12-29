@@ -50,13 +50,6 @@ schemas:
       needed.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Page Manipulation - XPS
 
 ## Introduction
@@ -76,7 +69,7 @@ If you need to **add XPS pages Java** developers love, you’ve come to the righ
 
 ## Adding pages made effortless
 
-Let's kick off our journey with the fundamental skill of adding pages to your Java XPS documents. With Aspose.Page, this process becomes a breeze, unlocking a new dimension of application functionality. Our tutorial on [Adding Pages in Java XPS]({{< relref "./add-page/_index.md" >}}) provides step‑by‑step guidance, ensuring you effortlessly navigate the intricacies of the procedure. Additional references: [Add Page in Java XPS tutorial]({{< relref "./add-page/_index.md" >}}) and [Add Page in Java XPS]({{< relref "./add-page/_index.md" >}}).
+Let's kick off our journey with the fundamental skill of adding pages to your Java XPS documents. With Aspose.Page, this process becomes a breeze, unlocking a new dimension of application functionality. Our tutorial on [Adding Pages in Java XPS](./add-page/) provides step‑by‑step guidance, ensuring you effortlessly navigate the intricacies of the procedure. Additional references: [Add Page in Java XPS tutorial](./add-page/) and [Add Page in Java XPS](./add-page/).
 
 ## Seamless Integration with Aspose.Page
 
@@ -166,17 +159,8 @@ Aspose.Page for Java integrates via a single Maven artifact (`com.aspose:aspose-
 **Tested With:** Aspose.Page for Java 24.12  
 **Author:** Aspose
 
-
-
 ## Related Tutorials
 
 - [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [How to Merge XPS Files in Java with Aspose.Page](/page/java/file-merging/xps-to-xps/)
 - [Convert XPS to PDF in Java using Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

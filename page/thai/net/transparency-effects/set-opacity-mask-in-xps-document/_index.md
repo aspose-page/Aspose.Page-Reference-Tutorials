@@ -9,10 +9,6 @@ url: /th/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ามาสก์ความทึบหลายแบบในเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET
 
 ## การแนะนำ
@@ -135,10 +131,3 @@ A: แม้ XPS เองจะไม่รองรับการเคลื
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

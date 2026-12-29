@@ -10,10 +10,6 @@ url: /cs/net/page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání stránky postscript .net – Manipulace se stránkami
 
 ## Úvod
@@ -56,13 +52,6 @@ Vylepšete své .NET aplikace tím, že se naučíte přidávat stránky do XPS 
 
 ### [Odstranit stránku z XPS dokumentu s Aspose.Page pro .NET](./remove-page-from-xps-document/)
 Prozkoumejte komplexní tutoriál o odstraňování stránek z XPS dokumentů pomocí Aspose.Page pro .NET. Naučte se krok‑za‑krokem proces, předpoklady a FAQ pro bezproblémovou manipulaci s dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Často kladené otázky
 

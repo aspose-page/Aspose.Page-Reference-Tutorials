@@ -39,10 +39,6 @@ url: /fr/java/xps-transparency/add-transparent-object/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un objet XPS transparent en Java avec Aspose.Page
 
 ## Introduction
@@ -177,15 +173,8 @@ A: Visit the [Aspose.Page Java Forum](https://forum.aspose.com/c/page/39) for co
 **Tested With:** Aspose.Page for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment ajouter de la transparence dans les documents XPS Java](/page/java/xps-transparency/)
 - [Définir un masque d'opacité dans XPS Java avec Aspose.Page Java](/page/java/xps-transparency/set-opacity-mask/)
 - [Convertir XPS en PDF en Java avec Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

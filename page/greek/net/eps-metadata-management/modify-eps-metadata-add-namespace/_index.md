@@ -50,10 +50,6 @@ url: /el/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αρχικοποίηση εγγράφου Aspose.Page και προσθήκη χώρου ονομάτων σε .NET
 
 ## Εισαγωγή
@@ -231,15 +227,8 @@ A: Αποκτήστε μια προσωρινή άδεια στη σελίδα [
 **Tested with:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Προσθήκη Μεταδεδομένων σε Έγγραφο EPS με Aspose.Page για .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Προσθήκη Απλών Ιδιοτήτων με Aspose.Page για .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Εξαγωγή Μεταδεδομένων από Έγγραφο EPS με Aspose.Page για .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

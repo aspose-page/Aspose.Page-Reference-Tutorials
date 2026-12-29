@@ -8,10 +8,6 @@ url: /zh-hant/net/image-management/add-image-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 為 XPS 文件添加圖片
 
 在本教學中，您將學習如何 **create XPS document .NET** 並使用功能強大的 Aspose.Page 函式庫嵌入圖片。無論是產生報告、發票或自訂圖形，為 XPS 檔案添加視覺元素都是 .NET 開發人員的常見需求。
@@ -139,10 +135,3 @@ A5：請前往 [Aspose.Page for .NET forum](https://forum.aspose.com/c/page/39) 
 **最後更新：** 2026-02-28  
 **測試環境：** Aspose.Page for .NET 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

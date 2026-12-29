@@ -13,10 +13,6 @@ url: /sv/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till transparent rektangel med Grid Visual Brush (.NET)
 
 ## Introduktion
@@ -175,10 +171,3 @@ A: Utforska den omfattande dokumentationen [här](https://reference.aspose.com/p
 **Senast uppdaterad:** 2026-04-03  
 **Testat med:** Aspose.Page 24.12 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

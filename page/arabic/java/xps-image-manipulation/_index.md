@@ -9,11 +9,6 @@ url: /ar/java/xps-image-manipulation/
 weight: 29
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page إضافة صورة XPS – دليل معالجة الصور
 
 ## المقدمة
@@ -105,10 +100,3 @@ Aspose.Page هو API عالي الأداء يتيح لك إنشاء وتحرير
 **آخر تحديث:** 2026-03-16  
 **تم الاختبار مع:** Aspose.Page for Java 24.12 (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

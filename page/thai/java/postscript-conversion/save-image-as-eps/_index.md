@@ -9,11 +9,6 @@ url: /th/java/postscript-conversion/save-image-as-eps/
 weight: 12
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกภาพเป็น EPS ใน Java ด้วย Aspose.Page
 
 ## Introduction
@@ -118,10 +113,3 @@ A: รับไลเซนส์ชั่วคราวได้ที่ [her
 **อัปเดตล่าสุด:** 2026-02-10  
 **ทดสอบด้วย:** Aspose.Page 24.12 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

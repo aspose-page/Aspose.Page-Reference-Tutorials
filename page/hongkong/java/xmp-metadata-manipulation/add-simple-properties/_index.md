@@ -34,10 +34,6 @@ url: /zh-hant/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 為 EPS 檔案新增 XMP 中繼資料
 
 ## 介紹
@@ -179,15 +175,8 @@ psStream.close();
 **測試環境：** Aspose.Page for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Java 讀取 XMP 中繼資料 – Aspose.Page 指南](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page XMP 教學 – 使用 Java 新增 XMP 命名空間](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [使用 Java 為 XMP 中繼資料新增陣列項目](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/drawing-shapes/add-circle-ellipse-to-xps-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adja hozzá a Circle Ellipse-t az XPS-dokumentumhoz az Aspose.Page segítségével .NET-hez
 
 ## Bevezetés
@@ -120,9 +116,3 @@ Gratulálunk! Sikeresen hozzáadott egy sugárirányú színátmenetekkel rendel
 ### 5. kérdés: Megvásárolhatom az Aspose.Page oldalt .NET-hez?
 
  V5: Igen, megvásárolhatja a könyvtárat[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

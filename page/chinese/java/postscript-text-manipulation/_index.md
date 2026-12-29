@@ -9,10 +9,6 @@ url: /zh/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for Java 在 PostScript 中添加文本
 
 ## 介绍
@@ -86,10 +82,3 @@ Aspose.Page for Java 为开发者提供直观的界面，使文本操作成为�
 **最后更新：** 2025-12-12  
 **测试版本：** Aspose.Page for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

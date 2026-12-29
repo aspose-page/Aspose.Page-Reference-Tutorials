@@ -58,10 +58,6 @@ url: /zh/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 XPS 文档 .NET – 使用 Aspose.Page 添加矩形
 
 ## 简介
@@ -183,10 +179,3 @@ A: 请访问 [Aspose.Page forum](https://forum.aspose.com/c/page/39) 获取社�
 - [使用 Aspose.Page for .NET 创建 XPS 文档](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – 绘制形状](/page/net/drawing-shapes/)
 - [使用 Aspose.Page for .NET 向 XPS 文档添加文本](/page/net/text-manipulation/add-text-to-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

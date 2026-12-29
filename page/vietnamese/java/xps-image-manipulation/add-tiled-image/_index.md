@@ -60,10 +60,6 @@ url: /vi/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu XPS với hình ảnh lặp lại trong Java
 
 ## Giới thiệu
@@ -177,15 +173,8 @@ Bây giờ bạn đã có quy trình hoàn chỉnh, sẵn sàng cho môi trườ
 **Kiểm tra với:** Aspose.Page for Java 24.12 (latest)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách thêm hình ảnh vào tài liệu XPS Java – Hướng dẫn đơn giản với Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - Hướng dẫn thêm trang vào XPS](/page/java/xps-page-manipulation/add-page/)
 - [Chuyển đổi XPS sang PDF trong Java bằng Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

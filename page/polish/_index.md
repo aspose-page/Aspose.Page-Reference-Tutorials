@@ -39,10 +39,6 @@ url: /pl/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – Jak scalać dokumenty w .NET i Java
 
 Witamy w **Aspose.Page Tutorials Listing**, Twoim jedynym miejscem, aby opanować **jak scalać dokumenty przy użyciu Aspose.Page** na platformach .NET i Java. Niezależnie od tego, czy tworzysz prosty raport, czy złożony katalog wielostronicowy, te przewodniki krok po kroku pokażą, jak łączyć pliki PDF, PostScript, XPS i EPS, dodawać gradienty lub obrazy oraz precyzyjnie dopasowywać tekst — wszystko przy pełnej kontroli nad pipeline renderowania.
@@ -70,9 +66,8 @@ Aspose.Page pozwala scalać dokumenty w pamięci w czasie krótszym niż 200 m
 Załaduj pliki źródłowe, opcjonalnie zastosuj modyfikacje graficzne lub tekstowe, a następnie wywołaj API `DocumentMerger`, aby uzyskać pojedynczy dokument wyjściowy — wszystko w kilku linijkach kodu C#.  
 `DocumentMerger` jest klasą, która scala wiele dokumentów Aspose.Page w jeden plik wyjściowy. Aspose.Page dla .NET upraszcza operację scalania, automatycznie obsługując ponowne kolejnościowanie stron, deduplikację zasobów i zachowanie formatu.
 
-{{% alert color="primary" %}}
-Odkryj bogactwo możliwości dzięki naszym samouczkom Aspose.Page dla .NET. Niezależnie od tego, czy jesteś nowicjuszem, czy doświadczonym użytkownikiem, nasze kompleksowe przewodniki pozwalają w pełni wykorzystać potencjał tego solidnego narzędzia. Od podstawowych kroków, takich jak rozpoczęcie i manipulacja płótnem, po zaawansowane techniki edycji wielodokumentowej i zarządzania obrazami — nasze samouczki obejmują wszystko. Zanurz się w świecie tworzenia, manipulacji i ulepszania dokumentów z łatwością. Podnieś swoje umiejętności i usprawnij przepływ pracy przetwarzania dokumentów z Aspose.Page dla .NET, czyniąc każdy krok wydajnym i skutecznym.
-{{% /alert %}}
+> [!NOTE]
+> Odkryj bogactwo możliwości dzięki naszym samouczkom Aspose.Page dla .NET. Niezależnie od tego, czy jesteś nowicjuszem, czy doświadczonym użytkownikiem, nasze kompleksowe przewodniki pozwalają w pełni wykorzystać potencjał tego solidnego narzędzia. Od podstawowych kroków, takich jak rozpoczęcie i manipulacja płótnem, po zaawansowane techniki edycji wielodokumentowej i zarządzania obrazami — nasze samouczki obejmują wszystko. Zanurz się w świecie tworzenia, manipulacji i ulepszania dokumentów z łatwością. Podnieś swoje umiejętności i usprawnij przepływ pracy przetwarzania dokumentów z Aspose.Page dla .NET, czyniąc każdy krok wydajnym i skutecznym.
 
 Oto kilka przydatnych zasobów:
 
@@ -98,9 +93,8 @@ Oto kilka przydatnych zasobów:
 W Javie tworzysz obiekt `DocumentMerger`, podajesz mu pliki źródłowe i wywołujesz `merge()`, aby uzyskać połączony plik PDF lub XPS.  
 `DocumentMerger` jest klasą, która scala wiele dokumentów Aspose.Page w jeden plik wyjściowy. API automatycznie rozwiązuje osadzanie czcionek, zasoby obrazów i metadane na poziomie stron, dostarczając pojedynczy wynik, który zachowuje wizualną wierność każdego dokumentu źródłowego.
 
-{{% alert color="primary" %}}
-Odblokuj nieograniczone możliwości manipulacji dokumentami w Javie dzięki samouczkom Aspose.Page. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz, nasze kompleksowe przewodniki umożliwiają opanowanie zaawansowanych technik, od podstawowej manipulacji stroną po skomplikowane konwersje. Zanurz się w świecie Aspose.Page dla Java i z łatwością podnieś swoje umiejętności przetwarzania dokumentów. Twórz wizualnie imponujące dokumenty, eksplorując wszystko, od dostosowywania elementów strony po płynne konwersje formatów. Podnieś swoje doświadczenie programistyczne w Javie dzięki przyjaznym samouczkom, które upraszczają złożone zadania. Odkryj sztukę efektywnego tworzenia i manipulacji dokumentami – Twoja podróż zaczyna się tutaj z Aspose.Page dla Java.
-{{% /alert %}}
+> [!NOTE]
+> Odblokuj nieograniczone możliwości manipulacji dokumentami w Javie dzięki samouczkom Aspose.Page. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz, nasze kompleksowe przewodniki umożliwiają opanowanie zaawansowanych technik, od podstawowej manipulacji stroną po skomplikowane konwersje. Zanurz się w świecie Aspose.Page dla Java i z łatwością podnieś swoje umiejętności przetwarzania dokumentów. Twórz wizualnie imponujące dokumenty, eksplorując wszystko, od dostosowywania elementów strony po płynne konwersje formatów. Podnieś swoje doświadczenie programistyczne w Javie dzięki przyjaznym samouczkom, które upraszczają złożone zadania. Odkryj sztukę efektywnego tworzenia i manipulacji dokumentami – Twoja podróż zaczyna się tutaj z Aspose.Page dla Java.
 
 Oto kilka przydatnych zasobów:
 
@@ -162,9 +156,3 @@ A: Biblioteka jest zaprojektowana do obsługi dużych plików; jednak zużycie p
 **Ostatnia aktualizacja:** 2026-06-20  
 **Testowano z:** Aspose.Page 24.11 for .NET & Java  
 **Autor:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

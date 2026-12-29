@@ -7,10 +7,6 @@ weight: 15
 url: /pt/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar itens da matriz com Aspose.Page para .NET
 
 ## Introdução
@@ -105,9 +101,3 @@ A1: Aspose.Page lida principalmente com arquivos EPS, mas Aspose fornece bibliot
 ### P5: Onde posso obter suporte ou me conectar com a comunidade?
 
  A5: Visite o[Fórum Aspose.Page](https://forum.aspose.com/c/page/39) para apoio e discussões da comunidade.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

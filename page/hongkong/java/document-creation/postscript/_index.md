@@ -123,10 +123,6 @@ url: /zh-hant/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 A4 大小建立 PostScript 檔案
 
 ## 簡介
@@ -275,10 +271,3 @@ A: 當然可以——在第 6 步將 `multiPaged` 設為 `true`，並對每個�
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

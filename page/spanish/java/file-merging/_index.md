@@ -67,13 +67,6 @@ url: /es/java/file-merging/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # combinar archivos pdf java – convertir XPS a PDF y combinar archivos en Java
 
 ## Introducción
@@ -181,16 +174,9 @@ Aspose.Page for Java empowers you to **merge PDF files java**, convert XPS to PD
 
 ## Tutoriales relacionados
 
-- [Cómo combinar archivos XPS en Java – cómo merge xps con Aspose.Page]({{< relref "./xps-to-xps/_index.md" >}})
-- [Aspose Page Java Tutorial - Convertir PostScript a PDF]({{< relref "../postscript-conversion/to-pdf/_index.md" >}})
-- [java crear archivo postscript – Creación de documentos Java con Aspose.Page]({{< relref "../document-creation/_index.md" >}})
-
-
-
-
-
-
-
+- [Cómo combinar archivos XPS en Java – cómo merge xps con Aspose.Page](./xps-to-xps/)
+- [Aspose Page Java Tutorial - Convertir PostScript a PDF](../postscript-conversion/to-pdf/)
+- [java crear archivo postscript – Creación de documentos Java con Aspose.Page](../document-creation/)
 
 ```java
 // Load the XPS document
@@ -199,10 +185,3 @@ PageDocument doc = PageDocument.load("input.xps");
 // Save it as PDF
 doc.save("output.pdf", SaveFormat.Pdf);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/gradient-fills/add-vertical-gradient-to-xps/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS에 수직 그라디언트 추가 - Aspose.Page for .NET 사용
 
 ## 소개
@@ -149,10 +145,3 @@ A: 커뮤니티 지원을 위해 [Aspose.Page 포럼](https://forum.aspose.com/c
 **마지막 업데이트:** 2026-02-25  
 **테스트 환경:** Aspose.Page for .NET 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /ar/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعبئة القطع الناقص وتعيين لون الطلاء في Java PostScript
 
 ## مقدمة
@@ -221,11 +217,3 @@ document.save();
 - [كيفية رسم مستطيل في Java PostScript باستخدام Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [كيفية إضافة نص Unicode في Java PostScript باستخدام Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [إنشاء تدرج شعاعي في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

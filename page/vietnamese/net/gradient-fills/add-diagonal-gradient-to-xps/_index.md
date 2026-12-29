@@ -9,10 +9,6 @@ url: /vi/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo XPS Gradient Chéo với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -133,13 +129,6 @@ A: Có—bao gồm giá trị alpha khi tạo màu bằng `CreateColor`.
 ## Kết luận
 
 Aspose.Page cho .NET đơn giản hoá quá trình nâng cao tài liệu XPS bằng gradient chéo. Hướng dẫn này đã đưa bạn qua mọi bước từ thiết lập yêu cầu trước tới lưu tệp cuối cùng. Tiếp tục thử nghiệm với các hình dạng và bảng màu khác nhau để làm cho báo cáo, brochure hoặc hoá đơn XPS của bạn thực sự nổi bật.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

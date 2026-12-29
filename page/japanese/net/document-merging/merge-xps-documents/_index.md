@@ -31,10 +31,6 @@ url: /ja/net/document-merging/merge-xps-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した XPS ドキュメントの結合方法
 
 ## はじめに
@@ -131,8 +127,6 @@ A: はい。ライブラリは .NET Core 3.1 以降、そして .NET 5/6/7 �
 **テスト環境:** Aspose.Page for .NET（最新バージョン）  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Page.XPS;
 ```
@@ -164,8 +158,3 @@ document.Merge(filesToMerge, outStream);
 - [Aspose.Page for .NET で XPS ドキュメントを PDF に結合](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Aspose.Page for .NET で XPS ドキュメントを作成](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET で XPS を PDF に変換](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

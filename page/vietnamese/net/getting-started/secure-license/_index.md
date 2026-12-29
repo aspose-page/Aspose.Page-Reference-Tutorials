@@ -10,10 +10,6 @@ url: /vi/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo mật giấy phép Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -123,13 +119,6 @@ A: Có, giấy phép tạm thời có thời hạn giới hạn và thường đ
 
 **Q: Tôi có thể chuyển giấy phép sang máy khác không?**  
 A: Có, bạn có thể chuyển giấy phép sang máy khác khi cần.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

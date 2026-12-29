@@ -10,10 +10,6 @@ url: /hu/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezzünk át EPS képeket az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -214,10 +210,3 @@ A: Ezek arányosan skálázódnak a vektortartalommal, megőrizve a minőséget.
 **Utoljára frissítve:** 2026-03-03  
 **Tesztelve a következővel:** Aspose.Page 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

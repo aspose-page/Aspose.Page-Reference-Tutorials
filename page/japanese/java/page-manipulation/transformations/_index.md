@@ -50,10 +50,6 @@ url: /ja/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for Javaで矩形を拡大縮小する方法
 
 ## はじめに
@@ -213,11 +209,3 @@ A: はい、`PsSaveOptions` で適切なレンダリングオプションを設�
 - [Aspose.Page を使用した Java PostScript で矩形を描画する方法](/page/java/postscript-shapes/add-rectangle/)
 - [Aspose.Page for Java で PostScript に放射状グラデーションを作成する](/page/java/postscript-gradient-addition/)
 - [Postscript ページ操作](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

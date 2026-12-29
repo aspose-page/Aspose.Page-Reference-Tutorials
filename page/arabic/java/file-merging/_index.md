@@ -67,13 +67,6 @@ url: /ar/java/file-merging/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # دمج ملفات PDF جافا – تحويل XPS إلى PDF ودمج الملفات في جافا
 
 ## مقدمة
@@ -181,16 +174,9 @@ weight: 31
 
 ## دروس ذات صلة
 
-- [كيفية دمج ملفات XPS في جافا – كيفية دمج XPS باستخدام Aspose.Page]({{< relref "./xps-to-xps/_index.md" >}})
-- [دروس Aspose Page جافا - تحويل PostScript إلى PDF]({{< relref "../postscript-conversion/to-pdf/_index.md" >}})
-- [إنشاء ملف postscript بجافا – إنشاء مستند جافا باستخدام Aspose.Page]({{< relref "../document-creation/_index.md" >}})
-
-
-
-
-
-
-
+- [كيفية دمج ملفات XPS في جافا – كيفية دمج XPS باستخدام Aspose.Page](./xps-to-xps/)
+- [دروس Aspose Page جافا - تحويل PostScript إلى PDF](../postscript-conversion/to-pdf/)
+- [إنشاء ملف postscript بجافا – إنشاء مستند جافا باستخدام Aspose.Page](../document-creation/)
 
 ```java
 // Load the XPS document
@@ -199,10 +185,3 @@ PageDocument doc = PageDocument.load("input.xps");
 // Save it as PDF
 doc.save("output.pdf", SaveFormat.Pdf);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

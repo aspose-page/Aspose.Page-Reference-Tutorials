@@ -59,10 +59,6 @@ url: /el/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Σχεδίαση Σχημάτων
 
 ## Εισαγωγή
@@ -162,11 +158,3 @@ A: Ναι, και τα PS και XPS APIs περιλαμβάνουν πινέλ�
 - [Πώς να δημιουργήσετε έγγραφο PostScript με το Aspose.Page για .NET](/page/net/document-creation/create-postscript-document/)
 - [Προσθήκη διαγώνιας διαβάθμισης σε PostScript (PS) με το Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Αποθήκευση αρχείου PostScript με το Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

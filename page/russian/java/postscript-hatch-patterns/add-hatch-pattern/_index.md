@@ -47,10 +47,6 @@ url: /ru/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить штриховой узор в Java PostScript
 
 ## Введение
@@ -211,11 +207,3 @@ A: Verify that the output stream points to a writable directory and that `docume
 - [Создать текстурный узор в PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Как добавить градиент: Диагональный градиент в Java PostScript с использованием Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Как конвертировать PostScript в PDF с помощью Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

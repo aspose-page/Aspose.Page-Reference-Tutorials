@@ -44,10 +44,6 @@ url: /zh-hant/net/document-conversion/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PostScript 轉換為 PDF（使用 Aspose.Page） – 指南
 
 ## 介紹
@@ -127,15 +123,8 @@ A: Aspose.Page 會渲染支援的元素，跳過未知的部分，並記錄警�
 **測試環境:** Aspose.Page 24.11 for .NET  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Page for .NET 建立 PostScript 文件](/page/net/document-creation/create-postscript-document/)
 - [建立 PDF PostScript – 使用 Aspose.Page for .NET 合併 PostScript 文件為 PDF](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [使用 Aspose.Page for .NET 轉換 XPS 為 PDF](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

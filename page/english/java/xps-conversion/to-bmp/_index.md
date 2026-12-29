@@ -8,10 +8,6 @@ url: /java/xps-conversion/to-bmp/
 date: 2026-03-08
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert XPS to BMP in Java
 
 ## Introduction
@@ -133,10 +129,3 @@ A: Visit the [Aspose.Page Forum](https://forum.aspose.com/c/page/39) for communi
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Page for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

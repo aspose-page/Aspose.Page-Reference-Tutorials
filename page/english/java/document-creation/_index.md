@@ -73,10 +73,6 @@ url: /java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java document creation
 
 ## Introduction
@@ -126,8 +122,8 @@ The core of this series is the creation of PostScript documents. Aspose.Page let
 
 Now, let's take a closer look at the tutorials available in this series:
 
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: The cornerstone of our tutorials, this guide provides a hands‑on approach to creating PostScript documents. Follow the step‑by‑step instructions to understand the nuances of Aspose.Page for Java and witness its flexibility.  
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: Additional examples covering advanced topics such as font embedding, vector graphics, and multi‑page report generation.
+- **[Create Document in Java with PostScript](postscript/)**: The cornerstone of our tutorials, this guide provides a hands‑on approach to creating PostScript documents. Follow the step‑by‑step instructions to understand the nuances of Aspose.Page for Java and witness its flexibility.
+- **[Create Document in Java with PostScript](postscript/)**: Additional examples covering advanced topics such as font embedding, vector graphics, and multi‑page report generation.
 
 ## Common use cases
 
@@ -170,14 +166,6 @@ A: Verify that the printer’s PostScript level matches the features used in you
 - [How to Add PostScript Pages in Java – A Seamless Guide with Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 - [How to Set License for Aspose.Page Java API – License Management](/page/java/license-management/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -196,10 +184,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

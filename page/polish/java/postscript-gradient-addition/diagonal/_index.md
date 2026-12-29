@@ -54,10 +54,6 @@ url: /pl/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj gradient skośny w Java PostScript przy użyciu Aspose.Page Java
 
 ## Wprowadzenie
@@ -216,11 +212,3 @@ A: Visit the community‑run [Aspose.Page forum](https://forum.aspose.com/c/page
 - [Utwórz gradient promienisty w PostScript przy użyciu Aspose.Page dla Java](/page/java/postscript-gradient-addition/)
 - [Jak dodać gradient w Java PostScript przy użyciu Linear Gradient Paint](/page/java/postscript-gradient-addition/horizontal/)
 - [Utwórz gradient PostScript w Java – Dodaj gradient pionowy](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

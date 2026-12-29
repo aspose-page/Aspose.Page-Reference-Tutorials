@@ -10,10 +10,6 @@ url: /pl/net/image-management/convert-image-to-eps-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć plik EPS z obrazu przy użyciu Aspose.Page dla .NET
 
 ## Wstęp
@@ -125,10 +121,3 @@ Teraz wiesz, jak łatwo **zapisać obraz jako EPS** i **utworzyć plik EPS** pro
 **Ostatnia aktualizacja:** 2026-02-28  
 **Testowano z:** Aspose.Page 24.12 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

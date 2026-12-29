@@ -44,10 +44,6 @@ url: /hi/java/postscript-gradient-addition/radial2/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript में रेडियल फ़िल के साथ ग्रेडिएंट कैसे बनाएं
 
 ## परिचय
@@ -213,11 +209,3 @@ A: चर्चा में शामिल हों [Aspose.Page forum](https
 - [Java में PostScript ग्रेडिएंट बनाएं – वर्टिकल ग्रेडिएंट जोड़ें](/page/java/postscript-gradient-addition/vertical/)
 - [Aspose.Page for Java के साथ PostScript में टेक्सचर पैटर्न बनाएं](/page/java/postscript-texture-patterns/)
 - [Aspose.Page ट्रांसपेरेंसी ट्यूटोरियल – Java PostScript में ट्रांसपेरेंसी जोड़ें](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /pt/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Retângulo Transparente usando Grid Visual Brush (.NET)
 
 ## Introdução
@@ -177,10 +173,3 @@ A: Explore a documentação completa [aqui](https://reference.aspose.com/page/ne
 **Última Atualização:** 2026-04-03  
 **Testado com:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

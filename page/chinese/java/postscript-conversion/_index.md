@@ -49,10 +49,6 @@ url: /zh/java/postscript-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 转换 - PostScript
 
 ## 介绍
@@ -67,13 +63,13 @@ weight: 21
 - **我可以一次处理多个文件吗？** 可以——遍历文件夹，对每个文档应用相同的转换调用。
 
 ### 实用教程
-### [在 Java 中将 PostScript 转换为图像]({{< relref "to-image/_index.md" >}})
+### [在 Java 中将 PostScript 转换为图像](to-image/)
 了解如何使用 Aspose.Page 的 `Document` 和 `ImageSaveOptions` 类将 PostScript 页面渲染为 PNG 或 JPEG 图像。
 
-### [在 Java 中将 PostScript 转换为 PDF]({{< relref "to-pdf/_index.md" >}})
+### [在 Java 中将 PostScript 转换为 PDF](to-pdf/)
 逐步说明如何在保留矢量图形和字体的情况下将整个 PostScript 文档导出为 PDF。
 
-### [在 Java 中将图像保存为 EPS]({{< relref "save-image-as-eps/_index.md" >}})
+### [在 Java 中将图像保存为 EPS](save-image-as-eps/)
 指南，讲解如何将渲染的图像或页面转换为可缩放的 EPS 文件，以用于高分辨率打印。
 
 ## 什么是 asp page conversion java？
@@ -132,13 +128,13 @@ A: 将带有密码的 `LoadOptions` 实例传递给 `Document` 构造函数；�
 A: 在 `PdfSaveOptions` 中启用压缩，并在不需要高分辨率时对图像进行降采样。
 
 ## 转换 - postScript 教程
-### [在 Java 中将 PostScript 转换为图像]({{< relref "to-image/_index.md" >}})
+### [在 Java 中将 PostScript 转换为图像](to-image/)
 发现使用 Aspose.Page 在 Java 中将 PostScript 转换为图像的完整教程。包括逐步指南、常见问答和必要的前提条件。
 
-### [在 Java 中将 PostScript 转换为 PDF]({{< relref "to-pdf/_index.md" >}})
+### [在 Java 中将 PostScript 转换为 PDF](to-pdf/)
 使用 Aspose.Page 在 Java 中轻松将 PostScript 转换为 PDF。遵循我们的逐步指南，实现无缝集成。立即下载 Aspose.Page！
 
-### [在 Java 中将图像保存为 EPS]({{< relref "save-image-as-eps/_index.md" >}})
+### [在 Java 中将图像保存为 EPS](save-image-as-eps/)
 探索 Aspose.Page for Java 在轻松将图像保存为 EPS 方面的强大功能。使用此多功能 Java 库提升您的图形和打印能力。
 
 总之，Aspose.Page for Java 关于 PostScript 转换的教程使开发者的文档处理技能提升到新高度。深入这些指南，了解无缝集成、常见问答和必要前提条件，这些都使 Aspose.Page 成为 Java 编程领域的颠覆性工具。立即提升您的能力！
@@ -148,11 +144,6 @@ A: 在 `PdfSaveOptions` 中启用压缩，并在不需要高分辨率时对图�
 **最后更新：** 2026-10-20  
 **测试环境：** Aspose.Page for Java 24.11  
 **作者：** Aspose
-
-
-
-
-
 
 ```java
 import com.aspose.page.Document;
@@ -183,11 +174,3 @@ public class ConvertPsToImage {
 - [如何使用 Aspose.Page Java API 将 PostScript 转换为 PDF](/page/java/postscript-conversion/to-pdf/)
 - [使用 Aspose.Page Java API 将 PS 转换为 PNG](/page/java/postscript-conversion/to-image/)
 - [如何使用 Aspose.Page 在 Java 中设置 A4 页面大小并创建 PostScript](/page/java/document-creation/postscript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

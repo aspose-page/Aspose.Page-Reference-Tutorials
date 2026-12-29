@@ -10,10 +10,6 @@ url: /pl/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Dodaj Obraz XPS – Samouczek Manipulacji Obrazem
 
 ## Wprowadzenie
@@ -106,10 +102,3 @@ A: Oczywiście. Wywołuj `addImage` wielokrotnie z różnymi prostokątami lub u
 **Ostatnia aktualizacja:** 2026-03-16  
 **Testowano z:** Aspose.Page for Java 24.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

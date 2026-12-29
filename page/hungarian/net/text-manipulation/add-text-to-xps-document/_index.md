@@ -10,10 +10,6 @@ url: /hu/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS dokumentum létrehozása .NET-ben és szöveg hozzáadása az Aspose.Page segítségével
 
 ## Gyors válaszok
@@ -132,13 +128,6 @@ A: Igen, egyszerűen hívja meg a `doc.AddGlyphs`-t többször különböző koo
 A: Alkalmazhat egy transzformációs mátrixot az `XpsGlyphs` objektumra a szöveg forgatásához vagy ferde elhelyezéséhez.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.Page 24.11 for .NET  

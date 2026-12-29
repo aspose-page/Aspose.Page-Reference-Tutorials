@@ -61,10 +61,6 @@ url: /hu/net/document-conversion/convert-postscript-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript PDF konvertálás Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -229,15 +225,8 @@ A1: Ideiglenes licencet szerezhet [itt](https://purchase.aspose.com/temporary-li
 **Tesztelve a következővel:** Aspose.Page 24.12 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre PostScript dokumentumot az Aspose.Page for .NET segítségével](/page/net/document-creation/create-postscript-document/)
 - [PDF PostScript létrehozása – PostScript dokumentumok egyesítése PDF-be az Aspose.Page for .NET segítségével](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [XPS konvertálása PDF-re az Aspose.Page for .NET segítségével](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

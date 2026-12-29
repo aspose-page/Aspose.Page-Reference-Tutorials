@@ -10,10 +10,6 @@ url: /vi/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo nền lặp – Xử lý kết cấu
 
 ## Giới thiệu
@@ -99,13 +95,6 @@ Tóm lại, các Hướng dẫn Xử lý Kết cấu của chúng tôi, tập tr
 ## Hướng dẫn Xử lý Kết cấu
 ### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Nâng cao các tài liệu PostScript (PS) của bạn với các mẫu lặp kết cấu bằng Aspose.Page for .NET. Thực hiện theo hướng dẫn từng bước của chúng tôi để thêm nét sáng tạo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

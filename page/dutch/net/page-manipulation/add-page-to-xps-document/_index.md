@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/page-manipulation/add-page-to-xps-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina toevoegen aan XPS-document met Aspose.Page voor .NET
 
 ## Invoering
@@ -92,10 +88,3 @@ A4: Ja, u heeft toegang tot een gratis proefversie van Aspose.Page voor .NET[hie
 ### V5: Hoe kan ik een tijdelijke licentie verkrijgen voor Aspose.Page voor .NET?
 
  A5: Bezoek de[tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om een tijdelijke licentie voor testdoeleinden te verkrijgen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

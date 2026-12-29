@@ -81,10 +81,6 @@ url: /ar/net/document-conversion/convert-xps-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل XPS إلى PDF باستخدام Aspose.Page لـ .NET
 
 ## مقدمة
@@ -245,15 +241,8 @@ document.Save(device, options);
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دمج مستندات XPS إلى PDF باستخدام Aspose.Page لـ .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [إنشاء مستند XPS باستخدام Aspose.Page لـ .NET](/page/net/document-creation/create-xps-document/)
 - [دليل تحويل المستندات باستخدام Aspose Page](/page/net/document-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

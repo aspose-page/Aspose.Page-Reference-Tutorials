@@ -10,10 +10,6 @@ url: /hu/java/postscript-texture-patterns/
 weight: 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre textúra mintát PostScriptben
 
 ## Bevezetés
@@ -112,10 +108,3 @@ A: A hivatalos Aspose dokumentációban és a JAR‑rel együtt szállított min
 **Utolsó frissítés:** 2026-02-20  
 **Tesztelve a következővel:** Aspose.Page for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/net/text-manipulation/add-text-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเติมข้อความในเอกสาร PostScript (PS) ด้วย Aspose.Page
 
 ## คำแนะนำ
@@ -159,13 +155,6 @@ A: แน่นอน — เพียงเปลี่ยนค่าตัว
 
 **Q: ฉันจะหาความช่วยเหลือสำหรับคำถามเกี่ยวกับ Aspose.Page ได้จากที่ไหน?**  
 A: เยี่ยมชม [Aspose.Page Forum](https://forum.aspose.com/c/page/39) เพื่อเชื่อมต่อกับชุมชนและรับความช่วยเหลือจากผู้เชี่ยวชาญ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

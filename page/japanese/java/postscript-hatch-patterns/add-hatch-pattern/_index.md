@@ -45,10 +45,6 @@ url: /ja/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript でハッチパターンを追加する方法
 
 ## はじめに
@@ -207,11 +203,3 @@ A: 出力ストリームが書き込み可能なディレクトリを指して�
 - [PostScript でテクスチャパターンを作成 – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Java PostScript でグラデーションを追加: 対角グラデーション – Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Aspose.Page Java API を使用して PostScript を PDF に変換する方法](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

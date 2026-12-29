@@ -10,10 +10,6 @@ url: /hi/net/text-manipulation/add-text-with-unicode-string-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page के साथ XPS दस्तावेज़ में Unicode टेक्स्ट कैसे जोड़ें
 
 ## परिचय
@@ -118,10 +114,3 @@ doc.Save(dataDir + "AddTextRTL_out.xps");
 **अंतिम अपडेट:** 2026-03-21  
 **परीक्षित संस्करण:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

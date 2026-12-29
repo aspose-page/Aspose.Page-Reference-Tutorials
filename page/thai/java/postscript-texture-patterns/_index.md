@@ -9,10 +9,6 @@ url: /th/java/postscript-texture-patterns/
 weight: 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างลายเทกซ์เจอร์ใน PostScript
 
 ## บทนำ
@@ -113,10 +109,3 @@ A: เอกสารอย่างเป็นทางการของ Aspo
 **อัปเดตล่าสุด:** 2026-02-20  
 **ทดสอบด้วย:** Aspose.Page for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /cs/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření dokumentů v Javě
 
 ## Úvod
@@ -127,8 +123,8 @@ Jádrem této série je tvorba PostScript dokumentů. Aspose.Page vám umožňuj
 
 Nyní se podívejme blíže na tutoriály dostupné v této sérii:
 
-- **[Vytvořit dokument v Javě s PostScriptem]({{< relref "postscript/_index.md" >}})**: Základ našeho tutoriálu, tento průvodce poskytuje praktický přístup k vytváření PostScript dokumentů. Postupujte podle krok‑za‑krokem instrukcí a pochopte nuance Aspose.Page pro Java a jeho flexibilitu.  
-- **[Vytvořit dokument v Javě s PostScriptem]({{< relref "postscript/_index.md" >}})**: Další příklady pokrývající pokročilá témata jako vkládání písem, vektorová grafika a generování vícesloučkových zpráv.
+- **[Vytvořit dokument v Javě s PostScriptem](postscript/)**: Základ našeho tutoriálu, tento průvodce poskytuje praktický přístup k vytváření PostScript dokumentů. Postupujte podle krok‑za‑krokem instrukcí a pochopte nuance Aspose.Page pro Java a jeho flexibilitu.
+- **[Vytvořit dokument v Javě s PostScriptem](postscript/)**: Další příklady pokrývající pokročilá témata jako vkládání písem, vektorová grafika a generování vícesloučkových zpráv.
 
 ## Běžné případy použití
 
@@ -171,14 +167,6 @@ A: Ověřte, že úroveň PostScriptu tiskárny odpovídá funkcím použitém v
 - [Jak přidat PostScript stránky v Javě – Plynulý průvodce s Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 - [Jak nastavit licenci pro Aspose.Page Java API – Správa licencí](/page/java/license-management/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -197,10 +185,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

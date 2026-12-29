@@ -51,10 +51,6 @@ url: /it/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inizializzare il documento Aspose.Page e aggiungere lo spazio dei nomi in .NET
 
 ## Introduzione
@@ -230,15 +226,8 @@ A: Ottieni una licenza temporanea nella pagina [temporary Aspose.Page license](h
 **Testato con:** Aspose.Page 24.11 for .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Aggiungi metadati al documento EPS con Aspose.Page per .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aggiungi proprietà semplici con Aspose.Page per .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Estrai metadati dal documento EPS con Aspose.Page per .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /vi/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Văn Bản vào PostScript với Aspose.Page cho Java
 
 ## Introduction
@@ -85,10 +81,3 @@ A: Tải phông chữ một lần, tái sử dụng các đối tượng `TextSt
 **Last Updated:** 2025-12-12  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

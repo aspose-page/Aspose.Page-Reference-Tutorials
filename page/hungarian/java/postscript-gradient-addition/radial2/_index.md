@@ -46,10 +46,6 @@ url: /hu/java/postscript-gradient-addition/radial2/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre színátmenetet Java PostScript-ben radiális kitöltéssel
 
 ## Bevezetés
@@ -217,11 +213,3 @@ Ebben az útmutatóban egy komplett **radiális színátmenet példát** építe
 - [PostScript színátmenet létrehozása Java-ban – Függőleges színátmenet hozzáadása](/page/java/postscript-gradient-addition/vertical/)
 - [Textúra minta létrehozása PostScript-ben az Aspose.Page for Java-val](/page/java/postscript-texture-patterns/)
 - [Aspose.Page átlátszóság oktatóanyag – Átlátszóság hozzáadása Java PostScript-ben](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

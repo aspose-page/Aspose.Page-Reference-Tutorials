@@ -70,10 +70,6 @@ url: /zh/java/page-manipulation/clipping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 PostScript 文件 Java – 在 Java 页面操作中进行裁剪
 
 ## 介绍
@@ -181,13 +177,6 @@ A: 是的，您可以在 [free trial page](https://releases.aspose.com/) 上获�
 **测试环境：** Aspose.Page for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -235,11 +224,3 @@ document.save();
 - [如何使用 Aspose.Page 在 Java 中创建 A4 PostScript](/page/java/document-creation/postscript/)
 - [Java 页面裁剪教程 – Aspose.Page](/page/java/page-manipulation/)
 - [如何使用 Aspose.Page Java API 将 PostScript 转换为 PDF](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /cs/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak oříznout EPS obrázky pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -153,10 +149,3 @@ A5: Odkazujte na dokumentaci [zde](https://reference.aspose.com/page/net/).
 **Poslední aktualizace:** 2026-03-16  
 **Testováno s:** Aspose.Page 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

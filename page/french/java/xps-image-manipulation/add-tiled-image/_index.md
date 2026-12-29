@@ -60,10 +60,6 @@ url: /fr/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document XPS avec une image en mosaïque en Java
 
 ## Introduction
@@ -179,15 +175,8 @@ Vous disposez maintenant d’un flux de travail complet, prêt pour la productio
 **Testé avec :** Aspose.Page for Java 24.12 (latest)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment ajouter une image aux documents XPS Java – Guide simple avec Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java – Ajouter des pages au tutoriel XPS](/page/java/xps-page-manipulation/add-page/)
 - [Convertir XPS en PDF en Java avec Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -36,10 +36,6 @@ url: /hi/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS दस्तावेज़ .NET बनाएं – इमेज‑भरा ग्लिफ़ और विदेशी इमेज जोड़ें Aspose.Page के साथ
 
 ## परिचय
@@ -183,15 +179,8 @@ doc2.Save(dataDir + "out2.xps");
 **परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [XPS दस्तावेज़ बनाएं – Aspose.Page for .NET](/page/net/document-creation/)
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ में इमेज जोड़ें](/page/net/image-management/add-image-to-xps-document/)
 - [Aspose.Page for .NET के साथ ग्लिफ़ क्लोन जोड़ें और रंग बदलें](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

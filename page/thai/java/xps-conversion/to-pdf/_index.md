@@ -9,10 +9,6 @@ url: /th/java/xps-conversion/to-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลง Aspose Page – วิธีแปลง XPS เป็น PDF ด้วย Java
 
 การแปลงไฟล์ XPS เป็น PDF เป็นความต้องการทั่วไปเมื่อคุณต้องการรูปแบบเอกสารที่สามารถดูได้ทั่วโลก ในบทแนะนำนี้คุณจะได้พบกับ **aspose page conversion** ที่ทำงานจริง โดยใช้ Aspose.Page for Java เพื่อ **render PDF from XPS** ด้วยเพียงไม่กี่บรรทัดของโค้ด ไม่ว่าคุณจะกำลังสร้างระบบจัดการเอกสาร, สร้างรายงานที่สามารถพิมพ์ได้, หรือเก็บไฟล์เป็นถาวร คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด ตั้งแต่ข้อกำหนดเบื้องต้นจนถึงการแก้ไขปัญหา
@@ -125,10 +121,3 @@ document.save(device, options);
 **อัปเดตล่าสุด:** 2026-03-13  
 **ทดสอบกับ:** Aspose.Page for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

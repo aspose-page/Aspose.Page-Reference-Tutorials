@@ -54,10 +54,6 @@ url: /hu/java/postscript-page-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript konvertálása PDF‑re – oldalak hozzáadása az Aspose.Page segítségével
 
 ## Bevezetés
@@ -151,10 +147,3 @@ A: Használja a `Document.append()` metódust a forrásdokumentumok összevonás
 **Utoljára frissítve:** 2026-08-23  
 **Tesztelve a következővel:** Aspose.Page for Java 24.12  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

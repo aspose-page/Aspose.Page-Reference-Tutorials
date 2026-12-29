@@ -8,10 +8,6 @@ url: /zh/net/getting-started/apply-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 EPS 转换为 PNG 并使用 Aspose.Page for .NET 应用计量许可证
 
 ## 介绍
@@ -141,10 +137,3 @@ A: 在加载 `PsDocument` 后使用 `document.PagesCount`。
 **最后更新：** 2026-01-28  
 **测试版本：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

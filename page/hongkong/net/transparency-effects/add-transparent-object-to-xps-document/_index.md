@@ -8,10 +8,6 @@ url: /zh-hant/net/transparency-effects/add-transparent-object-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 XPS 為 PDF – 使用 Aspose.Page 新增透明物件
 
 ## 介紹
@@ -180,8 +176,3 @@ A7：可以，您可以遍歷 XPS 檔案集合，對每個檔案呼叫 `doc.Save
 **最後更新：** 2026-03-29  
 **測試環境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -81,10 +81,6 @@ url: /cs/net/canvas-manipulation/transformationsxps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak transformovat XPS pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -300,10 +296,3 @@ A: Zakupte přímo v obchodě Aspose: [Aspose.Page Buy](https://purchase.aspose.
 - [Vytvořit XPS dokument pomocí Aspose.Page pro .NET](/page/net/document-creation/create-xps-document/)
 - [Jak oříznout XPS pomocí Aspose.Page pro .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Převést XPS na PDF pomocí Aspose.Page pro .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

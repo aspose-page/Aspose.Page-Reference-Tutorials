@@ -9,10 +9,6 @@ url: /es/net/gradient-fills/add-vertical-gradient-to-xps/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir degradado vertical a XPS con Aspose.Page para .NET
 
 ## Introducción
@@ -149,10 +145,3 @@ Ahora sabe cómo **crear un documento XPS**, **aplicar un degradado lineal** y *
 **Última actualización:** 2026-02-25  
 **Probado con:** Aspose.Page para .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

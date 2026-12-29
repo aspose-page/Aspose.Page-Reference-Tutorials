@@ -10,10 +10,6 @@ url: /hu/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá szöveget a PostScripthez az Aspose.Page for Java segítségével
 
 ## Bevezetés
@@ -86,10 +82,3 @@ A: Töltsd be a betűtípusokat egyszer, használd újra a `TextState` objektumo
 **Utoljára frissítve:** 2025-12-12  
 **Tesztelve a következővel:** Aspose.Page for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

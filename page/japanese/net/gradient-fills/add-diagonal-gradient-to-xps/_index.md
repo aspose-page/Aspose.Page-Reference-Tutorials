@@ -8,10 +8,6 @@ url: /ja/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用して対角線グラデーション XPS を作成する
 
 ## はじめに
@@ -134,13 +130,6 @@ A: はい—`CreateColor` で色を作成する際にアルファ値を含めま
 ## 結論
 
 Aspose.Page for .NET は、XPS ドキュメントに対角線グラデーションを追加するプロセスをシンプルにします。本ガイドでは、前提条件の設定から最終ファイルの保存までを順を追って解説しました。さまざまな形状やカラーパレットで実験し、XPS レポート、パンフレット、請求書などを真に際立たせてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

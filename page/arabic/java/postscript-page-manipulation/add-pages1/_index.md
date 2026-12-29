@@ -44,10 +44,6 @@ url: /ar/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة صفحة بوستسكريبت جافا باستخدام دليل Aspose.Page
 
 في هذا الدرس ستتعلم **كيفية إضافة صفحة بوستسكريبت جافا** باستخدام Aspose.Page for Java API. سواء كنت بحاجة إلى إنشاء فواتير أو تذاكر أو تقارير متعددة الصفحات معقدة، فإن الخطوات أدناه تمنحك التحكم الكامل في إنشاء الصفحات، الأبعاد المخصصة، ومعالجة الاتجاه.
@@ -175,10 +171,3 @@ document.save();
 - [معالجة صفحة Postscript](/page/java/postscript-page-manipulation/)
 - [كيفية تعيين حجم صفحة A4 وإنشاء PostScript في جافا باستخدام Aspose.Page](/page/java/document-creation/postscript/)
 - [كيفية رسم مستطيل في PostScript جافا باستخدام Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

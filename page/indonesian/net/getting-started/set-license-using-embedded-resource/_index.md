@@ -10,10 +10,6 @@ url: /id/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Lisensi Menggunakan Embedded Resource dengan Aspise.Page untuk .NET
 
 ## Pendahuluan
@@ -155,10 +151,3 @@ A: File lisensi biasanya hanya beberapa kilobyte, jadi dampaknya terhadap ukuran
 **Terakhir Diperbarui:** 2026-02-23  
 **Diuji Dengan:** Aspose.Page 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

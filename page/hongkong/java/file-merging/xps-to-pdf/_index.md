@@ -9,10 +9,6 @@ url: /zh-hant/java/file-merging/xps-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Page Java 轉換 XPS 為 PDF
 
 ## 介紹
@@ -140,10 +136,3 @@ A: 可於此處申請臨時授權 [here](https://purchase.aspose.com/temporary-l
 **最後更新：** 2025-11-29  
 **測試環境：** Aspose.Page for Java 24.10  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

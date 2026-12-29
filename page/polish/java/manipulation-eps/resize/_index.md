@@ -47,10 +47,6 @@ url: /pl/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak w Javie zmienić rozmiar wektorowy plików EPS przy użyciu Aspose.Page
 
 ## Wprowadzenie
@@ -182,11 +178,3 @@ A: Tak, sprawdź dokumentację **[odniesienie do API Aspose.Page Java](https://r
 - [Zmienianie rozmiaru EPS przy użyciu Aspose.Page – manipulacja EPS w Javie](/page/java/manipulation-eps/)
 - [Jak przyciąć pliki EPS w Javie – przewodnik Aspose.Page](/page/java/manipulation-eps/crop/)
 - [Jak skalować prostokąt przy użyciu Aspose.Page dla Javy](/page/java/page-manipulation/transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

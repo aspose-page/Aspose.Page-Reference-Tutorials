@@ -32,10 +32,6 @@ url: /ar/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على البيانات الوصفية من XMP باستخدام Java
 
 ## كيف تقرأ XMP باستخدام Aspose.Page (Java)؟
@@ -169,9 +165,3 @@ if (xmp.containsKey("xmpMM:DocumentID"))
 - [دليل Aspose Page Java – إضافة بيانات XMP الوصفية إلى ملفات EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [دليل aspose.page xmp – إضافة مساحة اسم في XMP باستخدام Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [دليل aspose page xmp – تغيير القيمة المسماة في XMP باستخدام Java](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

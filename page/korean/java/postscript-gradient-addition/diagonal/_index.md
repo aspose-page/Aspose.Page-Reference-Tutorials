@@ -50,10 +50,6 @@ url: /ko/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript에서 Aspose.Page Java를 사용하여 대각선 그라디언트 추가
 
 ## 소개
@@ -208,11 +204,3 @@ A: Aspose 엔지니어와 다른 개발자들의 도움을 받을 수 있는 커
 - [Aspose.Page for Java를 사용하여 PostScript에서 방사형 그라디언트 만들기](/page/java/postscript-gradient-addition/)
 - [Linear Gradient Paint를 사용하여 Java PostScript에 그라디언트 추가 방법](/page/java/postscript-gradient-addition/horizontal/)
 - [Java에서 PostScript 그라디언트 만들기 – 수직 그라디언트 추가](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

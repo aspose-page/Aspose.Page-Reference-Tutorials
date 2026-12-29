@@ -10,10 +10,6 @@ url: /nl/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een rechthoek te tekenen in Java in PostScript met Aspose.Page
 
 ## Introductie
@@ -148,10 +144,3 @@ Ontdek de stap‑voor‑stap‑gids voor het toevoegen van levendige rechthoeken
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Page 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

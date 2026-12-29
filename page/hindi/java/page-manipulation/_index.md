@@ -57,10 +57,6 @@ url: /hi/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page का उपयोग करके जावा पेज क्लिपिंग ट्यूटोरियल कैसे करें
 
 ## परिचय
@@ -162,10 +158,3 @@ A: Aspose.Page for Java Java 8 और उसके बाद के रनट�
 - [Aspose.Page for Java के साथ आयत को स्केल कैसे करें](/page/java/page-manipulation/transformations/)
 - [Aspose.Page Java API का उपयोग करके पोस्टस्क्रिप्ट को PDF में कैसे बदलें](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java ट्यूटोरियल – पोस्टस्क्रिप्ट में पेज जोड़ते समय कस्टम पेज साइज सेट करें](/page/java/postscript-page-manipulation/add-pages2/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

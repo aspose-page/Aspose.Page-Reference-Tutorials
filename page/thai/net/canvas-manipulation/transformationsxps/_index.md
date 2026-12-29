@@ -80,10 +80,6 @@ url: /th/net/canvas-manipulation/transformationsxps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง XPS ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -311,10 +307,3 @@ A: ซื้อโดยตรงจากร้าน Aspose: [Aspose.Page Buy]
 - [สร้างเอกสาร XPS ด้วย Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [วิธีคลิป XPS ด้วย Aspose.Page for .NET](/page/net/canvas-manipulation/clippingxps/)
 - [แปลง XPS เป็น PDF ด้วย Aspose.Page for .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

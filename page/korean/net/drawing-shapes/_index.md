@@ -58,10 +58,6 @@ url: /ko/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – 도형 그리기
 
 ## 소개
@@ -161,11 +157,3 @@ A: 예, PS와 XPS API 모두 풍부한 시각 효과를 위한 그라디언트 �
 - [Aspose.Page for .NET으로 PostScript 문서 만드는 방법](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page .NET으로 PostScript(PS)에 대각선 그라디언트 추가](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Aspose.Page 변환(.NET)으로 PostScript 파일 저장](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

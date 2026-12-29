@@ -8,10 +8,6 @@ url: /th/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มกริดใน Java ด้วย Visual Brush
 
 ## Introduction
@@ -77,13 +73,6 @@ weight: 41
 ### [Add Grid using Visual Brush in Java](./add-grid/)
 เพิ่มกริดโดยใช้ Visual Brush ใน Java  
 เพิ่มความสวยงามให้กับเอกสาร Java ด้วย Aspose.Page! เรียนรู้การเพิ่มกริดโดยใช้ Visual Brush ขั้นตอนต่อขั้นตอน ยกระดับความน่าสนใจของแอปพลิเคชันของคุณได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Frequently Asked Questions
 

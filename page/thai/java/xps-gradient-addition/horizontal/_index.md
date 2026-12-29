@@ -8,14 +8,6 @@ url: /th/java/xps-gradient-addition/horizontal/
 weight: 11
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม Gradient – Horizontal Gradient ใน Java XPS
 
 ## คำแนะนำ
@@ -141,10 +133,3 @@ A: มี, คุณสามารถเยี่ยมชม [Aspose.Page foru
 **อัปเดตล่าสุด:** 2026-03-13  
 **ทดสอบกับ:** Aspose.Page for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

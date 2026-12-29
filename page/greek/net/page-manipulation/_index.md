@@ -10,12 +10,6 @@ url: /el/net/page-manipulation/
 weight: 29
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σελίδας postscript .net – Διαχείριση Σελίδων
 
 ## Εισαγωγή
@@ -58,13 +52,6 @@ weight: 29
 
 ### [Remove Page from XPS Document with Aspose.Page for .NET](./remove-page-from-xps-document/)
 Εξερευνήστε ένα ολοκληρωμένο tutorial για την αφαίρεση σελίδων από έγγραφα XPS χρησιμοποιώντας το Aspose.Page for .NET. Μάθετε τη διαδικασία βήμα‑βήμα, τις προαπαιτήσεις και τις Συχνές Ερωτήσεις για αδιάλειπτη διαχείριση εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Συχνές Ερωτήσεις
 

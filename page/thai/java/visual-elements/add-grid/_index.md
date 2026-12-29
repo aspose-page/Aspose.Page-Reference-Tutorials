@@ -8,10 +8,6 @@ url: /th/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม Grid ด้วย Visual Brush ใน Java
 
 ## บทนำ
@@ -135,13 +131,6 @@ Yes, you can access the [free trial](https://releases.aspose.com/) to explore As
 
 ### ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.Page อย่างไร?
 Acquire a [temporary license](https://purchase.aspose.com/temporary-license/) for testing purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

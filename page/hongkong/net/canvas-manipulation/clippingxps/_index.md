@@ -30,10 +30,6 @@ url: /zh-hant/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 裁剪 XPS
 
 ## 簡介
@@ -290,10 +286,3 @@ doc.Save(dataDir + "output2.xps");
 - [如何使用 Aspose.Page for .NET 變換 XPS](/page/net/canvas-manipulation/transformationsxps/)
 - [使用 Aspose.Page for .NET 為 XPS 文件新增矩形](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [使用 Aspose.Page for .NET 將 XPS 轉換為 PDF](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

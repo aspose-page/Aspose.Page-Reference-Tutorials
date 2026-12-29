@@ -8,10 +8,6 @@ url: /zh-hant/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Page for .NET 中從檔案載入授權
 
 ## 簡介
@@ -130,10 +126,3 @@ A5: 請前往 **[Aspose.Page 論壇](https://forum.aspose.com/c/page/39) ** 取�
 **作者：** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

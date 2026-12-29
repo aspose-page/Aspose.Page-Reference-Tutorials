@@ -12,10 +12,6 @@ keywords:
 - aspose.page add text
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add XPS Text in Java – Aspose.Page Tutorial
 
 ## Introduction
@@ -129,10 +125,3 @@ A: The code was tested with Aspose.Page 23.12 for Java.
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Page 23.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /tr/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page ile Radial Gradient Elips Ekle
 
 ## Giriş
@@ -155,10 +151,3 @@ C: Evet, diğer geliştiricilerle etkileşimde bulunmak ve yardım almak için [
 **Son Güncelleme:** 2026-04-24  
 **Test Edilen:** Aspose.Page for Java 24.11 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

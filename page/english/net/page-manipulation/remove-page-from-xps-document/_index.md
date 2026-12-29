@@ -8,10 +8,6 @@ url: /net/page-manipulation/remove-page-from-xps-document/
 date: 2026-03-19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete a Page from an XPS Document Using Aspose.Page for .NET
 
 ## Introduction
@@ -133,10 +129,3 @@ You’ve now learned how to **remove page xps** documents and **delete page at i
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

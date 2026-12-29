@@ -72,10 +72,6 @@ url: /pt/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criação de documentos Java
 
 ## Introdução
@@ -125,8 +121,8 @@ O núcleo desta série é a criação de documentos PostScript. Aspose.Page perm
 
 Agora, vamos dar uma olhada mais detalhada nos tutoriais disponíveis nesta série:
 
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: O alicerce dos nossos tutoriais, este guia oferece uma abordagem prática para criar documentos PostScript. Siga as instruções passo a passo para entender as nuances do Aspose.Page para Java e observar sua flexibilidade.  
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: Exemplos adicionais que cobrem tópicos avançados, como incorporação de fontes, gráficos vetoriais e geração de relatórios multipágina.
+- **[Create Document in Java with PostScript](postscript/)**: O alicerce dos nossos tutoriais, este guia oferece uma abordagem prática para criar documentos PostScript. Siga as instruções passo a passo para entender as nuances do Aspose.Page para Java e observar sua flexibilidade.
+- **[Create Document in Java with PostScript](postscript/)**: Exemplos adicionais que cobrem tópicos avançados, como incorporação de fontes, gráficos vetoriais e geração de relatórios multipágina.
 
 ## Casos de uso comuns
 
@@ -169,14 +165,6 @@ A: Verifique se o nível de PostScript da impressora corresponde aos recursos us
 - [How to Add PostScript Pages in Java – A Seamless Guide with Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 - [How to Set License for Aspose.Page Java API – License Management](/page/java/license-management/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -195,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

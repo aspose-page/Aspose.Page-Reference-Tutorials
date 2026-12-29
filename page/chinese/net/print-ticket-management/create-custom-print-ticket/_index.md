@@ -8,10 +8,6 @@ url: /zh/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加票据：使用 Aspose.Page for .NET 创建自定义打印票据
 
 ## 介绍
@@ -125,13 +121,6 @@ xDocs.Save(dir + "output1.xps");
 ## 结论
 
 我们已经介绍了使用 Aspose.Page for .NET 为 XPS 文档添加 **如何添加票据** 支持的完整步骤。通过这些步骤，您可以将丰富的打印指令直接嵌入文件，从而在 .NET 应用程序内部完全掌控打印工作流。欢迎尝试更多票据设置，以匹配您的特定打印环境。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

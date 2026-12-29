@@ -51,10 +51,6 @@ url: /ru/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как масштабировать прямоугольник с помощью Aspose.Page для Java
 
 ## Введение
@@ -211,11 +207,3 @@ Aspose.Page в основном сосредоточен на работе со 
 - [Как нарисовать прямоугольник в Java PostScript с помощью Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Создать радиальный градиент в PostScript с помощью Aspose.Page для Java](/page/java/postscript-gradient-addition/)
 - [Манипуляция страницами Postscript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

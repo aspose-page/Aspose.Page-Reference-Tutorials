@@ -10,13 +10,6 @@ url: /fr/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment recadrer des images EPS avec Aspose.Page pour .NET
 
 ## Introduction
@@ -154,10 +147,3 @@ R5 : Consultez la documentation [ici](https://reference.aspose.com/page/net/).
 **Dernière mise à jour :** 2026-03-16  
 **Testé avec :** Aspose.Page 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

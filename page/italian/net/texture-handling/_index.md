@@ -11,10 +11,6 @@ url: /it/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea sfondo a piastrelle – Gestione delle texture
 
 ## Introduzione
@@ -100,13 +96,6 @@ In conclusione, i nostri Tutorial sulla Gestione delle Texture, incentrati sull�
 ## Tutorial sulla Gestione delle Texture
 ### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Migliora i tuoi documenti PostScript (PS) con pattern di piastrellatura di texture usando Aspose.Page per .NET. Segui la nostra guida passo‑passo per un tocco creativo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

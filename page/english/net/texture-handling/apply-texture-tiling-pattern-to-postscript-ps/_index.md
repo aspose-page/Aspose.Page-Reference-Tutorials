@@ -8,10 +8,6 @@ url: /net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 date: 2026-03-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PostScript .NET document with texture tiling
 
 ## How to create PostScript document .NET with texture tiling
@@ -173,10 +169,3 @@ You now know how to **create PostScript document .NET** and apply a texture tili
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

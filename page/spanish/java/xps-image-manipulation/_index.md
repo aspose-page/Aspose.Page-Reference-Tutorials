@@ -9,10 +9,6 @@ url: /es/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Add Image XPS – Tutorial de Manipulación de Imágenes
 
 ## Introducción
@@ -109,10 +105,3 @@ Explora la manipulación fluida de documentos Java XPS con Aspose.Page. Aprende 
 **Última actualización:** 2026-03-16  
 **Probado con:** Aspose.Page for Java 24.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

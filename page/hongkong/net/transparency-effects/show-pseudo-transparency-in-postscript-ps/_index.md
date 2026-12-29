@@ -8,10 +8,6 @@ url: /zh-hant/net/transparency-effects/show-pseudo-transparency-in-postscript-ps
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 用於 PostScript (PS) 偽透明的 Linear Gradient Brush C#
 
 ## 介紹
@@ -165,10 +161,3 @@ A: 請前往 [this link](https://purchase.aspose.com/temporary-license/) 取得 
 **最後更新：** 2026-03-29  
 **測試環境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

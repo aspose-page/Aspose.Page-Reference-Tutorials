@@ -76,10 +76,6 @@ url: /pl/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wzory kreskowania - postscript
 
 ## Wprowadzenie
@@ -167,11 +163,3 @@ A: Możesz najpierw wyrenderować dokument do PDF lub formatu obrazu; wygląd wi
 - [Generuj pliki PostScript w Java – Tworzenie dokumentów Java z Aspose.Page](/page/java/document-creation/)
 - [Jak dodać wzór kreskowania w Java PostScript z Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Utwórz wzór tekstury w PostScript z Aspose.Page for Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

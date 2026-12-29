@@ -10,10 +10,6 @@ url: /ru/net/image-management/convert-image-to-eps-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать EPS‑файл из изображения с помощью Aspose.Page для .NET
 
 ## Введение
@@ -130,10 +126,3 @@ A: Вы можете приобрести библиотеку, посетив [
 **Последнее обновление:** 2026-02-28  
 **Тестировано с:** Aspose.Page 24.12 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

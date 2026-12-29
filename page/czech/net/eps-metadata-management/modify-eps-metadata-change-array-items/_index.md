@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změňte položky pole pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -105,9 +101,3 @@ Odpověď 1: Aspose.Page se primárně zabývá soubory EPS, ale Aspose poskytuj
 ### Q5: Kde mohu získat podporu nebo se spojit s komunitou?
 
  A5: Navštivte[Fórum Aspose.Page](https://forum.aspose.com/c/page/39) za podporu komunity a diskuze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

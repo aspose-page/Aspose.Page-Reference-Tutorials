@@ -9,10 +9,6 @@ url: /th/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม XMP Namespace ในไฟล์ EPS ด้วย Aspose.Page – คู่มือ Java
 
 หากคุณต้องการแก้ไขหรือเพิ่มข้อมูลเมตาของไฟล์ EPS คู่มือ **วิธีเพิ่ม xmp** นี้จะแสดงให้คุณเห็นขั้นตอนการเพิ่ม XMP namespace ด้วย Java และ Aspose.Page อย่างชัดเจน เมื่อจบคู่มือคุณจะได้รูปแบบที่นำกลับมาใช้ซ้ำได้สำหรับการแทรกเมตากำหนดเองลงในเอกสาร EPS ใด ๆ
@@ -153,10 +149,3 @@ Aspose.Page รองรับหลัก ๆ ที่ Java แต่ก็ม
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Page for Java 24.10 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

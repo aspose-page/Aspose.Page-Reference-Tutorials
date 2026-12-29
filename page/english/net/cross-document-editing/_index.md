@@ -36,10 +36,6 @@ schemas:
       and call `Save` for each file.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create XPS Document – Cross-Document Editing
 
 ## Introduction
@@ -86,20 +82,20 @@ Use the `Document.Pages` collection to insert a new `Page`, remove an existing o
 
 ## Add Glyph Clone and Change Color with Aspose.Page for .NET
 
-In this tutorial, we'll explore the incredible capabilities of Aspose.Page for .NET, focusing on adding glyph clones and effortlessly changing colors in XPS documents. Whether you're a seasoned developer or a beginner, our step‑by‑step guide ensures a seamless learning experience. Enhance the visual appeal of your documents with this powerful functionality. [Read more about adding glyph clone and changing color]({{< relref "add-glyph-clone-and-change-color/_index.md" >}})
+In this tutorial, we'll explore the incredible capabilities of Aspose.Page for .NET, focusing on adding glyph clones and effortlessly changing colors in XPS documents. Whether you're a seasoned developer or a beginner, our step‑by‑step guide ensures a seamless learning experience. Enhance the visual appeal of your documents with this powerful functionality. [Read more about adding glyph clone and changing color](add-glyph-clone-and-change-color/)
 
 ## Add Image Filled Glyph & Foreign Image with Aspose.Page .NET
 
-Unleash the true potential of document processing in .NET with this tutorial. We'll guide you through the process of adding image‑filled glyphs and incorporating foreign images using Aspose.Page for .NET. Elevate your document visuals and streamline your workflow with ease. [Read more about image‑filled glyphs and foreign images]({{< relref "add-image-filled-glyph-and-foreign-image/_index.md" >}})
+Unleash the true potential of document processing in .NET with this tutorial. We'll guide you through the process of adding image‑filled glyphs and incorporating foreign images using Aspose.Page for .NET. Elevate your document visuals and streamline your workflow with ease. [Read more about image‑filled glyphs and foreign images](add-image-filled-glyph-and-foreign-image/)
 
 ## Manipulate Pages with Aspose.Page for .NET
 
-Efficient page manipulation in .NET becomes a breeze with Aspose.Page. Dive into our step‑by‑step guide, exploring the ins‑and‑outs of manipulating pages in XPS documents. Whether you're organizing content, rearranging pages, or optimizing layout, this tutorial provides the insights you need for seamless results. [Read more about page manipulation techniques]({{< relref "manipulate-pages/_index.md" >}})
+Efficient page manipulation in .NET becomes a breeze with Aspose.Page. Dive into our step‑by‑step guide, exploring the ins‑and‑outs of manipulating pages in XPS documents. Whether you're organizing content, rearranging pages, or optimizing layout, this tutorial provides the insights you need for seamless results. [Read more about page manipulation techniques](manipulate-pages/)
 
 ## Cross‑Document editing tutorials
-### [Add Glyph Clone and Change Color with Aspose.Page for .NET]({{< relref "add-glyph-clone-and-change-color/_index.md" >}})
-### [Add Image Filled Glyph & Foreign Image with Aspose.Page .NET]({{< relref "add-image-filled-glyph-and-foreign-image/_index.md" >}})
-### [Manipulate Pages with Aspose.Page for .NET]({{< relref "manipulate-pages/_index.md" >}})
+### [Add Glyph Clone and Change Color with Aspose.Page for .NET](add-glyph-clone-and-change-color/)
+### [Add Image Filled Glyph & Foreign Image with Aspose.Page .NET](add-image-filled-glyph-and-foreign-image/)
+### [Manipulate Pages with Aspose.Page for .NET](manipulate-pages/)
 
 Whether you are a developer looking to expand your skill set or a professional seeking to enhance document processing capabilities, our Aspose.Page for .NET tutorials offer a wealth of knowledge. Harness the power of these tutorials to streamline your workflow and unlock new possibilities in XPS document handling.
 
@@ -130,14 +126,6 @@ A: Yes—loop through a folder, load each `Document`, apply the desired edits, a
 
 ## Related Tutorials
 
-- [Add Glyph Clone and Change Color with Aspose.Page for .NET]({{< relref "add-glyph-clone-and-change-color/_index.md" >}})
-- [Add Image Filled Glyph & Foreign Image with Aspose.Page .NET]({{< relref "add-image-filled-glyph-and-foreign-image/_index.md" >}})
-- [Modify XPS Document with Aspose.Page for .NET]({{< relref "../document-creation/modify-xps-document/_index.md" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Add Glyph Clone and Change Color with Aspose.Page for .NET](add-glyph-clone-and-change-color/)
+- [Add Image Filled Glyph & Foreign Image with Aspose.Page .NET](add-image-filled-glyph-and-foreign-image/)
+- [Modify XPS Document with Aspose.Page for .NET](../document-creation/modify-xps-document/)

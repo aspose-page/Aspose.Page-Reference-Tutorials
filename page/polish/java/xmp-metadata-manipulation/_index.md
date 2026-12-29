@@ -9,12 +9,6 @@ url: /pl/java/xmp-metadata-manipulation/
 weight: 42
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja Metadanymi XMP - Java
 
 Za pomocą **Aspose.Page for Java** możesz programowo **dodawać metadane XMP** do plików EPS, zapewniając swoim dokumentom bogatsze opisy, lepszą wyszukiwalność oraz pełną zgodność ze standardami branżowymi. W tym centrum znajdziesz samouczki krok po kroku, które pokazują, jak **add xmp metadata java** w różnych scenariuszach, od prostych właściwości po złożone tablice.
@@ -82,9 +76,3 @@ Odkryj Aspose.Page for Java — bez wysiłku zmieniaj metadane XMP w plikach EPS
 Ulepsz dokumenty EPS przy użyciu Aspose.Page for Java. Bez wysiłku modyfikuj metadane XMP, aby uzyskać dopasowaną i profesjonalną zawartość.
 ### [Get Metadata from XMP using Java](./get-metadata/)
 Odblokuj moc Aspose.Page for Java, aby bez wysiłku wyodrębnić metadane XMP. Podnieś analizę dokumentów dzięki naszemu przewodnikowi krok po kroku!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

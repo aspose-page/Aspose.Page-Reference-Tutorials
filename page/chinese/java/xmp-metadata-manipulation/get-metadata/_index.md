@@ -30,10 +30,6 @@ url: /zh/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 获取 XMP 元数据
 
 ## 如何使用 Aspose.Page (Java) 读取 XMP？
@@ -167,8 +163,3 @@ A: 您可以从每个缩略图条目的 `xmpGImg:data` 属性中获取二进制�
 - [Aspose Page Java 教程 – 向 EPS 文件添加 XMP 元数据](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page XMP 教程 – 使用 Java 在 XMP 中添加命名空间](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [aspose page XMP 教程 – 使用 Java 更改 XMP 中的命名值](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

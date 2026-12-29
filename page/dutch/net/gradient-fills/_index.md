@@ -10,10 +10,6 @@ url: /nl/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verloopvullingen
 
 ## Introductie
@@ -77,13 +73,6 @@ Leer hoe u verbluffende horizontale verlopen kunt toevoegen aan uw XPS‑documen
 Leer hoe u visueel aantrekkelijke verticale verlopen kunt toevoegen aan PostScript (PS)-documenten in .NET met Aspose.Page. Verhoog uw documentcreatie met deze stapsgewijze gids.
 ### [Add Vertical Gradient to XPS with Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Leer hoe u XPS‑documenten kunt verbeteren met verticale verlopen met Aspose.Page for .NET. Volg onze stapsgewijze gids voor een naadloze integratie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Veelgestelde vragen
 

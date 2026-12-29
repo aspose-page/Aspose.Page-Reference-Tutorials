@@ -9,10 +9,6 @@ url: /ko/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 시각 브러시 문서 만들기
 
 ## 소개
@@ -86,10 +82,3 @@ Aspose.Page와 함께 .NET에서 문서 처리의 역동적인 세계를 탐색�
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

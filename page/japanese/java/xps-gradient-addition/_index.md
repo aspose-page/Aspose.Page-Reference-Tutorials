@@ -39,10 +39,6 @@ url: /ja/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS チュートリアル – グラデーションの追加
 
 ## はじめに
@@ -126,11 +122,3 @@ A: グラデーションはベクターベースのため、ファイルサイ�
 - [Java XPS ドキュメントに画像を追加する方法 – Aspose.Page を使用したシンプルガイド](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS テキスト追加 - Aspose.Page チュートリアル](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - XPS にページを追加するチュートリアル](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

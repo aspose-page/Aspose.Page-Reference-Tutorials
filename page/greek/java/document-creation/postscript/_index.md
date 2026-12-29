@@ -127,10 +127,6 @@ url: /el/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε αρχείο PostScript σε Java με μέγεθος A4
 
 ## Εισαγωγή
@@ -279,10 +275,3 @@ A: Απόλυτα—ορίστε το `multiPaged` σε `true` στο Βήμα�
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

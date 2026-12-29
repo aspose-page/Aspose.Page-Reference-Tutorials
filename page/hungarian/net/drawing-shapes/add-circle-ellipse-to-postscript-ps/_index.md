@@ -50,10 +50,6 @@ url: /hu/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page PostScript oktató – Kör alakú ellipszis hozzáadása (PS)
 
 ## Bevezetés
@@ -218,15 +214,8 @@ Gratulálunk! Sikeresen befejezte a **asp page postscript tutorial**‑t, amely 
 **Tesztelve a következővel:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Aspose.Page .NET – Drawing Shapes](/page/net/drawing-shapes/)
 - [Create postscript document .net – Add Rectangle with Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [How to Create PostScript Document with Aspose.Page for .NET](/page/net/document-creation/create-postscript-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

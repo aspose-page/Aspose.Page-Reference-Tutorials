@@ -44,10 +44,6 @@ url: /cs/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak oříznout PS a transformovat XPS – Manipulace s plátnem
 
 ## Úvod
@@ -145,15 +141,8 @@ A: U velkých PS/XPS souborů zpracovávejte stránky jednotlivě a uvolňujte z
 **Testováno s:** Aspose.Page for .NET 24.11  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak oříznout XPS pomocí Aspose.Page pro .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Uložit soubor PostScript pomocí Aspose.Page Transformace (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Jak transformovat XPS pomocí Aspose.Page pro .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

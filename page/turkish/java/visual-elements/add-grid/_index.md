@@ -9,10 +9,6 @@ url: /tr/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Visual Brush Kullanarak Izgara Ekleme
 
 ## Giriş
@@ -136,13 +132,6 @@ Evet, Aspose.Page'in özelliklerini keşfetmek için [ücretsiz deneme](https://
 
 ### Aspose.Page için geçici lisans nasıl alınır?
 Test amaçlı bir [geçici lisans](https://purchase.aspose.com/temporary-license/) edinin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -14,10 +14,6 @@ url: /el/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Χρώματος Ορθογωνίου και Προσθήκη Ορθογωνίου σε Java XPS
 
 ## Εισαγωγή
@@ -119,10 +115,3 @@ A: Ναι, μπορείτε να εξερευνήσετε μια [δωρεάν �
 **Συγγραφέας:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

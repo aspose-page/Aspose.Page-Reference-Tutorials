@@ -9,10 +9,6 @@ url: /ko/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Page 라이선스 보안
 
 ## 소개
@@ -122,13 +118,6 @@ A: 예, 임시 라이선스는 제한된 기간 동안만 유효하며 주로 �
 
 **Q: 라이선스를 다른 컴퓨터로 옮길 수 있나요?**  
 A: 예, 필요에 따라 라이선스를 다른 컴퓨터로 옮길 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

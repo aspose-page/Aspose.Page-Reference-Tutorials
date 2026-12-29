@@ -14,10 +14,6 @@ url: /nl/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe XPS-tekst toe te voegen in Java – Aspose.Page Tutorial
 
 ## Introductie
@@ -131,10 +127,3 @@ Verkrijg een tijdelijke licentie [hier](https://purchase.aspose.com/temporary-li
 **Laatst bijgewerkt:** 2026-04-24  
 **Getest met:** Aspose.Page 23.12 voor Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

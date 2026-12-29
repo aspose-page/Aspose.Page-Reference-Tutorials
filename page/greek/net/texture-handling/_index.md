@@ -10,10 +10,6 @@ url: /el/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία επαναλαμβανόμενου φόντου – Διαχείριση Υφής
 
 ## Εισαγωγή
@@ -99,13 +95,6 @@ weight: 33
 ## Tutorials Διαχείρισης Υφής
 ### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Βελτιώστε τα έγγραφα PostScript (PS) σας με μοτίβα επαναληπτικής υφής χρησιμοποιώντας Aspose.Page for .NET. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για μια δημιουργική πινελιά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

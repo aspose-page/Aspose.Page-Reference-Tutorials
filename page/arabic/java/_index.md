@@ -68,10 +68,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PostScript إلى PDF في Java باستخدام Aspose.Page
 
 ## مقدمة
@@ -248,10 +244,3 @@ public class ConvertPsToPdf {
 - [كيفية إضافة صفحات PostScript في Java – دليل سلس مع Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 
 موارد إضافية: [تحويل PostScript](./postscript-conversion/)، [تحويل XPS](./xps-conversion/)، [إنشاء مستندات Java](./document-creation/)، [تلاعب EPS في Java](./manipulation-eps/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

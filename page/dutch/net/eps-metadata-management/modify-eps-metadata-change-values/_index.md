@@ -79,10 +79,6 @@ url: /nl/net/eps-metadata-management/modify-eps-metadata-change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page wijzig eps-waarden met .NET – tutorial
 
 ## Inleiding
@@ -265,11 +261,3 @@ finally
 - [Metadata toevoegen aan EPS‑document met Aspose.Page voor .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Metadata extraheren uit EPS‑document met Aspose.Page voor .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Naamwaarde wijzigen met Aspose.Page voor .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

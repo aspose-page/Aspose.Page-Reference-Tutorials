@@ -68,10 +68,6 @@ url: /sv/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till urklippsbana i PostScript med Aspose.Page för .NET
 
 ## Introduktion
@@ -263,12 +259,3 @@ A: Besök [Aspose.Page forums](https://forum.aspose.com/c/page/39) för communit
 - [Hur man skapar PostScript-dokument med Aspose.Page för .NET](/page/net/document-creation/create-postscript-document/)
 - [Spara PostScript-fil med Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Skapa postscript-dokument .net – Lägg till rektangel med Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

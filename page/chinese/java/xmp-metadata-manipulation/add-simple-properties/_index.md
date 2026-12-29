@@ -34,10 +34,6 @@ url: /zh/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 向 EPS 文件添加 XMP 元数据
 
 ## 介绍
@@ -177,15 +173,8 @@ A: 您可以在 **[here](https://purchase.aspose.com/buy)** 购买该产品。
 **测试环境：** Aspose.Page for Java 24.12 (latest at time of writing)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Java 读取 XMP 元数据 – Aspose.Page 指南](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page XMP 教程 – 使用 Java 在 XMP 中添加命名空间](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [使用 Java 向 XMP 元数据添加数组项](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

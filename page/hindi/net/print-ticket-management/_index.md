@@ -10,10 +10,6 @@ url: /hi/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रिंट टिकट प्रबंधन
 
 ## परिचय
@@ -96,10 +92,3 @@ A: सभी प्लेटफ़ॉर्म जो .NET द्वारा �
 **अंतिम अपडेट:** 2026-03-19  
 **परीक्षण किया गया:** Aspose.Page for .NET (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /nl/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Java vector EPS-bestanden te verkleinen met Aspose.Page
 
 ## Introductie
@@ -182,11 +178,3 @@ A: Ja, bekijk de documentatie **[Aspose.Page Java API reference](https://referen
 - [EPS verkleinen met Aspose.Page – Java EPS-manipulatie](/page/java/manipulation-eps/)
 - [Hoe EPS-bestanden bijsnijden in Java – Aspose.Page-gids](/page/java/manipulation-eps/crop/)
 - [Hoe rechthoek schalen met Aspose.Page voor Java](/page/java/page-manipulation/transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

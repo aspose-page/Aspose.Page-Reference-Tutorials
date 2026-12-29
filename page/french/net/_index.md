@@ -39,10 +39,6 @@ url: /fr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir PostScript en PDF avec Aspose.Page pour .NET
 
 ## Introduction
@@ -221,9 +217,3 @@ R : Assurez‑vous que les polices requises sont installées sur le serveur ou
 - [Fusionner des documents PostScript en PDF avec Aspose.Page for .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Ajouter un rectangle à PostScript (PS) avec Aspose.Page for .NET](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Ajouter un dégradé horizontal à PostScript (PS) avec Aspose.Page](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

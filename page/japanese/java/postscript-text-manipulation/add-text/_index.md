@@ -9,11 +9,6 @@ url: /ja/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page を使用した Java のテキストカラー設定 – テキスト操作ガイド
 
 ## はじめに
@@ -172,10 +167,3 @@ document.save();
 **最終更新日:** 2026-02-20  
 **テスト環境:** Aspose.Page for Java 23.12（最新）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

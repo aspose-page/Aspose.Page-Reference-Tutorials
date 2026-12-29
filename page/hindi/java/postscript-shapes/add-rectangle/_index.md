@@ -11,10 +11,6 @@ url: /hi/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पोस्टस्क्रिप्ट में Aspose.Page के साथ आयत कैसे बनाएं
 
 ## परिचय
@@ -143,10 +139,3 @@ document.save();
 **अंतिम अपडेट:** 2026-02-18  
 **परीक्षित संस्करण:** Aspose.Page for Java 24.12 (नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

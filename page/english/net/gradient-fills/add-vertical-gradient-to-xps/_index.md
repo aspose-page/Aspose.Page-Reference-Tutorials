@@ -8,10 +8,6 @@ url: /net/gradient-fills/add-vertical-gradient-to-xps/
 date: 2026-02-25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Vertical Gradient to XPS with Aspose.Page for .NET
 
 ## Introduction
@@ -148,10 +144,3 @@ You now know how to **create XPS document**, **apply linear gradient**, and **sa
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

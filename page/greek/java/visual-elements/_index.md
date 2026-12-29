@@ -10,10 +10,6 @@ url: /el/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Πλέγμα σε Java με Visual Brush
 
 ## Εισαγωγή
@@ -79,13 +75,6 @@ weight: 41
 
 ### [Προσθήκη Πλέγματος με Visual Brush σε Java](./add-grid/)
 Βελτιώστε τα οπτικά των εγγράφων Java με το Aspose.Page! Μάθετε πώς να προσθέτετε πλέγματα χρησιμοποιώντας Visual Brush βήμα‑βήμα. Αναβαθμίστε την ελκυστικότητα της εφαρμογής σας χωρίς κόπο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Συχνές Ερωτήσεις
 

@@ -10,12 +10,6 @@ url: /ru/java/postscript-shapes/
 weight: 34
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать прямоугольник Java в PostScript с Aspose.Page
 
 ## Введение
@@ -152,10 +146,3 @@ weight: 34
 **Последнее обновление:** 2026-02-20  
 **Тестировано с:** Aspose.Page 24.11 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

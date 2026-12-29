@@ -9,10 +9,6 @@ url: /hi/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create XPS document .NET and add text with Aspose.Page
 
 आधुनिक .NET विकास में, प्रोग्रामेटिक रूप से **XPS दस्तावेज़ .NET** फ़ाइलें बनाना एक मूल्यवान कौशल है, विशेषकर जब आपको प्रिंटेबल रिपोर्ट, इनवॉइस, या कस्टम ग्राफ़िक्स जनरेट करने की आवश्यकता होती है। यह ट्यूटोरियल आपको Aspose.Page का उपयोग करके **aspose.page add text** को XPS दस्तावेज़ में जोड़ने की प्रक्रिया से परिचित कराता है, जिससे आप लेआउट और स्टाइलिंग पर पूर्ण नियंत्रण प्राप्त कर सकते हैं—सभी आपके .NET एप्लिकेशन के भीतर।
@@ -133,13 +129,6 @@ A: हाँ, विभिन्न निर्देशांक के सा
 A: आप `XpsGlyphs` ऑब्जेक्ट पर ट्रांसफ़ॉर्मेशन मैट्रिक्स लागू करके टेक्स्ट को घुमा या स्क्यू कर सकते हैं।
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.Page 24.11 for .NET  

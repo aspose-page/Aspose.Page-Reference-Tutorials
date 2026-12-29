@@ -9,10 +9,6 @@ url: /hi/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके XMP मेटाडेटा में एरे आइटम जोड़ें
 
 ## परिचय
@@ -130,10 +126,3 @@ try {
 **अंतिम अपडेट:** 2026-03-05  
 **परीक्षण किया गया:** Aspose.Page for Java (latest 2026 release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

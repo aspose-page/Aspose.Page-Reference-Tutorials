@@ -10,10 +10,6 @@ url: /cs/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Přidání obrázku XPS – Tutoriál manipulace s obrázky
 
 ## Úvod
@@ -105,10 +101,3 @@ A: Rozhodně. Volajte `addImage` opakovaně s různými obdélníky nebo transfo
 **Poslední aktualizace:** 2026-03-16  
 **Testováno s:** Aspose.Page pro Java 24.12 (nejnovější)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

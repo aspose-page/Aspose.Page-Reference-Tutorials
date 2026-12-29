@@ -8,10 +8,6 @@ url: /ja/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS グラデーションの作成 – Aspose.Page for .NET を使用して XPS に水平グラデーションを追加
 
 ## はじめに
@@ -152,13 +148,6 @@ A: `XpsLinearGradientBrush` を一度作成し、変数に保持して各ペー�
 ## 結論
 
 XPS ドキュメントにグラデーションを加えることで、視覚的な魅力が向上し、ユーザー体験もより引き込まれるものになります。Aspose.Page for .NET を使えば、**XPS グラデーション** 塗りを迅速かつ確実に作成でき、レポートやパンフレット、電子書籍にプロフェッショナルな仕上がりを提供できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -60,10 +60,6 @@ url: /vi/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp tutorial: Thay đổi các mục mảng trong XMP bằng Java
 
 ## Giới thiệu
@@ -171,8 +167,6 @@ Bây giờ bạn đã thành thạo **aspose.page xmp tutorial** cho Java và c�
 **Kiểm tra với:** Aspose.Page for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -187,8 +181,3 @@ try {
 - [Thêm mục mảng trong siêu dữ liệu XMP bằng Java](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp tutorial – Thay đổi giá trị có tên trong XMP bằng Java](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [Cách đọc siêu dữ liệu XMP bằng Java – Hướng dẫn Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

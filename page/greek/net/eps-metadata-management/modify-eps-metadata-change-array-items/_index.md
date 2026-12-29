@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή στοιχείων πίνακα με το Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -105,9 +101,3 @@ A1: Το Aspose.Page ασχολείται κυρίως με αρχεία EPS, α
 ### Ε5: Πού μπορώ να λάβω υποστήριξη ή να συνδεθώ με την κοινότητα;
 
  A5: Επισκεφθείτε το[Aspose.Page Forum](https://forum.aspose.com/c/page/39) για κοινοτική υποστήριξη και συζητήσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

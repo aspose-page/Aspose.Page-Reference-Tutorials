@@ -8,10 +8,6 @@ url: /zh/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PostScript 中使用 Aspose.Page 绘制 Java 矩形
 
 ## Introduction
@@ -191,10 +187,3 @@ Now that you’ve mastered adding ellipses and rectangles, explore other shape p
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Page 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

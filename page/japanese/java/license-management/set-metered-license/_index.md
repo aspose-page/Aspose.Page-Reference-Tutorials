@@ -79,10 +79,6 @@ url: /ja/java/license-management/set-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.PageのEPSからPNGへの変換を使用する方法
 
 ## はじめに
@@ -252,10 +248,3 @@ A: はい、`document.save(...)` を呼び出す前に `ImageSaveOptions`（例�
 - [Aspose.Page Java API のライセンス設定方法 – ライセンス管理](/page/java/license-management/)
 - [Aspose.Page Java API で PS を PNG に変換](/page/java/postscript-conversion/to-image/)
 - [Aspose.Page を使用した EPS のリサイズ – Java EPS 操作](/page/java/manipulation-eps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

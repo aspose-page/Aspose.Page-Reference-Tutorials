@@ -10,10 +10,6 @@ url: /it/net/image-management/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti Immagine EPS – Gestione Immagini con Aspose.Page .NET
 
 ## Introduzione
@@ -85,13 +81,6 @@ A: Usa la proprietà `ColorProfile` su `EpsSaveOptions` per incorporare un profi
 A: Il tutorial “Convert Image to EPS Format” mostra un flusso di conversione diretto che salta completamente la creazione del documento.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Tutorial di Gestione Immagini
 ### [Aggiungi Immagine a Documento PostScript (PS) con Aspose.Page](./add-image-to-postscript-ps-document/)

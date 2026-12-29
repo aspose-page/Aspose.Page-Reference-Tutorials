@@ -9,10 +9,6 @@ url: /hu/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS Gradient létrehozása – Vízszintes gradient hozzáadása XPS-hez az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -154,13 +150,6 @@ A5: Ideiglenes licencet a [következő linken](https://purchase.aspose.com/tempo
 ## Összegzés
 
 Az XPS dokumentumok gradientekkel való gazdagítása nemcsak a vizuális vonzerőt növeli, hanem egy vonzóbb felhasználói élményt is nyújt. Az Aspose.Page for .NET segítségével **XPS gradient** kitöltéseket hozhatsz létre gyorsan és megbízhatóan, így jelentéseid, prospektusaid vagy e‑könyveid professzionális megjelenést kapnak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -49,10 +49,6 @@ url: /it/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un motivo a trama in Java PostScript
 
 ## Introduzione
@@ -213,11 +209,3 @@ A: Verifica che lo stream di output punti a una directory scrivibile e che `docu
 - [Crea un motivo di texture in PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Come aggiungere un gradiente: Gradiente diagonale in Java PostScript usando Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Come convertire PostScript in PDF usando Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

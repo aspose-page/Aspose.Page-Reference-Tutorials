@@ -39,10 +39,6 @@ url: /cs/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést PostScript na PDF pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -221,9 +217,3 @@ A: Ujistěte se, že požadovaná písma jsou nainstalována na serveru nebo je 
 - [Sloučit dokumenty PostScript do PDF pomocí Aspose.Page pro .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Přidat obdélník do PostScript (PS) pomocí Aspose.Page pro .NET](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Přidat horizontální gradient do PostScript (PS) pomocí Aspose.Page](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

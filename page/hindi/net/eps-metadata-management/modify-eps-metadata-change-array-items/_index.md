@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Page के साथ ऐरे आइटम बदलें
 
 ## परिचय
@@ -105,9 +101,3 @@ A1: Aspose.Page मुख्य रूप से EPS फ़ाइलों स�
 ### Q5: मुझे समर्थन कहाँ से मिल सकता है या समुदाय से जुड़ सकता हूँ?
 
  A5: पर जाएँ[Aspose.पेज फोरम](https://forum.aspose.com/c/page/39) सामुदायिक समर्थन और चर्चा के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PostScript‑документа .NET с текстурным тайлингом
 
 ## Как создать PostScript‑документ .NET с текстурным тайлингом
@@ -175,10 +171,3 @@ document.Save();
 **Последнее обновление:** 2026-03-26  
 **Тестировано с:** Aspose.Page 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

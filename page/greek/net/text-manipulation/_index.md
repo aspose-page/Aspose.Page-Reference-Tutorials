@@ -10,10 +10,6 @@ url: /el/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Διαχείριση Κειμένου
 
 ## Εισαγωγή
@@ -69,13 +65,6 @@ weight: 32
 
 ### [Add Text to XPS Document with Aspose.Page for .NET](./add-text-to-xps-document/)
 Ανακαλύψτε έναν βήμα‑βήμα οδηγό για την προσθήκη κειμένου σε έγγραφα XPS χρησιμοποιώντας την Aspose.Page για .NET. Ενισχύστε τα .NET έργα σας αβίαστα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -10,10 +10,6 @@ url: /tr/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page ile XPS Belgesine Döşeli Görüntü Ekleme
 
 ## Giriş
@@ -125,10 +121,3 @@ Artık **Aspose** kullanarak bir XPS belgesine döşeli bir görüntü eklemenin
 **Son Güncelleme:** 2026-03-03  
 **Test Edilen Versiyon:** Aspose.Page for .NET (en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

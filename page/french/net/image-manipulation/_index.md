@@ -10,10 +10,6 @@ url: /fr/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment recadrer des images EPS avec Aspose.Page pour .NET
 
 ## Introduction
@@ -79,10 +75,3 @@ R : Oui, vous pouvez parcourir un répertoire, charger chaque EPS avec Aspose.
 **Dernière mise à jour :** 2026-02-28  
 **Testé avec :** Aspose.Page for .NET 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

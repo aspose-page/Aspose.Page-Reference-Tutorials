@@ -10,10 +10,6 @@ url: /id/java/postscript-gradient-addition/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Gradien Radial – Penambahan Gradien di PostScript
 
 ## Pendahuluan
@@ -113,10 +109,3 @@ A: Aspose menawarkan lisensi perpetual dan berlangganan; lisensi evaluasi gratis
 **Terakhir Diperbarui:** 2026-02-10  
 **Diuji Dengan:** Aspose.Page untuk Java 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

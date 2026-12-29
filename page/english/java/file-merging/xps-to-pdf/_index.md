@@ -8,10 +8,6 @@ url: /java/file-merging/xps-to-pdf/
 date: 2026-02-02
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Compress PDF when Converting XPS to PDF in Java
 
 ## Introduction
@@ -145,10 +141,3 @@ By leveraging **Aspose.Page Java**, you can effortlessly **save XPS as PDF**, ap
 **Last Updated:** 2026-02-02  
 **Tested With:** Aspose.Page for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

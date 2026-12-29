@@ -78,10 +78,6 @@ url: /ru/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заполнить эллипс и установить цвет заливки в Java PostScript
 
 ## Введение
@@ -221,11 +217,3 @@ Aspose.Page for Java упрощает **установку цвета залив
 - [Как нарисовать прямоугольник в Java PostScript с Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Как добавить Unicode‑текст в Java PostScript с Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Создать радиальный градиент в PostScript с Aspose.Page for Java](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

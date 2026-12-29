@@ -10,10 +10,6 @@ url: /vi/net/text-manipulation/add-text-with-unicode-string-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Văn Bản Unicode vào Tài Liệu XPS với Aspose.Page
 
 ## Giới thiệu
@@ -118,10 +114,3 @@ Chúc mừng! Bạn đã thành công **cách thêm unicode** vào tài liệu X
 **Cập nhật lần cuối:** 2026-03-21  
 **Kiểm tra với:** Aspose.Page 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

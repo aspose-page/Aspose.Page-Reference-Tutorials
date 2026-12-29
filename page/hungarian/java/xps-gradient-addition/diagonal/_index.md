@@ -41,10 +41,6 @@ url: /hu/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá színátmenetet: átlós színátmenet Java XPS-ben
 
 ## Bevezetés
@@ -169,11 +165,3 @@ A: Csak enyhén; a színátmenet definíciók könnyű XML bejegyzések az XPS c
 - [Aspose Page XPS színátmenet hozzáadása](/page/java/xps-gradient-addition/)
 - [Java XPS szöveg hozzáadása – Aspose.Page oktatóanyag](/page/java/xps-text-manipulation/add-text/)
 - [Hogyan adjunk hozzá képet Java XPS dokumentumokhoz – Egyszerű útmutató az Aspose.Page‑del](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

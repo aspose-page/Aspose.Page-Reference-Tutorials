@@ -69,10 +69,6 @@ url: /hu/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá vágóutat a PostScript-hez az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -270,11 +266,3 @@ Látogassa meg az [Aspose.Page fórumot](https://forum.aspose.com/c/page/39) a k
 - [Hogyan hozzon létre PostScript dokumentumot az Aspose.Page for .NET segítségével](/page/net/document-creation/create-postscript-document/)
 - [PostScript fájl mentése Aspose.Page átalakításokkal (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [PostScript dokumentum létrehozása .net – Téglalap hozzáadása az Aspose.Page segítségével](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

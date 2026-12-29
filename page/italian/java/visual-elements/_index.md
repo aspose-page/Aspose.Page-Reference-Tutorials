@@ -10,10 +10,6 @@ url: /it/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere una griglia in Java con Visual Brush
 
 ## Introduzione
@@ -78,13 +74,6 @@ Infine, salva il documento nel formato desiderato (ad es., PDF). La griglia appa
 ## Elementi visivi - Tutorial Java
 ### [Add Grid using Visual Brush in Java](./add-grid/)
 Migliora gli elementi visivi dei documenti Java con Aspose.Page! Impara ad aggiungere griglie usando Visual Brush passo‑a‑passo. Eleva l'appeal della tua applicazione senza sforzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Domande frequenti
 

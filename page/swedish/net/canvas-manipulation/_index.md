@@ -44,10 +44,6 @@ url: /sv/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man klipper PS och transformerar XPS – Canvas-manipulering
 
 ## Introduktion
@@ -145,15 +141,8 @@ Transformera XPS‑dokument utan ansträngning med Aspose.Page för .NET. Följ 
 **Testat med:** Aspose.Page for .NET 24.11  
 **Författare:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man klipper XPS med Aspose.Page för .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Spara PostScript‑fil med Aspose.Page‑transformationer (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Hur man transformerar XPS med Aspose.Page för .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

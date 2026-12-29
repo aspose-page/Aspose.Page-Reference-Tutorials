@@ -11,10 +11,6 @@ url: /hu/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradient Kitöltések
 
 ## Bevezetés
@@ -78,13 +74,6 @@ Tanulja meg, hogyan adhat hozzá csodálatos vízszintes gradienteket XPS dokume
 Tanulja meg, hogyan adhat hozzá látványos vertical gradienteket PostScript (PS) dokumentumokhoz .NET‑ben az Aspose.Page‑del. Emelje dokumentumkészítését ezzel a lépésről‑lépésre útmutatóval.
 ### [Add Vertical Gradient to XPS with Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Tanulja meg, hogyan javíthatja XPS dokumentumait vertical gradientekkel az Aspose.Page for .NET‑el. Kövesse lépésről‑lépésre útmutatónkat a zökkenőmentes integrációhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Gyakran Ismételt Kérdések
 

@@ -9,10 +9,6 @@ url: /cs/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp tutorial – Přidání jmenného prostoru v XMP pomocí Javy
 
 ## Úvod
@@ -155,10 +151,3 @@ Ano, můžete se zapojit do komunity na [Aspose.Page fóru](https://forum.aspose
 **Poslední aktualizace:** 2025-12-20  
 **Testováno s:** Aspose.Page pro Javu 23.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ko/java/postscript-image-manipulation/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png를 postscript로 변환 – Java에서 이미지를 빠르게 추가하기
 
 ## 소개
@@ -180,11 +176,3 @@ Aspose.Page for Java는 문서 조작 능력을 한 단계 끌어올릴 수 있�
 - [Aspose.Page Java API를 사용하여 PS를 PNG로 변환](/page/java/postscript-conversion/to-image/)
 - [Aspose.Page Java API를 사용하여 PostScript를 PDF로 변환하는 방법](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page와 함께 Java PostScript에 유니코드 텍스트 추가하는 방법](/page/java/postscript-text-manipulation/add-text-unicode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

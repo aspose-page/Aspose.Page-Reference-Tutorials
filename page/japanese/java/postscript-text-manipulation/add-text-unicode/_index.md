@@ -52,10 +52,6 @@ url: /ja/java/postscript-text-manipulation/add-text-unicode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScriptでUnicodeテキストを追加する方法（Aspose.Page）
 
 ## はじめに
@@ -156,15 +152,8 @@ A: The API supports Regular, Bold, Italic, and BoldItalic styles for any TrueTyp
 **テスト環境:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [How to Add Text in PostScript with Aspose.Page for Java](/page/java/postscript-text-manipulation/)
 - [Set Text Color Java with Aspose.Page – Text Manipulation Guide](/page/java/postscript-text-manipulation/add-text/)
 - [Add Pages PostScript Java – A Seamless Guide with Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

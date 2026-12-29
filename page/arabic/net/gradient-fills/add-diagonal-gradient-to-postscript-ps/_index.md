@@ -9,10 +9,6 @@ url: /ar/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة تدرج لوني مائل إلى PostScript (PS) باستخدام Aspose.Page .NET
 
 ## المقدمة
@@ -193,10 +189,3 @@ using (Stream outPsStream = new FileStream(dataDir + "DiagonaGradient_outPS.ps",
 **آخر تحديث:** 2026-02-23  
 **تم الاختبار مع:** Aspose.Page لـ .NET (أحدث إصدار ثابت)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

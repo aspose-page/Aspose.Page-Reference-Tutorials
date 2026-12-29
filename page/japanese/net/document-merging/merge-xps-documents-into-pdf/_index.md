@@ -40,10 +40,6 @@ url: /ja/net/document-merging/merge-xps-documents-into-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した XPS から PDF への変換
 
 ## はじめに
@@ -213,13 +209,7 @@ document.Save(device, options);
 **テスト環境:** Aspose.Page 23.12 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Page for .NET を使用した XPS ドキュメントの作成](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET を使用した XPS ドキュメントの変更](/page/net/document-creation/modify-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

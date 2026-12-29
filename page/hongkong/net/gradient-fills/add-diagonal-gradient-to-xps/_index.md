@@ -8,10 +8,6 @@ url: /zh-hant/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 建立對角漸層 XPS
 
 ## 簡介
@@ -132,13 +128,6 @@ A: 支援——在使用 `CreateColor` 建立顏色時加入 alpha 值。
 ## 結論
 
 Aspose.Page for .NET 簡化了在 XPS 文件中加入對角漸層的流程。本指南從環境設定到最終儲存檔案，為您一步步說明。持續嘗試不同的形狀與配色，讓您的 XPS 報告、手冊或發票真正脫穎而出。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

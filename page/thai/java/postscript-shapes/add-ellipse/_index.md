@@ -77,10 +77,6 @@ url: /th/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเติมวงรีและตั้งสีการวาดใน Java PostScript
 
 ## บทนำ
@@ -220,11 +216,3 @@ Aspose.Page for Java ทำให้การ **ตั้งสีการว�
 - [How to Draw Rectangle in Java PostScript with Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [How to Add Unicode Text in Java PostScript with Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Create Radial Gradient in PostScript with Aspose.Page for Java](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

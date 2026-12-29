@@ -13,10 +13,6 @@ url: /ar/java/xps-transparency/set-opacity-mask/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين قناع الشفافية في Java XPS باستخدام Aspose.Page Java
 
 ## مقدمة
@@ -135,10 +131,3 @@ doc.save(dataDir + "OpacityMask_out.xps");
 **آخر تحديث:** 2026-04-30  
 **تم الاختبار باستخدام:** Aspose.Page Java 24.11 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

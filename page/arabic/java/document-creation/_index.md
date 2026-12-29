@@ -72,10 +72,6 @@ url: /ar/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند جافا
 
 ## مقدمة
@@ -125,8 +121,8 @@ The core of this series is the creation of PostScript documents. Aspose.Page let
 
 Now, let's take a closer look at the tutorials available in this series:
 
-- **[إنشاء مستند في جافا باستخدام PostScript]({{< relref "postscript/_index.md" >}})**: The cornerstone of our tutorials, this guide provides a hands‑on approach to creating PostScript documents. Follow the step‑by‑step instructions to understand the nuances of Aspose.Page for Java and witness its flexibility.  
-- **[إنشاء مستند في جافا باستخدام PostScript]({{< relref "postscript/_index.md" >}})**: Additional examples covering advanced topics such as font embedding, vector graphics, and multi‑page report generation.
+- **[إنشاء مستند في جافا باستخدام PostScript](postscript/)**: The cornerstone of our tutorials, this guide provides a hands‑on approach to creating PostScript documents. Follow the step‑by‑step instructions to understand the nuances of Aspose.Page for Java and witness its flexibility.
+- **[إنشاء مستند في جافا باستخدام PostScript](postscript/)**: Additional examples covering advanced topics such as font embedding, vector graphics, and multi‑page report generation.
 
 ## حالات الاستخدام الشائعة
 
@@ -187,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

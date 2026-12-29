@@ -37,10 +37,6 @@ url: /vi/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu XPS – Chỉnh sửa chéo tài liệu
 
 ## Giới thiệu
@@ -123,11 +119,3 @@ A: Có—lặp qua một thư mục, tải mỗi `Document`, áp dụng các ch�
 - [Thêm bản sao Glyph và thay đổi màu với Aspose.Page cho .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Thêm Glyph được điền hình ảnh & Hình ảnh ngoại vi với Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Chỉnh sửa tài liệu XPS với Aspose.Page cho .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

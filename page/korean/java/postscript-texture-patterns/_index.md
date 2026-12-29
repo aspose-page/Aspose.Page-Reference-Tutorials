@@ -9,10 +9,6 @@ url: /ko/java/postscript-texture-patterns/
 weight: 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript에서 텍스처 패턴 만들기
 
 ## 소개
@@ -113,10 +109,3 @@ A: 공식 Aspose 문서와 JAR에 포함된 샘플 프로젝트에서 추가 사
 **마지막 업데이트:** 2026-02-20  
 **테스트 환경:** Aspose.Page for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

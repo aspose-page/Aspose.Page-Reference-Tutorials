@@ -33,10 +33,6 @@ url: /hu/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap hozzáadása a PostScript (PS) fájlhoz az Aspose.Page for .NET használatával
 
 ## Bevezetés
@@ -190,15 +186,8 @@ Használd az Aspose.Page `SaveOptions` osztályát, hogy a kimeneti formátumot 
 **Tesztelve:** Aspose.Page 24.12 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre PostScript dokumentumot az Aspose.Page for .NET használatával](/page/net/document-creation/create-postscript-document/)
 - [Kép hozzáadása a PostScript (PS) dokumentumhoz az Aspose.Page használatával](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Szöveg hozzáadása a PostScript (PS) dokumentumhoz az Aspose.Page használatával](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

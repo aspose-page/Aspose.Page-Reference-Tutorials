@@ -9,15 +9,6 @@ url: /tr/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Kullanarak EPS Dosyalarına XMP Namespace Ekleme – Java Öğreticisi
 
 ## Hızlı Yanıtlar
@@ -156,10 +147,3 @@ Evet, toplulukla [Aspose.Page forumunda](https://forum.aspose.com/c/page/39) ile
 **Son Güncelleme:** 2026-03-08  
 **Test Edilen Sürüm:** Aspose.Page for Java 24.10 (latest)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

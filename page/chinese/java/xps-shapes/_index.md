@@ -14,10 +14,6 @@ url: /zh/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 形状 - XPS
 
 ## 介绍
@@ -97,10 +93,3 @@ A: 使用 `Path` 类定义自定义几何形状；相同的渐变和描边设置
 **最后更新：** 2026-04-24  
 **测试环境：** Aspose.Page for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

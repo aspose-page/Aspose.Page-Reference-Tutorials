@@ -46,10 +46,6 @@ url: /id/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan halaman postscript java dengan panduan Aspose.Page
 
 ## Jawaban Cepat
@@ -177,11 +173,3 @@ Aspose.Page untuk Java membuat **add postscript page java** menjadi sederhana. A
 - [Manipulasi Halaman Postscript](/page/java/postscript-page-manipulation/)
 - [Cara mengatur ukuran halaman A4 dan membuat PostScript di Java dengan Aspose.Page](/page/java/document-creation/postscript/)
 - [Cara Menggambar Persegi Panjang di Java PostScript dengan Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

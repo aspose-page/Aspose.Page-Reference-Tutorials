@@ -78,10 +78,6 @@ url: /cs/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyplnit elipsu a nastavit barvu malby v Java PostScript
 
 ## Úvod
@@ -221,11 +217,3 @@ Aspose.Page pro Java usnadňuje **nastavit barvu malby**, **vyplnit elipsu** a *
 - [Jak nakreslit obdélník v Java PostScript pomocí Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Jak přidat Unicode text v Java PostScript pomocí Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Vytvořit radiální gradient v PostScript pomocí Aspose.Page pro Java](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

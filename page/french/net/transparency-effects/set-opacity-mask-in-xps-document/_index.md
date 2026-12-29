@@ -10,10 +10,6 @@ url: /fr/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir plusieurs masques d'opacité dans un document XPS avec Aspose.Page pour .NET
 
 ## Introduction
@@ -142,10 +138,3 @@ Enfin, enregistrez le document XPS modifié avec le masque d'opacité appliqué.
 **Dernière mise à jour :** 2026-03-26  
 **Testé avec :** Aspose.Page for .NET 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

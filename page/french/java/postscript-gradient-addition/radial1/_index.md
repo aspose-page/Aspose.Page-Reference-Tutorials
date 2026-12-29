@@ -80,10 +80,6 @@ url: /fr/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un dégradé radial en Java PostScript avec Aspose.Page
 
 ## Introduction
@@ -241,10 +237,3 @@ Vous savez maintenant **comment créer un dégradé radial** dans un document Ja
 - [Remplir une forme avec un dégradé : Exemple radial Java PostScript](/page/java/postscript-gradient-addition/radial2/)
 - [Créer un dégradé PostScript en Java – Ajouter un dégradé vertical](/page/java/postscript-gradient-addition/vertical/)
 - [Tutoriel de transparence Aspose.Page – Ajouter de la transparence en Java PostScript](/page/java/postscript-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

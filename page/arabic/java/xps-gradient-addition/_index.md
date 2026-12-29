@@ -39,10 +39,6 @@ url: /ar/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل Aspose Page XPS – إضافة التدرج
 
 ## المقدمة
@@ -124,11 +120,3 @@ Aspose Page XPS هو واجهة برمجة تطبيقات Java تمكّن من �
 - [كيفية إضافة صورة إلى مستندات Java XPS – دليل بسيط مع Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [إضافة نص إلى Java XPS - دليل Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - إضافة صفحات إلى XPS دليل](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

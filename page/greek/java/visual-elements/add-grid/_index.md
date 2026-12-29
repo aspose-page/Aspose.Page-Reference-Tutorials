@@ -10,10 +10,6 @@ url: /el/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Πλέγμα χρησιμοποιώντας Visual Brush σε Java
 
 ## Εισαγωγή
@@ -137,13 +133,6 @@ doc.save(dataDir + "AddGrid_out.xps");
 
 ### Πώς μπορώ να αποκτήσω προσωρινή άδεια για το Aspose.Page;
 Αποκτήστε μια [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για σκοπούς δοκιμής.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

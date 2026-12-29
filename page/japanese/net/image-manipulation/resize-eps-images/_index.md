@@ -9,10 +9,6 @@ url: /ja/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した EPS 画像のリサイズ方法
 
 ## はじめに
@@ -212,10 +208,3 @@ A: ベクタ コンテンツと同様に比例してスケーリングされ、�
 **最終更新日:** 2026-03-03  
 **テスト環境:** Aspose.Page 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

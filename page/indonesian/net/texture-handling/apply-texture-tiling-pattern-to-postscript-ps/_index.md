@@ -10,10 +10,6 @@ url: /id/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen PostScript .NET dengan Pengulangan Tekstur
 
 ## Cara membuat dokumen PostScript .NET dengan pengulangan tekstur
@@ -173,10 +169,3 @@ Anda kini tahu cara **membuat dokumen PostScript .NET** dan menerapkan pola peng
 **Terakhir Diperbarui:** 2026-03-26  
 **Diuji Dengan:** Aspose.Page 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

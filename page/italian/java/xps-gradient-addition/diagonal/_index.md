@@ -40,10 +40,6 @@ url: /it/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un gradiente: gradiente diagonale in Java XPS
 
 ## Introduzione
@@ -169,11 +165,3 @@ A: Solo marginalmente; le definizioni dei gradienti sono voci XML leggere all'in
 - [Aggiunta di gradiente XPS con Aspose Page](/page/java/xps-gradient-addition/)
 - [Aggiunta di testo XPS in Java - Tutorial Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Come aggiungere un'immagine ai documenti XPS Java – Guida semplice con Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

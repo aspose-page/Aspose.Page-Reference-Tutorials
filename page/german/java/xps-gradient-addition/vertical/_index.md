@@ -10,10 +10,6 @@ url: /de/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen vertikalen Farbverlauf in Java XPS hinzufügt
 
 ## Einführung
@@ -118,10 +114,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich **wie man einen vertikalen Farbve
 **Last Updated:** 2025-12-25  
 **Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

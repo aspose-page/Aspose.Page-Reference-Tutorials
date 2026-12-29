@@ -10,10 +10,6 @@ url: /id/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efek Transparansi
 
 ## Introduction
@@ -84,10 +80,3 @@ A: Kunjungi dokumentasi Aspose.Page dan referensi API resmi untuk skenario yang 
 **Last Updated:** 2026-03-24  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

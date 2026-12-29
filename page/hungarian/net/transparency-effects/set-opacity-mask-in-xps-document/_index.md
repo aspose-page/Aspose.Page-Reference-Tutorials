@@ -10,10 +10,6 @@ url: /hu/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több átlátszósági maszk beállítása XPS dokumentumban az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -142,10 +138,3 @@ A: Bár az XPS önmagában nem támogat animációt, generálhatsz egy sor XPS o
 **Utolsó frissítés:** 2026-03-26  
 **Tesztelt verzió:** Aspose.Page for .NET 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

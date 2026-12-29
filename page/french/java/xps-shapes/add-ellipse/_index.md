@@ -14,10 +14,6 @@ url: /fr/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une ellipse à dégradé radial avec Aspose.Page
 
 ## Introduction
@@ -153,10 +149,3 @@ R : Oui, rejoignez le [forum communautaire Aspose.Page](https://forum.aspose.c
 **Dernière mise à jour :** 2026-04-24  
 **Testé avec :** Aspose.Page pour Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

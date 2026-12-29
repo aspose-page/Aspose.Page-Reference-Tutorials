@@ -9,10 +9,6 @@ url: /th/net/image-management/convert-image-to-eps-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ EPS จากภาพด้วย Aspose.Page สำหรับ .NET
 
 ## Introduction
@@ -129,10 +125,3 @@ PsDocument.SaveImageAsEps(dataDir + "input1.jpg", dataDir + "output1.eps", optio
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

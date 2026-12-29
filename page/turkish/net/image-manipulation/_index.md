@@ -10,10 +10,6 @@ url: /tr/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPS Görüntülerini Aspose.Page for .NET ile Nasıl Kırpılır
 
 ## Giriş
@@ -79,10 +75,3 @@ C: Evet, bir dizin içinde döngü kurarak her EPS'yi Aspose.Page ile yükleyebi
 **Son Güncelleme:** 2026-02-28  
 **Test Edilen:** Aspose.Page for .NET 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

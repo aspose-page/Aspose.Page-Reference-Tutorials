@@ -125,10 +125,6 @@ url: /hi/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में A4 आकार के साथ PostScript फ़ाइल कैसे बनाएं
 
 ## परिचय
@@ -275,10 +271,3 @@ PsDocument document = new PsDocument(outPsStream, options, multiPaged);
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

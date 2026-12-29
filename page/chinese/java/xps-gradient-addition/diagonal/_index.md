@@ -39,10 +39,6 @@ url: /zh/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java XPS 中添加渐变：对角线渐变
 
 ## 介绍
@@ -165,11 +161,3 @@ A: 影响很小；渐变定义是 XPS 包内轻量级的 XML 条目。
 - [Aspose Page XPS 渐变添加](/page/java/xps-gradient-addition/)
 - [Java XPS 文本添加 - Aspose.Page 教程](/page/java/xps-text-manipulation/add-text/)
 - [如何向 Java XPS 文档添加图像 – Aspose.Page 简单指南](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

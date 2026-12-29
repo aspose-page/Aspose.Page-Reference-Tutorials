@@ -8,10 +8,6 @@ url: /ja/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Print Ticket Management
 
 ## Introduction
@@ -94,10 +90,3 @@ A: All platforms supported by .NET (Windows, Linux, macOS) can use Aspose.Page t
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Page for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

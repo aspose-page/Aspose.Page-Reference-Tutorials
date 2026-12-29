@@ -35,10 +35,6 @@ url: /hu/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP metaadatok hozzáadása EPS fájlokhoz Java használatával
 
 ## Bevezetés
@@ -180,15 +176,8 @@ A: A terméket **[itt](https://purchase.aspose.com/buy)** vásárolhatod meg.
 **Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan olvassuk el az XMP metaadatokat Java-val – Aspose.Page útmutató](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp oktatóanyag – Namespace hozzáadása XMP-hez Java használatával](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Tömb elemek hozzáadása XMP metaadatokhoz Java használatával](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

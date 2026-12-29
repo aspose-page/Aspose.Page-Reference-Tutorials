@@ -10,10 +10,6 @@ url: /sv/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du använder Aspose.Page för att lägga till en mosaikbild i ett XPS‑dokument
 
 ## Introduktion
@@ -125,10 +121,3 @@ Du vet nu **hur du använder Aspose** för att lägga till en mosaikbild i ett X
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Page for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 투명도 효과
 
 ## 소개
@@ -83,10 +79,3 @@ A: Aspose.Page 문서와 공식 API 레퍼런스를 방문하면 보다 심도 �
 **Last Updated:** 2026-03-24  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

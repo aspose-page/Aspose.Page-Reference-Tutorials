@@ -7,10 +7,6 @@ weight: 14
 url: /es/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregue propiedades simples con Aspose.Page para .NET
 
 ## Introducción
@@ -126,9 +122,3 @@ R3: Aspose.Page para .NET admite varios tipos de datos para propiedades, incluid
 ### P5: ¿Hay una prueba gratuita disponible para Aspose.Page para .NET?
 
  R5: Sí, puedes acceder a una prueba gratuita[aquí](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /pl/java/postscript-transparency/add-transparent-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kolor tła w Java: Dodaj przezroczysty obraz do PS
 
 ## Wprowadzenie
@@ -136,10 +132,3 @@ A: Zapoznaj się ze szczegółową [documentation](https://reference.aspose.com/
 **Ostatnia aktualizacja:** 2026-03-05  
 **Testowano z:** Aspose.Page for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

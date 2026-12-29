@@ -39,10 +39,6 @@ url: /vi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi PostScript sang PDF với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -223,9 +219,3 @@ A: Đảm bảo các phông chữ cần thiết đã được cài đặt trên 
 - [Hợp nhất tài liệu PostScript thành PDF với Aspose.Page cho .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Thêm hình chữ nhật vào PostScript (PS) với Aspose.Page cho .NET](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Thêm Gradient ngang vào PostScript (PS) với Aspose.Page](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

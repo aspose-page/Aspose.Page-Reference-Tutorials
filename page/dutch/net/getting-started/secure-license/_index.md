@@ -10,13 +10,6 @@ url: /nl/net/getting-started/secure-license/
 weight: 13
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beveilig Aspose.Page-licentie voor .NET
 
 ## Introductie
@@ -129,13 +122,6 @@ Het bijwerken van de ingesloten ZIP met een nieuw licentiebestand lost de meeste
 
 **Q: Kan ik mijn licentie naar een andere machine overzetten?**  
 **A:** Ja, je kunt je licentie naar een andere machine overzetten indien nodig.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

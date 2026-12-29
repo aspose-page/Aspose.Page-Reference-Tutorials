@@ -9,16 +9,6 @@ url: /sv/java/xps-image-manipulation/
 weight: 29
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Lägg till bild XPS – Bildmanipulationstutorial
 
 ## Introduktion
@@ -112,10 +102,3 @@ A: Absolut. Anropa `addImage` upprepade gånger med olika rektanglar eller trans
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

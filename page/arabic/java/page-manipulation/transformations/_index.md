@@ -50,10 +50,6 @@ url: /ar/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحجيم المستطيل باستخدام Aspose.Page for Java
 
 ## مقدمة
@@ -212,11 +208,3 @@ document.writeGraphicsRestore();
 - [كيفية رسم مستطيل في Java PostScript باستخدام Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [إنشاء تدرج شعاعي في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [معالجة صفحات Postscript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

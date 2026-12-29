@@ -87,10 +87,6 @@ url: /es/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar texture paint java para crear mosaicos en PostScript
 
 ## Introducción
@@ -241,10 +237,3 @@ document.save();
 - [Crear patrón de textura en PostScript con Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Crear degradado radial en PostScript con Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Tutorial de transparencia de Aspose.Page – Añadir transparencia en Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

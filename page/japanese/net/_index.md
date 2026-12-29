@@ -38,10 +38,6 @@ url: /ja/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript を PDF に変換する方法（Aspose.Page for .NET）
 
 ## はじめに
@@ -222,8 +218,3 @@ A: 必要なフォントがサーバーにインストールされているこ�
 - [Aspose.Page for .NET を使用して PostScript ドキュメントを PDF に結合する](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Aspose.Page for .NET を使用して PostScript (PS) に矩形を追加する](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Aspose.Page を使用して PostScript (PS) に水平グラデーションを追加する](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

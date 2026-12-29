@@ -79,10 +79,6 @@ url: /net/document-merging/merge-postscript-documents-into-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create pdf from postscript – merge documents with Aspose.Page for .NET
 
 ## Introduction
@@ -228,11 +224,3 @@ A: Acquire a temporary license [temporary license purchase](https://purchase.asp
 - [How to Convert PostScript to PDF Using Aspose.Page for .NET](/page/net/)
 - [How to Add a Page to a PostScript Document using Aspose.Page for .NET](/page/net/page-manipulation/)
 - [Convert XPS to PDF with Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /es/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – cómo combinar documentos con .NET y Java
 
 En esta guía descubrirá **cómo combinar documentos con Aspose.Page** en las plataformas .NET y Java. Ya sea que necesite combinar archivos PDF, PostScript, XPS o EPS en un único informe, la biblioteca le brinda un control fino sobre el orden de las páginas, la deduplicación de recursos y la fidelidad gráfica, todo mientras mantiene la eficiencia de memoria.
@@ -81,9 +77,8 @@ Cargue sus archivos fuente, opcionalmente aplique modificaciones gráficas o de 
 
 **Respuesta directa:** Para combinar documentos en .NET, instancie `DocumentMerger`, añada cada `Document` fuente mediante `AddDocument`, reordene las páginas si lo desea, y luego llame a `Merge(outputPath)`. La API transmite páginas, por lo que incluso un PDF de 300 páginas se combina en menos de un segundo en un servidor típico.
 
-{{% alert color="primary" %}}
-Explore la gran cantidad de posibilidades con nuestros tutoriales de Aspose.Page para .NET. Ya sea que sea un principiante o un usuario experimentado, nuestras guías completas le permiten desbloquear todo el potencial de esta robusta herramienta. Desde pasos fundamentales como comenzar y la manipulación del lienzo hasta técnicas avanzadas de edición cruzada de documentos y gestión de imágenes, nuestros tutoriales lo cubren todo. Sumérjase en el mundo de la creación, manipulación y mejora de documentos con facilidad. Eleve sus habilidades y optimice su flujo de trabajo de procesamiento de documentos con Aspose.Page para .NET, haciendo que cada paso sea eficiente y eficaz.
-{{% /alert %}}
+> [!NOTE]
+> Explore la gran cantidad de posibilidades con nuestros tutoriales de Aspose.Page para .NET. Ya sea que sea un principiante o un usuario experimentado, nuestras guías completas le permiten desbloquear todo el potencial de esta robusta herramienta. Desde pasos fundamentales como comenzar y la manipulación del lienzo hasta técnicas avanzadas de edición cruzada de documentos y gestión de imágenes, nuestros tutoriales lo cubren todo. Sumérjase en el mundo de la creación, manipulación y mejora de documentos con facilidad. Eleve sus habilidades y optimice su flujo de trabajo de procesamiento de documentos con Aspose.Page para .NET, haciendo que cada paso sea eficiente y eficaz.
 
 Estos son enlaces a algunos recursos útiles:
 
@@ -111,9 +106,8 @@ En Java, instancie un objeto `DocumentMerger`, proporcione los archivos fuente y
 
 **Respuesta directa:** Para combinar documentos en Java, cree un `DocumentMerger`, añada cada `Document` con `addDocument()`, establezca opcionalmente el orden de las páginas y invoque `merge(outputFile)`. La biblioteca transmite páginas, por lo que combinar un PDF de 250 páginas se completa en menos de 1 segundo en hardware estándar.
 
-{{% alert color="primary" %}}
-Desbloquee posibilidades ilimitadas de manipulación de documentos Java con los tutoriales de Aspose.Page. Ya sea que sea un desarrollador experimentado o esté comenzando, nuestras guías completas le permiten dominar técnicas complejas, desde la manipulación básica de páginas hasta conversiones avanzadas. Sumérjase en el mundo de Aspose.Page para Java y mejore sus habilidades de procesamiento de documentos sin esfuerzo. Cree documentos visualmente impactantes con facilidad, explorando todo, desde la personalización de elementos de página hasta conversiones de formato sin problemas. Eleve su experiencia de programación Java con nuestros tutoriales fáciles de usar, diseñados para simplificar tareas complejas. Descubra el arte de crear y manipular documentos de manera eficiente—su viaje comienza aquí con Aspose.Page para Java.
-{{% /alert %}}
+> [!NOTE]
+> Desbloquee posibilidades ilimitadas de manipulación de documentos Java con los tutoriales de Aspose.Page. Ya sea que sea un desarrollador experimentado o esté comenzando, nuestras guías completas le permiten dominar técnicas complejas, desde la manipulación básica de páginas hasta conversiones avanzadas. Sumérjase en el mundo de Aspose.Page para Java y mejore sus habilidades de procesamiento de documentos sin esfuerzo. Cree documentos visualmente impactantes con facilidad, explorando todo, desde la personalización de elementos de página hasta conversiones de formato sin problemas. Eleve su experiencia de programación Java con nuestros tutoriales fáciles de usar, diseñados para simplificar tareas complejas. Descubra el arte de crear y manipular documentos de manera eficiente—su viaje comienza aquí con Aspose.Page para Java.
 
 Estos son enlaces a algunos recursos útiles:
 
@@ -196,10 +190,3 @@ merger.AddDocument(doc1);
 merger.AddDocument(doc2);
 merger.Save("merged.pdf");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,13 +9,6 @@ url: /ar/net/getting-started/secure-license/
 weight: 13
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تأمين ترخيص Aspose.Page لـ .NET
 
 ## المقدمة
@@ -128,13 +121,6 @@ using (ZipFile zf = ZipFile.Read(zip))
 
 **س: هل يمكنني نقل الترخيص إلى جهاز آخر؟**  
 ج: نعم، يمكنك نقل الترخيص إلى جهاز آخر حسب الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

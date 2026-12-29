@@ -15,10 +15,6 @@ url: /cs/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tvary - XPS
 
 ## Úvod
@@ -97,10 +93,3 @@ Naučte se, jak přidat obdélníky v Java XPS pomocí Aspose.Page. Postupujte p
 **Poslední aktualizace:** 2026-04-24  
 **Testováno s:** Aspose.Page for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

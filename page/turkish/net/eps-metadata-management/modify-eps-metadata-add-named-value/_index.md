@@ -46,10 +46,6 @@ url: /tr/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP ile EPS Oluştur – Aspose.Page kullanarak adlandırılmış değer ekleme
 
 ## Giriş
@@ -153,11 +149,3 @@ C: Geçici lisans, ürünü kısa bir süre değerlendirebilmenizi sağlar. Bir 
 - [Aspose.Page for .NET ile EPS Belgesine Meta Veri Ekle](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET ile Adlandırılmış Değeri Değiştir](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Aspose.Page for .NET ile EPS Belgesinden Meta Veri Çıkar](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /it/net/page-manipulation/add-page-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere una pagina a un documento PostScript (PS) con Aspose.Page
 
 ## Introduzione
@@ -141,10 +137,3 @@ R5: Unisciti al [forum della community Aspose.Page](https://forum.aspose.com/c/p
 **Ultimo aggiornamento:** 2026-03-03  
 **Testato con:** Aspose.Page 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

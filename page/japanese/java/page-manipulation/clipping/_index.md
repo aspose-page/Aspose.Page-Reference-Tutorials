@@ -72,10 +72,6 @@ url: /ja/java/page-manipulation/clipping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPostScriptファイルを作成 – Javaページ操作におけるクリッピング
 
 ## はじめに
@@ -179,13 +175,6 @@ Java プロジェクトで必要なクラスをインポートします。
 **テスト環境:** Aspose.Page for Java 24.11  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -233,11 +222,3 @@ document.save();
 - [Aspose.Page を使用した postscript a4 java の作成方法](/page/java/document-creation/postscript/)
 - [Java ページクリッピングチュートリアル – Aspose.Page](/page/java/page-manipulation/)
 - [Aspose.Page Java API を使用した PostScript から PDF への変換方法](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

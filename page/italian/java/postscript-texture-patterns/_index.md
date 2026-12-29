@@ -10,10 +10,6 @@ url: /it/java/postscript-texture-patterns/
 weight: 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Pattern di Texture in PostScript
 
 ## Introduzione
@@ -112,10 +108,3 @@ A: La documentazione ufficiale di Aspose e i progetti di esempio inclusi nel JAR
 **Ultimo Aggiornamento:** 2026-02-20  
 **Testato Con:** Aspose.Page for Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

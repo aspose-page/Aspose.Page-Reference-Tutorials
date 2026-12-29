@@ -69,10 +69,6 @@ url: /id/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Clipping Path ke PostScript dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -266,12 +262,3 @@ A: Kunjungi [Aspose.Page forums](https://forum.aspose.com/c/page/39) untuk dukun
 - [Cara Membuat Dokumen PostScript dengan Aspose.Page untuk .NET](/page/net/document-creation/create-postscript-document/)
 - [Simpan file PostScript dengan Transformasi Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Buat dokumen postscript .net – Tambahkan Persegi Panjang dengan Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

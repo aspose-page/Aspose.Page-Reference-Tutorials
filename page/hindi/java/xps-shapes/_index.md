@@ -15,10 +15,6 @@ url: /hi/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आकृतियाँ - XPS
 
 ## परिचय
@@ -98,10 +94,3 @@ Aspose.Page का उपयोग करके Java XPS में rectangles �
 **अंतिम अपडेट:** 2026-04-24  
 **परीक्षित संस्करण:** Aspose.Page for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

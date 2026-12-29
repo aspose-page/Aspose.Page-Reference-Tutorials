@@ -11,10 +11,6 @@ url: /hu/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá jegyet: Egyedi nyomtatási jegy létrehozása az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -128,13 +124,6 @@ A: Tekintse meg a [dokumentációt](https://reference.aspose.com/page/net/), aho
 ## Összegzés
 
 Áttekintettük a **how to add ticket** támogatást egy XPS dokumentumban az Aspose.Page for .NET segítségével. A lépések követésével közvetlenül a fájlokba ágyazhat be részletes nyomtatási utasításokat, így teljes irányítást kap a nyomtatási munkafolyamat felett .NET alkalmazásaiból. Nyugodtan kísérletezzen további jegybeállításokkal, hogy megfeleljenek a konkrét nyomtatási környezetének.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

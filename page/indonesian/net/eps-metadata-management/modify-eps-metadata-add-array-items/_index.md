@@ -71,10 +71,6 @@ url: /id/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan item array dengan metadata EPS Aspose.Page di .NET
 
 ## Pendahuluan
@@ -202,11 +198,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Ubah Item Array dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [Tambahkan Properti Sederhana dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Tambahkan Namespace dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

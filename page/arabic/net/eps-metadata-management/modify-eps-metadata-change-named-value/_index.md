@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/eps-metadata-management/modify-eps-metadata-change-named-value/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتغيير القيمة المسماة باستخدام Aspose.Page لـ .NET
 
 ## مقدمة
@@ -106,9 +102,3 @@ A1: نعم، يدعم Aspose.Page تنسيقات المستندات المختل
 ### س5: ما هي خيارات الدعم المتاحة لـ Aspose.Page لمستخدمي .NET؟
 
  ج5: قم بزيارة منتدى المجتمع[هنا](https://forum.aspose.com/c/page/39) للدعم والمناقشات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

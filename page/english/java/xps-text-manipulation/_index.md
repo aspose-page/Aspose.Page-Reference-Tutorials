@@ -39,10 +39,6 @@ schemas:
       sections above for deeper dives.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS Tutorial – Text Manipulation
 
 Are you ready to unlock the full potential of your Java XPS documents with the **aspose page xps tutorial**? This guide walks you through everything you need to know to add, style, and manage text in XPS files using Aspose.Page for Java. By the end, you’ll be able to enhance your documents quickly and confidently.
@@ -138,17 +134,8 @@ A: Check the “Exploring Advanced Techniques” and “Optimizing Performance�
 **Tested With:** Aspose.Page for Java 24.10  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
-{{< relref "java/xps-image-manipulation/_index.md" >}}  
-{{< relref "java/xps-page-manipulation/add-page/_index.md" >}}  
-{{< relref "java/file-merging/xps-to-pdf/_index.md" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+../xps-image-manipulation/
+../xps-page-manipulation/add-page/
+../file-merging/xps-to-pdf/

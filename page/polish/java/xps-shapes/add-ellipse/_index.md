@@ -14,10 +14,6 @@ url: /pl/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj elipsę z gradientem radialnym przy użyciu Aspose.Page
 
 ## Wprowadzenie
@@ -154,10 +150,3 @@ Gratulacje! Pomyślnie dodałeś elipsę obrysowaną gradientem radialnym podcza
 **Ostatnia aktualizacja:** 2026-04-24  
 **Testowano z:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

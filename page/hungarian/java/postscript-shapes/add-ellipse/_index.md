@@ -78,10 +78,6 @@ url: /hu/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk ki ellipszist és állítsuk be a festék színét Java PostScript-ben
 
 ## Bevezetés
@@ -221,11 +217,3 @@ Az Aspose.Page for Java egyszerűvé teszi a **festék színének beállításá
 - [Hogyan rajzoljunk téglalapot Java PostScript-ben az Aspose.Page használatával](/page/java/postscript-shapes/add-rectangle/)
 - [Hogyan adjunk hozzá Unicode szöveget Java PostScript-ben az Aspose.Page használatával](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Radiális színátmenet létrehozása PostScript-ben az Aspose.Page for Java használatával](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

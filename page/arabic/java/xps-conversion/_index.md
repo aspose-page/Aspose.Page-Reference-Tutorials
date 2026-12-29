@@ -9,10 +9,6 @@ url: /ar/java/xps-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Aspose Page XPS
 
 ## المقدمة
@@ -104,10 +100,3 @@ weight: 22
 **آخر تحديث:** 2026-03-08  
 **تم الاختبار مع:** Aspose.Page for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

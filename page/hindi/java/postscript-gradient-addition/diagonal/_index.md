@@ -53,10 +53,6 @@ url: /hi/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Java का उपयोग करके Java PostScript में विकर्ण ग्रेडिएंट जोड़ें
 
 ## परिचय
@@ -215,11 +211,3 @@ document.save();
 - [Aspose.Page for Java के साथ PostScript में रेडियल ग्रेडिएंट बनाएं](/page/java/postscript-gradient-addition/)
 - [Linear Gradient Paint के साथ Java PostScript में ग्रेडिएंट कैसे जोड़ें](/page/java/postscript-gradient-addition/horizontal/)
 - [Java में PostScript ग्रेडिएंट बनाएं – वर्टिकल ग्रेडिएंट जोड़ें](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

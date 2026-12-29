@@ -37,10 +37,6 @@ url: /ru/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать XPS документ – междокументальное редактирование
 
 ## Введение
@@ -128,10 +124,3 @@ A: Да — пройдитесь по папке, загрузите кажды�
 - [Добавление клона глифа и изменение цвета с Aspose.Page для .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Добавление глифа, заполненного изображением, и внешнего изображения с Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Изменение XPS документа с Aspose.Page для .NET](/page/net/document-creation/modify-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /hu/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS-fájlok szerkesztése és XPS-dokumentumok létrehozása az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -139,9 +135,3 @@ A: A könyvtár hatékonyan kezeli a nagy fájlokat; rendkívül nagy dokumentum
 - [XPS-dokumentum létrehozása az Aspose.Page for .NET segítségével](/page/net/document-creation/create-xps-document/)
 - [Szöveg hozzáadása XPS-dokumentumhoz az Aspose.Page for .NET segítségével](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Hogyan egyesítsünk XPS-dokumentumokat az Aspose.Page for .NET segítségével](/page/net/document-merging/merge-xps-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

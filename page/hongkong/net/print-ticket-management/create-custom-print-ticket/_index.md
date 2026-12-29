@@ -8,10 +8,6 @@ url: /zh-hant/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何新增票證：使用 Aspose.Page for .NET 建立自訂列印票證
 
 ## 介紹
@@ -125,13 +121,6 @@ A: 請參考 [文件說明](https://reference.aspose.com/page/net/) 中的範例
 ## 結論
 
 我們已說明如何使用 Aspose.Page for .NET 為 XPS 文件加入 **如何新增票證** 支援。依照上述步驟，您可以將豐富的列印指令直接嵌入檔案，從 .NET 應用程式完整掌控列印工作流程。歡迎自行嘗試更多票證設定，以符合您的特定列印環境。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

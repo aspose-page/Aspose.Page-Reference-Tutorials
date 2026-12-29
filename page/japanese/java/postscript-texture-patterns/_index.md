@@ -9,10 +9,6 @@ url: /ja/java/postscript-texture-patterns/
 weight: 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript でテクスチャパターンを作成する
 
 ## はじめに
@@ -112,10 +108,3 @@ A: 公式の Aspose ドキュメントと JAR に同梱されているサンプ�
 **最終更新日:** 2026-02-20  
 **テスト環境:** Aspose.Page for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

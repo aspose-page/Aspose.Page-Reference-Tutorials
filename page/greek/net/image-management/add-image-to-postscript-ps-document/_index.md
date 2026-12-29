@@ -10,10 +10,6 @@ url: /el/net/image-management/add-image-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Εικόνα σε Έγγραφο PostScript (PS) με το Aspose.Page
 
 ## Πώς να Προσθέσετε Εικόνα σε Έγγραφο PostScript (PS)
@@ -158,10 +154,3 @@ A5: Το Aspose.Page για .NET παρέχει μεθόδους για την �
 **Τελευταία Ενημέρωση:** 2026-02-28  
 **Δοκιμή Με:** Aspose.Page για .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

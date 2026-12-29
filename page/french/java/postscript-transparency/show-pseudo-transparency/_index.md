@@ -44,10 +44,6 @@ url: /fr/java/postscript-transparency/show-pseudo-transparency/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript pseudo-transparence avec Aspose.Page
 
 ## Introduction
@@ -189,11 +185,3 @@ R : Visitez le **[Aspose.Page Forum](https://forum.aspose.com/c/page/39)**.
 - [Créer un dégradé radial en PostScript avec Aspose.Page pour Java](/page/java/postscript-gradient-addition/)
 - [Créer un motif de texture en PostScript avec Aspose.Page pour Java](/page/java/postscript-texture-patterns/)
 - [Comment convertir PostScript en PDF en utilisant l’API Java d’Aspose.Page](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

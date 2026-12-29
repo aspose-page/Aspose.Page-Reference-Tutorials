@@ -34,10 +34,6 @@ url: /ko/java/xmp-metadata-manipulation/change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP 값을 Java로 변경하기
 
 ## 소개
@@ -176,12 +172,3 @@ A: 물론입니다—저장 후 문서를 닫기 전에 `xmp.get("dc:creator")`(
 - [Aspose Page Java 튜토리얼 – EPS 파일에 XMP 메타데이터 추가](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [Java를 사용하여 XMP 메타데이터 읽는 방법 – Aspose.Page 가이드](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp java - Java로 XMP 배열 항목 변경](/page/java/xmp-metadata-manipulation/change-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

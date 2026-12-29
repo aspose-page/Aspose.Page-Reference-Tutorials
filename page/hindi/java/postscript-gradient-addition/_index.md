@@ -10,10 +10,6 @@ url: /hi/java/postscript-gradient-addition/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रेडियल ग्रेडिएंट कैसे बनाएं – पोस्टस्क्रिप्ट में ग्रेडिएंट जोड़ना
 
 ## परिचय
@@ -114,10 +110,3 @@ Aspose.Page for Java के साथ Java PostScript में वर्टि�
 **अंतिम अपडेट:** 2026-02-10  
 **परीक्षित संस्करण:** Aspose.Page for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

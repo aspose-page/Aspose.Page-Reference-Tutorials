@@ -52,10 +52,6 @@ url: /ar/net/canvas-manipulation/transformationsps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PostScript في ASP.NET باستخدام Aspose.Page
 
 ## المقدمة
@@ -206,8 +202,6 @@ document.WriteGraphicsRestore();
 **تم الاختبار مع:** Aspose.Page 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 // The path to the documents directory.
 string dataDir = "Your Document Directory";
@@ -246,8 +240,3 @@ using (Stream outPsStream = new FileStream(dataDir + "Transformations_outPS.ps",
 - [إنشاء مستند PostScript .net – إضافة مستطيل باستخدام Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [إضافة صورة إلى مستند PostScript (PS) باستخدام Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [إضافة صفحة إلى مستند PostScript (PS) باستخدام Aspose.Page](/page/net/page-manipulation/add-page-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

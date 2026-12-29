@@ -53,10 +53,6 @@ url: /th/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อมูลเมตาดาต้าจากเอกสาร EPS ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -227,15 +223,8 @@ A: ใช่, ไลบรารีเข้ากันได้อย่าง
 **ทดสอบด้วย:** Aspose.Page for .NET 24.10  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [เพิ่มเมตาดาต้าให้เอกสาร EPS ด้วย Aspose.Page for .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [เพิ่ม Namespace ด้วย Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [เพิ่มคุณสมบัติแบบง่ายด้วย Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

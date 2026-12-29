@@ -78,10 +78,6 @@ url: /tr/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript'te elips doldurma ve boya rengini ayarlama
 
 ## Giriş
@@ -221,11 +217,3 @@ Aspose.Page for Java, **boya rengini ayarlamayı**, **elips doldurmayı** ve **e
 - [Java PostScript'te Aspose.Page ile Dikdörtgen Çizme](/page/java/postscript-shapes/add-rectangle/)
 - [Java PostScript'te Aspose.Page ile Unicode Metin Ekleme](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Java için Aspose.Page ile PostScript'te Radial Gradient Oluşturma](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

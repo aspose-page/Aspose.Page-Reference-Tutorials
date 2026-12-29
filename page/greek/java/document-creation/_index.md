@@ -74,10 +74,6 @@ url: /el/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου Java
 
 ## Εισαγωγή
@@ -127,8 +123,8 @@ weight: 23
 
 Τώρα, ας ρίξουμε μια πιο προσεκτική ματιά στα tutorials που διατίθενται σε αυτή τη σειρά:
 
-- **[Δημιουργία Εγγράφου σε Java με PostScript]({{< relref "postscript/_index.md" >}})**: Η βάση των tutorials μας, αυτός ο οδηγός παρέχει μια πρακτική προσέγγιση για τη δημιουργία εγγράφων PostScript. Ακολουθήστε τις οδηγίες βήμα‑βήμα για να κατανοήσετε τις λεπτομέρειες του Aspose.Page for Java και να δείτε την ευελιξία του.  
-- **[Δημιουργία Εγγράφου σε Java με PostScript]({{< relref "postscript/_index.md" >}})**: Πρόσθετα παραδείγματα που καλύπτουν προχωρημένα θέματα όπως η ενσωμάτωση γραμματοσειρών, τα διανυσματικά γραφικά και η δημιουργία αναφορών πολλαπλών σελίδων.
+- **[Δημιουργία Εγγράφου σε Java με PostScript](postscript/)**: Η βάση των tutorials μας, αυτός ο οδηγός παρέχει μια πρακτική προσέγγιση για τη δημιουργία εγγράφων PostScript. Ακολουθήστε τις οδηγίες βήμα‑βήμα για να κατανοήσετε τις λεπτομέρειες του Aspose.Page for Java και να δείτε την ευελιξία του.
+- **[Δημιουργία Εγγράφου σε Java με PostScript](postscript/)**: Πρόσθετα παραδείγματα που καλύπτουν προχωρημένα θέματα όπως η ενσωμάτωση γραμματοσειρών, τα διανυσματικά γραφικά και η δημιουργία αναφορών πολλαπλών σελίδων.
 
 ## Συνηθισμένες περιπτώσεις χρήσης 
 
@@ -171,14 +167,6 @@ A: Επαληθεύστε ότι το επίπεδο PostScript του εκτυ�
 - [Πώς να προσθέσετε σελίδες PostScript σε Java – Ένας αδιάλειπτος οδηγός με το Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)  
 - [Πώς να ορίσετε άδεια για το Aspose.Page Java API – Διαχείριση αδειών](/page/java/license-management/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -197,10 +185,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

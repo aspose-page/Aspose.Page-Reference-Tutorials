@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/eps-metadata-management/modify-eps-metadata-change-named-value/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Измените именованное значение с помощью Aspose.Page для .NET
 
 ## Введение
@@ -106,9 +102,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ch
 ### Вопрос 5: Какие варианты поддержки доступны для пользователей Aspose.Page для .NET?
 
  A5: Посетите форум сообщества.[здесь](https://forum.aspose.com/c/page/39) за поддержку и обсуждения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ url: /vi/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Hình Chữ Nhật vào PostScript (PS) với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -189,15 +185,8 @@ Sử dụng lớp `SaveOptions` của Aspose.Page để chỉ định định d�
 **Kiểm tra với:** Aspose.Page 24.12 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Cách Tạo Tài liệu PostScript với Aspose.Page cho .NET](/page/net/document-creation/create-postscript-document/)
 - [Thêm Hình Ảnh vào Tài liệu PostScript (PS) với Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Thêm Văn bản vào Tài liệu PostScript (PS) với Aspose.Page](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

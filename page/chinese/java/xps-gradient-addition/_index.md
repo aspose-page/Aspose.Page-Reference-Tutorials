@@ -38,10 +38,6 @@ url: /zh/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS 教程 – 渐变添加
 
 ## 介绍
@@ -126,11 +122,3 @@ A: 渐变基于矢量，增加的文件大小极小且渲染快速。对于超�
 - [如何向 Java XPS 文档添加图像 – Aspose.Page 简易指南](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS 文本添加 - Aspose.Page 教程](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - 向 XPS 添加页面教程](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

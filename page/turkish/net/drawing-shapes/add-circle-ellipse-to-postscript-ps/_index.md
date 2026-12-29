@@ -50,10 +50,6 @@ url: /tr/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp page postscript tutorial – Daire Elips Ekle (PS)
 
 ## Giriş
@@ -218,15 +214,8 @@ Tebrikler! Aspose.Page for .NET kullanarak PostScript belgelerine daire elipsler
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Page .NET – Şekil Çizme](/page/net/drawing-shapes/)
 - [Postscript belge oluşturma .net – Aspose.Page ile Dikdörtgen Ekle](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Aspose.Page for .NET ile PostScript Belgesi Nasıl Oluşturulur](/page/net/document-creation/create-postscript-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

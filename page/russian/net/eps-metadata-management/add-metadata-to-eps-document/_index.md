@@ -69,10 +69,6 @@ url: /ru/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить метаданные в документ EPS с помощью Aspose.Page для .NET
 
 ## Введение
@@ -276,11 +272,3 @@ By following the steps above you now know **how to add metadata** to EPS documen
 - [Извлечь метаданные из документа EPS с помощью Aspose.Page для .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Добавить простые свойства с Aspose.Page для .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Добавить пространство имён с Aspose.Page для .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

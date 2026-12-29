@@ -9,10 +9,6 @@ url: /ko/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET에서 임베디드 리소스를 사용하여 라이선스 설정하는 방법
 
 ## Introduction
@@ -154,10 +150,3 @@ A: The license file is typically a few kilobytes, so the impact on assembly size
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /el/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp tutorial: Αλλαγή Στοιχείων Πίνακα στο XMP χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -172,8 +168,6 @@ You’ve now mastered the **aspose.page xmp tutorial** for Java and can confiden
 **Δοκιμάστηκε Με:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -188,8 +182,3 @@ try {
 - [Προσθήκη Στοιχείων Πίνακα στα Μεταδεδομένα XMP χρησιμοποιώντας Java](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp tutorial – Αλλαγή Ονομαστικής Τιμής στο XMP χρησιμοποιώντας Java](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [Πώς να Διαβάσετε Μεταδεδομένα XMP χρησιμοποιώντας Java – Οδηγός Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

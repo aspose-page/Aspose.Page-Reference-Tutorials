@@ -49,10 +49,6 @@ url: /tr/java/postscript-transparency/
 weight: 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page şeffaflık öğreticisi: Java PostScript'te şeffaflık ekleme
 
 Bu öğreticide **Java'da sahte şeffaflık oluşturmayı** Aspose.Page kullanarak öğreneceksiniz. İki pratik yaklaşımı göreceksiniz: gerçek‑alpha PNG görüntülerinin gömülmesi ve alfa kanalı bulunmadığında opaklık simülasyonu. Sonunda, profesyonel ve şık görünen canlı PostScript ve PDF dosyaları üretebileceksiniz.
@@ -135,11 +131,3 @@ C: Aspose.Page for Java belgelerine ve resmi kod örnekleri deposuna göz atarak
 - [PostScript'te Radial Gradient Oluşturma – Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [PostScript'te Doku Deseni Oluşturma – Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [PS'yi PNG'ye Dönüştürme – Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

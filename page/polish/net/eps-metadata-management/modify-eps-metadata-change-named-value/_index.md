@@ -7,10 +7,6 @@ weight: 16
 url: /pl/net/eps-metadata-management/modify-eps-metadata-change-named-value/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień nazwaną wartość za pomocą Aspose.Page dla .NET
 
 ## Wstęp
@@ -106,9 +102,3 @@ O1: Tak, Aspose.Page obsługuje różne formaty dokumentów, w tym EPS, XPS i PD
 ### P5: Jakie opcje wsparcia są dostępne dla użytkowników Aspose.Page dla .NET?
 
  Odpowiedź 5: Odwiedź forum społeczności[Tutaj](https://forum.aspose.com/c/page/39) za wsparcie i dyskusje.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hi/java/postscript-transparency/add-transparent-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बैकग्राउंड कलर सेट करें जावा: पोस्टस्क्रिप्ट में ट्रांसपेरेंट इमेज जोड़ें
 
 ## परिचय
@@ -139,10 +135,3 @@ A: विस्तृत जानकारी के लिए व्याप�
 **अंतिम अपडेट:** 2026-03-05  
 **परीक्षित संस्करण:** Aspose.Page for Java 24.11 (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 XPS 文件中設定多重不透明遮罩 – 使用 Aspose.Page for .NET
 
 ## 簡介
@@ -137,10 +133,3 @@ A：雖然 XPS 本身不支援動畫，但您可以產生一系列具有不同�
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.Page for .NET 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /vi/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Siêu Dữ Liệu vào Tài Liệu EPS bằng Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -277,11 +273,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách thêm s
 - [Trích xuất siêu dữ liệu từ tài liệu EPS bằng Aspose.Page cho .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Thêm thuộc tính đơn giản với Aspose.Page cho .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Thêm không gian tên với Aspose.Page cho .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

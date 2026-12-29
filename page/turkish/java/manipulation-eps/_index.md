@@ -10,10 +10,6 @@ url: /tr/java/manipulation-eps/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page ile EPS Yeniden Boyutlandırma – Java EPS Manipülasyonu
 
 Modern Java uygulamalarında, **resize EPS using Aspose.Page** vektör grafiklerini anında işlemek için güçlü bir tekniktir. Raporlama motoru, baskı ön‑işleme hattı veya özel bir grafik editörü oluşturuyor olun, EPS dosyalarını JVM'den çıkmadan ayarlayabilmek zaman kazandırır ve dış bağımlılıkları azaltır. Bu öğretici, temel adımları—kırpma, yeniden boyutlandırma ve kaydetme—size göstererek EPS manipülasyonunu güvenle ve verimli bir şekilde uygulamanızı sağlar.
@@ -100,10 +96,3 @@ A: `Page` sınıfı `Closeable` arayüzünü uygular; bellek serbest bırakmak i
 **Son Güncelleme:** 2026-02-05  
 **Test Edilen Versiyon:** Aspose.Page for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

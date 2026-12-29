@@ -9,10 +9,6 @@ url: /ko/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page를 사용한 Java에서 PostScript 사각형 그리기
 
 ## 소개
@@ -150,10 +146,3 @@ Aspose.Page for Java를 사용해 Java PostScript 문서에 생동감 있는 사
 **마지막 업데이트:** 2026-02-20  
 **테스트 환경:** Aspose.Page 24.11 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

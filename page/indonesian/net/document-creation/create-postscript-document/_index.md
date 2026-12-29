@@ -44,10 +44,6 @@ url: /id/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Dokumen PostScript dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -211,15 +207,8 @@ A7: Ya, Anda dapat menyematkan profil ICC melalui `PsSaveOptions.ColorProfile` j
 **Diuji Dengan:** Aspose.Page 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat dokumen postscript .net – Tambahkan Persegi Panjang dengan Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Tambahkan Gambar ke Dokumen PostScript (PS) dengan Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Konversi PostScript ke PDF dengan Aspose.Page untuk .NET](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

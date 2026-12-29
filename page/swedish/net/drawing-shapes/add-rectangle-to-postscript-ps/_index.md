@@ -32,10 +32,6 @@ url: /sv/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till rektangel i PostScript (PS) med Aspose.Page för .NET
 
 ## Introduktion
@@ -191,15 +187,8 @@ Använd Aspose.Page:s `SaveOptions`-klass för att ange utdataformatet som PostS
 **Testad med:** Aspose.Page 24.12 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar PostScript-dokument med Aspose.Page för .NET](/page/net/document-creation/create-postscript-document/)
 - [Lägg till bild i PostScript (PS)-dokument med Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Lägg till text i PostScript (PS)-dokument med Aspose.Page](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

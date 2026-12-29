@@ -14,10 +14,6 @@ url: /el/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Έλλειψης με Ακτινική Διαβάθμιση Gradient στο Aspose.Page
 
 ## Εισαγωγή
@@ -154,10 +150,3 @@ doc.save(dataDir + "AddEllipse_out.xps");
 **Τελευταία Ενημέρωση:** 2026-04-24  
 **Δοκιμή με:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ url: /ja/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS ドキュメントを作成 .NET – 画像で塗りつぶしたグリフと外部画像の追加（Aspose.Page 使用）
 
 ## はじめに
@@ -184,15 +180,8 @@ A5: Aspose.Page は 25 以上の画像フォーマットに対応し、最大 50
 **テスト環境:** Aspose.Page 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [XPS ドキュメントの作成 – Aspose.Page for .NET](/page/net/document-creation/)
 - [XPS ドキュメントに画像を追加 – Aspose.Page for .NET](/page/net/image-management/add-image-to-xps-document/)
 - [グリフのクローンを追加して色を変更 – Aspose.Page for .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

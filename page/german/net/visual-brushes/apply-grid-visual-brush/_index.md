@@ -14,10 +14,6 @@ url: /de/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transparentes Rechteck mit Grid Visual Brush (.NET) hinzufügen
 
 ## Einleitung
@@ -176,10 +172,3 @@ A: Erkunden Sie die umfassende Dokumentation [hier](https://reference.aspose.com
 **Zuletzt aktualisiert:** 2026-04-03  
 **Getestet mit:** Aspose.Page 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

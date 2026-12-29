@@ -10,10 +10,6 @@ url: /vi/java/postscript-transparency/add-transparent-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Màu Nền Java: Thêm Hình Ảnh Trong Suốt vào PS
 
 ## Giới thiệu
@@ -139,10 +135,3 @@ A: Tham khảo tài liệu toàn diện [documentation](https://reference.aspose
 **Cập nhật lần cuối:** 2026-03-05  
 **Được kiểm tra với:** Aspose.Page for Java 24.11 (latest)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

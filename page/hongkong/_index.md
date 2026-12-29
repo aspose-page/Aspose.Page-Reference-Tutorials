@@ -38,10 +38,6 @@ url: /zh-hant/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – 如何在 .NET 與 Java 中合併文件
 
 歡迎來到 **Aspose.Page 教程列表**，這是您在 .NET 與 Java 平台上精通 **如何使用 Aspose.Page 合併文件** 的一站式中心。無論您是要建立簡單的報告還是複雜的多頁目錄，這些一步步的指南都會向您展示如何結合 PDF、PostScript、XPS 與 EPS 檔案、加入漸層或圖像，並微調文字——同時完整掌控渲染流程。
@@ -69,9 +65,8 @@ Aspose.Page 讓您在記憶體中合併文件，對於一般 10 頁的 PDF 可�
 載入您的來源檔案，必要時套用圖形或文字修改，然後呼叫 `DocumentMerger` API 產生單一輸出文件——只需幾行 C# 程式碼。  
 `DocumentMerger` 是一個將多個 Aspose.Page 文件合併為單一輸出檔案的類別。Aspose.Page for .NET 讓合併操作變得簡單，會自動處理頁面重新排序、資源去重與格式保留。
 
-{{% alert color="primary" %}}
-探索使用 Aspose.Page for .NET 教程的無限可能性。無論您是新手還是有經驗的使用者，我們完整的指南都能協助您發揮此強大工具的全部潛能。從入門與畫布操作等基礎步驟，到跨文件編輯與圖像管理的進階技術，我們的教程涵蓋全部。輕鬆進入文件建立、操作與增強的世界。提升您的技能，並以 Aspose.Page for .NET 簡化文件處理工作流程，使每一步都高效且有效。
-{{% /alert %}}
+> [!NOTE]
+> 探索使用 Aspose.Page for .NET 教程的無限可能性。無論您是新手還是有經驗的使用者，我們完整的指南都能協助您發揮此強大工具的全部潛能。從入門與畫布操作等基礎步驟，到跨文件編輯與圖像管理的進階技術，我們的教程涵蓋全部。輕鬆進入文件建立、操作與增強的世界。提升您的技能，並以 Aspose.Page for .NET 簡化文件處理工作流程，使每一步都高效且有效。
 
 以下是一些有用資源的連結：
 
@@ -97,9 +92,8 @@ Aspose.Page 讓您在記憶體中合併文件，對於一般 10 頁的 PDF 可�
 在 Java 中，您會建立 `DocumentMerger` 物件，提供來源檔案，然後呼叫 `merge()` 取得合併後的 PDF 或 XPS 檔案。  
 `DocumentMerger` 是一個將多個 Aspose.Page 文件合併為單一輸出檔案的類別。此 API 會自動處理字型嵌入、圖像資源與頁面層級的中繼資料，產生保留每個來源文件視覺忠實度的單一輸出。
 
-{{% alert color="primary" %}}
-釋放 Java 文件操作的無限可能性，盡在 Aspose.Page 教程。無論您是資深開發者或剛起步，我們完整的指南都能協助您掌握複雜技術，從基本的頁面操作到進階的轉換。深入 Aspose.Page for Java 的世界，輕鬆提升文件處理技能。輕鬆打造視覺驚豔的文件，探索從自訂頁面元素到無縫格式轉換的所有功能。以我們使用者友善的教程提升您的 Java 程式開發體驗，讓複雜任務變得簡單。發現高效文件建立與操作的藝術——您的旅程從 Aspose.Page for Java 開始。
-{{% /alert %}}
+> [!NOTE]
+> 釋放 Java 文件操作的無限可能性，盡在 Aspose.Page 教程。無論您是資深開發者或剛起步，我們完整的指南都能協助您掌握複雜技術，從基本的頁面操作到進階的轉換。深入 Aspose.Page for Java 的世界，輕鬆提升文件處理技能。輕鬆打造視覺驚豔的文件，探索從自訂頁面元素到無縫格式轉換的所有功能。以我們使用者友善的教程提升您的 Java 程式開發體驗，讓複雜任務變得簡單。發現高效文件建立與操作的藝術——您的旅程從 Aspose.Page for Java 開始。
 
 以下是一些有用資源的連結：
 
@@ -161,9 +155,3 @@ A: 此函式庫設計能處理大型檔案；但記憶體使用會隨頁數增�
 **最後更新：** 2026-06-20  
 **測試環境：** Aspose.Page 24.11 for .NET & Java  
 **作者：** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

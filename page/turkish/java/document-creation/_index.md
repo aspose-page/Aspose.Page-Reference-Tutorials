@@ -73,10 +73,6 @@ url: /tr/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java belge oluşturma
 
 ## Giriş
@@ -126,8 +122,8 @@ Bu serinin temeli, PostScript belgelerinin oluşturulmasıdır. Aspose.Page, say
 
 Şimdi, bu seride mevcut öğreticilere daha yakından bakalım:
 
-- **[Java'da PostScript ile Belge Oluşturma]({{< relref "postscript/_index.md" >}})**: Öğreticilerimizin temel taşı olan bu kılavuz, PostScript belgeleri oluşturmak için uygulamalı bir yaklaşım sunar. Aspose.Page for Java'nin inceliklerini anlamak ve esnekliğine tanık olmak için adım‑adım talimatları izleyin.  
-- **[Java'da PostScript ile Belge Oluşturma]({{< relref "postscript/_index.md" >}})**: Yazı tipi gömme, vektör grafikleri ve çok sayfalı rapor oluşturma gibi ileri konuları kapsayan ek örnekler.
+- **[Java'da PostScript ile Belge Oluşturma](postscript/)**: Öğreticilerimizin temel taşı olan bu kılavuz, PostScript belgeleri oluşturmak için uygulamalı bir yaklaşım sunar. Aspose.Page for Java'nin inceliklerini anlamak ve esnekliğine tanık olmak için adım‑adım talimatları izleyin.
+- **[Java'da PostScript ile Belge Oluşturma](postscript/)**: Yazı tipi gömme, vektör grafikleri ve çok sayfalı rapor oluşturma gibi ileri konuları kapsayan ek örnekler.
 
 ## Yaygın kullanım senaryoları
 
@@ -186,10 +182,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

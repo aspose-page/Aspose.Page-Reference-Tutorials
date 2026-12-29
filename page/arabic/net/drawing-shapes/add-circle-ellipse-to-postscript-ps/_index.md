@@ -49,10 +49,6 @@ url: /ar/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل asp page postscript – إضافة دائرة إهليلجية (PS)
 
 ## مقدمة
@@ -220,14 +216,8 @@ document.Save();
 **تم الاختبار مع:** Aspose.Page 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [Aspose.Page .NET – رسم الأشكال](/page/net/drawing-shapes/)
 - [إنشاء مستند postscript .net – إضافة مستطيل باستخدام Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [كيفية إنشاء مستند PostScript باستخدام Aspose.Page لـ .NET](/page/net/document-creation/create-postscript-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

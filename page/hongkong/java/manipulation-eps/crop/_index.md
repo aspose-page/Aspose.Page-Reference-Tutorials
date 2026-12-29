@@ -70,10 +70,6 @@ url: /zh-hant/java/manipulation-eps/crop/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中裁剪 EPS 檔案以減少 EPS 檔案大小
 
 ## 介紹
@@ -189,11 +185,3 @@ A: 可於授權入口的 [temporary license request page](https://purchase.aspos
 - [如何在 Java 中使用 Aspose.Page 調整 EPS 檔案大小](/page/java/manipulation-eps/resize/)
 - [使用 Aspose.Page Java（計量授權）將 EPS 轉換為 PNG](/page/java/license-management/set-metered-license/)
 - [Aspose Page Java 教學 – 為 EPS 檔案新增 XMP 中繼資料](/page/java/xmp-metadata-manipulation/add-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

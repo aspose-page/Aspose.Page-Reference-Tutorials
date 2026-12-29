@@ -10,10 +10,6 @@ url: /nl/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Afbeelding Toevoegen XPS – Afbeeldingsbewerking Tutorial
 
 ## Introductie
@@ -110,10 +106,3 @@ A: Absoluut. Roep `addImage` herhaaldelijk aan met verschillende rechthoeken of 
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

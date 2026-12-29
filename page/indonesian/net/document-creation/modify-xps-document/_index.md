@@ -48,10 +48,6 @@ url: /id/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Aspose.Page .NET: Memodifikasi Dokumen XPS
 
 ## Pendahuluan
@@ -285,11 +281,3 @@ Pada **aspose page .net tutorial** ini kami menunjukkan cara **memodifikasi doku
 - [Menambahkan Teks ke Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Menambahkan Gambar ke Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Membuat Dokumen XPS – Aspose.Page untuk .NET](/page/net/document-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

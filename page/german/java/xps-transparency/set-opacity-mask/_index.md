@@ -13,10 +13,6 @@ url: /de/java/xps-transparency/set-opacity-mask/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deckkraftmaske in Java XPS mit Aspose.Page Java
 
 ## Einführung
@@ -135,10 +131,3 @@ A: Siehe die **[Kaufseite](https://purchase.aspose.com/buy)** für Informationen
 **Zuletzt aktualisiert:** 2026-04-30  
 **Getestet mit:** Aspose.Page Java 24.11 (zum Zeitpunkt des Schreibens aktuell)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

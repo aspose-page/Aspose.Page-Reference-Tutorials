@@ -10,10 +10,6 @@ url: /id/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose.Page untuk Menambahkan Gambar Berulang ke Dokumen XPS
 
 ## Pendahuluan
@@ -125,10 +121,3 @@ Anda kini mengetahui **cara menggunakan Aspose** untuk menambahkan gambar berula
 **Terakhir Diperbarui:** 2026-03-03  
 **Diuji Dengan:** Aspose.Page for .NET (rilisan terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

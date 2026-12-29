@@ -10,12 +10,6 @@ url: /pl/java/postscript-shapes/
 weight: 34
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narysować prostokąt w Javie w PostScript przy użyciu Aspose.Page
 
 ## Wprowadzenie
@@ -153,10 +147,3 @@ Poznaj przewodnik krok po kroku dotyczący dodawania żywych prostokątów do do
 **Ostatnia aktualizacja:** 2026-02-20  
 **Testowano z:** Aspose.Page 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

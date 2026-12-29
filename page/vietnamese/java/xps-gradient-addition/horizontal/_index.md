@@ -9,10 +9,6 @@ url: /vi/java/xps-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Gradient – Gradient Ngang trong Java XPS
 
 ## Giới thiệu
@@ -138,10 +134,3 @@ A: Có, bạn có thể truy cập [diễn đàn Aspose.Page](https://forum.aspo
 **Cập nhật lần cuối:** 2026-03-13  
 **Kiểm tra với:** Aspose.Page for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -84,10 +84,6 @@ url: /hu/net/document-conversion/convert-xps-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS átalakítása PDF-re az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -247,14 +243,8 @@ A: Teljes mértékben – az Aspose.Page for .NET működik .NET Core‑dal, .NE
 **Tesztelve ezzel:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [XPS dokumentumok egyesítése PDF-be az Aspose.Page for .NET segítségével](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [XPS dokumentum létrehozása az Aspose.Page for .NET segítségével](/page/net/document-creation/create-xps-document/)
 - [Aspose Page konverzió: Dokumentum konverziós útmutató](/page/net/document-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -57,10 +57,6 @@ url: /cs/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést tutoriál o ořezávání stránek v Javě pomocí Aspose.Page
 
 ## Úvod
@@ -162,11 +158,3 @@ Naučte se provádět pokročilé transformace stránek v Javě pomocí Aspose.P
 - [Jak škálovat obdélník s Aspose.Page pro Java](/page/java/page-manipulation/transformations/)
 - [Jak převést PostScript na PDF pomocí Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java tutoriál – nastavení vlastní velikosti stránky při přidávání stránek v PostScriptu](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

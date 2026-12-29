@@ -74,10 +74,6 @@ url: /vi/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mẫu vạch - postscript
 
 ## Giới thiệu
@@ -165,11 +161,3 @@ A: Bạn có thể render tài liệu sang PDF hoặc định dạng ảnh trư�
 - [Tạo tệp PostScript trong Java – Tạo tài liệu Java với Aspose.Page](/page/java/document-creation/)
 - [Cách thêm mẫu vạch trong Java PostScript với Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Tạo mẫu kết cấu trong PostScript với Aspose.Page cho Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

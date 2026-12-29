@@ -9,10 +9,6 @@ url: /de/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So schneiden Sie EPS-Bilder mit Aspose.Page für .NET zu
 
 ## Einführung
@@ -78,10 +74,3 @@ A: Ja, Sie können ein Verzeichnis durchlaufen, jedes EPS mit Aspose.Page laden,
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

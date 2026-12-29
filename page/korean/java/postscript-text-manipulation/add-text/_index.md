@@ -9,10 +9,6 @@ url: /ko/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page와 함께하는 Java 텍스트 색상 설정 – 텍스트 조작 가이드
 
 ## Introduction
@@ -173,10 +169,3 @@ document.save();
 **마지막 업데이트:** 2026-02-20  
 **테스트 환경:** Aspose.Page for Java 23.12 (latest)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

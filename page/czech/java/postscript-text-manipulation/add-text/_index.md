@@ -10,23 +10,6 @@ url: /cs/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení barvy textu v Javě s Aspose.Page – Průvodce manipulací s textem
 
 ## Úvod
@@ -187,10 +170,3 @@ Gratulujeme! Nyní víte, jak **nastavit barvu textu v Javě**, **změnit veliko
 **Poslední aktualizace:** 2026-02-20  
 **Testováno s:** Aspose.Page pro Javu 23.12 (nejnovější)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

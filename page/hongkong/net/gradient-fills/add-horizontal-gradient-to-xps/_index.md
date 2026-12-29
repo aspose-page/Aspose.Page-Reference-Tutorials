@@ -8,10 +8,6 @@ url: /zh-hant/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 XPS 漸層 – 使用 Aspose.Page for .NET 為 XPS 添加水平漸層
 
 ## 介紹
@@ -152,13 +148,6 @@ A：先建立一次 `XpsLinearGradientBrush`，將其存入變數，然後在每
 ## 結論
 
 為 XPS 文件加入漸層不僅提升視覺吸引力，亦能提供更具互動性的使用者體驗。使用 Aspose.Page for .NET，您可以快速且可靠地 **建立 XPS 漸層** 填充，為報告、手冊或電子書增添專業光澤。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

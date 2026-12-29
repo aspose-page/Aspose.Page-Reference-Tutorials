@@ -50,10 +50,6 @@ url: /ko/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for Java를 사용한 사각형 스케일링 방법
 
 ## 소개
@@ -213,11 +209,3 @@ A: 예—`PsSaveOptions`에서 적절한 렌더링 옵션을 설정하여 안티
 - [Aspose.Page를 사용한 Java PostScript에서 사각형 그리기](/page/java/postscript-shapes/add-rectangle/)
 - [Aspose.Page for Java를 사용한 PostScript에서 방사형 그라디언트 만들기](/page/java/postscript-gradient-addition/)
 - [Postscript 페이지 조작](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

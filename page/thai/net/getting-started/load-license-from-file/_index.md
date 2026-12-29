@@ -9,10 +9,6 @@ url: /th/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดใบอนุญาตจากไฟล์ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -131,10 +127,3 @@ A5: เยี่ยมชม **[ฟอรั่ม Aspose.Page](https://forum.as
 **ผู้เขียน:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

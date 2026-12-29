@@ -13,10 +13,6 @@ url: /ru/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить прозрачный прямоугольник с использованием Grid Visual Brush (.NET)
 
 ## Введение
@@ -175,10 +171,3 @@ doc.Save(dataDir + "AddGrid_out.xps");
 **Последнее обновление:** 2026-04-03  
 **Тестировано с:** Aspose.Page 24.12 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

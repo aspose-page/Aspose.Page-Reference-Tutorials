@@ -9,10 +9,6 @@ url: /cs/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření dokumentu s vizuálním štětcem
 
 ## Úvod
@@ -84,10 +80,3 @@ Prozkoumejte dynamický svět zpracování dokumentů v .NET s Aspose.Page. Nau�
 **Poslední aktualizace:** 2026-03-29  
 **Testováno s:** Aspose.Page 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

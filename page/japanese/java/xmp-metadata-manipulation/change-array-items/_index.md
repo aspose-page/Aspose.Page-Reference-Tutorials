@@ -58,10 +58,6 @@ url: /ja/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp チュートリアル: JavaでXMPの配列項目を変更する
 
 ## はじめに
@@ -169,8 +165,6 @@ A: いいえ。XMP メタデータはグラフィックコンテンツとは別�
 **テスト環境:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -185,8 +179,3 @@ try {
 - [JavaでXMPメタデータに配列項目を追加](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp チュートリアル – JavaでXMPの名前付き値を変更](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [JavaでXMPメタデータを読み取る方法 – Aspose.Page ガイド](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

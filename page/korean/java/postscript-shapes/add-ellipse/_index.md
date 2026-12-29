@@ -77,10 +77,6 @@ url: /ko/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript에서 타원 채우기 및 페인트 색상 설정 방법
 
 ## 소개
@@ -220,11 +216,3 @@ Aspose.Page for Java를 사용하면 **페인트 색상 설정**, **타원 채�
 - [Java PostScript에서 Aspose.Page로 사각형 그리기](/page/java/postscript-shapes/add-rectangle/)
 - [Java PostScript에서 Aspose.Page로 유니코드 텍스트 추가하기](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Java용 Aspose.Page로 PostScript에서 방사형 그라디언트 만들기](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /cs/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET tutoriál: Úprava XPS dokumentu
 
 ## Úvod
@@ -257,11 +253,3 @@ V tomto **aspose page .net tutorial** jsme ukázali, jak **upravit XPS dokumenty
 - [Přidat text do XPS dokumentu pomocí Aspose.Page pro .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Přidat obrázek do XPS dokumentu pomocí Aspose.Page pro .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Vytvořit XPS dokument – Aspose.Page pro .NET](/page/net/document-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

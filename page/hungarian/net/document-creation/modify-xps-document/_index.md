@@ -48,10 +48,6 @@ url: /hu/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET oktató: XPS dokumentum módosítása
 
 ## Bevezetés
@@ -256,11 +252,3 @@ Ebben a **aspose page .net tutorial**‑ban bemutattuk, hogyan **módosíthat XP
 - [Szöveg hozzáadása XPS dokumentumhoz az Aspose.Page for .NET használatával](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Kép hozzáadása XPS dokumentumhoz az Aspose.Page for .NET használatával](/page/net/image-management/add-image-to-xps-document/)
 - [XPS dokumentum létrehozása – Aspose.Page for .NET](/page/net/document-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

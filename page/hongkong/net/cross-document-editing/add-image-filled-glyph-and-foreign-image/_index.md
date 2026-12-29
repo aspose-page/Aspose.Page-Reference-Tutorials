@@ -35,10 +35,6 @@ url: /zh-hant/net/cross-document-editing/add-image-filled-glyph-and-foreign-imag
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 XPS 文件 .NET – 使用 Aspose.Page 新增影像填充字形與外部影像
 
 ## 介紹
@@ -187,15 +183,8 @@ A5：Aspose.Page 支援 25 種以上的影像格式，能在不完整載入記�
 **測試環境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [建立 XPS 文件 – Aspose.Page for .NET](/page/net/document-creation/)
 - [將影像新增至 XPS 文件 – Aspose.Page for .NET](/page/net/image-management/add-image-to-xps-document/)
 - [新增字形複本並變更顏色 – Aspose.Page for .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

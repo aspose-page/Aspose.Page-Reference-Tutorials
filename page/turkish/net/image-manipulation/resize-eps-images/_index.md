@@ -10,10 +10,6 @@ url: /tr/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile EPS Görüntülerini Yeniden Boyutlandırma
 
 ## Giriş
@@ -208,10 +204,3 @@ C: Vektör içeriğiyle orantılı olarak ölçeklendirilirler ve kalite korunur
 **Son Güncelleme:** 2026-03-03  
 **Test Edilen Versiyon:** Aspose.Page 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

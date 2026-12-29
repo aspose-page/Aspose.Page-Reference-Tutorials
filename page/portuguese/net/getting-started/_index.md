@@ -7,10 +7,6 @@ weight: 20
 url: /pt/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Começando
 
 ## Introdução
@@ -44,9 +40,3 @@ Desbloqueie a manipulação de documentos em .NET com Aspose.Page. Siga nosso gu
 Proteja sua licença Aspose.Page for .NET sem esforço com nosso guia passo a passo. Libere todo o potencial de manipulação contínua de páginas em seus aplicativos .NET.
 ### [Definir licença usando recurso incorporado com Aspose.Page para .NET](./set-license-using-embedded-resource/)
 Aprenda como definir uma licença usando recursos incorporados com Aspose.Page for .NET. Garanta a conformidade e libere todo o potencial do processamento de documentos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

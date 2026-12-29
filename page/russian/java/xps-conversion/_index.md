@@ -9,10 +9,6 @@ url: /ru/java/xps-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация XPS с Aspose Page
 
 ## Введение
@@ -104,10 +100,3 @@ TIFF часто требуется для высокоразрешающих п�
 **Последнее обновление:** 2026-03-08  
 **Тестировано с:** Aspose.Page for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

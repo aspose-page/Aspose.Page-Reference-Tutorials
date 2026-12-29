@@ -9,10 +9,6 @@ url: /it/net/text-manipulation/add-text-with-unicode-string-to-postscript-ps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere Testo con Stringa Unicode a PostScript (PS) con Aspose.Page
 
 ## Introduzione
@@ -137,10 +133,3 @@ In questo tutorial abbiamo dimostrato come **create a PostScript document C#** e
 **Ultimo aggiornamento:** 2026-03-21  
 **Testato con:** Aspose.Page 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /ar/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند XPS .NET – إضافة حرف مملوء بصورة وصورة خارجية باستخدام Aspose.Page
 
 ## مقدمة
@@ -190,15 +186,8 @@ doc2.Save(dataDir + "out2.xps");
 **تم الاختبار مع:** Aspose.Page 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء مستند XPS – Aspose.Page for .NET](/page/net/document-creation/)
 - [إضافة صورة إلى مستند XPS باستخدام Aspose.Page for .NET](/page/net/image-management/add-image-to-xps-document/)
 - [إضافة نسخة من الحرف وتغيير اللون باستخدام Aspose.Page for .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

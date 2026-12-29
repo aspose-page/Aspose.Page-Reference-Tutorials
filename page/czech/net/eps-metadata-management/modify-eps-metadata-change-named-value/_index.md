@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/eps-metadata-management/modify-eps-metadata-change-named-value/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změňte pojmenovanou hodnotu pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -106,9 +102,3 @@ Odpověď 1: Ano, Aspose.Page podporuje různé formáty dokumentů, včetně EP
 ### Q5: Jaké možnosti podpory jsou k dispozici pro uživatele Aspose.Page pro .NET?
 
  A5: Navštivte fórum komunity[tady](https://forum.aspose.com/c/page/39) za podporu a diskuze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

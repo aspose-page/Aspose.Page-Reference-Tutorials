@@ -9,10 +9,6 @@ url: /ko/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용하여 대각선 그라디언트 XPS 만들기
 
 ## Introduction
@@ -133,13 +129,6 @@ A: 예—`CreateColor`로 색을 만들 때 알파 값을 포함하면 됩니다
 ## Conclusion
 
 Aspose.Page for .NET은 XPS 문서에 대각선 그라디언트를 적용하는 과정을 간소화합니다. 이 가이드는 사전 준비부터 최종 파일 저장까지 모든 단계를 안내했습니다. 다양한 형태와 색상 팔레트를 실험하여 XPS 보고서, 브로셔, 청구서를 더욱 돋보이게 하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -10,10 +10,6 @@ url: /ru/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защищённая лицензия Aspose.Page для .NET
 
 ## Введение
@@ -126,13 +122,6 @@ A: Временная лицензия действительна огранич
 
 **Q: Можно ли перенести лицензию на другой компьютер?**  
 A: Да, при необходимости вы можете перенести лицензию на другой компьютер.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

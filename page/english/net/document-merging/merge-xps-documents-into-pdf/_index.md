@@ -39,10 +39,6 @@ schemas:
       Linux, and macOS environments.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert XPS to PDF with Aspose.Page for .NET
 
 ## Introduction
@@ -211,16 +207,7 @@ You now have a complete, production‑ready workflow to **convert XPS to PDF** u
 **Tested With:** Aspose.Page 23.12 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Create XPS Document with Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Modify XPS Document with Aspose.Page for .NET](/page/net/document-creation/modify-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

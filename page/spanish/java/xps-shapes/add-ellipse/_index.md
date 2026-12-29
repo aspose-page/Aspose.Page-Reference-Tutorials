@@ -14,10 +14,6 @@ url: /es/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar elipse con degradado radial con Aspose.Page
 
 ## Introducción
@@ -155,10 +151,3 @@ A: Sí, únase al [foro de la comunidad Aspose.Page](https://forum.aspose.com/c/
 **Última actualización:** 2026-04-24  
 **Probado con:** Aspose.Page for Java 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

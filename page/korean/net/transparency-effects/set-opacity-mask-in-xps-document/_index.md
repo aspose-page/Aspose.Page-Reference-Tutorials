@@ -9,10 +9,6 @@ url: /ko/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용하여 XPS 문서에 다중 불투명도 마스크 설정
 
 ## Introduction
@@ -141,10 +137,3 @@ A: XPS 자체는 애니메이션을 지원하지 않지만, 마스크 불투명�
 **마지막 업데이트:** 2026-03-26  
 **테스트 환경:** Aspose.Page for .NET 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

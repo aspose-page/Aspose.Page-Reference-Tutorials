@@ -53,10 +53,6 @@ url: /vi/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm gradient chéo trong Java PostScript bằng Aspose.Page Java
 
 ## Giới thiệu
@@ -213,11 +209,3 @@ C: Truy cập diễn đàn cộng đồng [Aspose.Page forum](https://forum.aspo
 - [Tạo Gradient Hình Tròn trong PostScript với Aspose.Page cho Java](/page/java/postscript-gradient-addition/)
 - [Cách Thêm Gradient trong Java PostScript bằng Linear Gradient Paint](/page/java/postscript-gradient-addition/horizontal/)
 - [Tạo Gradient PostScript trong Java – Thêm Gradient Dọc](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

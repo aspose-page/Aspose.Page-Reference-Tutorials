@@ -52,10 +52,6 @@ url: /de/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Rechtecke skaliert mit Aspose.Page für Java
 
 ## Einführung
@@ -212,11 +208,3 @@ A: Ja – setzen Sie die entsprechenden Rendering‑Optionen in `PsSaveOptions`,
 - [Wie man Rechtecke in Java PostScript mit Aspose.Page zeichnet](/page/java/postscript-shapes/add-rectangle/)
 - [Radialgradient in PostScript mit Aspose.Page für Java erstellen](/page/java/postscript-gradient-addition/)
 - [PostScript‑Seitenmanipulation](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

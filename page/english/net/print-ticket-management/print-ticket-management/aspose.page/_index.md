@@ -8,10 +8,6 @@ url: /net/print-ticket-management/print-ticket-management/aspose.page/
 date: 2026-03-21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Existing Print Ticket with Aspose.Page for .NET
 
 ## Introduction
@@ -171,10 +167,3 @@ You've now learned how to **set page size ticket** and edit existing print ticke
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.Page 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

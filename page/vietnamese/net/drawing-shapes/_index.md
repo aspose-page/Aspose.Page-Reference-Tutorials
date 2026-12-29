@@ -58,10 +58,6 @@ url: /vi/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Vẽ Hình
 
 ## Giới thiệu
@@ -161,11 +157,3 @@ A: Có, cả API PS và XPS đều bao gồm brush gradient và compositing alph
 - [Cách tạo tài liệu PostScript với Aspose.Page cho .NET](/page/net/document-creation/create-postscript-document/)
 - [Thêm gradient chéo vào PostScript (PS) với Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Lưu tệp PostScript với Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/page-manipulation/remove-page-from-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용하여 XPS 문서에서 페이지 제거
 
 ## 소개
@@ -136,10 +132,3 @@ A6: `RemovePageAt` 메서드는 원본 메타데이터를 자동으로 유지합
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

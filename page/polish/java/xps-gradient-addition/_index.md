@@ -40,10 +40,6 @@ url: /pl/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Aspose Page XPS – Dodawanie gradientu
 
 ## Wprowadzenie
@@ -125,11 +121,3 @@ A: Gradienty są wektorowe, więc dodają minimalny rozmiar pliku i renderują s
 - [Jak dodać obraz do dokumentów Java XPS – Prosty przewodnik z Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Dodawanie tekstu Java XPS – Samouczek Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java – Dodawanie stron do XPS – Samouczek](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

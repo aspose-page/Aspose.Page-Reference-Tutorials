@@ -16,10 +16,6 @@ url: /hu/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok - XPS
 
 ## Bevezetés
@@ -99,10 +95,3 @@ Tanulja meg, hogyan adjon hozzá téglalapokat Java XPS‑ben az Aspose.Page seg
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

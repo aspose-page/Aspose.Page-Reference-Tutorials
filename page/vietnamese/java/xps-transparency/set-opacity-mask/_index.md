@@ -13,10 +13,6 @@ url: /vi/java/xps-transparency/set-opacity-mask/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Mặt nạ Độ trong suốt trong Java XPS bằng Aspose.Page Java
 
 ## Giới thiệu
@@ -135,10 +131,3 @@ Thực hiện các bước này một cách cẩn thận để tích hợp chứ
 **Cập nhật lần cuối:** 2026-04-30  
 **Đã kiểm tra với:** Aspose.Page Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

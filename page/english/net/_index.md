@@ -37,10 +37,6 @@ schemas:
       the `FontEmbedding` options before saving.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert PostScript to PDF with Aspose.Page for .NET
 
 ## Introduction
@@ -178,8 +174,3 @@ A: Ensure the required fonts are installed on the server or embed them using the
 [Merge PostScript Documents into PDF with Aspose.Page for .NET](document-merging/merge-postscript-documents-into-pdf.md)
 [Add Rectangle to PostScript (PS) with Aspose.Page for .NET](drawing-shapes/add-rectangle-to-postscript-ps.md)
 [Add Horizontal Gradient to PostScript (PS) with Aspose.Page](gradient-fills/add-horizontal-gradient-to-postscript-ps.md)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

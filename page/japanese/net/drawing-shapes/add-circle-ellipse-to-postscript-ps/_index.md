@@ -48,10 +48,6 @@ url: /ja/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp page postscript チュートリアル – 円形楕円の追加 (PS)
 
 ## はじめに
@@ -216,15 +212,8 @@ Congratulations! You have successfully completed the **asp page postscript tutor
 **テスト環境:** Aspose.Page 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Page .NET – シェイプの描画](/page/net/drawing-shapes/)
 - [PostScript ドキュメント作成 .NET – Aspose.Page で矩形を追加](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Aspose.Page for .NET を使用した PostScript ドキュメントの作成方法](/page/net/document-creation/create-postscript-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

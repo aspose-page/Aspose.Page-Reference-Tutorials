@@ -8,10 +8,6 @@ url: /net/getting-started/set-license-using-embedded-resource/
 date: 2026-02-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set License Using Embedded Resource with Aspise.Page for .NET
 
 ## Introduction
@@ -153,10 +149,3 @@ A: The license file is typically a few kilobytes, so the impact on assembly size
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

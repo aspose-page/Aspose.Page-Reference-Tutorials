@@ -10,10 +10,6 @@ url: /cs/net/page-manipulation/remove-page-from-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat stránku z XPS dokumentu pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -135,10 +131,3 @@ Nyní jste se naučili, jak **odstranit stránku xps** a **smazat stránku na in
 **Poslední aktualizace:** 2026-03-19  
 **Testováno s:** Aspose.Page 24.12 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

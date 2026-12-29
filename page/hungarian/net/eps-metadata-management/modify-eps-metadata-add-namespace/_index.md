@@ -50,10 +50,6 @@ url: /hu/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page dokumentum inicializálása és névtér hozzáadása .NET-ben
 
 ## Bevezetés
@@ -231,15 +227,8 @@ A: Ideiglenes licencet szerezhet a [temporary Aspose.Page license](https://purch
 **Tesztelve:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Metaadatok hozzáadása EPS dokumentumhoz az Aspose.Page for .NET használatával](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Egyszerű tulajdonságok hozzáadása az Aspose.Page for .NET használatával](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Metaadatok kinyerése EPS dokumentumból az Aspose.Page for .NET használatával](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

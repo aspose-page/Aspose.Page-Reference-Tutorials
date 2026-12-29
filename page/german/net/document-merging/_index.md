@@ -60,10 +60,6 @@ url: /de/net/document-merging/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentzusammenführung
 
 **Aspose.Page for .NET** ist eine .NET-Bibliothek, die native Unterstützung für XPS- und PDF-Formate bietet und hochpräzise Dokumentkonvertierung und -zusammenführung ermöglicht.  
@@ -169,15 +165,8 @@ A: Aspose bietet eine kostenlose Testversion zur Evaluierung sowie verschiedene 
 **Getestet mit:** Aspose.Page 24.12 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Merge XPS Documents into PDF with Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Create XPS Document with Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Modify XPS Document with Aspose.Page for .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

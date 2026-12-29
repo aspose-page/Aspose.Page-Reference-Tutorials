@@ -8,10 +8,6 @@ url: /java/visual-elements/add-grid/
 date: 2026-03-05
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Grid using Visual Brush in Java
 
 ## Introduction
@@ -30,7 +26,7 @@ Visual Brush lets you define a small visual (the “tile”) once and then repea
 ## Prerequisites
 Before we dive into the code, make sure you have the following prerequisites:
 - Basic understanding of Java programming.  
-- Aspose.Page library installed. You can download it from the [Aspose.Page for Java documentation]({{< relref "java/visual-elements/_index.md" >}}).  
+- Aspose.Page library installed. You can download it from the [Aspose.Page for Java documentation](../).
 - Java Development Kit (JDK) installed on your machine.
 
 ## Import Packages
@@ -136,13 +132,6 @@ Yes, you can access the [free trial](https://releases.aspose.com/) to explore As
 ### How can I obtain a temporary license for Aspose.Page?
 Acquire a [temporary license](https://purchase.aspose.com/temporary-license/) for testing purposes.
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-05  
@@ -150,10 +139,3 @@ Acquire a [temporary license](https://purchase.aspose.com/temporary-license/) fo
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

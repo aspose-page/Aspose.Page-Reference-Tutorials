@@ -52,10 +52,6 @@ url: /ja/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した EPS ドキュメントからのメタデータ抽出
 
 ## はじめに
@@ -226,15 +222,8 @@ A: はい、ライブラリは .NET Core 3.1、.NET 5、.NET 6 以降の
 **テスト対象:** Aspose.Page for .NET 24.10  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Page for .NET を使用した EPS ドキュメントへのメタデータ追加](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET を使用した 名前空間の追加](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [Aspose.Page for .NET を使用した シンプルプロパティの追加](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

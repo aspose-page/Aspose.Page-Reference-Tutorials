@@ -54,10 +54,6 @@ url: /id/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Metadata dari Dokumen EPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -227,15 +223,8 @@ A: Ya, perpustakaan sepenuhnya kompatibel dengan .NET Core 3.1, .NET 5, .N
 **Diuji Dengan:** Aspose.Page for .NET 24.10  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Tambahkan Metadata ke Dokumen EPS dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Tambahkan Namespace dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [Tambahkan Properti Sederhana dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -45,10 +45,6 @@ url: /tr/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile postscript sayfası ekleme rehberi Aspose.Page ile
 
 Bu öğreticide Aspose.Page for Java API'sini kullanarak **Java ile postscript sayfası ekleme** yöntemini öğreneceksiniz. Faturalar, biletler veya karmaşık çok sayfalı raporlar oluşturmanız gerekse, aşağıdaki adımlar sayfa oluşturma, özel boyutlar ve yönlendirme yönetimi üzerinde tam kontrol sağlar.
@@ -177,11 +173,3 @@ Aspose.Page for Java, **add postscript page java** işlemini basitleştirir. Say
 - [Postscript Sayfa Manipülasyonu](/page/java/postscript-page-manipulation/)
 - [Java'da A4 sayfa boyutu ayarlama ve Aspose.Page ile PostScript oluşturma](/page/java/document-creation/postscript/)
 - [Java PostScript'te Aspose.Page ile Dikdörtgen Çizme](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

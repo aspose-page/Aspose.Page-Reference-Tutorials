@@ -11,10 +11,6 @@ url: /hi/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एम्बेडेड रिसोर्स का उपयोग करके Aspise.Page for .NET में लाइसेंस कैसे सेट करें
 
 ## परिचय
@@ -156,10 +152,3 @@ A5: आप Aspose.Page [यहाँ](https://purchase.aspose.com/buy) खरी
 **अंतिम अपडेट:** 2026-02-23  
 **परीक्षित संस्करण:** Aspose.Page 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

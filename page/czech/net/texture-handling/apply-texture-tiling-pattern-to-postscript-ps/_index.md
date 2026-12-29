@@ -10,10 +10,6 @@ url: /cs/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PostScript .NET dokumentu s texturovaným dlážděním
 
 ## Jak vytvořit PostScript dokument .NET s texturovaným dlážděním
@@ -175,10 +171,3 @@ Nyní víte, jak **vytvořit PostScript dokument .NET** a aplikovat texturovaný
 **Poslední aktualizace:** 2026-03-26  
 **Testováno s:** Aspose.Page 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ja/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET でファイルからライセンスをロードする方法
 
 ## はじめに
@@ -130,10 +126,3 @@ A5: コミュニティ サポートは **[Aspose.Page フォーラム](https://f
 **作者:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

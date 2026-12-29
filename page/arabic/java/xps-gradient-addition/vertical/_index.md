@@ -9,10 +9,6 @@ url: /ar/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة تدرج عمودي في Java XPS
 
 ## المقدمة
@@ -117,10 +113,3 @@ doc.save(dataDir + "VerticalGradient.xps");
 **آخر تحديث:** 2025-12-25  
 **تم الاختبار مع:** Aspose.Page for Java 24.12 (الأحدث وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

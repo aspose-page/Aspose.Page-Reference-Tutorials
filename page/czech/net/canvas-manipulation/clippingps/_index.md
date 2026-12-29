@@ -68,10 +68,6 @@ url: /cs/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat ořezovou cestu do PostScriptu pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -263,12 +259,3 @@ document.Save();
 - [Jak vytvořit PostScript dokument pomocí Aspose.Page pro .NET](/page/net/document-creation/create-postscript-document/)
 - [Uložit PostScript soubor s transformacemi Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Vytvořit PostScript dokument .NET – Přidat obdélník s Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

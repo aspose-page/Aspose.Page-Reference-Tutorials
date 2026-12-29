@@ -85,10 +85,6 @@ url: /ja/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript で texture paint java を使用してタイル処理する方法
 
 ## はじめに
@@ -241,10 +237,3 @@ document.save();
 - [Aspose.Page for Java を使用した PostScript のテクスチャパターン作成](/page/java/postscript-texture-patterns/)
 - [Aspose.Page for Java を使用した PostScript の放射状グラデーション作成](/page/java/postscript-gradient-addition/)
 - [Aspose.Page 透明度チュートリアル – Java PostScript に透明度を追加](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

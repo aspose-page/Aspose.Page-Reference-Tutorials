@@ -50,10 +50,6 @@ url: /es/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de asp page postscript – Añadir elipse circular (PS)
 
 ## Introducción
@@ -218,15 +214,8 @@ A: Compra Aspose.Page para .NET en la [página de compra](https://purchase.aspos
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Aspose.Page .NET – Dibujar formas](/page/net/drawing-shapes/)
 - [Crear documento postscript .net – Añadir rectángulo con Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Cómo crear documento PostScript con Aspose.Page para .NET](/page/net/document-creation/create-postscript-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

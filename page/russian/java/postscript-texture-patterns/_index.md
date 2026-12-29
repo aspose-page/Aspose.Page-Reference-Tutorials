@@ -10,10 +10,6 @@ url: /ru/java/postscript-texture-patterns/
 weight: 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать текстурный узор в PostScript
 
 ## Введение
@@ -112,10 +108,3 @@ Aspose.Page for Java разработан с упором на простоту.
 **Последнее обновление:** 2026-02-20  
 **Тестировано с:** Aspose.Page for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

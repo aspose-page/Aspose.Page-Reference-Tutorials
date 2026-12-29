@@ -50,10 +50,6 @@ url: /hu/java/postscript-conversion/to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PS konvertálása PNG-re az Aspose.Page Java API-val
 
 ## Bevezetés
@@ -214,11 +210,3 @@ Most már rendelkezik egy teljes, termelés‑kész recepttel a **ps PNG-re konv
 - [Hogyan konvertáljunk PostScript-et PDF-re az Aspose.Page Java API használatával](/page/java/postscript-conversion/to-pdf/)
 - [PostScript konvertálása képekre, PDF-re és EPS-re az Aspose.Page for Java segítségével](/page/java/postscript-conversion/)
 - [Hogyan adjunk hozzá PostScript oldalakat Java-ban – Zökkenőmentes útmutató az Aspose.Page segítségével](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

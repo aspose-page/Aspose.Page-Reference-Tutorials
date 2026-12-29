@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile Dizi Öğelerini Değiştirme
 
 ## giriiş
@@ -105,9 +101,3 @@ Cevap1: Aspose.Page öncelikle EPS dosyalarıyla ilgilenir, ancak Aspose çeşit
 ### S5: Nereden destek alabilirim veya toplulukla bağlantı kurabilirim?
 
  A5: ziyaret edin[Aspose.Page Forumu](https://forum.aspose.com/c/page/39) topluluk desteği ve tartışmalar için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

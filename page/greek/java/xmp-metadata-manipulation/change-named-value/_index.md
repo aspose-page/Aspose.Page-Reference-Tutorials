@@ -57,10 +57,6 @@ url: /el/java/xmp-metadata-manipulation/change-named-value/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να επεξεργαστείτε xmp – Αλλαγή Ονομαστικής Τιμής στο XMP χρησιμοποιώντας Java
 
 Στα σύγχρονα ροές εργασίας εγγράφων, **Aspose.Page for Java** καθιστά εύκολο το διάβασμα, η επεξεργασία και η εγγραφή μεταδεδομένων XMP μέσα σε αρχεία EPS. **Αυτό το σεμινάριο δείχνει πώς να επεξεργαστείτε xmp** μεταδεδομένα σε έγγραφα EPS χρησιμοποιώντας το Aspose.Page API, ώστε να διατηρείτε τις πληροφορίες του εγγράφου ακριβείς, αναζητήσιμες και σύμφωνες με τα βιομηχανικά πρότυπα. Είτε ενημερώνετε διαστάσεις σελίδας, πληροφορίες συγγραφέα ή προσαρμοσμένες ετικέτες, τα παρακάτω βήματα σας καθοδηγούν στη διαδικασία με Java.
@@ -200,10 +196,3 @@ A: Για να αγοράσετε το Aspose.Page for Java, επισκεφθε�
 - [Πώς να Διαβάσετε Μεταδεδομένα XMP χρησιμοποιώντας Java – Οδηγός Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [Σεμινάριο Aspose Page Java – Προσθήκη Μεταδεδομένων XMP σε Αρχεία EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page modify xmp – Αλλαγή Τιμών στο XMP χρησιμοποιώντας Java](/page/java/xmp-metadata-manipulation/change-values/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

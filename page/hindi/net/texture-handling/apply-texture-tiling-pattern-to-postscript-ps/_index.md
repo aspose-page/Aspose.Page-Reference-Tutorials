@@ -10,10 +10,6 @@ url: /hi/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्सचर टाइलिंग के साथ PostScript .NET दस्तावेज़ बनाएं
 
 ## कैसे बनाएं PostScript दस्तावेज़ .NET में टेक्सचर टाइलिंग के साथ
@@ -175,10 +171,3 @@ document.Save();
 **अंतिम अपडेट:** 2026-03-26  
 **टेस्टेड विद:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

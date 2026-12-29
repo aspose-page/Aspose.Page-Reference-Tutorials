@@ -10,10 +10,6 @@ url: /vi/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Hình Chữ Nhật Java trong PostScript với Aspose.Page
 
 ## Giới thiệu
@@ -147,10 +143,3 @@ Khám phá hướng dẫn từng bước về việc thêm rectangle sinh độn
 **Cập nhật lần cuối:** 2026-02-20  
 **Kiểm tra với:** Aspose.Page 24.11 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

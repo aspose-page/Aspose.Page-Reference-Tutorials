@@ -74,10 +74,6 @@ url: /hu/java/manipulation-eps/crop/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vágjunk le EPS fájlokat Java-ban az EPS fájlméret csökkentése érdekében
 
 ## Bevezetés
@@ -193,11 +189,3 @@ Most már tudja, **hogyan vágjon le EPS** fájlokat Java-ban az Aspose.Page seg
 - [Hogyan méretezzünk át EPS fájlokat Java-ban az Aspose.Page segítségével](/page/java/manipulation-eps/resize/)
 - [EPS konvertálása PNG‑re Aspose.Page Java (Mérő licenc)](/page/java/license-management/set-metered-license/)
 - [Aspose Page Java útmutató – XMP metaadatok hozzáadása EPS fájlokhoz](/page/java/xmp-metadata-manipulation/add-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม Gradient: Gradient แนวทแยงมุมใน PostScript (PS) ด้วย Aspose.Page .NET
 
 ## บทนำ
@@ -193,10 +189,3 @@ A: เข้าร่วมกับชุมชน Aspose.Page ใน [forum](h
 **อัปเดตล่าสุด:** 2026-02-23  
 **ทดสอบด้วย:** Aspose.Page for .NET (latest stable release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ja/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用した XMP メタデータへの配列項目の追加
 
 ## はじめに
@@ -130,10 +126,3 @@ try {
 **最終更新日:** 2026-03-05  
 **テスト環境:** Aspose.Page for Java（最新 2026 リリース）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

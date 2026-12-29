@@ -40,10 +40,6 @@ url: /th/net/document-merging/merge-xps-documents-into-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง XPS เป็น PDF ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -212,14 +208,7 @@ A: เปิด PDF ที่ได้ในโปรแกรมดูที่
 **ทดสอบกับ:** Aspose.Page 23.12 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/document-creation/create-xps-document/)
 - [แก้ไขเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

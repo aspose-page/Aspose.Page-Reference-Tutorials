@@ -9,10 +9,6 @@ url: /cs/net/image-management/add-image-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obrázku do XPS dokumentu pomocí Aspose.Page pro .NET
 
 V tomto tutoriálu se naučíte, jak **create XPS document .NET** a vložit obrázek pomocí výkonné knihovny Aspose.Page. Ať už generujete zprávy, faktury nebo vlastní grafiku, přidávání vizuálních prvků do XPS souborů je častý požadavek pro .NET vývojáře.
@@ -142,10 +138,3 @@ V tomto tutoriálu jsme prozkoumali, jak využít Aspose.Page pro .NET k bezprob
 **Poslední aktualizace:** 2026-02-28  
 **Testováno s:** Aspose.Page for .NET 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

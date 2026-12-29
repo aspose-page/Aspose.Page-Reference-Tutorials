@@ -80,10 +80,6 @@ url: /cs/java/license-management/set-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít konverzi Aspose.Page EPS na PNG v Javě
 
 ## Úvod
@@ -253,10 +249,3 @@ A: Ano, nakonfigurujte `ImageSaveOptions` (např. `options.setCompressionLevel(9
 - [Jak nastavit licenci pro Aspose.Page Java API – Správa licencí](/page/java/license-management/)
 - [Převod PS na PNG pomocí Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
 - [Změna velikosti EPS pomocí Aspose.Page – Manipulace s EPS v Javě](/page/java/manipulation-eps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

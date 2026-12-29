@@ -55,10 +55,6 @@ schemas:
     answer: To buy Aspose.Page for Java, visit the [purchase page](https://purchase.aspose.com/buy).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to edit xmp – Change Named Value in XMP using Java
 
 In modern document workflows, **Aspose.Page for Java** makes it easy to read, edit, and write XMP metadata inside EPS files. **This tutorial shows how to edit xmp** metadata in EPS documents using the Aspose.Page API, so you can keep your document information accurate, searchable, and compliant with industry standards. Whether you’re updating page dimensions, author information, or custom tags, the steps below walk you through the process in Java.
@@ -198,11 +194,3 @@ A: To buy Aspose.Page for Java, visit the [purchase page](https://purchase.aspos
 - [How to Read XMP Metadata using Java – Aspose.Page Guide](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [Aspose Page Java Tutorial – Add XMP Metadata to EPS Files](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page modify xmp – Change Values in XMP using Java](/page/java/xmp-metadata-manipulation/change-values/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,13 +67,6 @@ url: /cs/java/file-merging/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # sloučit pdf soubory java – převod XPS na PDF a sloučení souborů v Javě
 
 ## Úvod
@@ -177,16 +170,9 @@ Aspose.Page pro Java vám umožňuje **merge PDF files java**, převádět XPS n
 
 ## Související tutoriály
 
-- [Jak sloučit XPS soubory v Javě – jak sloučit xps s Aspose.Page]({{< relref "./xps-to-xps/_index.md" >}})
-- [Aspose Page Java Tutoriál – Převod PostScript do PDF]({{< relref "../postscript-conversion/to-pdf/_index.md" >}})
-- [java vytvořit postscript soubor – Vytváření dokumentů v Java s Aspose.Page]({{< relref "../document-creation/_index.md" >}})
-
-
-
-
-
-
-
+- [Jak sloučit XPS soubory v Javě – jak sloučit xps s Aspose.Page](./xps-to-xps/)
+- [Aspose Page Java Tutoriál – Převod PostScript do PDF](../postscript-conversion/to-pdf/)
+- [java vytvořit postscript soubor – Vytváření dokumentů v Java s Aspose.Page](../document-creation/)
 
 ```java
 // Load the XPS document
@@ -195,10 +181,3 @@ PageDocument doc = PageDocument.load("input.xps");
 // Save it as PDF
 doc.save("output.pdf", SaveFormat.Pdf);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

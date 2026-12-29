@@ -8,10 +8,6 @@ url: /java/postscript-text-manipulation/
 date: 2026-02-20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page Text Tutorial: Add Text in PostScript with Java
 
 ## Introduction
@@ -49,12 +45,12 @@ Text manipulation refers to the process of placing, styling, and rendering chara
 - **Programmatic control:** Automate report generation, invoices, or graphics directly from Java code.
 
 ## Add text in java postScript:
-[Explore tutorial for adding text in Java PostScript]({{< relref "add-text/_index.md" >}})
+[Explore tutorial for adding text in Java PostScript](add-text/)
 
 In this tutorial, we'll unravel the seamless integration of text into PostScript documents using Aspose.Page for Java. Whether you're a seasoned developer or a beginner, our step‑by‑step guide ensures clarity. Discover the versatility of adding text with both system and custom fonts, providing you with a toolkit for dynamic and engaging projects.
 
 ## Add text using unicode string in java postScript:
-[Explore tutorial for adding Unicode text in Java PostScript]({{< relref "add-text-unicode/_index.md" >}})
+[Explore tutorial for adding Unicode text in Java PostScript](add-text-unicode/)
 
 Dive deeper into the capabilities of Aspose.Page for Java as we guide you through adding Unicode text to your PostScript projects. Understanding the nuances of Unicode string integration is crucial for creating diverse and multilingual content. Our tutorial ensures a smooth learning curve, allowing you to effortlessly implement Unicode strings in your Java PostScript applications.
 
@@ -63,9 +59,9 @@ Aspose.Page for Java empowers developers with an intuitive interface, making tex
 Whether you're looking to refine your text manipulation skills or embarking on a new project, our tutorials serve as a valuable resource. Follow along, experiment with the examples, and unlock the full potential of Aspose.Page for Java in text manipulation for PostScript. Elevate your development experience with the power of Aspose.Page for Java today!
 
 ## Text manipulation - postScript tutorials
-### [Add text in Java PostScript]({{< relref "add-text/_index.md" >}})
+### [Add text in Java PostScript](add-text/)
 Explore the power of Aspose.Page for Java in our tutorial on adding text to PostScript documents. Learn to use system and custom fonts with ease.
-### [Add text using Unicode string in Java PostScript]({{< relref "add-text-unicode/_index.md" >}})
+### [Add text using Unicode string in Java PostScript](add-text-unicode/)
 Explore the power of Aspose.Page for Java in adding Unicode text to your PostScript projects. Follow our step‑by‑step guide for seamless integration.
 
 ## Common pitfalls & tips
@@ -96,10 +92,3 @@ A: Load fonts once, reuse `TextState` objects, and avoid creating unnecessary te
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين أقنعة شفافية متعددة في مستند XPS باستخدام Aspose.Page لـ .NET
 
 ## المقدمة
@@ -133,10 +129,3 @@ doc.Save(dataDir + "OpacityMask_out.xps");
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.Page لـ .NET 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

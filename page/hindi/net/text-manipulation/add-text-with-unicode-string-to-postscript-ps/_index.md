@@ -9,10 +9,6 @@ url: /hi/net/text-manipulation/add-text-with-unicode-string-to-postscript-ps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page के साथ PostScript (PS) में यूनिकोड स्ट्रिंग के साथ टेक्स्ट जोड़ें
 
 ## परिचय
@@ -138,10 +134,3 @@ A: हाँ, आप Aspose.Page में टेक्स्ट के फ़�
 **अंतिम अपडेट:** 2026-03-21  
 **परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

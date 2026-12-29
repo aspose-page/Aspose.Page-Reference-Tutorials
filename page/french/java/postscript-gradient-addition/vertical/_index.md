@@ -90,10 +90,6 @@ url: /fr/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un dégradé PostScript Java – dégradé vertical
 
 ## Introduction
@@ -258,11 +254,3 @@ R : Calculez les dimensions du rectangle à l’exécution et transmettez ces 
 - [Créer un dégradé radial en PostScript avec Aspose.Page pour Java](/page/java/postscript-gradient-addition/)
 - [Comment convertir un PostScript en PDF avec l’API Aspose.Page Java](/page/java/postscript-conversion/to-pdf/)
 - [Tutoriel sur la transparence Aspose.Page – Ajouter de la transparence en PostScript Java](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

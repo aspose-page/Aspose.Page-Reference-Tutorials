@@ -39,10 +39,6 @@ url: /tr/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS Öğreticisi – Degrade Ekleme
 
 ## Giriş
@@ -126,11 +122,3 @@ Aspose.Page ile Java XPS belgelerinize dikey bir degrade ekleyin. Görsel çekic
 - [Java XPS Belgelerine Görsel Ekleme – Aspose.Page ile Basit Rehber](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS Metin Ekleme - Aspose.Page Öğreticisi](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - XPS'e Sayfa Ekleme Öğreticisi](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

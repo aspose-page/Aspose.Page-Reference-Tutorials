@@ -9,10 +9,6 @@ url: /it/net/getting-started/apply-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti EPS in PNG e Applica Licenza a Consumo con Aspose.Page per .NET
 
 ## Introduzione
@@ -142,10 +138,3 @@ A: Usa `document.PagesCount` dopo aver caricato il `PsDocument`.
 **Ultimo aggiornamento:** 2026-01-28  
 **Testato con:** Aspose.Page 24.12 for .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

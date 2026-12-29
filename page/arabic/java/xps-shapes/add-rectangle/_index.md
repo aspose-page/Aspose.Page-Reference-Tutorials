@@ -13,10 +13,6 @@ url: /ar/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين لون المستطيل وإضافة مستطيل في Java XPS
 
 ## مقدمة
@@ -118,10 +114,3 @@ doc.save(dataDir + "AddRectangle_out.xps");
 **المؤلف:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

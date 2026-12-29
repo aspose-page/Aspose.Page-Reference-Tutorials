@@ -13,10 +13,6 @@ url: /id/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Persegi Panjang Transparan menggunakan Grid Visual Brush (.NET)
 
 ## Pendahuluan
@@ -175,10 +171,3 @@ File XPS ditulis ke folder yang Anda tentukan sebelumnya.
 **Terakhir Diperbarui:** 2026-04-03  
 **Diuji Dengan:** Aspose.Page 24.12 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

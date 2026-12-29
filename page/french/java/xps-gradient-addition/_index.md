@@ -40,10 +40,6 @@ url: /fr/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel Aspose Page XPS – Ajout de dégradé
 
 ## Introduction
@@ -124,10 +120,3 @@ R : Les dégradés sont vectoriels, ils ajoutent donc une taille de fichier mi
 - [Comment ajouter une image aux documents Java XPS – Guide simple avec Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Ajout de texte Java XPS - Tutoriel Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - Ajouter des pages au tutoriel XPS](/page/java/xps-page-manipulation/add-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

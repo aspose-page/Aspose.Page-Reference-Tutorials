@@ -58,10 +58,6 @@ url: /cs/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Kreslení tvarů
 
 ## Úvod
@@ -161,11 +157,3 @@ A: Ano, oba PS i XPS API zahrnují gradientové štětce a alfa kompozici pro bo
 - [Jak vytvořit PostScript dokument s Aspose.Page pro .NET](/page/net/document-creation/create-postscript-document/)
 - [Přidat diagonální gradient do PostScript (PS) s Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Uložit PostScript soubor s Aspose.Page Transformacemi (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/eps-metadata-management/modify-eps-metadata-change-named-value/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Módosítsa a megnevezett értéket az Aspose.Page segítségével .NET esetén
 
 ## Bevezetés
@@ -106,9 +102,3 @@ Ebből az oktatóanyagból megtanulta, hogyan használhatja ki az Aspose.Page fo
 ### 5. kérdés: Milyen támogatási lehetőségek állnak rendelkezésre az Aspose.Page számára a .NET felhasználók számára?
 
  5. válasz: Látogassa meg a közösségi fórumot[itt](https://forum.aspose.com/c/page/39) támogatásért és megbeszélésekért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/java/xps-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp asp – Menambahkan Gambar ke Dokumen Java XPS dengan Aspose.Page
 
 Menambahkan gambar ke file XPS adalah kebutuhan yang sering bagi pengembang Java yang ingin memperkaya laporan, faktur, atau dokumen visual apa pun. Dalam tutorial ini Anda akan belajar **cara menambahkan gambar** ke dokumen XPS menggunakan pustaka Aspose.Page for Java yang kuat, dan Anda akan melihat mengapa pendekatan **asp asp** membuat proses ini dapat diandalkan dan cepat. Kami akan melangkah melalui setiap langkah, menjelaskan mengapa setiap baris penting, dan memberi Anda tip praktis untuk menghindari jebakan umum.
@@ -116,10 +112,3 @@ Kunjungi [forum Aspose.Page](https://forum.aspose.com/c/page/39) untuk mencari b
 **Terakhir Diperbarui:** 2026-03-16  
 **Diuji Dengan:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

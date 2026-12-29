@@ -31,10 +31,6 @@ url: /th/net/document-merging/merge-xps-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรวมเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -128,8 +124,6 @@ You now have a complete, production‑ready guide on **วิธีการร�
 **ทดสอบกับ:** Aspose.Page for .NET (latest version)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Page.XPS;
 ```
@@ -161,8 +155,3 @@ document.Merge(filesToMerge, outStream);
 - [รวมเอกสาร XPS เป็น PDF ด้วย Aspose.Page สำหรับ .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [สร้างเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/document-creation/create-xps-document/)
 - [แปลง XPS เป็น PDF ด้วย Aspose.Page สำหรับ .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

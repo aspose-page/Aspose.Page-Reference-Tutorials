@@ -71,10 +71,6 @@ url: /el/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στοιχείων πίνακα με μεταδεδομένα Aspose.Page EPS σε .NET
 
 ## Εισαγωγή
@@ -202,11 +198,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Αλλαγή στοιχείων πίνακα με Aspose.Page για .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [Προσθήκη απλών ιδιοτήτων με Aspose.Page για .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Προσθήκη ονοματοχώρου με Aspose.Page για .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

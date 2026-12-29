@@ -48,10 +48,6 @@ url: /hu/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPS létrehozása XMP‑vel – névérték hozzáadása az Aspose.Page használatával
 
 ## Bevezetés
@@ -167,11 +163,3 @@ A: Az ideiglenes licenc lehetővé teszi a termék rövid időtartamú kiérték
 - [Metaadatok hozzáadása EPS dokumentumhoz az Aspose.Page for .NET használatával](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Névérték módosítása az Aspose.Page for .NET használatával](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Metaadatok kinyerése EPS dokumentumból az Aspose.Page for .NET használatával](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

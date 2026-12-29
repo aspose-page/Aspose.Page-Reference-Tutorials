@@ -9,10 +9,6 @@ url: /id/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memotong Gambar EPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -78,10 +74,3 @@ A: Ya, Anda dapat melakukan loop melalui sebuah direktori, memuat setiap EPS den
 **Terakhir Diperbarui:** 2026-02-28  
 **Diuji Dengan:** Aspose.Page for .NET 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

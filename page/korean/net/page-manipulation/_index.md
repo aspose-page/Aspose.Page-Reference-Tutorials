@@ -9,14 +9,6 @@ url: /ko/net/page-manipulation/
 weight: 29
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add page postscript .net – 페이지 조작
 
 ## 소개
@@ -59,13 +51,6 @@ Aspose.Page for .NET을 사용하여 XPS 문서에 페이지를 추가하는 방
 
 ### [Aspose.Page for .NET으로 XPS 문서에서 페이지 삭제](./remove-page-from-xps-document/)
 Aspose.Page for .NET을 사용하여 XPS 문서에서 페이지를 삭제하는 포괄적인 튜토리얼을 살펴보세요. 단계별 절차, 전제 조건 및 FAQ를 통해 원활한 문서 조작을 배울 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 자주 묻는 질문
 

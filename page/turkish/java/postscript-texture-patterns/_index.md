@@ -9,12 +9,6 @@ url: /tr/java/postscript-texture-patterns/
 weight: 38
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript'te Doku Deseni Oluşturma
 
 ## Giriş
@@ -114,10 +108,3 @@ C: Resmi Aspose dokümantasyonu ve JAR ile birlikte gelen örnek projeler ek kul
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Page for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

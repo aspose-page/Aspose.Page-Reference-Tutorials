@@ -38,10 +38,6 @@ url: /ko/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – .NET 및 Java로 문서 병합하는 방법
 
 **Aspose.Page Tutorials Listing**에 오신 것을 환영합니다. .NET 및 Java 플랫폼에서 **how to merge documents with Aspose.Page**를 마스터하기 위한 원스톱 허브입니다. 간단한 보고서를 만들든 복잡한 다중 페이지 카탈로그를 만들든, 이 단계별 가이드는 PDF, PostScript, XPS 및 EPS 파일을 결합하고, 그라디언트나 이미지를 추가하며, 텍스트를 미세 조정하는 방법을 보여줍니다—렌더링 파이프라인을 완전히 제어하면서.
@@ -69,9 +65,8 @@ Aspose.Page는 일반적인 10페이지 PDF에 대해 메모리 내에서 200 
 소스 파일을 로드하고, 필요에 따라 그래픽이나 텍스트 수정을 적용한 뒤 `DocumentMerger` API를 호출해 단일 출력 문서를 몇 줄의 C# 코드로 생성합니다.  
 `DocumentMerger`는 여러 Aspose.Page 문서를 하나의 출력 파일로 병합하는 클래스입니다. Aspose.Page for .NET은 페이지 재정렬, 리소스 중복 제거 및 형식 보존을 자동으로 처리하여 병합 작업을 간단하게 만듭니다.
 
-{{% alert color="primary" %}}
-Explore the wealth of possibilities with our Aspose.Page for .NET tutorials. Whether you're a novice or an experienced user, our comprehensive guides empower you to unlock the full potential of this robust tool. From foundational steps like getting started and canvas manipulation to advanced techniques in cross‑document editing and image management, our tutorials cover it all. Dive into the world of document creation, manipulation, and enhancement with ease. Elevate your skills and streamline your document processing workflow with Aspose.Page for .NET, making every step efficient and effective.
-{{% /alert %}}
+> [!NOTE]
+> Explore the wealth of possibilities with our Aspose.Page for .NET tutorials. Whether you're a novice or an experienced user, our comprehensive guides empower you to unlock the full potential of this robust tool. From foundational steps like getting started and canvas manipulation to advanced techniques in cross‑document editing and image management, our tutorials cover it all. Dive into the world of document creation, manipulation, and enhancement with ease. Elevate your skills and streamline your document processing workflow with Aspose.Page for .NET, making every step efficient and effective.
 
 These are links to some useful resources:
 
@@ -97,9 +92,8 @@ These are links to some useful resources:
 Java에서는 `DocumentMerger` 객체를 인스턴스화하고 소스 파일을 제공한 뒤 `merge()`를 호출해 결합된 PDF 또는 XPS 파일을 얻습니다.  
 `DocumentMerger`는 여러 Aspose.Page 문서를 하나의 출력 파일로 병합하는 클래스입니다. API는 자동으로 글꼴 포함, 이미지 리소스 및 페이지 수준 메타데이터를 해결하여 각 소스 문서의 시각적 충실성을 유지하는 단일 출력을 제공합니다.
 
-{{% alert color="primary" %}}
-Unlock the limitless possibilities of Java document manipulation with Aspose.Page tutorials. Whether you're a seasoned developer or just starting, our comprehensive guides empower you to master intricate techniques, from basic page manipulation to advanced conversions. Dive into the world of Aspose.Page for Java and effortlessly enhance your document processing skills. Craft visually stunning documents with ease, exploring everything from customizing page elements to seamless format conversions. Elevate your Java programming experience with our user‑friendly tutorials, designed to make complex tasks simple. Discover the art of efficient document creation and manipulation – your journey starts here with Aspose.Page for Java.
-{{% /alert %}}
+> [!NOTE]
+> Unlock the limitless possibilities of Java document manipulation with Aspose.Page tutorials. Whether you're a seasoned developer or just starting, our comprehensive guides empower you to master intricate techniques, from basic page manipulation to advanced conversions. Dive into the world of Aspose.Page for Java and effortlessly enhance your document processing skills. Craft visually stunning documents with ease, exploring everything from customizing page elements to seamless format conversions. Elevate your Java programming experience with our user‑friendly tutorials, designed to make complex tasks simple. Discover the art of efficient document creation and manipulation – your journey starts here with Aspose.Page for Java.
 
 These are links to some useful resources:
 
@@ -161,9 +155,3 @@ A: 이 라이브러리는 대용량 파일을 처리하도록 설계되었지만
 **마지막 업데이트:** 2026-06-20  
 **테스트 환경:** Aspose.Page 24.11 for .NET & Java  
 **작성자:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

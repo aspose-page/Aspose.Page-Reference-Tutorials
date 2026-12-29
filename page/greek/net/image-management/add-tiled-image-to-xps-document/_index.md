@@ -11,10 +11,6 @@ url: /el/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Aspose.Page για Προσθήκη Επικαλυπτόμενης Εικόνας σε Έγγραφο XPS
 
 ## Εισαγωγή
@@ -126,10 +122,3 @@ doc.Save(dataDir + "AddTiledImage_outXPS.xps");
 **Τελευταία ενημέρωση:** 2026-03-03  
 **Δοκιμασμένο με:** Aspose.Page για .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

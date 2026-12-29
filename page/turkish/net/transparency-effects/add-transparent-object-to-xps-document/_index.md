@@ -9,10 +9,6 @@ url: /tr/net/transparency-effects/add-transparent-object-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS'yi PDF'ye Dışa Aktar – Aspose.Page ile Şeffaf Nesne Ekle
 
 ## Giriş
@@ -181,8 +177,3 @@ A7: Evet, XPS dosyalarının bir koleksiyonunu döngüye alıp her biri için `d
 **Son Güncelleme:** 2026-03-29  
 **Test Edilen:** Aspose.Page 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

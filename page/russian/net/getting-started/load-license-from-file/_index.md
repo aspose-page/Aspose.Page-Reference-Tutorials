@@ -9,10 +9,6 @@ url: /ru/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить лицензию из файла с помощью Aspose.Page для .NET
 
 ## Введение
@@ -129,10 +125,3 @@ A5: Посетите **[форум Aspose.Page](https://forum.aspose.com/c/page/
 **Last Updated:** 2026-01-28  
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

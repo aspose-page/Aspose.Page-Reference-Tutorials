@@ -59,10 +59,6 @@ url: /ko/net/document-conversion/convert-postscript-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET를 사용한 PostScript를 PDF로 변환
 
 ## 소개
@@ -227,14 +223,8 @@ A1: [here](https://purchase.aspose.com/temporary-license/)에서 임시 라이�
 **테스트 환경:** Aspose.Page 24.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Page for .NET를 사용하여 PostScript 문서 만들기](/page/net/document-creation/create-postscript-document/)
 - [PDF PostScript 만들기 – Aspose.Page for .NET로 PostScript 문서를 PDF로 병합](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Aspose.Page for .NET로 XPS를 PDF로 변환](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

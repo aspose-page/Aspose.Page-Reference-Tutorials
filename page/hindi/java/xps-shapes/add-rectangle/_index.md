@@ -13,10 +13,6 @@ url: /hi/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा XPS में आयत का रंग सेट करें और आयत जोड़ें
 
 ## परिचय
@@ -118,10 +114,3 @@ doc.save(dataDir + "AddRectangle_out.xps");
 **लेखक:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

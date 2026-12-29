@@ -9,10 +9,6 @@ url: /sv/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till array‑element i XMP‑metadata med Java
 
 ## Introduktion
@@ -130,10 +126,3 @@ Ja, du kan skaffa en tillfällig licens [här](https://purchase.aspose.com/tempo
 **Senast uppdaterad:** 2026-03-05  
 **Testad med:** Aspose.Page för Java (latest 2026 release)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

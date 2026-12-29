@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elkezdeni
 
 ## Bevezetés
@@ -44,9 +40,3 @@ Oldja fel a dokumentumkezelést a .NET-ben az Aspose.Page segítségével. Köve
 Könnyen biztosítsa Aspose.Page oldalát .NET-licenchez lépésenkénti útmutatónkkal. Használja ki a zökkenőmentes oldalkezelés teljes potenciálját .NET-alkalmazásaiban.
 ### [Állítsa be a licencet a beágyazott erőforrás használatával az Aspose.Page segítségével .NET-hez](./set-license-using-embedded-resource/)
 Ismerje meg, hogyan állíthat be licencet beágyazott erőforrások használatával az Aspose.Page for .NET segítségével. Biztosítsa a megfelelőséget, és aknázza ki a dokumentumfeldolgozásban rejlő lehetőségeket.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

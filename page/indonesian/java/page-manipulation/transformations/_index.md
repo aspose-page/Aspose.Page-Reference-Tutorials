@@ -51,10 +51,6 @@ url: /id/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memperbesar persegi panjang dengan Aspose.Page untuk Java
 
 ## Pendahuluan
@@ -214,11 +210,3 @@ Kunjungi [forum Aspose.Page untuk Java](https://forum.aspose.com/c/page/39) untu
 - [Cara Menggambar Persegi Panjang di Java PostScript dengan Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Buat Gradien Radial di PostScript dengan Aspose.Page untuk Java](/page/java/postscript-gradient-addition/)
 - [Manipulasi Halaman Postscript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

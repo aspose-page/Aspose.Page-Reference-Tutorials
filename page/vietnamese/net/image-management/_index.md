@@ -10,10 +10,6 @@ url: /vi/net/image-management/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh EPS – Quản Lý Hình Ảnh với Aspose.Page .NET
 
 ## Giới thiệu
@@ -83,13 +79,6 @@ A: Sử dụng thuộc tính `ColorProfile` trên `EpsSaveOptions` để nhúng 
 
 **Q: Nếu tôi muốn chuyển đổi JPEG sang EPS mà không cần thêm nó vào tài liệu trước thì sao?**  
 A: Hướng dẫn “Convert Image to EPS Format” cung cấp quy trình chuyển đổi trực tiếp, bỏ qua việc tạo tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Các Bài Học Quản Lý Hình Ảnh
 ### [Add Image to PostScript (PS) Document with Aspose.Page](./add-image-to-postscript-ps-document/)

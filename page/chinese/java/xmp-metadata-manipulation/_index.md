@@ -8,13 +8,6 @@ url: /zh/java/xmp-metadata-manipulation/
 weight: 42
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP 元数据操作 - Java
 
 使用 **Aspose.Page for Java**，您可以以编程方式 **向 EPS 文件添加 XMP 元数据**，为文档提供更丰富的描述、更好的可搜索性，并完全符合行业标准。在本中心，您将找到一步步的教程，展示如何 **add xmp metadata java**，涵盖从简单属性到复杂数组的各种场景。
@@ -82,10 +75,3 @@ weight: 42
 使用 Aspose.Page for Java 增强 EPS 文档。轻松修改 XMP 元数据，实现定制化、专业化的内容。
 ### [使用 Java 从 XMP 获取元数据](./get-metadata/)
 利用 Aspose.Page for Java 的强大功能，轻松提取 XMP 元数据。通过我们的分步指南提升文档分析！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

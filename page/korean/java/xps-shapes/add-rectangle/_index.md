@@ -13,10 +13,6 @@ url: /ko/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPS에서 사각형 색상 설정 및 사각형 추가
 
 ## 소개
@@ -118,10 +114,3 @@ A: 예, API 기능을 평가할 수 있는 [free trial](https://releases.aspose.
 **작성자:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /el/java/postscript-page-manipulation/add-pages2/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Java Tutorial – ορισμός προσαρμοσμένου μεγέθους σελίδας κατά την προσθήκη σελίδων σε PostScript
 
 ## Εισαγωγή
@@ -191,11 +187,3 @@ document.save();
 - [Πώς να ορίσετε μέγεθος σελίδας A4 και να δημιουργήσετε PostScript σε Java με Aspose.Page](/page/java/document-creation/postscript/)
 - [Πώς να μετατρέψετε PostScript σε PDF χρησιμοποιώντας το Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Πώς να σχεδιάσετε ορθογώνιο σε Java PostScript με Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

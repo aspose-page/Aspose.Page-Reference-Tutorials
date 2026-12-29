@@ -8,10 +8,6 @@ url: /th/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอฟเฟกต์ความโปร่งใส
 
 ## Introduction
@@ -82,10 +78,3 @@ A: เยี่ยมชมเอกสาร Aspose.Page และอ้าง�
 **อัปเดตล่าสุด:** 2026-03-24  
 **ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

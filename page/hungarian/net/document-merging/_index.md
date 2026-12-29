@@ -60,10 +60,6 @@ url: /hu/net/document-merging/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok egyesítése
 
 **Aspose.Page for .NET** egy .NET könyvtár, amely natív támogatást nyújt az XPS és PDF formátumokhoz, lehetővé téve a magas hűségű dokumentumkonverziót és egyesítést.  
@@ -169,15 +165,8 @@ A: Az Aspose ingyenes próba verziót kínál értékeléshez, valamint különf
 **Tesztelve a következővel:** Aspose.Page 24.12 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [XPS dokumentumok PDF‑be egyesítése az Aspose.Page for .NET‑el](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [XPS dokumentum létrehozása az Aspose.Page for .NET‑el](/page/net/document-creation/create-xps-document/)
 - [XPS dokumentum módosítása az Aspose.Page for .NET‑el](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

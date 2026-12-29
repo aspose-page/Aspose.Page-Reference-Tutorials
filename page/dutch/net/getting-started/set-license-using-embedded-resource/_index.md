@@ -10,10 +10,6 @@ url: /nl/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe licentie instellen met een ingebedde bron met Aspose.Page voor .NET
 
 ## Introductie
@@ -155,10 +151,3 @@ A: Het licentiebestand is meestal een paar kilobytes, dus de impact op de assemb
 **Laatst bijgewerkt:** 2026-02-23  
 **Getest met:** Aspose.Page 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

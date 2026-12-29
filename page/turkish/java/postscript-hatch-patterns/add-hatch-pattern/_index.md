@@ -48,10 +48,6 @@ url: /tr/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript'te tarama deseni nasıl eklenir
 
 ## Giriş
@@ -212,11 +208,3 @@ C: Çıktı akışının yazılabilir bir dizine işaret ettiğini ve `document.
 - [PostScript'te Doku Deseni Oluşturma – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Java PostScript'te Gradient Ekleme: Diyagonal Gradient – Aspose.Page Java kullanarak](/page/java/postscript-gradient-addition/diagonal/)
 - [Aspose.Page Java API kullanarak PostScript'i PDF'ye Dönüştürme](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

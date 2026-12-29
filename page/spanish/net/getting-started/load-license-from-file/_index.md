@@ -10,10 +10,6 @@ url: /es/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar una licencia desde un archivo con Aspose.Page para .NET
 
 ## Introducción
@@ -130,10 +126,3 @@ Ahora dominas **cómo cargar archivos de licencia** para Aspose.Page en C#. Al e
 **Last Updated:** 2026-01-28  
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

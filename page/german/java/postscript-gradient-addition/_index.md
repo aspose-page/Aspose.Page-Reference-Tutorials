@@ -10,11 +10,6 @@ url: /de/java/postscript-gradient-addition/
 weight: 25
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man radialen Farbverlauf erstellt – Gradient hinzufügen in PostScript
 
 ## Einführung
@@ -114,10 +109,3 @@ A: Aspose bietet unbefristete und Abonnement‑Lizenzen an; eine kostenlose Eval
 **Zuletzt aktualisiert:** 2026-02-10  
 **Getestet mit:** Aspose.Page for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

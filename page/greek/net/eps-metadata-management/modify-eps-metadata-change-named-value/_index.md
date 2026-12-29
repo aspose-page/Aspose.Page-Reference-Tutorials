@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/eps-metadata-management/modify-eps-metadata-change-named-value/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλάξτε την ονομαστική τιμή με το Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -106,9 +102,3 @@ A1: Ναι, το Aspose.Page υποστηρίζει διάφορες μορφέ�
 ### Ε5: Ποιες επιλογές υποστήριξης είναι διαθέσιμες για το Aspose.Page για χρήστες .NET;
 
  A5: Επισκεφθείτε το φόρουμ της κοινότητας[εδώ](https://forum.aspose.com/c/page/39) για υποστήριξη και συζητήσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

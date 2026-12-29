@@ -76,10 +76,6 @@ url: /hi/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हैच पैटर्न - पोस्टस्क्रिप्ट
 
 ## परिचय
@@ -167,11 +163,3 @@ Aspose.Page का उपयोग करके जावा पोस्टस�
 - [जावा में PostScript फ़ाइलें जेनरेट करें – Aspose.Page के साथ जावा दस्तावेज़ निर्माण](/page/java/document-creation/)
 - [जावा पोस्टस्क्रिप्ट में Aspose.Page के साथ हैच पैटर्न कैसे जोड़ें](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Aspose.Page for Java के साथ PostScript में टेक्सचर पैटर्न बनाएं](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

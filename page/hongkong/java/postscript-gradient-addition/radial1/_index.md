@@ -78,10 +78,6 @@ url: /zh-hant/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java PostScript 中使用 Aspose.Page 建立徑向漸層
 
 ## 介紹
@@ -236,10 +232,3 @@ A: 加入 Aspose.Page 社群論壇： [forum.aspose.com/c/page/39](https://forum
 - [使用漸層填充形狀：Java PostScript 徑向範例](/page/java/postscript-gradient-addition/radial2/)
 - [在 Java 中建立 PostScript 漸層 – 新增垂直漸層](/page/java/postscript-gradient-addition/vertical/)
 - [Aspose.Page 透明度教學 – 在 Java PostScript 中加入透明度](/page/java/postscript-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

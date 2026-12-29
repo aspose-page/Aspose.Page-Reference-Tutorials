@@ -46,10 +46,6 @@ url: /vi/net/document-conversion/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PostScript sang PDF với Aspose.Page – Hướng dẫn
 
 ## Giới thiệu
@@ -129,15 +125,8 @@ Biến XPS sang PDF trong .NET một cách dễ dàng với Aspose.Page. Tải t
 **Kiểm tra với:** Aspose.Page 24.11 for .NET  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo tài liệu PostScript với Aspose.Page cho .NET](/page/net/document-creation/create-postscript-document/)
 - [Tạo PDF PostScript – Gộp tài liệu PostScript thành PDF với Aspose.Page cho .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Chuyển đổi XPS sang PDF với Aspose.Page cho .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

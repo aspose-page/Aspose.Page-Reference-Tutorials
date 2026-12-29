@@ -9,10 +9,6 @@ url: /id/net/text-manipulation/add-text-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengisi Teks dalam Dokumen PostScript (PS) dengan Aspose.Page
 
 ## Pendahuluan
@@ -159,13 +155,6 @@ J: Tentu—cukup ubah nilai numerik X/Y dalam pemanggilan `FillText` atau `Outli
 
 **T: Di mana saya dapat mencari bantuan untuk pertanyaan terkait Aspose.Page?**  
 J: Kunjungi [Aspose.Page Forum](https://forum.aspose.com/c/page/39) untuk terhubung dengan komunitas dan mendapatkan bantuan ahli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

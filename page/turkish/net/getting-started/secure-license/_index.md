@@ -10,18 +10,6 @@ url: /tr/net/getting-started/secure-license/
 weight: 13
 ---
 
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Lisansını .NET için Güvence Altına Alın
 
 ## Giriş
@@ -131,13 +119,6 @@ C: Evet, geçici lisans sınırlı bir süre için geçerlidir ve genellikle kı
 
 **S: Lisansımı başka bir makineye aktarabilir miyim?**  
 C: Evet, lisansınızı gerektiği gibi başka bir makineye aktarabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -68,10 +68,6 @@ url: /ja/java/postscript-image-manipulation/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png を PostScript に変換 – Java で画像をすばやく追加
 
 ## はじめに
@@ -180,11 +176,3 @@ A: 出力サイズは画像の解像度と圧縮方式に依存します。挿�
 - [Aspose.Page Java API を使用した PS から PNG への変換](/page/java/postscript-conversion/to-image/)
 - [Aspose.Page Java API を使用した PostScript から PDF への変換方法](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page を使用した Java PostScript で Unicode テキストを追加する方法](/page/java/postscript-text-manipulation/add-text-unicode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

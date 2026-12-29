@@ -76,10 +76,6 @@ url: /id/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pola Hatch - PostScript
 
 ## Pendahuluan
@@ -167,11 +163,3 @@ A: Anda dapat merender dokumen ke PDF atau format gambar terlebih dahulu; tampil
 - [Buat File PostScript di Java – Pembuatan Dokumen Java dengan Aspose.Page](/page/java/document-creation/)
 - [Cara Menambahkan Pola Hatch di Java PostScript dengan Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Buat Pola Tekstur di PostScript dengan Aspose.Page untuk Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

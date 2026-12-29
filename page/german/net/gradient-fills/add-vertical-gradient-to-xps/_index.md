@@ -10,12 +10,6 @@ url: /de/net/gradient-fills/add-vertical-gradient-to-xps/
 weight: 15
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vertikalen Farbverlauf zu XPS mit Aspose.Page für .NET hinzufügen
 
 ## Einführung
@@ -152,10 +146,3 @@ Sie wissen jetzt, wie Sie mit Aspose.Page für .NET **ein XPS-Dokument erstellen
 **Zuletzt aktualisiert:** 2026-02-25  
 **Getestet mit:** Aspose.Page für .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند XPS باستخدام .NET وإضافة نص باستخدام Aspose.Page
 
 ## الإجابات السريعة
@@ -131,13 +127,6 @@ doc.Save(dataDir + "AddText_out.xps");
 **ج:** يمكنك تطبيق مصفوفة تحويل على كائن `XpsGlyphs` لتدوير أو إمالة النص.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **آخر تحديث:** 2026-03-21  
 **تم الاختبار مع:** Aspose.Page 24.11 لـ .NET  

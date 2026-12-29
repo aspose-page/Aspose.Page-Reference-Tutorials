@@ -68,10 +68,6 @@ url: /th/java/postscript-image-manipulation/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง png เป็น postscript – เพิ่มรูปภาพใน Java อย่างรวดเร็ว
 
 ## บทนำ
@@ -181,11 +177,3 @@ A: ขนาดไฟล์ PostScript ที่ได้ขึ้นอยู�
 - [แปลง PS เป็น PNG ด้วย Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
 - [วิธีแปลง PostScript เป็น PDF ด้วย Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [วิธีเพิ่มข้อความ Unicode ใน Java PostScript ด้วย Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

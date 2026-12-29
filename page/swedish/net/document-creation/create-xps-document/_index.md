@@ -46,10 +46,6 @@ url: /sv/net/document-creation/create-xps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page create xps – Skapa XPS-dokument med Aspose.Page för .NET
 
 ## Introduktion
@@ -190,11 +186,3 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **aspose.page create 
 - [Lägg till text i XPS-dokument med Aspose.Page för .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Lägg till bild i XPS-dokument med Aspose.Page för .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Lägg till rektangel i XPS-dokument med Aspose.Page för .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

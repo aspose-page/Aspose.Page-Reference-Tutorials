@@ -10,10 +10,6 @@ url: /pl/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać tekst w PostScript przy użyciu Aspose.Page dla Javy
 
 ## Wprowadzenie
@@ -85,10 +81,3 @@ A: Wczytuj czcionki raz, ponownie używaj obiektów `TextState` i unikaj tworzen
 **Ostatnia aktualizacja:** 2025-12-12  
 **Testowano z:** Aspose.Page for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

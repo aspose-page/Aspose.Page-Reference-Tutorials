@@ -58,10 +58,6 @@ url: /hu/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk java oldalvágási útmutatót az Aspose.Page segítségével
 
 ## Bevezetés
@@ -161,11 +157,3 @@ A: Az Aspose.Page for Java támogatja a Java 8 és újabb futtatókörnyezetek
 - [Hogyan méretezzünk téglalapot az Aspose.Page for Java segítségével](/page/java/page-manipulation/transformations/)
 - [Hogyan konvertáljunk PostScript-et PDF-re az Aspose.Page Java API használatával](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java útmutató – egyéni oldalméret beállítása PostScript-ben oldalak hozzáadása közben](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

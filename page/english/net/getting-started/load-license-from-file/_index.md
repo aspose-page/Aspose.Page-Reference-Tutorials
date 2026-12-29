@@ -8,10 +8,6 @@ url: /net/getting-started/load-license-from-file/
 date: 2026-01-28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Load License from File with Aspose.Page for .NET
 
 ## Introduction
@@ -130,10 +126,3 @@ You’ve now mastered **how to load license** files for Aspose.Page in C#. By se
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

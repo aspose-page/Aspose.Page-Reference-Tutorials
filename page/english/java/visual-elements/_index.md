@@ -8,10 +8,6 @@ url: /java/visual-elements/
 date: 2026-03-05
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Grid in Java with Visual Brush
 
 ## Introduction
@@ -105,10 +101,3 @@ A: Yes. Set the brush’s opacity or the line’s stroke opacity to achieve semi
 **Last Updated:** 2026-03-05  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /hi/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript में हैच पैटर्न कैसे जोड़ें
 
 ## परिचय
@@ -211,11 +207,3 @@ A: सुनिश्चित करें कि आउटपुट स्ट�
 - [PostScript में टेक्सचर पैटर्न बनाएं – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [कैसे जोड़ें ग्रेडिएंट: Java PostScript में डायगोनल ग्रेडिएंट Aspose.Page Java का उपयोग करके](/page/java/postscript-gradient-addition/diagonal/)
 - [Aspose.Page Java API का उपयोग करके PostScript को PDF में कैसे बदलें](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

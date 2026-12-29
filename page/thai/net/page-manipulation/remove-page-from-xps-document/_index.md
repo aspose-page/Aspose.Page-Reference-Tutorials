@@ -9,10 +9,6 @@ url: /th/net/page-manipulation/remove-page-from-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบหน้าออกจากเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -132,10 +128,3 @@ A6: เมธอด `RemovePageAt` จะรักษาเมตาดาต้
 **อัปเดตล่าสุด:** 2026-03-19  
 **ทดสอบด้วย:** Aspose.Page 24.12 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

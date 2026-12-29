@@ -11,11 +11,6 @@ url: /es/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un espacio de nombres XMP en archivos EPS usando Aspose.Page – Tutorial de Java
 
 Si necesita modificar o enriquecer los metadatos de archivos EPS, este tutorial **cómo agregar xmp** le muestra exactamente cómo agregar un espacio de nombres XMP usando Java y Aspose.Page. Al final de la guía tendrá un patrón reutilizable para inyectar metadatos personalizados en cualquier documento EPS.
@@ -156,10 +151,3 @@ Sí, puede participar con la comunidad en el [foro de Aspose.Page](https://forum
 **Última actualización:** 2026-03-08  
 **Probado con:** Aspose.Page for Java 24.10 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

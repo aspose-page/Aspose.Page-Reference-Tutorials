@@ -12,10 +12,6 @@ url: /ja/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grid Visual Brush (.NET) を使用して透明な矩形を追加する
 
 ## はじめに
@@ -176,10 +172,3 @@ A: 包括的なドキュメントは [here](https://reference.aspose.com/page/ne
 **最終更新日:** 2026-04-03  
 **テスト環境:** Aspose.Page 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

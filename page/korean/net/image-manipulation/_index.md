@@ -9,10 +9,6 @@ url: /ko/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET으로 EPS 이미지 자르기
 
 ## 소개
@@ -78,10 +74,3 @@ A: 예, 디렉터리를 순회하면서 각 EPS를 Aspose.Page로 로드하고 �
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Page for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

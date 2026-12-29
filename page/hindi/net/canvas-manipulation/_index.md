@@ -44,10 +44,6 @@ url: /hi/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PS को क्लिप करने और XPS को ट्रांसफ़ॉर्म करने का तरीका – कैनवास मैनिपुलेशन
 
 ## परिचय
@@ -145,15 +141,8 @@ A: बड़े PS/XPS फ़ाइलों के लिए पेज‑बा
 **परीक्षित संस्करण:** Aspose.Page for .NET 24.11  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Page for .NET के साथ XPS क्लिप करना](/page/net/canvas-manipulation/clippingxps/)
 - [Aspose.Page ट्रांसफ़ॉर्मेशन के साथ PostScript फ़ाइल सेव करना (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Aspose.Page for .NET के साथ XPS ट्रांसफ़ॉर्म करना](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

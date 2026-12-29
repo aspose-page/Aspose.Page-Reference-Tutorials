@@ -20,10 +20,6 @@ url: /ar/net/eps-metadata-management/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspas e.page eps metadata – إدارة بيانات تعريف EPS
 
 ## مقدمة
@@ -98,14 +94,8 @@ weight: 36
 **تم الاختبار مع:** Aspose.Page 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إضافة بيانات تعريف إلى مستند EPS باستخدام Aspose.Page for .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [استخراج بيانات تعريف من مستند EPS باستخدام Aspose.Page for .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [إضافة خصائص بسيطة باستخدام Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

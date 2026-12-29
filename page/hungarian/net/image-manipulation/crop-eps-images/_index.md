@@ -10,10 +10,6 @@ url: /hu/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vágjunk le EPS képeket az Aspose.Page for .NET segítségével
 
 ## Introduction
@@ -153,10 +149,3 @@ A dokumentációt megtalálod **itt**[https://reference.aspose.com/page/net/](ht
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/java/postscript-transparency/add-transparent-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 배경 색상 설정 Java: 투명 이미지 추가하기 PS
 
 ## 소개
@@ -138,10 +134,3 @@ A: 자세한 정보를 원한다면 포괄적인 [문서](https://reference.aspo
 **마지막 업데이트:** 2026-03-05  
 **테스트 환경:** Aspose.Page for Java 24.11 (최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

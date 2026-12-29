@@ -9,10 +9,6 @@ url: /pt/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento XPS .NET e adicionar texto com Aspose.Page
 
 No desenvolvimento moderno em .NET, a capacidade de **criar documento XPS .NET** programaticamente é uma habilidade valiosa, especialmente quando você precisa gerar relatórios imprimíveis, faturas ou gráficos personalizados. Este tutorial orienta você a usar o Aspose.Page para **aspose.page add text** a um documento XPS, oferecendo controle total sobre layout e estilo — tudo a partir da sua aplicação .NET.
@@ -133,13 +129,6 @@ R: Sim, basta chamar `doc.AddGlyphs` várias vezes com coordenadas diferentes.
 R: Você pode aplicar uma matriz de transformação ao objeto `XpsGlyphs` para girar ou inclinar o texto.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Última atualização:** 2026-03-21  
 **Testado com:** Aspose.Page 24.11 para .NET  

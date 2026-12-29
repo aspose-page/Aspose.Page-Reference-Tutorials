@@ -9,10 +9,6 @@ url: /vi/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Lưới trong Java bằng Visual Brush
 
 ## Giới thiệu
@@ -77,13 +73,6 @@ Cuối cùng, lưu tài liệu ở định dạng mong muốn (ví dụ: PDF). L
 ## Thành phần trực quan - Hướng dẫn Java
 ### [Thêm Lưới bằng Visual Brush trong Java](./add-grid/)
 Nâng cao hình ảnh tài liệu Java với Aspose.Page! Học cách thêm lưới bằng Visual Brush từng bước. Nâng tầm ứng dụng của bạn một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Câu hỏi thường gặp
 

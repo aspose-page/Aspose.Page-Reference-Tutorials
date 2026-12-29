@@ -40,10 +40,6 @@ url: /zh-hant/net/document-merging/merge-xps-documents-into-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 將 XPS 轉換為 PDF
 
 ## 簡介
@@ -212,14 +208,7 @@ A: 在能檢查物件類型的檢視器（例如 Adobe Acrobat）中開啟產生
 **測試版本：** Aspose.Page 23.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Page for .NET 建立 XPS 文件](/page/net/document-creation/create-xps-document/)
 - [使用 Aspose.Page for .NET 修改 XPS 文件](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/manipulation-eps/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page 重新調整 EPS 大小 – Java EPS 操作
 
 在現代 Java 應用程式中，**resize EPS using Aspose.Page** 是一項強大的即時向量圖形處理技術。無論您是在建構報表引擎、列印前處理管線，或是自訂圖形編輯器，能在 JVM 內直接調整 EPS 檔案即可節省時間並減少外部相依。本教學將帶您逐步了解關鍵步驟——裁切、重新調整大小與儲存——讓您能自信且高效地實作 EPS 操作。
@@ -101,10 +97,3 @@ weight: 24
 **Last Updated:** 2026-02-05  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
