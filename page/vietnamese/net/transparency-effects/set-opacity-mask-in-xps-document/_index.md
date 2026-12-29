@@ -125,12 +125,10 @@ A4: Có, bạn có thể xếp lớp nhiều mặt nạ độ trong suốt để
 
 A5: Aspose.Page chủ yếu tập trung vào tài liệu XPS, nhưng Aspose cung cấp một loạt sản phẩm để xử lý các định dạng khác nhau.
 
-**Câu hỏi bổ sung**
-
-**Q: Làm thế nào để kết hợp hai mặt nạ khác nhau trên cùng một hình dạng?**  
+### Q6: Làm thế nào để kết hợp hai mặt nạ khác nhau trên cùng một hình dạng?
 A: Tạo hai đối tượng `XpsImageBrush` (hoặc brush gradient), gán một vào `OpacityMask`, sau đó bọc hình dạng trong một `XpsCanvas` và áp dụng mặt nạ thứ hai cho chính canvas.
 
-**Q: API có hỗ trợ thay đổi độ trong suốt theo thời gian không?**  
+### Q7: API có hỗ trợ thay đổi độ trong suốt theo thời gian không?
 A: Mặc dù XPS không hỗ trợ hoạt ảnh, bạn có thể tạo một loạt các trang XPS với độ trong suốt mặt nạ thay đổi để mô phỏng hoạt ảnh.
 
 ---

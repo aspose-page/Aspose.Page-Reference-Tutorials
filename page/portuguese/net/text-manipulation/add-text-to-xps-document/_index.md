@@ -120,12 +120,10 @@ R4: Visite o [fórum do Aspose.Page](https://forum.aspose.com/c/page/39) para co
 
 R5: Certamente! Você pode obter uma avaliação gratuita [aqui](https://releases.aspose.com/).
 
-**Perguntas e respostas adicionais**
-
-**P: Posso adicionar vários blocos de texto na mesma página?**  
+### Q6: Posso adicionar vários blocos de texto na mesma página?
 R: Sim, basta chamar `doc.AddGlyphs` várias vezes com coordenadas diferentes.
 
-**P: O Aspose.Page permite rotação de texto?**  
+### Q7: O Aspose.Page permite rotação de texto?
 R: Você pode aplicar uma matriz de transformação ao objeto `XpsGlyphs` para girar ou inclinar o texto.
 
 ---

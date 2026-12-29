@@ -113,13 +113,13 @@ Ja, je kunt de gratis proefversie [hier](https://releases.aspose.com/) benaderen
 ### Hoe verkrijg ik een tijdelijke licentie voor Aspose.Page?
 Verkrijg een tijdelijke licentie [hier](https://purchase.aspose.com/temporary-license/).
 
-**V: Kan ik afbeeldingen samen met de tekst insluiten?**  
+### Kan ik afbeeldingen samen met de tekst insluiten?
 **A:** Ja – gebruik `XpsImage`‑objecten naast glyphs om rijke lay-outs te creëren.
 
-**V: Ondersteunt Aspose.Page Unicode‑tekens?**  
+### Ondersteunt Aspose.Page Unicode‑tekens?
 **A:** Het ondersteunt Unicode volledig, zodat je tekst in elke taal kunt toevoegen.
 
-**V: Welke versie van Aspose.Page is gebruikt voor testen?**  
+### Welke versie van Aspose.Page is gebruikt voor testen?
 **A:** De code is getest met Aspose.Page 23.12 voor Java.
 
 ---

@@ -120,12 +120,10 @@ A4: [Aspose.Page forum](https://forum.aspose.com/c/page/39)에서 커뮤니티�
 
 A5: 네, 무료 체험판은 [here](https://releases.aspose.com/)에서 다운로드할 수 있습니다.
 
-**추가 Q&A**
-
-**Q: 같은 페이지에 여러 텍스트 블록을 추가할 수 있나요?**  
+### Q6: 같은 페이지에 여러 텍스트 블록을 추가할 수 있나요?
 A: 예, 서로 다른 좌표를 사용해 `doc.AddGlyphs`를 여러 번 호출하면 됩니다.
 
-**Q: Aspose.Page에서 텍스트 회전이 가능한가요?**  
+### Q7: Aspose.Page에서 텍스트 회전이 가능한가요?
 A: `XpsGlyphs` 객체에 변환 행렬을 적용하면 텍스트를 회전하거나 기울일 수 있습니다.
 
 ---

@@ -111,13 +111,13 @@ Ya, Anda dapat mengakses percobaan gratis [di sini](https://releases.aspose.com/
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Page?
 Dapatkan lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
 
-**Q: Bisakah saya menyematkan gambar bersama teks?**  
+### Bisakah saya menyematkan gambar bersama teks?
 **A:** Ya – gunakan objek `XpsImage` bersama glyph untuk membuat tata letak yang kaya.
 
-**Q: Apakah Aspose.Page mendukung karakter Unicode?**  
+### Apakah Aspose.Page mendukung karakter Unicode?
 **A:** Ia sepenuhnya mendukung Unicode, memungkinkan Anda menambahkan teks dalam bahasa apa pun.
 
-**Q: Versi Aspose.Page apa yang digunakan untuk pengujian?**  
+### Versi Aspose.Page apa yang digunakan untuk pengujian?
 **A:** Kode ini diuji dengan Aspose.Page 23.12 untuk Java.
 
 ---

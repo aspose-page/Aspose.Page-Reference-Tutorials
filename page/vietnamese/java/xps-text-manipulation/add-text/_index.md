@@ -110,13 +110,13 @@ Có, bạn có thể truy cập bản dùng thử miễn phí [here](https://rel
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Page?
 Nhận giấy phép tạm thời [here](https://purchase.aspose.com/temporary-license/).
 
-**Q: Tôi có thể nhúng hình ảnh cùng với văn bản không?**  
+### Tôi có thể nhúng hình ảnh cùng với văn bản không?
 **A:** Có – sử dụng các đối tượng `XpsImage` cùng với glyphs để tạo bố cục phong phú.
 
-**Q: Aspose.Page có hỗ trợ ký tự Unicode không?**  
+### Aspose.Page có hỗ trợ ký tự Unicode không?
 **A:** Nó hoàn toàn hỗ trợ Unicode, cho phép bạn thêm văn bản bằng bất kỳ ngôn ngữ nào.
 
-**Q: Phiên bản Aspose.Page nào đã được sử dụng để kiểm tra?**  
+### Phiên bản Aspose.Page nào đã được sử dụng để kiểm tra?
 **A:** Mã đã được kiểm tra với Aspose.Page 23.12 cho Java.
 
 ---

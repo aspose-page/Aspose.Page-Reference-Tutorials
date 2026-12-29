@@ -125,12 +125,10 @@ Enfin, enregistrez le document XPS modifié avec le masque d'opacité appliqué.
 
 **R5** : Aspose.Page se concentre principalement sur les documents XPS, mais Aspose propose une gamme de produits pour la gestion de différents formats.
 
-**Questions supplémentaires**
-
-**Q : Comment combiner deux masques différents sur la même forme ?**  
+### Q6: Comment combiner deux masques différents sur la même forme ?
 **R :** Créez deux objets `XpsImageBrush` (ou pinceau de dégradé), assignez‑en un à `OpacityMask`, puis encapsulez la forme dans un `XpsCanvas` et appliquez le second masque au canvas lui‑même.
 
-**Q : L'API prend‑elle en charge les changements d'opacité animés ?**  
+### Q7: L'API prend‑elle en charge les changements d'opacité animés ?
 **R :** Bien que XPS ne supporte pas l'animation, vous pouvez générer une série de pages XPS avec des opacités de masque variables pour simuler une animation.
 
 ---

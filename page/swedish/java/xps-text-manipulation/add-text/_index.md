@@ -112,14 +112,14 @@ Ja, du kan komma åt den gratis provversionen [here](https://releases.aspose.com
 ### Hur får jag en tillfällig licens för Aspose.Page?
 Skaffa en tillfällig licens [here](https://purchase.aspose.com/temporary-license/).
 
-**Q: Kan jag bädda in bilder tillsammans med texten?**  
-A: Ja – använd `XpsImage`-objekt tillsammans med glyfer för att skapa rika layouter.
+### Kan jag bädda in bilder tillsammans med texten?
+Ja – använd `XpsImage`-objekt tillsammans med glyfer för att skapa rika layouter.
 
-**Q: Stöder Aspose.Page Unicode-tecken?**  
-A: Det stöder Unicode fullt ut, vilket gör att du kan lägga till text på vilket språk som helst.
+### Stöder Aspose.Page Unicode-tecken?
+Det stöder Unicode fullt ut, vilket gör att du kan lägga till text på vilket språk som helst.
 
-**Q: Vilken version av Aspose.Page användes för testning?**  
-A: Koden testades med Aspose.Page 23.12 för Java.
+### Vilken version av Aspose.Page användes för testning?
+Koden testades med Aspose.Page 23.12 för Java.
 
 ---
 

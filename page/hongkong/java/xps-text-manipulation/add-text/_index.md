@@ -112,14 +112,14 @@ doc.save(dataDir + "AddText_out.xps");
 ### 我該如何取得 Aspose.Page 的臨時授權？
 請於此取得臨時授權 [here](https://purchase.aspose.com/temporary-license/)。
 
-**Q: 我可以將圖片與文字一起嵌入嗎？**  
-A: 可以——使用 `XpsImage` 物件與字形一起建立豐富的版面配置。
+### 我可以將圖片與文字一起嵌入嗎？
+可以——使用 `XpsImage` 物件與字形一起建立豐富的版面配置。
 
-**Q: Aspose.Page 支援 Unicode 字元嗎？**  
-A: 完全支援 Unicode，讓您能以任何語言加入文字。
+### Aspose.Page 支援 Unicode 字元嗎？
+完全支援 Unicode，讓您能以任何語言加入文字。
 
-**Q: 測試使用的 Aspose.Page 版本為何？**  
-A: 程式碼已在 Aspose.Page 23.12 for Java 上測試。
+### 測試使用的 Aspose.Page 版本為何？
+程式碼已在 Aspose.Page 23.12 for Java 上測試。
 
 ---
 

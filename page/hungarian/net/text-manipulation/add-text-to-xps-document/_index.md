@@ -119,12 +119,10 @@ A4: Látogassa meg az [Aspose.Page fórumot](https://forum.aspose.com/c/page/39)
 
 A5: Természetesen! Ingyenes próbaverziót szerezhet [itt](https://releases.aspose.com/).
 
-**További kérdések és válaszok**
-
-**Q: Hozzáadhatok több szövegdobozt ugyanarra az oldalra?**  
+### Q6: Hozzáadhatok több szövegdobozt ugyanarra az oldalra?
 A: Igen, egyszerűen hívja meg a `doc.AddGlyphs`-t többször különböző koordinátákkal.
 
-**Q: Az Aspose.Page lehetővé teszi a szöveg forgatását?**  
+### Q7: Az Aspose.Page lehetővé teszi a szöveg forgatását?
 A: Alkalmazhat egy transzformációs mátrixot az `XpsGlyphs` objektumra a szöveg forgatásához vagy ferde elhelyezéséhez.
 
 ---

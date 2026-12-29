@@ -123,12 +123,10 @@ A4: Yes, you can layer multiple opacity masks to create intricate transparency e
 
 A5: Aspose.Page primarily focuses on XPS documents, but Aspose provides a range of products for handling different formats.
 
-**Additional Questions**
-
-**Q: How do I combine two different masks on the same shape?**  
+### Q6: How do I combine two different masks on the same shape?
 A: Create two `XpsImageBrush` (or gradient brush) objects, assign one to `OpacityMask`, then wrap the shape in a `XpsCanvas` and apply the second mask to the canvas itself.
 
-**Q: Does the API support animated opacity changes?**  
+### Q7: Does the API support animated opacity changes?
 A: While XPS itself does not support animation, you can generate a series of XPS pages with varying mask opacity to simulate animation.
 
 ---

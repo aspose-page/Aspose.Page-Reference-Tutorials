@@ -112,14 +112,14 @@ doc.save(dataDir + "AddText_out.xps");
 ### Aspose.Page の一時ライセンスはどのように取得しますか？
 一時ライセンスは [here](https://purchase.aspose.com/temporary-license/) で取得できます。
 
-**Q: テキストと一緒に画像を埋め込めますか？**  
-A: はい – `XpsImage` オブジェクトをグリフと併用してリッチなレイアウトを作成できます。
+### テキストと一緒に画像を埋め込めますか？
+はい – `XpsImage` オブジェクトをグリフと併用してリッチなレイアウトを作成できます。
 
-**Q: Aspose.Page は Unicode 文字をサポートしていますか？**  
-A: 完全に Unicode をサポートしており、任意の言語のテキストを追加できます。
+### Aspose.Page は Unicode 文字をサポートしていますか？
+完全に Unicode をサポートしており、任意の言語のテキストを追加できます。
 
-**Q: テストに使用された Aspose.Page のバージョンは？**  
-A: コードは Aspose.Page 23.12 for Java でテストされています。
+### テストに使用された Aspose.Page のバージョンは？
+コードは Aspose.Page 23.12 for Java でテストされています。
 
 ---
 

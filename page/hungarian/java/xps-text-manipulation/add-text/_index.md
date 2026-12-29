@@ -113,13 +113,13 @@ Igen, elérhető ingyenes próba [here](https://releases.aspose.com/).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Page‑hez?
 Ideiglenes licencet szerezhet [here](https://purchase.aspose.com/temporary-license/).
 
-**Q: Beágyazhatok képeket a szöveggel együtt?**  
+### Beágyazhatok képeket a szöveggel együtt?
 **A:** Igen – használja a `XpsImage` objektumokat a glifek mellett, hogy gazdag elrendezéseket hozzon létre.
 
-**Q: Támogatja az Aspose.Page a Unicode karaktereket?**  
+### Támogatja az Aspose.Page a Unicode karaktereket?
 **A:** Teljes mértékben támogatja a Unicode‑ot, lehetővé téve a szöveg hozzáadását bármely nyelven.
 
-**Q: Melyik Aspose.Page verziót használták a teszteléshez?**  
+### Melyik Aspose.Page verziót használták a teszteléshez?
 **A:** A kódot az Aspose.Page 23.12 for Java verzióval tesztelték.
 
 ---

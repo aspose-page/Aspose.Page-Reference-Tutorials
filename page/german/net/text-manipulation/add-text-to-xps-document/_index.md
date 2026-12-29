@@ -121,12 +121,10 @@ A4: Besuchen Sie das [Aspose.Page‑Forum](https://forum.aspose.com/c/page/39), 
 
 A5: Natürlich! Sie können eine kostenlose Testversion [hier](https://releases.aspose.com/) erhalten.
 
-**Additional Q&A**
-
-**Q: Kann ich mehrere Textblöcke auf derselben Seite hinzufügen?**  
+### Q6: Kann ich mehrere Textblöcke auf derselben Seite hinzufügen?
 A: Ja, rufen Sie einfach `doc.AddGlyphs` mehrmals mit unterschiedlichen Koordinaten auf.
 
-**Q: Unterstützt Aspose.Page Textrotation?**  
+### Q7: Unterstützt Aspose.Page Textrotation?
 A: Sie können eine Transformationsmatrix auf das `XpsGlyphs`‑Objekt anwenden, um den Text zu drehen oder zu kippen.
 
 ---

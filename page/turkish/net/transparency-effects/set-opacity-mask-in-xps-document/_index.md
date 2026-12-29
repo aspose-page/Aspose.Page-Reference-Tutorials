@@ -118,12 +118,10 @@ A4: Evet, karmaşık şeffaflık efektleri oluşturmak için birden çok opaklı
 ### S5: Aspose.Page diğer belge formatlarıyla uyumlu mu?
 A5: Aspose.Page öncelikle XPS belgelerine odaklanır, ancak Aspose farklı formatları işlemek için çeşitli ürünler sunar.
 
-**Ek Sorular**
-
-**S: Aynı şekle iki farklı maskeyi nasıl birleştiririm?**  
+### Q6: Aynı şekle iki farklı maskeyi nasıl birleştiririm?
 C: İki `XpsImageBrush` (veya degrade fırça) nesnesi oluşturun, birini `OpacityMask`'e atayın, ardından şekli bir `XpsCanvas` içine sarın ve ikinci maskeyi doğrudan canvas'a uygulayın.
 
-**S: API animasyonlu opaklık değişikliklerini destekliyor mu?**  
+### Q7: API animasyonlu opaklık değişikliklerini destekliyor mu?
 C: XPS kendisi animasyonu desteklemez, ancak farklı maske opaklıklarıyla bir dizi XPS sayfası oluşturarak animasyonu taklit edebilirsiniz.
 
 ---

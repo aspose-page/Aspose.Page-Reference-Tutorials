@@ -119,12 +119,10 @@ A4：访问 [Aspose.Page 论坛](https://forum.aspose.com/c/page/39) 与社区�
 
 A5：当然！你可以在 [此处](https://releases.aspose.com/) 获取免费试用。
 
-**其他问答**
-
-**问：我可以在同一页上添加多个文本块吗？**  
+### Q6: 我可以在同一页上添加多个文本块吗？
 答：可以，只需对不同坐标多次调用 `doc.AddGlyphs` 即可。
 
-**问：Aspose.Page 支持文本旋转吗？**  
+### Q7: Aspose.Page 支持文本旋转吗？
 答：可以对 `XpsGlyphs` 对象应用变换矩阵，实现旋转或倾斜效果。
 
 ---

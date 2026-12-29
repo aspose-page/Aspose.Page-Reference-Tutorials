@@ -120,12 +120,10 @@ A4: Bezoek het [Aspose.Page forum](https://forum.aspose.com/c/page/39) om contac
 
 A5: Zeker! Je kunt een gratis proefversie krijgen [hier](https://releases.aspose.com/).
 
-**Additional Q&A**
-
-**Q: Kan ik meerdere tekstblokken op dezelfde pagina toevoegen?**  
+### Q6: Kan ik meerdere tekstblokken op dezelfde pagina toevoegen?
 A: Ja, roep simpelweg `doc.AddGlyphs` meerdere keren aan met verschillende coördinaten.
 
-**Q: Laat Aspose.Page tekstrotatie toe?**  
+### Q7: Laat Aspose.Page tekstrotatie toe?
 A: Je kunt een transformatie‑matrix toepassen op het `XpsGlyphs`‑object om de tekst te roteren of te scheefzetten.
 
 ---

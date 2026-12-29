@@ -120,12 +120,10 @@ A4: Odwiedź [forum Aspose.Page](https://forum.aspose.com/c/page/39), aby połą
 
 A5: Oczywiście! Bezpłatną wersję próbną możesz pobrać [tutaj](https://releases.aspose.com/).
 
-**Dodatkowe pytania i odpowiedzi**
-
-**P: Czy mogę dodać wiele bloków tekstu na tej samej stronie?**  
+### Q6: Czy mogę dodać wiele bloków tekstu na tej samej stronie?
 O: Tak, po prostu wywołaj `doc.AddGlyphs` wielokrotnie, podając różne współrzędne.
 
-**P: Czy Aspose.Page umożliwia obracanie tekstu?**  
+### Q7: Czy Aspose.Page umożliwia obracanie tekstu?
 O: Możesz zastosować macierz transformacji do obiektu `XpsGlyphs`, aby obrócić lub pochylić tekst.
 
 ---

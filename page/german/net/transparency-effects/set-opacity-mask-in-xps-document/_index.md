@@ -123,12 +123,10 @@ A4: Ja, Sie können mehrere Opazitätsmasken schichten, um komplexe Transparenze
 
 A5: Aspose.Page konzentriert sich hauptsächlich auf XPS‑Dokumente, aber Aspose bietet eine Reihe von Produkten zur Verarbeitung verschiedener Formate.
 
-**Zusätzliche Fragen**
-
-**Q: Wie kombiniere ich zwei verschiedene Masken auf derselben Form?**  
+### Q6: Wie kombiniere ich zwei verschiedene Masken auf derselben Form?
 A: Erstellen Sie zwei `XpsImageBrush`‑ (oder Farbverlauf‑)Objekte, weisen Sie eines `OpacityMask` zu und umschließen Sie die Form anschließend in einem `XpsCanvas`, dem Sie die zweite Maske zuweisen.
 
-**Q: Unterstützt die API animierte Transparenzänderungen?**  
+### Q7: Unterstützt die API animierte Transparenzänderungen?
 A: Obwohl XPS selbst keine Animation unterstützt, können Sie eine Reihe von XPS‑Seiten mit variierender Maskentransparenz erzeugen, um eine Animation zu simulieren.
 
 ---

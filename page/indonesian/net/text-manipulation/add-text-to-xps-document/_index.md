@@ -120,12 +120,10 @@ A4: Kunjungi [forum Aspose.Page](https://forum.aspose.com/c/page/39) untuk terhu
 
 A5: Tentu! Anda dapat mendapatkan percobaan gratis [di sini](https://releases.aspose.com/).
 
-**Pertanyaan Tambahan**
-
-**Q: Bisakah saya menambahkan beberapa blok teks pada halaman yang sama?**  
+### Q6: Bisakah saya menambahkan beberapa blok teks pada halaman yang sama?
 A: Ya, cukup panggil `doc.AddGlyphs` beberapa kali dengan koordinat yang berbeda.
 
-**Q: Apakah Aspose.Page memungkinkan rotasi teks?**  
+### Q7: Apakah Aspose.Page memungkinkan rotasi teks?
 A: Anda dapat menerapkan matriks transformasi ke objek `XpsGlyphs` untuk memutar atau memiringkan teks.
 
 ---

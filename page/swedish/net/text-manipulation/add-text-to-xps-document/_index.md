@@ -118,12 +118,10 @@ A4: Besök [Aspose.Page-forumet](https://forum.aspose.com/c/page/39) för att ko
 
 A5: Självklart! Du kan få en gratis provversion [här](https://releases.aspose.com/).
 
-**Ytterligare frågor & svar**
-
-**Q: Kan jag lägga till flera textblock på samma sida?**  
+### Q6: Kan jag lägga till flera textblock på samma sida?
 A: Ja, anropa helt enkelt `doc.AddGlyphs` flera gånger med olika koordinater.
 
-**Q: Tillåter Aspose.Page textrotation?**  
+### Q7: Tillåter Aspose.Page textrotation?
 A: Du kan applicera en transformationsmatris på `XpsGlyphs`‑objektet för att rotera eller skeva texten.
 
 ---

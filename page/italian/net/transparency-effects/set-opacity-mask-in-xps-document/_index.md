@@ -124,12 +124,10 @@ A4: Sì, puoi stratificare più maschere di opacità per creare effetti di trasp
 
 A5: Aspose.Page si concentra principalmente sui documenti XPS, ma Aspose offre una gamma di prodotti per la gestione di formati diversi.
 
-**Domande Aggiuntive**
-
-**Q: Come combino due maschere diverse sulla stessa forma?**  
+### Q6: Come combino due maschere diverse sulla stessa forma?
 A: Crea due oggetti `XpsImageBrush` (o pennelli a gradiente), assegna uno a `OpacityMask`, quindi avvolgi la forma in un `XpsCanvas` e applica la seconda maschera al canvas stesso.
 
-**Q: L'API supporta cambiamenti di opacità animati?**  
+### Q7: L'API supporta cambiamenti di opacità animati?
 A: Sebbene XPS non supporti l'animazione, è possibile generare una serie di pagine XPS con opacità della maschera variabile per simulare un'animazione.
 
 ---

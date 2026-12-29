@@ -120,12 +120,10 @@ A4: Toplulukla iletişime geçmek ve yardım almak için [Aspose.Page forumunu](
 
 A5: Elbette! Ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) edinebilirsiniz.
 
-**Ekstra Soru & Cevap**
-
-**S: Aynı sayfada birden fazla metin bloğu ekleyebilir miyim?**  
+### Q6: Aynı sayfada birden fazla metin bloğu ekleyebilir miyim?
 C: Evet, farklı koordinatlarla `doc.AddGlyphs` metodunu birden çok kez çağırmanız yeterlidir.
 
-**S: Aspose.Page metin döndürmeye izin verir mi?**  
+### Q7: Aspose.Page metin döndürmeye izin verir mi?
 C: Metni döndürmek veya eğmek için `XpsGlyphs` nesnesine bir dönüşüm matrisi uygulayabilirsiniz.
 
 **Son Güncelleme:** 2026-03-21  

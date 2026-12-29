@@ -113,13 +113,13 @@ Tak, możesz uzyskać dostęp do darmowej wersji próbnej [tutaj](https://releas
 ### Jak uzyskać tymczasową licencję dla Aspose.Page?
 Uzyskaj tymczasową licencję [tutaj](https://purchase.aspose.com/temporary-license/).
 
-**P: Czy mogę osadzić obrazy razem z tekstem?**  
+### Czy mogę osadzić obrazy razem z tekstem?
 **O:** Tak – użyj obiektów `XpsImage` obok glifów, aby tworzyć bogate układy.
 
-**P: Czy Aspose.Page obsługuje znaki Unicode?**  
+### Czy Aspose.Page obsługuje znaki Unicode?
 **O:** Pełnie obsługuje Unicode, umożliwiając dodawanie tekstu w dowolnym języku.
 
-**P: Jaką wersję Aspose.Page użyto do testów?**  
+### Jaką wersję Aspose.Page użyto do testów?
 **O:** Kod został przetestowany z Aspose.Page 23.12 dla Javy.
 
 ---

@@ -121,12 +121,10 @@ A4: Ja, du kan lager-på-lager flera opacitetsmasker för att skapa intrikata tr
 
 A5: Aspose.Page fokuserar främst på XPS-dokument, men Aspose erbjuder ett sortiment av produkter för att hantera olika format.
 
-**Ytterligare frågor**
-
-**Q: Hur kombinerar jag två olika masker på samma form?**  
+### Q6: Hur kombinerar jag två olika masker på samma form?
 A: Skapa två `XpsImageBrush` (eller gradientpensel) objekt, tilldela en till `OpacityMask`, och omslut sedan formen i en `XpsCanvas` och applicera den andra masken på canvasen själv.
 
-**Q: Stöder API:et animerade opacitetsändringar?**  
+### Q7: Stöder API:et animerade opacitetsändringar?
 A: Även om XPS i sig inte stödjer animation, kan du generera en serie XPS‑sidor med varierande maskopacitet för att simulera animation.
 
 ---

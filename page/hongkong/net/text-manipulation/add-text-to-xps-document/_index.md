@@ -119,12 +119,10 @@ A4：前往 [Aspose.Page forum](https://forum.aspose.com/c/page/39) 與社群互
 
 A5：當然！您可在[此處](https://releases.aspose.com/)取得免費試用。
 
-**其他問答**
-
-**Q：我可以在同一頁面加入多個文字區塊嗎？**  
+### Q6: 我可以在同一頁面加入多個文字區塊嗎？
 A：可以，只要對 `doc.AddGlyphs` 使用不同座標呼叫多次即可。
 
-**Q：Aspose.Page 支援文字旋轉嗎？**  
+### Q7: Aspose.Page 支援文字旋轉嗎？
 A：您可以對 `XpsGlyphs` 物件套用變換矩陣，以旋轉或斜切文字。
 
 **最後更新：** 2026-03-21  

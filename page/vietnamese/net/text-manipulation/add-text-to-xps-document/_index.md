@@ -120,12 +120,10 @@ A4: Truy cập [Aspose.Page forum](https://forum.aspose.com/c/page/39) để k�
 
 A5: Chắc chắn! Bạn có thể nhận bản dùng thử miễn phí [here](https://releases.aspose.com/).
 
-**Additional Q&A**
-
-**Q: Tôi có thể thêm nhiều khối văn bản trên cùng một trang không?**  
+### Q6: Tôi có thể thêm nhiều khối văn bản trên cùng một trang không?
 A: Có, chỉ cần gọi `doc.AddGlyphs` nhiều lần với các tọa độ khác nhau.
 
-**Q: Aspose.Page có cho phép xoay văn bản không?**  
+### Q7: Aspose.Page có cho phép xoay văn bản không?
 A: Bạn có thể áp dụng ma trận biến đổi vào đối tượng `XpsGlyphs` để xoay hoặc nghiêng văn bản.
 
 ---

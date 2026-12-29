@@ -112,13 +112,13 @@ doc.save(dataDir + "AddText_out.xps");
 ### Aspose.Page의 임시 라이선스는 어떻게 얻나요?
 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
 
-**Q: 텍스트와 함께 이미지를 삽입할 수 있나요?**  
+### 텍스트와 함께 이미지를 삽입할 수 있나요?
 **A:** 예 – `XpsImage` 객체를 글리프와 함께 사용하여 풍부한 레이아웃을 만들 수 있습니다.
 
-**Q: Aspose.Page가 유니코드 문자를 지원하나요?**  
+### Aspose.Page가 유니코드 문자를 지원하나요?
 **A:** 예, 완전하게 유니코드를 지원하므로 모든 언어의 텍스트를 추가할 수 있습니다.
 
-**Q: 테스트에 사용된 Aspose.Page 버전은 무엇인가요?**  
+### 테스트에 사용된 Aspose.Page 버전은 무엇인가요?
 **A:** 코드는 Aspose.Page 23.12 for Java 버전으로 테스트되었습니다.
 
 ---

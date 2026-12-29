@@ -124,12 +124,10 @@ A4: Tak, możesz warstwowo nakładać wiele masek przezroczystości, aby stworzy
 
 A5: Aspose.Page koncentruje się głównie na dokumentach XPS, ale Aspose oferuje szereg produktów do obsługi różnych formatów.
 
-**Dodatkowe pytania**
-
-**Q: Jak połączyć dwie różne maski na tym samym kształcie?**  
+### Q6: Jak połączyć dwie różne maski na tym samym kształcie?
 A: Utwórz dwa obiekty `XpsImageBrush` (lub pędzla gradientowego), przypisz jeden do `OpacityMask`, a następnie otocz kształt w `XpsCanvas` i zastosuj drugą maskę do samego płótna.
 
-**Q: Czy API obsługuje animowane zmiany przezroczystości?**  
+### Q7: Czy API obsługuje animowane zmiany przezroczystości?
 A: Chociaż XPS sam w sobie nie obsługuje animacji, możesz wygenerować serię stron XPS z różną przezroczystością maski, aby zasymulować animację.
 
 ---

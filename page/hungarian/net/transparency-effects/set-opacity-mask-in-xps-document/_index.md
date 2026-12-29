@@ -125,12 +125,10 @@ A4: Igen, rétegezhetsz több átlátszósági maszkot, hogy összetett átláts
 
 A5: Az Aspose.Page elsősorban XPS dokumentumokra fókuszál, de az Aspose termékcsalád számos más formátum kezelésére kínál megoldásokat.
 
-**További kérdések**
-
-**Q: Hogyan kombinálhatok két különböző maszkot ugyanazon alakzaton?**  
+### Q6: Hogyan kombinálhatok két különböző maszkot ugyanazon alakzaton?
 A: Hozz létre két `XpsImageBrush` (vagy gradient ecset) objektumot, az egyiket rendeld az `OpacityMask`‑hez, majd csomagold az alakzatot egy `XpsCanvas`‑ba, és a másik maszkot alkalmazd a vászonra.
 
-**Q: Támogatja-e az API az animált átlátszóságváltozásokat?**  
+### Q7: Támogatja-e az API az animált átlátszóságváltozásokat?
 A: Bár az XPS önmagában nem támogat animációt, generálhatsz egy sor XPS oldalt változó maszk‑átlátszósággal az animáció szimulálásához.
 
 ---

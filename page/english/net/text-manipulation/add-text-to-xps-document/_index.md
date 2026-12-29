@@ -119,12 +119,10 @@ A4: Visit the [Aspose.Page forum](https://forum.aspose.com/c/page/39) to connect
 
 A5: Certainly! You can get a free trial [Aspose.Page free trial download](https://releases.aspose.com/).
 
-**Additional Q&A**
-
-**Q: Can I add multiple text blocks on the same page?**  
+### Q6: Can I add multiple text blocks on the same page?
 A: Yes, simply call `doc.AddGlyphs` multiple times with different coordinates.
 
-**Q: Does Aspose.Page allow text rotation?**  
+### Q7: Does Aspose.Page allow text rotation?
 A: You can apply a transformation matrix to the `XpsGlyphs` object to rotate or skew the text.
 
 ---

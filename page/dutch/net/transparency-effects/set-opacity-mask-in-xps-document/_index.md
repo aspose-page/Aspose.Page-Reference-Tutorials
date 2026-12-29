@@ -119,12 +119,10 @@ A4: Ja, u kunt meerdere opaciteitsmaskers stapelen om ingewikkelde transparantie
 ### Q5: Is Aspose.Page compatibel met andere documentformaten?
 A5: Aspose.Page richt zich voornamelijk op XPS‑documenten, maar Aspose biedt een reeks producten voor het verwerken van verschillende formaten.
 
-**Aanvullende Vragen**
-
-**Q: Hoe combineer ik twee verschillende maskers op dezelfde vorm?**  
+### Q6: Hoe combineer ik twee verschillende maskers op dezelfde vorm?
 A: Maak twee `XpsImageBrush` (of verloop‑brush) objecten, wijs één toe aan `OpacityMask`, wikkel vervolgens de vorm in een `XpsCanvas` en pas het tweede masker toe op het canvas zelf.
 
-**Q: Ondersteunt de API geanimeerde opaciteitsveranderingen?**  
+### Q7: Ondersteunt de API geanimeerde opaciteitsveranderingen?
 A: Hoewel XPS zelf geen animatie ondersteunt, kunt u een reeks XPS‑pagina's genereren met variërende maskerovertransparantie om animatie te simuleren.
 
 ---

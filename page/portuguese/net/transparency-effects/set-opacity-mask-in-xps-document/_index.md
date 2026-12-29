@@ -125,12 +125,10 @@ A4: Sim, você pode sobrepor várias máscaras de opacidade para criar efeitos d
 
 A5: O Aspose.Page foca principalmente em documentos XPS, mas a Aspose oferece uma variedade de produtos para manipular diferentes formatos.
 
-**Perguntas Adicionais**
-
-**Q: Como combinar duas máscaras diferentes na mesma forma?**  
+### Q6: Como combinar duas máscaras diferentes na mesma forma?
 A: Crie dois objetos `XpsImageBrush` (ou pincel de gradiente), atribua um a `OpacityMask`, então envolva a forma em um `XpsCanvas` e aplique a segunda máscara ao próprio canvas.
 
-**Q: A API suporta alterações de opacidade animadas?**  
+### Q7: A API suporta alterações de opacidade animadas?
 A: Embora o XPS em si não suporte animação, você pode gerar uma série de páginas XPS com opacidades de máscara variáveis para simular animação.
 
 ---

@@ -112,14 +112,14 @@ Yes, you can access the free trial [here](https://releases.aspose.com/).
 ### ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.Page ได้อย่างไร?
 Obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
 
-**Q: Can I embed images together with the text?**  
-A: Yes – use `XpsImage` objects alongside glyphs to create rich layouts.
+### Can I embed images together with the text?
+Yes – use `XpsImage` objects alongside glyphs to create rich layouts.
 
-**Q: Does Aspose.Page support Unicode characters?**  
-A: It fully supports Unicode, allowing you to add text in any language.
+### Does Aspose.Page support Unicode characters?
+It fully supports Unicode, allowing you to add text in any language.
 
-**Q: What version of Aspose.Page was used for testing?**  
-A: The code was tested with Aspose.Page 23.12 for Java.
+### What version of Aspose.Page was used for testing?
+The code was tested with Aspose.Page 23.12 for Java.
 
 ---
 

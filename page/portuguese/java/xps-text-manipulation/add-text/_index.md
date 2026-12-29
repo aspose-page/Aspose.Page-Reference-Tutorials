@@ -113,13 +113,13 @@ Sim, você pode acessar o teste gratuito [aqui](https://releases.aspose.com/).
 ### Como obtenho uma licença temporária para Aspose.Page?
 Obtenha uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 
-**Q: Posso incorporar imagens junto com o texto?**  
+### Posso incorporar imagens junto com o texto?
 **A:** Sim – use objetos `XpsImage` ao lado de glifos para criar layouts ricos.
 
-**Q: O Aspose.Page suporta caracteres Unicode?**  
+### O Aspose.Page suporta caracteres Unicode?
 **A:** Ele suporta totalmente Unicode, permitindo que você adicione texto em qualquer idioma.
 
-**Q: Qual versão do Aspose.Page foi usada nos testes?**  
+### Qual versão do Aspose.Page foi usada nos testes?
 **A:** O código foi testado com Aspose.Page 23.12 para Java.
 
 ---
