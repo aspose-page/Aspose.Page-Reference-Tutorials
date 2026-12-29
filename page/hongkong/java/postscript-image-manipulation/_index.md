@@ -74,7 +74,7 @@ weight: 28
 
 Ready to master **convert png to postscript** in your Java applications? In this tutorial we’ll walk you through adding images to PostScript documents with Aspose.Page for Java. You’ll see why this capability matters, how to set up the library, and the exact steps to embed graphics without hassle. By the end, you’ll be confident to enrich PDFs, reports, or any printable content with visual elements.
 
-## 常見問題快速解答
+## 快速解答
 - **主要的程式庫是什麼？** Aspose.Page for Java  
 - **本指南的關鍵字是什麼？** *convert png to postscript*  
 - **如何開始？** 從官方產品頁面下載程式庫，並將其加入專案的 classpath。  
