@@ -39,7 +39,6 @@ schemas:
       the values you need. Below are the most common fields.
   - name: Save EPS File with New XMP Metadata
     text: csharp // ExStart:11 document.Save("output_with_metadata.eps"); // ExEnd:11
-      CODE_BLOCK_PLACEHOLDER_20_END
   type: HowTo
 - questions:
   - answer: Yes, wrap the code in a `foreach (var file in Directory.GetFiles(folder,
@@ -133,7 +132,6 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 ```
-```
 
 PsDocument representerar ett EPS‑dokument och ger åtkomst till dess innehåll och metadata.
 
@@ -145,7 +143,6 @@ System.IO.FileStream psStream = new System.IO.FileStream(dataDir + "add_input.ep
 PsDocument document = new PsDocument(psStream);
 // ExEnd:3
 ```
-```
 
 ### Steg 2: Hämta XMP‑metadata
 
@@ -156,7 +153,6 @@ PsDocument document = new PsDocument(psStream);
 // ExStart:4
 XmpMetadata xmp = document.GetXmpMetadata();
 // ExEnd:4
-```
 ```
 
 ### Steg 3: Kontrollera och sätt metadata‑värden
@@ -172,7 +168,6 @@ if (xmp.Contains("xmp:CreatorTool"))
     Console.WriteLine("CreatorTool: " + xmp["xmp:CreatorTool"].ToStringValue());
 // ExEnd:5
 ```
-```
 
 #### Hämta CreateDate‑värde
 
@@ -182,7 +177,6 @@ if (xmp.Contains("xmp:CreatorTool"))
 if (xmp.Contains("xmp:CreateDate"))
     Console.WriteLine("CreateDate: " + xmp["xmp:CreateDate"].ToStringValue());
 // ExEnd:6
-```
 ```
 
 #### Hämta Format‑värde
@@ -194,7 +188,6 @@ if (xmp.Contains("dc:format"))
     Console.WriteLine("Format: " + xmp["dc:format"].ToStringValue());
 // ExEnd:7
 ```
-```
 
 #### Hämta Title‑värde
 
@@ -204,7 +197,6 @@ if (xmp.Contains("dc:format"))
 if (xmp.Contains("dc:title"))
     Console.WriteLine("Title: " + xmp["dc:title"].ToArray()[0].ToStringValue());
 // ExEnd:8
-```
 ```
 
 #### Hämta Creator‑värde
@@ -216,7 +208,6 @@ if (xmp.Contains("dc:creator"))
     Console.WriteLine("Creator: " + xmp["dc:creator"].ToArray()[0].ToStringValue());
 // ExEnd:9
 ```
-```
 
 #### Hämta MetadataDate‑värde
 
@@ -226,7 +217,6 @@ if (xmp.Contains("dc:creator"))
 if (xmp.Contains("xmp:MetadataDate"))
     Console.WriteLine("MetadataDate: " + xmp["xmp:MetadataDate"].ToStringValue());
 // ExEnd:10
-```
 ```
 
 ### Steg 4: Spara EPS‑filen med ny XMP‑metadata
@@ -238,11 +228,13 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
     document.Save(outPsStream);
 }
 // ExEnd:11
+```
+
 ```csharp
 // ExStart:11
 document.Save("output_with_metadata.eps");
 // ExEnd:11
-CODE_BLOCK_PLACEHOLDER_20_END
+```
 
 ## Vanliga problem och lösningar
 

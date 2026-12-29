@@ -40,7 +40,6 @@ schemas:
       the values you need. Below are the most common fields.
   - name: Save EPS File with New XMP Metadata
     text: csharp // ExStart:11 document.Save("output_with_metadata.eps"); // ExEnd:11
-      CODE_BLOCK_PLACEHOLDER_20_END
   type: HowTo
 - questions:
   - answer: Yes, wrap the code in a `foreach (var file in Directory.GetFiles(folder,
@@ -127,7 +126,6 @@ Načtěte EPS soubor, získejte jeho existující XMP paket (nebo vytvořte nov�
 ```csharp
 // ```csharp
 ```
-```
 
 `PsDocument` představuje EPS dokument a poskytuje přístup k jeho obsahu a metadatům.
 
@@ -139,7 +137,6 @@ System.IO.FileStream psStream = new System.IO.FileStream(dataDir + "add_input.ep
 PsDocument document = new PsDocument(psStream);
 // ExEnd:3
 ```
-```
 
 ### Krok 2: Získat XMP metadata
 
@@ -150,7 +147,6 @@ PsDocument document = new PsDocument(psStream);
 // ExStart:4
 XmpMetadata xmp = document.GetXmpMetadata();
 // ExEnd:4
-```
 ```
 
 ### Krok 3: Zkontrolovat a nastavit hodnoty metadat
@@ -166,7 +162,6 @@ if (xmp.Contains("xmp:CreatorTool"))
     Console.WriteLine("CreatorTool: " + xmp["xmp:CreatorTool"].ToStringValue());
 // ExEnd:5
 ```
-```
 
 #### Získat hodnotu CreateDate
 
@@ -176,7 +171,6 @@ if (xmp.Contains("xmp:CreatorTool"))
 if (xmp.Contains("xmp:CreateDate"))
     Console.WriteLine("CreateDate: " + xmp["xmp:CreateDate"].ToStringValue());
 // ExEnd:6
-```
 ```
 
 #### Získat hodnotu Format
@@ -188,7 +182,6 @@ if (xmp.Contains("dc:format"))
     Console.WriteLine("Format: " + xmp["dc:format"].ToStringValue());
 // ExEnd:7
 ```
-```
 
 #### Získat hodnotu Title
 
@@ -198,7 +191,6 @@ if (xmp.Contains("dc:format"))
 if (xmp.Contains("dc:title"))
     Console.WriteLine("Title: " + xmp["dc:title"].ToArray()[0].ToStringValue());
 // ExEnd:8
-```
 ```
 
 #### Získat hodnotu Creator
@@ -210,7 +202,6 @@ if (xmp.Contains("dc:creator"))
     Console.WriteLine("Creator: " + xmp["dc:creator"].ToArray()[0].ToStringValue());
 // ExEnd:9
 ```
-```
 
 #### Získat hodnotu MetadataDate
 
@@ -220,7 +211,6 @@ if (xmp.Contains("dc:creator"))
 if (xmp.Contains("xmp:MetadataDate"))
     Console.WriteLine("MetadataDate: " + xmp["xmp:MetadataDate"].ToStringValue());
 // ExEnd:10
-```
 ```
 
 ### Krok 4: Uložit EPS soubor s novými XMP metadaty
@@ -232,11 +222,13 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
     document.Save(outPsStream);
 }
 // ExEnd:11
+```
+
 ```csharp
 // ExStart:11
 document.Save("output_with_metadata.eps");
 // ExEnd:11
-CODE_BLOCK_PLACEHOLDER_20_END
+```
 
 ## Časté problémy a řešení
 
