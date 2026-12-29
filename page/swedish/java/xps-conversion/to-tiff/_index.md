@@ -116,6 +116,6 @@ Exemplet använder en upplösning på 300 DPI, men du kan justera den baserat 
 
 ---
 
-**Last Updated:** 2025-12-23  
-**Tested With:** Aspose.Page Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-23  
+**Testad med:** Aspose.Page Java 24.11 (latest at time of writing)  
+**Författare:** Aspose  

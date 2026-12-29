@@ -185,9 +185,9 @@ A: Přihlaste se ke svému účtu Aspose, přejděte do sekce **Licensing** a pr
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-12-08  
+**Testováno s:** Aspose.Page for Java 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

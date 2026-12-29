@@ -78,6 +78,6 @@ A: Tải phông chữ một lần, tái sử dụng các đối tượng `TextSt
 
 ---
 
-**Last Updated:** 2025-12-12  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-12  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose  

@@ -168,6 +168,6 @@ Ahora sabe cómo **crear documento PostScript .NET** y aplicar un patrón de mos
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-03-26  
+**Probado con:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  

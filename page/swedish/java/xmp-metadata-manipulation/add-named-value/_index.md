@@ -211,9 +211,9 @@ I den här guiden har vi visat hur **Aspose.Page for Java** gör det enkelt att 
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-19  
+**Testad med:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

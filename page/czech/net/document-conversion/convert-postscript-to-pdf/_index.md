@@ -221,9 +221,9 @@ Na závěr, Aspose.Page pro .NET zjednodušuje složitý úkol **postscript to p
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-24  
+**Testováno s:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

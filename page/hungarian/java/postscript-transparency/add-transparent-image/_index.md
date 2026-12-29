@@ -132,6 +132,6 @@ A: Refer to the comprehensive [documentation](https://reference.aspose.com/page/
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11 (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-05  
+**Tesztelve:** Aspose.Page for Java 24.11 (latest)  
+**Szerző:** Aspose  

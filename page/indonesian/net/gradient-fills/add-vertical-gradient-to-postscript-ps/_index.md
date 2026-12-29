@@ -175,6 +175,6 @@ A: Tentu! Kunjungi [forum Aspose.Page](https://forum.aspose.com/c/page/39) untuk
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-25  
+**Diuji Dengan:** Aspose.Page 24.11 for .NET  
+**Penulis:** Aspose  

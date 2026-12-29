@@ -110,8 +110,8 @@ A: Yes, you can explore a [free trial](https://releases.aspose.com/) to evaluate
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-04-24  
+**Testado com:** Aspose.Page for Java 24.12  
+**Autor:** Aspose
 
 ---

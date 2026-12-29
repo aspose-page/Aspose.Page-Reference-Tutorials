@@ -160,9 +160,9 @@ Most már rendelkezik egy teljes, termelésre kész módszerrel **az XPS egyesí
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-11-19  
+**Tesztelve:** Aspose.Page for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

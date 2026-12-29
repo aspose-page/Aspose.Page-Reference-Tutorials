@@ -91,6 +91,6 @@ A: API vyhodí výjimku `FileFormatException`. Zachyťte výjimku a před zpraco
 **Q: Musím ručně uzavřít nějaké zdroje?**  
 A: Třída `Page` implementuje `Closeable`; použijte blok try‑with‑resources nebo zavolejte `page.close()` k uvolnění paměti.
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-05  
+**Testováno s:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  

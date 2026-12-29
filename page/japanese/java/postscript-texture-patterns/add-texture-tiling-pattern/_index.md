@@ -164,9 +164,9 @@ A: **[temporary license request](https://purchase.aspose.com/temporary-license/)
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-09-14  
+**テスト環境:** Aspose.Page for Java 24.12 (latest)  
+**作者:** Aspose  
 
 ---
 

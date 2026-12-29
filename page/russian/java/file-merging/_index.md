@@ -166,9 +166,9 @@ Aspose.Page for Java даёт возможность **merge PDF files java**, �
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-11-05  
+**Тестировано с:** Aspose.Page for Java 24.11  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

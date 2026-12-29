@@ -210,9 +210,9 @@ Tebrikler! Aspose.Page for .NET kullanarak PostScript belgelerine daire elipsler
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-19  
+**Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

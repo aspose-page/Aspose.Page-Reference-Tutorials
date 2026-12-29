@@ -122,6 +122,6 @@ A5: Посетите **[форум Aspose.Page](https://forum.aspose.com/c/page/
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-01-28  
+**Тестировано с:** Aspose.Page for .NET 24.11  
+**Автор:** Aspose

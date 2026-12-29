@@ -128,8 +128,8 @@ A: Du kan applicera en transformationsmatris på `XpsGlyphs`‑objektet för att
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-21  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose  
 
 ---

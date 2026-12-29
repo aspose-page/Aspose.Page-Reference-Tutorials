@@ -120,6 +120,6 @@ document.save(device, options);
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-13  
+**테스트 환경:** Aspose.Page for Java 24.11  
+**작성자:** Aspose  

@@ -199,9 +199,9 @@ A: Yes—set the appropriate rendering options in `PsSaveOptions` to enable anti
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-20  
+**Testováno s:** Aspose.Page for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

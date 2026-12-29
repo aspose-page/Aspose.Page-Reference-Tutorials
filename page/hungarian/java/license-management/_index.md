@@ -183,7 +183,7 @@ A: Teljesen. A `License` osztály úgy van tervezve, hogy több szálon egyidej�
 **Q: Hogyan tekinthetem meg a használati statisztikáimat?**  
 A: Jelentkezzen be Aspose fiókjába, navigáljon a **Licensing** szekcióhoz, és tekintse meg a **Metered Usage** műszerfalat.
 
-**Last Updated:** 2026-12-08  
+**Utoljára frissítve:** 2026-12-08  
 **Tesztelt verzió:** Aspose.Page for Java 24.12  
 **Szerző:** Aspose  
 

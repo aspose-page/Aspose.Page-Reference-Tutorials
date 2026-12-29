@@ -105,6 +105,6 @@ C: Resmi Aspose dokümantasyonu ve JAR ile birlikte gelen örnek projeler ek kul
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-20  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.12  
+**Yazar:** Aspose  

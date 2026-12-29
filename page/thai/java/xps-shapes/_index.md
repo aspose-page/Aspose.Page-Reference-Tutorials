@@ -91,6 +91,6 @@ A: ใช้คลาส `Path` เพื่อกำหนดเรขาคณ
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-24  
+**ทดสอบด้วย:** Aspose.Page for Java 24.11  
+**ผู้เขียน:** Aspose  

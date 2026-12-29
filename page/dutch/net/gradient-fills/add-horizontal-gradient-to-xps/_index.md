@@ -155,6 +155,6 @@ Het verbeteren van uw XPS‑documenten met gradients verhoogt niet alleen de vis
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-02-25  
+**Getest met:** Aspose.Page for .NET 24.11  
+**Auteur:** Aspose

@@ -252,9 +252,9 @@ document.Save();
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-25  
+**Δοκιμή με:** Aspose.Page 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

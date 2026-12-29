@@ -110,9 +110,9 @@ A: Ja – durchlaufen Sie einen Ordner, laden Sie jedes `Document`, wenden Sie d
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-04  
+**Getestet mit:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

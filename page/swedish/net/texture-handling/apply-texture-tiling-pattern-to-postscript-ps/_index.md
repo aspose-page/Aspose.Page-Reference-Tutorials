@@ -168,6 +168,6 @@ Du vet nu hur du **skapar PostScript-dokument .NET** och tillämpar ett texturup
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-26  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose  

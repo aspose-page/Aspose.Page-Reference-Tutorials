@@ -169,9 +169,9 @@ A: Navštivte [Aspose.Page Java Forum](https://forum.aspose.com/c/page/39) pro k
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-04  
+**Testováno s:** Aspose.Page for Java 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

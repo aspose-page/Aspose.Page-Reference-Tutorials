@@ -178,9 +178,9 @@ Artık **Java'da Aspose.Page kullanarak EPS dosyalarını nasıl kırpacağını
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-04  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

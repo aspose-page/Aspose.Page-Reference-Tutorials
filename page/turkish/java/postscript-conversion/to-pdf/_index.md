@@ -182,6 +182,6 @@ The latest release is always available on the official download page linked earl
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-10  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  

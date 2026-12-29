@@ -118,6 +118,6 @@ Du vet nu **hur du använder Aspose** för att lägga till en mosaikbild i ett X
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-03  
+**Testad med:** Aspose.Page for .NET (latest release)  
+**Författare:** Aspose  

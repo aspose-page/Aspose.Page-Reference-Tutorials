@@ -152,9 +152,9 @@ A: รุ่นเสถียรล่าสุด (ณ ปี 2026) รอง�
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-30  
+**ทดสอบด้วย:** Aspose.Page for Java (latest 2026 release)  
+**ผู้เขียน:** Aspose  
 
 ---
 

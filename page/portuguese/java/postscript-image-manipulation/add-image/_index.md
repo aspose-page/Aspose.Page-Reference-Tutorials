@@ -193,9 +193,9 @@ Agora você tem um exemplo completo, de ponta a ponta, de **aspose.page image ma
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 23.11  
-**Author:** Aspose  
+**Última atualização:** 2026-08-23  
+**Testado com:** Aspose.Page for Java 23.11  
+**Autor:** Aspose  
 
 ```java
 document.closePage();

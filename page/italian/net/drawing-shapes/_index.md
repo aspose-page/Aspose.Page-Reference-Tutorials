@@ -148,9 +148,9 @@ A: Sì, le API PS e XPS includono pennelli gradiente e composizione alfa per eff
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-05  
+**Testato con:** Aspose.Page 23.12 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

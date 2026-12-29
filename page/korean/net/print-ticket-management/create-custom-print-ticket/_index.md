@@ -125,6 +125,6 @@ A: [documentation](https://reference.aspose.com/page/net/)에서 샘플 프로�
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-19  
+**테스트 환경:** Aspose.Page for .NET (latest stable version)  
+**작성자:** Aspose

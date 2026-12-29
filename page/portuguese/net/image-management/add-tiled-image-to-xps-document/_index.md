@@ -118,6 +118,6 @@ Agora você sabe **como usar Aspose** para adicionar uma imagem em mosaico a um 
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Última atualização:** 2026-03-03  
+**Testado com:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose  

@@ -154,9 +154,9 @@ A: Először renderelheted a dokumentumot PDF vagy kép formátumba; a vizuális
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-23  
+**Tesztelve:** Aspose.Page for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

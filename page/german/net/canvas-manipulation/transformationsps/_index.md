@@ -197,9 +197,9 @@ A: Besuchen Sie das [Aspose.Pageâ€‘Forum](https://forum.aspose.com/c/page/39) fÃ
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-19  
+**Getestet mit:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // The path to the documents directory.

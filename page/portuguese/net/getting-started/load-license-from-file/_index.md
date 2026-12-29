@@ -123,8 +123,8 @@ Agora você dominou **como carregar licenças** para o Aspose.Page em C#. Defini
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-01-28  
+**Testado com:** Aspose.Page for .NET 24.11  
+**Autor:** Aspose  
 
 ---

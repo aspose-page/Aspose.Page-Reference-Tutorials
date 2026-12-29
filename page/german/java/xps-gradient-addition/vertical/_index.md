@@ -111,6 +111,6 @@ Herzlichen Glückwunsch! Sie haben erfolgreich **wie man einen vertikalen Farbve
 
 ---
 
-**Last Updated:** 2025-12-25  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2025-12-25  
+**Getestet mit:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

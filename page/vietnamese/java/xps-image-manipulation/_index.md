@@ -96,6 +96,6 @@ A: Áp dụng ma trận biến đổi qua đối tượng `Graphics` trước kh
 **Q: Tôi có thể kết hợp nhiều hình ảnh trên một trang không?**  
 A: Chắc chắn. Gọi `addImage` nhiều lần với các hình chữ nhật hoặc cài đặt biến đổi khác nhau.
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-16  
+**Kiểm tra với:** Aspose.Page for Java 24.12 (latest)  
+**Tác giả:** Aspose  

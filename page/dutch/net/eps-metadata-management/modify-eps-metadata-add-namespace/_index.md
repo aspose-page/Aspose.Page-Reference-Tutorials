@@ -222,9 +222,9 @@ A: Verkrijg een tijdelijke licentie op de [temporary Aspose.Page license](https:
 
 ---
 
-**Last updated:** 2026-08-08  
-**Tested with:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-08  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

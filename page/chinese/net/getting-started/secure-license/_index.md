@@ -120,6 +120,6 @@ A: 可以，您可以根据需要将许可证转移到其他机器。
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**最后更新：** 2026-02-23  
+**测试环境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose

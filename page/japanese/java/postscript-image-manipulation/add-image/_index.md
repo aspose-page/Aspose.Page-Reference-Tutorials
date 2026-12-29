@@ -193,9 +193,9 @@ A: ライブラリは **[Aspose.Page 購入ページ](https://purchase.aspose.co
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 23.11  
-**Author:** Aspose  
+**最終更新日:** 2026-08-23  
+**テスト環境:** Aspose.Page for Java 23.11  
+**作者:** Aspose  
 
 ```java
 document.closePage();

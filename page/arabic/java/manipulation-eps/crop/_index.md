@@ -177,9 +177,9 @@ doc.cropEps(outputEpsStream, newBoundingBox);
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-04  
+**تم الاختبار مع:** Aspose.Page for Java 24.11  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

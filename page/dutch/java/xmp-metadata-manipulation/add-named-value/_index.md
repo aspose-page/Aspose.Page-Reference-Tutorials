@@ -211,7 +211,7 @@ In deze gids hebben we laten zien hoe **Aspose.Page for Java** het eenvoudig maa
 
 ---
 
-**Last Updated:** 2026-09-19  
+**Laatst bijgewerkt:** 2026-09-19  
 **Getest met:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose
 

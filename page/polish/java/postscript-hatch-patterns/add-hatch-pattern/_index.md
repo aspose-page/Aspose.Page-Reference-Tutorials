@@ -201,9 +201,9 @@ A: Sprawdź, czy strumień wyjściowy wskazuje na zapisywalny katalog oraz czy `
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-18  
+**Testowano z:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

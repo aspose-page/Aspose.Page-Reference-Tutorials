@@ -164,9 +164,9 @@ Chúc mừng! Bạn đã thành thạo **cách sửa đổi xmp** trong các tà
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-25  
+**Kiểm tra với:** Aspose.Page for Java (latest release)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

@@ -114,9 +114,9 @@ A: Gradienty jsou vektorové, takže přidávají minimální velikost souboru a
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for Java (latest version)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-04  
+**Testováno s:** Aspose.Page for Java (latest version)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -151,6 +151,6 @@ A5: Aspose.Page for .NET PS belgelerinden görüntü çıkarmak için yöntemler
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-28  
+**Test Edilen Versiyon:** Aspose.Page for .NET (latest release)  
+**Yazar:** Aspose  

@@ -91,9 +91,9 @@ Migliora l'organizzazione dei documenti EPS con Aspose.Page per .NET. Aggiungi m
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-05  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

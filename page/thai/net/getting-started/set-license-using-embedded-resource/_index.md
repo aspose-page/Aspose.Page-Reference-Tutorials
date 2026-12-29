@@ -150,6 +150,6 @@ A10: ไฟล์ไลเซนส์มักมีขนาดเพียง
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-23  
+**ทดสอบด้วย:** Aspose.Page 24.12 for .NET  
+**ผู้เขียน:** Aspose  

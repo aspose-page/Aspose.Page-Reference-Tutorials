@@ -211,9 +211,9 @@ A: Абсолютно, Aspose.Page for Java разработан для эффе
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-19  
+**Тестировано с:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные учебники
 

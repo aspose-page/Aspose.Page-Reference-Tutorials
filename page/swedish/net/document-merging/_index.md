@@ -158,9 +158,9 @@ A: Absolut. Textinnehållet från de ursprungliga XPS‑ eller PostScript‑file
 **Q: Vilka licensalternativ finns tillgängliga?**  
 A: Aspose erbjuder en gratis provperiod för utvärdering samt olika kommersiella licensmodeller för produktionsbruk.
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-15  
+**Testad med:** Aspose.Page 24.12 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

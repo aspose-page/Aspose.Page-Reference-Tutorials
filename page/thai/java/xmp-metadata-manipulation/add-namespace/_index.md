@@ -146,6 +146,6 @@ Aspose.Page รองรับหลัก ๆ ที่ Java แต่ก็ม
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.10 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-08  
+**ทดสอบด้วย:** Aspose.Page for Java 24.10 (latest)  
+**ผู้เขียน:** Aspose  

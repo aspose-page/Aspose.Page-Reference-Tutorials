@@ -160,6 +160,6 @@ Grattis! Du har framgångsrikt lagt till en **linjär gradientrektangel** i ett 
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-25  
+**Testad med:** Aspose.Page 24.10 for .NET  
+**Författare:** Aspose  

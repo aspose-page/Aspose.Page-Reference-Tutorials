@@ -208,9 +208,9 @@ R : Oui, la conversion préserve automatiquement les annotations XPS et les re
 **Q : Comment dépanner les polices manquantes après conversion ?**  
 R : Assurez‑vous que les polices requises sont installées sur le serveur ou intégrez‑les en utilisant les options `FontEmbedding` avant l'enregistrement.
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-04  
+**Testé avec :** Aspose.Page for .NET 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

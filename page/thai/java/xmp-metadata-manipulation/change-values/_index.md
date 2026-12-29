@@ -164,9 +164,9 @@ A: แน่นอน—เพียงเรียก `xmp.get("dc:creator")` (
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-25  
+**ทดสอบด้วย:** Aspose.Page for Java (latest release)  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

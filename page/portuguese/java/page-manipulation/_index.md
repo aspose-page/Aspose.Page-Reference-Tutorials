@@ -148,9 +148,9 @@ R: Uma licença comercial é necessária para implantações em produção; um t
 **P: Quais versões do Java são suportadas?**  
 R: Aspose.Page para Java suporta Java 8 e versões mais recentes, incluindo Java 11, Java 17 e as últimas versões LTS.
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-12-25  
+**Testado com:** Aspose.Page 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

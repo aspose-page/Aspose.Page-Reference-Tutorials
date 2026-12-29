@@ -108,9 +108,9 @@ A: Ναι—περιηγηθείτε σε έναν φάκελο, φορτώστ�
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-04  
+**Δοκιμή με:** Aspose.Page 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 - [Προσθήκη Κλώνας Glyph και Αλλαγή Χρώματος με Aspose.Page για .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)

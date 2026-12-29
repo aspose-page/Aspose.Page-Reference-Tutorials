@@ -167,6 +167,6 @@ A: ได้, คุณสามารถปรับความกว้าง
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-20  
+**ทดสอบด้วย:** Aspose.Page for Java 23.12 (latest)  
+**ผู้เขียน:** Aspose  

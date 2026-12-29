@@ -97,8 +97,8 @@ Learn how to convert JPEG images to EPS format using Aspose.Page for .NET. A com
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-25  
+**Test Edilen Versiyon:** Aspose.Page 24.12 for .NET  
+**Yazar:** Aspose  
 
 ---

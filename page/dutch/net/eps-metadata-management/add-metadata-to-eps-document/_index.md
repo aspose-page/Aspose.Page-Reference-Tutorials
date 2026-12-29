@@ -264,9 +264,9 @@ Door de bovenstaande stappen te volgen, weet je nu **hoe je metadata** efficiën
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page for .NET 24.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-24  
+**Getest met:** Aspose.Page for .NET 24.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

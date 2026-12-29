@@ -72,6 +72,6 @@ Aspose.Page for .NET 确保每个维度的精确。无论您使用点、英寸�
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-02-28  
+**测试环境：** Aspose.Page for .NET 24.11  
+**作者：** Aspose  

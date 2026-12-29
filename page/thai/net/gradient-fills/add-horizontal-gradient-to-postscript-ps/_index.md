@@ -161,6 +161,6 @@ Congratulations! You've successfully added a **linear gradient rectangle** to a 
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-25  
+**ทดสอบด้วย:** Aspose.Page 24.10 for .NET  
+**ผู้เขียน:** Aspose  

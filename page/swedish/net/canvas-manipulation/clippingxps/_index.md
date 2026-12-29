@@ -275,9 +275,9 @@ A8: XPS i sig stödjer inte animation; du kan dock generera en serie XPS‑sidor
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-25  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");

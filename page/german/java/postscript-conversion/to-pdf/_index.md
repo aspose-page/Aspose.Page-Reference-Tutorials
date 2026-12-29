@@ -182,6 +182,6 @@ Die neueste Version ist stets auf der offiziellen Download‑Seite, die weiter o
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-10  
+**Getestet mit:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

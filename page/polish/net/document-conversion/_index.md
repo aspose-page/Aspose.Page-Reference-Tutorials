@@ -121,9 +121,9 @@ A: Aspose.Page wyrenderuje obsługiwane elementy i pominie nieznane, rejestrują
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-24  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

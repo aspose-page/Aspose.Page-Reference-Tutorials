@@ -208,9 +208,9 @@ Aspose.Page for Java facilita **establecer el color de pintura**, **rellenar una
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-10-31  
+**Probado con:** Aspose.Page for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

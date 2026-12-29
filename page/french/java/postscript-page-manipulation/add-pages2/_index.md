@@ -175,9 +175,9 @@ Explorez la [documentation Aspose.Page](https://reference.aspose.com/page/java/)
 **Q :** *Puis‑je chiffrer un fichier PostScript avec un mot de passe ?*  
 **R :** Le PostScript lui‑même ne prend pas en charge le chiffrement, mais vous pouvez encapsuler la sortie dans un PDF et appliquer des paramètres de sécurité si nécessaire.
 
-**Last updated:** 2026-10-25  
-**Tested with:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-10-25  
+**Testé avec :** Aspose.Page for Java 24.10  
+**Auteur :** Aspose  
 
 ---
 

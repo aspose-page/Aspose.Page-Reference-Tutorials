@@ -202,9 +202,9 @@ document.save();
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-09  
+**ทดสอบด้วย:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

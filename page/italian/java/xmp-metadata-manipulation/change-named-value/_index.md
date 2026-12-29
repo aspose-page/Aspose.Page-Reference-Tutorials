@@ -184,7 +184,7 @@ R: Per acquistare Aspose.Page per Java, visita la [pagina di acquisto](https://p
 
 ---
 
-**Last Updated:** 2026-05-15  
+**Ultimo aggiornamento:** 2026-05-15  
 **Testato con:** Aspose.Page per Java (ultima versione)  
 **Autore:** Aspose
 

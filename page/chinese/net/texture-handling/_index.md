@@ -96,6 +96,6 @@ A: 使用带有 alpha 通道的 PNG 图像；在渲染图案时会保留透明�
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**最后更新：** 2026-03-24  
+**测试环境：** Aspose.Page for .NET (latest release)  
+**作者：** Aspose

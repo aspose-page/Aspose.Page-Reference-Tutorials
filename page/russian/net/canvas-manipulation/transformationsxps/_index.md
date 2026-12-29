@@ -285,9 +285,9 @@ A: Запросите её на странице временной лиценз
 **Q: Где купить полную лицензию?**  
 A: Приобретайте напрямую в магазине Aspose: [Aspose.Page Buy](https://purchase.aspose.com/buy).
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-25  
+**Тестировано с:** Aspose.Page 24.11 for .NET  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -169,6 +169,6 @@ document.Save();
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-26  
+**Δοκιμή με:** Aspose.Page 24.12 for .NET  
+**Συγγραφέας:** Aspose  

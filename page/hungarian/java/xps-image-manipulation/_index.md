@@ -98,6 +98,6 @@ A: Alkalmazz transzformációs mátrixot a `Graphics` objektumon keresztül, mie
 **Q: Kombinálhatok több képet egyetlen oldalon?**  
 A: Természetesen. Hívd meg többször a `addImage`‑t különböző téglalapokkal vagy transzformációs beállításokkal.
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-16  
+**Tesztelve:** Aspose.Page for Java 24.12 (latest)  
+**Szerző:** Aspose  

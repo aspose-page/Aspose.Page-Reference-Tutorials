@@ -188,6 +188,6 @@ A: Tham gia cộng đồng Aspose.Page trên [forum](https://forum.aspose.com/c/
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET (latest stable release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-23  
+**Kiểm tra với:** Aspose.Page for .NET (latest stable release)  
+**Tác giả:** Aspose  

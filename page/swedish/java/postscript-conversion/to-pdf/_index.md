@@ -181,6 +181,6 @@ Den senaste releasen finns alltid på den officiella nedladdningssidan som länk
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-10  
+**Testad med:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose  

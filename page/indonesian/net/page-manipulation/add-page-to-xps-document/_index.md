@@ -110,6 +110,6 @@ Kesimpulannya, Aspose.Page untuk .NET menyediakan solusi sederhana untuk secara 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-16  
+**Diuji Dengan:** Aspose.Page for .NET latest release  
+**Penulis:** Aspose  

@@ -143,6 +143,6 @@ Je weet nu hoe je een **XPS-document kunt maken**, een **lineaire gradient kunt 
 
 ---  
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-25  
+**Getest met:** Aspose.Page for .NET 24.11  
+**Auteur:** Aspose  

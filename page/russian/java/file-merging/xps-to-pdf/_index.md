@@ -135,6 +135,6 @@ A: Временную лицензию можно запросить [здесь
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**Последнее обновление:** 2025-11-29  
+**Тестировано с:** Aspose.Page for Java 24.10  
+**Автор:** Aspose  

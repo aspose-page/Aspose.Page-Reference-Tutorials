@@ -100,6 +100,6 @@ A: Absolutely. Call `addImage` repeatedly with different rectangles or transform
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-16  
+**Δοκιμή με:** Aspose.Page for Java 24.12 (latest)  
+**Συγγραφέας:** Aspose  

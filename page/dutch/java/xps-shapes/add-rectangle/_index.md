@@ -110,8 +110,8 @@ A: Ja, je kunt een [gratis proefversie](https://releases.aspose.com/) verkennen 
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-04-24  
+**Getest met:** Aspose.Page for Java 24.12  
+**Auteur:** Aspose
 
 ---

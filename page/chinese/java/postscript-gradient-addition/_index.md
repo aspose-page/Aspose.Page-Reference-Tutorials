@@ -104,6 +104,6 @@ A: Aspose 提供永久授权和订阅授权；免费评估授权可用于开发�
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-02-10  
+**测试环境：** Aspose.Page for Java 24.11  
+**作者：** Aspose  

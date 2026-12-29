@@ -210,9 +210,9 @@ A: Stellen Sie sicher, dass die erforderlichen Schriftarten auf dem Server insta
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-04  
+**Getestet mit:** Aspose.Page for .NET 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

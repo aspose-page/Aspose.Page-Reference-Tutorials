@@ -72,6 +72,6 @@ A: Dokumentace Aspose.Page obsahuje připravené příklady pro manipulaci se st
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-16  
+**Testováno s:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose

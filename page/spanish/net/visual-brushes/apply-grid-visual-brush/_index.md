@@ -168,6 +168,6 @@ A: Explora la documentación completa [aquí](https://reference.aspose.com/page/
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-04-03  
+**Probado con:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  

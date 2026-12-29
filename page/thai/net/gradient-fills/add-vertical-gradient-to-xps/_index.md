@@ -142,6 +142,6 @@ doc.Save(dataDir + "AddVerticalGradient_outXPS.xps");
 
 ---  
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-25  
+**ทดสอบด้วย:** Aspose.Page for .NET 24.11  
+**ผู้เขียน:** Aspose  

@@ -257,9 +257,9 @@ A: 完全可以——在步骤 6 中将 `multiPaged` 设置为 `true`，并对
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-11-19  
+**测试环境：** Aspose.Page for Java 24.11  
+**作者：** Aspose  
 
 ## 相关教程
 

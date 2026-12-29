@@ -203,9 +203,9 @@ A: Visit the community‑run [Aspose.Page forum](https://forum.aspose.com/c/page
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-04  
+**Testowano z:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -173,9 +173,9 @@ Dengan menguasai **membuat file postscript java**, **cara memotong bentuk**, **m
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-29  
+**Diuji Dengan:** Aspose.Page for Java 24.11  
+**Penulis:** Aspose  
 
 ```java
 import java.awt.BasicStroke;

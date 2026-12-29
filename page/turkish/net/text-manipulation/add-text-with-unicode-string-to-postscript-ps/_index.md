@@ -129,6 +129,6 @@ Bu öğreticide, **C# ile bir PostScript belgesi oluşturmayı** ve Aspose.Page 
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-21  
+**Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
+**Yazar:** Aspose  

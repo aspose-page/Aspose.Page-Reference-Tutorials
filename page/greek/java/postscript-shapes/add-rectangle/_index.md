@@ -136,6 +136,6 @@ A: Ναι, το API παρέχει μεθόδους όπως `drawEllipse` κα�
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-02-18  
+**Δοκιμή με:** Aspose.Page for Java 24.12 (latest)  
+**Συγγραφέας:** Aspose  

@@ -242,9 +242,9 @@ In deze **aspose page .net tutorial** hebben we laten zien hoe je **XPS-document
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-10  
+**Getest met:** Aspose.Page 24.11 for .NET (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

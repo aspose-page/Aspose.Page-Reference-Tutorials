@@ -168,9 +168,9 @@ Az Aspose.Page for Java lehetővé teszi a **merge pdf files java**, XPS‑PDF k
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-11-05  
+**Tesztelve:** Aspose.Page for Java 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

@@ -175,9 +175,9 @@ A: Besök **[Aspose.Page Forum](https://forum.aspose.com/c/page/39)**.
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-04  
+**Testad med:** Aspose.Page for Java 24.12 (latest)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

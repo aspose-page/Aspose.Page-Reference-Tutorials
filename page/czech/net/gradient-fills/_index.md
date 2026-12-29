@@ -93,7 +93,7 @@ A: Oficiální dokumentace API Aspose.Page pro .NET je dostupná na webu Aspose.
 
 ---
 
-**Last Updated:** 2026-02-23  
+**Poslední aktualizace:** 2026-02-23  
 **Testováno s:** Aspose.Page for .NET latest release  
 **Autor:** Aspose  
 

@@ -211,9 +211,9 @@ A: Acquista una licenza temporanea [temporary license purchase](https://purchase
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-14  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

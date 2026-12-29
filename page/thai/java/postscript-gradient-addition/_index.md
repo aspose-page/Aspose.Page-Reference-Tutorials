@@ -114,6 +114,6 @@ A: บันทึก PostScript ที่สร้างเป็นไฟล�
 **Q: What licensing options are available for commercial use?**  
 A: Aspose มีลิขสิทธิ์แบบถาวรและแบบสมัครสมาชิก; มีลิขสิทธิ์ทดลองฟรีสำหรับการพัฒนาและทดสอบ
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-10  
+**ทดสอบด้วย:** Aspose.Page for Java 24.11  
+**ผู้เขียน:** Aspose  

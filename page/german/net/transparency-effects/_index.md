@@ -77,6 +77,6 @@ A: Besuchen Sie die Aspose.Page-Dokumentation und die offizielle API-Referenz f√
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-24  
+**Getestet mit:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  

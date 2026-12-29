@@ -232,9 +232,9 @@ A: Absolutely. Simply pass Unicode strings to the `drawString` method; the libra
 **Q: What licensing options are available for production deployments?**  
 A: Aspose offers perpetual licenses, subscription plans, and metered‑usage licenses. A free evaluation key is available for testing.
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.Page for Java (latest)  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-19  
+**Тестировано с:** Aspose.Page for Java (latest)  
+**Автор:** Aspose
 
 ## Связанные учебники
 

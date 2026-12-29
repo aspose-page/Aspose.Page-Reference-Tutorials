@@ -202,9 +202,9 @@ if (suppressErrors) {
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-20  
+**Δοκιμή με:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

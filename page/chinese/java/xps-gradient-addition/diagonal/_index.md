@@ -152,9 +152,9 @@ A: 影响很小；渐变定义是 XPS 包内轻量级的 XML 条目。
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-05-25  
+**测试环境：** Aspose.Page for Java 24.11  
+**作者：** Aspose
 
 ## 相关教程
 

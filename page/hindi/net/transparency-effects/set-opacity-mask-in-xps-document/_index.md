@@ -128,6 +128,6 @@ doc.Save(dataDir + "OpacityMask_out.xps");
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षण किया गया:** Aspose.Page for .NET 24.11  
+**लेखक:** Aspose  

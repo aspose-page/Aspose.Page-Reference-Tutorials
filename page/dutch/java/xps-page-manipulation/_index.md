@@ -141,9 +141,9 @@ Aspose.Page for Java integreert via één Maven‑artifact (`com.aspose:aspose-p
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-30  
+**Getest met:** Aspose.Page for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

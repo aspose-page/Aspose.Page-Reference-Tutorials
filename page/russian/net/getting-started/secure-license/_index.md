@@ -125,6 +125,6 @@ A: Да, при необходимости вы можете перенести 
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-02-23  
+**Тестировано с:** Aspose.Page 24.11 for .NET  
+**Автор:** Aspose

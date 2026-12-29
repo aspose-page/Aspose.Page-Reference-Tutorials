@@ -148,9 +148,9 @@ A: Üretim dağıtımları için ticari bir lisans gereklidir; değerlendirme am
 **Q: Hangi Java sürümleri destekleniyor?**  
 A: Aspose.Page for Java, Java 8 ve üzeri çalışma ortamlarını destekler; Java 11, Java 17 ve en son LTS sürümler dahil.
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-25  
+**Test Edilen Versiyon:** Aspose.Page 24.12 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

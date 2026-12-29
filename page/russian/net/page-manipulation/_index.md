@@ -72,6 +72,6 @@ A: Документация Aspose.Page включает готовые к за�
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-03-16  
+**Тестировано с:** Aspose.Page 24.12 for .NET  
+**Автор:** Aspose

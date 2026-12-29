@@ -132,6 +132,6 @@ A: Ya, Anda dapat mengunjungi [Aspose.Page forum](https://forum.aspose.com/c/pag
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-13  
+**Diuji Dengan:** Aspose.Page for Java 24.11  
+**Penulis:** Aspose  

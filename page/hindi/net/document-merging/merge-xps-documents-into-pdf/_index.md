@@ -190,9 +190,9 @@ A: परिणामी PDF को ऐसे व्यूअर में ख�
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-20  
+**परीक्षण किया गया:** Aspose.Page 23.12 for .NET  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

@@ -182,6 +182,6 @@ Java 8, 11, और उससे नए संस्करण पूरी त�
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-10  
+**परीक्षण किया गया:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose  

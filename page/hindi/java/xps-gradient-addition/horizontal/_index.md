@@ -132,6 +132,6 @@ A: हाँ, आप [Aspose.Page फ़ोरम](https://forum.aspose.com/c/pa
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-13  
+**परीक्षण किया गया:** Aspose.Page for Java 24.11  
+**लेखक:** Aspose  

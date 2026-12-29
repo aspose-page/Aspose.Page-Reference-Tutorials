@@ -110,9 +110,9 @@ A: 예—폴더를 순회하면서 각 `Document`를 로드하고 원하는 편�
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-04  
+**테스트 환경:** Aspose.Page 24.11 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

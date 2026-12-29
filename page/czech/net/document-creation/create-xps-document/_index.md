@@ -178,9 +178,9 @@ Nyní máte kompletní, produkčně připravený workflow pro **aspose.page crea
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-10  
+**Testováno s:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

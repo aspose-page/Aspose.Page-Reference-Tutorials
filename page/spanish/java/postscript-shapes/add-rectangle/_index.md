@@ -136,6 +136,6 @@ En esta guía demostramos **how to draw rectangle** en un documento Java PostScr
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Última actualización:** 2026-02-18  
+**Probado con:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  

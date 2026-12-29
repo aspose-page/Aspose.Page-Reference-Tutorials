@@ -208,9 +208,9 @@ A: Tak, konwersja automatycznie zachowuje adnotacje XPS i osadzone zasoby.
 **Q: Jak rozwiązać problem brakujących czcionek po konwersji?**  
 A: Upewnij się, że wymagane czcionki są zainstalowane na serwerze lub osadź je przy użyciu opcji `FontEmbedding` przed zapisem.
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-04  
+**Testowano z:** Aspose.Page for .NET 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -154,9 +154,9 @@ A: Dokument můžete nejprve vykreslit do PDF nebo obrazového formátu; vizuál
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-23  
+**Testováno s:** Aspose.Page for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

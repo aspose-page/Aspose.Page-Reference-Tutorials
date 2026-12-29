@@ -158,6 +158,6 @@ A: [Aspose.Page Forum](https://forum.aspose.com/c/page/39)에서 커뮤니티와
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-21  
+**테스트 환경:** Aspose.Page 24.11 for .NET  
+**작성자:** Aspose

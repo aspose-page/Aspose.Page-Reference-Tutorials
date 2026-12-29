@@ -155,6 +155,6 @@ A9: Create the `XpsLinearGradientBrush` once, store it in a variable, and assign
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-02-25  
+**테스트 환경:** Aspose.Page for .NET 24.11  
+**작성자:** Aspose

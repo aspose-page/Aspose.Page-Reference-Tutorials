@@ -93,6 +93,6 @@ A: 예. 브러시의 불투명도 또는 선의 스트로크 불투명도를 설
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-05  
+**테스트 환경:** Aspose.Page for Java 24.11  
+**작성자:** Aspose

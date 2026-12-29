@@ -177,9 +177,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **aspose.page create 
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-10  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

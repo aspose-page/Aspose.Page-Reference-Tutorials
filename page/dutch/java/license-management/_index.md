@@ -185,9 +185,9 @@ A: Log in op je Aspose‑account, ga naar de sectie **Licensing** en bekijk het 
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-12-08  
+**Getest met:** Aspose.Page for Java 24.12  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

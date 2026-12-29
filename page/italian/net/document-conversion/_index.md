@@ -121,9 +121,9 @@ A: Aspose.Page renderà gli elementi supportati e ignorerà quelli sconosciuti, 
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-24  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -125,8 +125,8 @@ A: हाँ, आप आवश्यकता अनुसार अपना �
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-23  
+**परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
+**लेखक:** Aspose  
 
 ---

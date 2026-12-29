@@ -167,9 +167,9 @@ C: Evet, belgeler **[Aspose.Page Java API referansı](https://reference.aspose.c
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-29  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

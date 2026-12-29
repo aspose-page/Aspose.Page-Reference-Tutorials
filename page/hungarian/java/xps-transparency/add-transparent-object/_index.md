@@ -171,9 +171,9 @@ V: Látogassa meg az [Aspose.Page Java Fórumot](https://forum.aspose.com/c/page
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-04  
+**Tesztelve:** Aspose.Page for Java 24.12  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

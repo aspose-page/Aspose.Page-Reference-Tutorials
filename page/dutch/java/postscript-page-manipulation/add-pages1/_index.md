@@ -166,9 +166,9 @@ Aspose.Page for Java maakt **add postscript page java** eenvoudig. Je kunt pagin
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-31  
+**Getest met:** Aspose.Page 24.11 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

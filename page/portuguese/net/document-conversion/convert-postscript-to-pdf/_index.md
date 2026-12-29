@@ -221,9 +221,9 @@ Em conclusão, o Aspose.Page para .NET simplifica a tarefa complexa de **convers
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-07-24  
+**Testado com:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

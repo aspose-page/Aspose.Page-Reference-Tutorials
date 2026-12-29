@@ -71,6 +71,6 @@ A: Igen, egy könyvtárban végigiterálhat, betöltheti az egyes EPS‑eket az 
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-28  
+**Tesztelve:** Aspose.Page for .NET 24.11  
+**Szerző:** Aspose  

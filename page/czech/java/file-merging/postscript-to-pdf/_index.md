@@ -219,9 +219,9 @@ V tomto průvodci jsme ukázali kompletní, připravený pro produkci přístup 
 
 ---  
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-11-05  
+**Testováno s:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

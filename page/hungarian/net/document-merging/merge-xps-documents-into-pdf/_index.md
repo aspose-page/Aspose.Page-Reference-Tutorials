@@ -203,9 +203,9 @@ Most már rendelkezik egy teljes, termelésre kész munkafolyamattal az **XPS PD
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-20  
+**Tesztelve:** Aspose.Page 23.12 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

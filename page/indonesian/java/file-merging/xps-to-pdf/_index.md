@@ -134,6 +134,6 @@ Dengan memanfaatkan **Aspose.Page Java**, Anda dapat dengan mudah **menyimpan XP
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-11-29  
+**Diuji Dengan:** Aspose.Page for Java 24.10  
+**Penulis:** Aspose  

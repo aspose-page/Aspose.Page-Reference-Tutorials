@@ -129,6 +129,6 @@ In deze tutorial hebben we laten zien hoe je **een PostScript‑document in C# m
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-21  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose  

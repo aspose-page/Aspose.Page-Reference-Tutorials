@@ -194,9 +194,9 @@ Du har nu ett komplett, helhets‑exempel på **aspose.page image manipulation j
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 23.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-23  
+**Testad med:** Aspose.Page for Java 23.11  
+**Författare:** Aspose  
 
 ```java
 document.closePage();

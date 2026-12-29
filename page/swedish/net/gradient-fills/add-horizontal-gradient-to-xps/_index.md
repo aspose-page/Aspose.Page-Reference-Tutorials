@@ -150,6 +150,6 @@ Att förbättra dina XPS-dokument med gradienter förbättrar inte bara det visu
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-02-25  
+**Testad med:** Aspose.Page for .NET 24.11  
+**Författare:** Aspose

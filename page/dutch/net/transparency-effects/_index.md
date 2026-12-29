@@ -77,6 +77,6 @@ A: Bezoek de Aspose.Page‑documentatie en de officiële API‑referentie voor d
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-24  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose  

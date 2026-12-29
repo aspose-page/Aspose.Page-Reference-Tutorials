@@ -171,6 +171,6 @@ Vi har demonstrerat hur man **skapar ett PostScript-dokument .NET** och bäddar 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-26  
+**Testad med:** Aspose.Page 24.12 for .NET  
+**Författare:** Aspose  

@@ -71,6 +71,6 @@ A: Ja, Sie können ein Verzeichnis durchlaufen, jedes EPS mit Aspose.Page laden,
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-28  
+**Getestet mit:** Aspose.Page for .NET 24.11  
+**Autor:** Aspose  

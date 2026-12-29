@@ -132,6 +132,6 @@ A: XPS 自体はアニメーションをサポートしていませんが、マ�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**最終更新日:** 2026-03-26  
+**テスト環境:** Aspose.Page for .NET 24.11  
+**作者:** Aspose  

@@ -134,6 +134,6 @@ Door gebruik te maken van **Aspose.Page Java** kun je moeiteloos **XPS opslaan a
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2025-11-29  
+**Getest met:** Aspose.Page for Java 24.10  
+**Auteur:** Aspose  

@@ -175,7 +175,7 @@ Ovládnutím **create postscript file java**, **how to clip shapes**, **set stro
 
 ---
 
-**Last Updated:** 2026-08-29  
+**Poslední aktualizace:** 2026-08-29  
 **Testováno s:** Aspose.Page for Java 24.11  
 **Autor:** Aspose  
 

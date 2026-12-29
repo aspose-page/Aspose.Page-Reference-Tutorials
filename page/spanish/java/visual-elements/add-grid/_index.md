@@ -135,6 +135,6 @@ Obtén una [licencia temporal](https://purchase.aspose.com/temporary-license/) p
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Última actualización:** 2026-03-05  
+**Probado con:** Aspose.Page for Java (latest release)  
+**Autor:** Aspose

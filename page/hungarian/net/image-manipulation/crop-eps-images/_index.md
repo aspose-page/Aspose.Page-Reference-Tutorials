@@ -146,6 +146,6 @@ A dokumentációt megtalálod **itt**[https://reference.aspose.com/page/net/](ht
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-16  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose  

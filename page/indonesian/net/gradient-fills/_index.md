@@ -93,7 +93,7 @@ A: Dokumen API resmi Aspose.Page for .NET tersedia di situs web Aspose.
 
 ---
 
-**Last Updated:** 2026-02-23  
+**Terakhir Diperbarui:** 2026-02-23  
 **Diuji Dengan:** Aspose.Page for .NET latest release  
 **Penulis:** Aspose  
 

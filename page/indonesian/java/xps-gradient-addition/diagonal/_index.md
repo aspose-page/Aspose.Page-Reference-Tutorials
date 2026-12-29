@@ -153,9 +153,9 @@ A: Hanya sedikit; definisi gradien adalah entri XML ringan dalam paket XPS.
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-25  
+**Diuji Dengan:** Aspose.Page for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

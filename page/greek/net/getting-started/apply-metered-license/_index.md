@@ -135,6 +135,6 @@ using (FileStream fos = File.OpenWrite(dataDir + "eps_out.png"))
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-01-28  
+**Δοκιμή με:** Aspose.Page 24.12 for .NET  
+**Συγγραφέας:** Aspose  

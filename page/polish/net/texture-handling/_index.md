@@ -98,6 +98,6 @@ Ulepsz swoje dokumenty PostScript (PS) za pomocą wzorów tekstur kafelkowych pr
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-24  
+**Testowano z:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose

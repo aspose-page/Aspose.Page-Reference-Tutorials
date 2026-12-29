@@ -255,9 +255,9 @@ A: Aspose มีไลเซนส์แบบถาวร, แผนการ�
 
 ---
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.Page for Java (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-19  
+**ทดสอบด้วย:** Aspose.Page for Java (latest)  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

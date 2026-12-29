@@ -208,9 +208,9 @@ A: Ya, konversi secara otomatis mempertahankan anotasi XPS dan sumber daya yang 
 **Q: Bagaimana cara mengatasi font yang hilang setelah konversi?**  
 A: Pastikan font yang diperlukan terpasang di server atau sematkan mereka menggunakan opsi `FontEmbedding` sebelum menyimpan.
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page untuk .NET 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-04  
+**Diuji Dengan:** Aspose.Page untuk .NET 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

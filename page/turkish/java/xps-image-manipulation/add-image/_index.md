@@ -108,6 +108,6 @@ Yardım almak, deneyimlerinizi paylaşmak ve Aspose.Page topluluğu ile iletişi
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-16  
+**Test Edilen Versiyon:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**Yazar:** Aspose  

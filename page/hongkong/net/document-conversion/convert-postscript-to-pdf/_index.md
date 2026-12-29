@@ -219,9 +219,9 @@ A1: 您可以在 [here](https://purchase.aspose.com/temporary-license/) 取得�
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-07-24  
+**測試環境：** Aspose.Page 24.12 for .NET  
+**作者：** Aspose  
 
 ## 相關教學
 

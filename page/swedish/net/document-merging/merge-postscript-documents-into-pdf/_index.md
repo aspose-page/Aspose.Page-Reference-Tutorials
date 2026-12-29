@@ -212,9 +212,9 @@ A: Skaffa en tillfällig licens [temporary license purchase](https://purchase.as
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-14  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

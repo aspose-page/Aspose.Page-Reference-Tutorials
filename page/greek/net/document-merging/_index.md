@@ -160,9 +160,9 @@ A: Η Aspose προσφέρει δωρεάν δοκιμή για αξιολόγ�
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-15  
+**Δοκιμή με:** Aspose.Page 24.12 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Σεμινάρια
 

@@ -208,9 +208,9 @@ Aspose.Page for Java giúp bạn dễ dàng **đặt màu sơn**, **điền elli
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-31  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

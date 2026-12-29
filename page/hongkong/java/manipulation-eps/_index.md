@@ -94,6 +94,6 @@ weight: 24
 **Q: Do I need to close any resources manually?**  
 **A:** `Page` 類別實作 `Closeable`；使用 try‑with‑resources 區塊或呼叫 `page.close()` 以釋放記憶體。
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-02-05  
+**測試環境：** Aspose.Page for Java 24.11  
+**作者：** Aspose  

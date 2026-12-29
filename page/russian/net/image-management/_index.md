@@ -97,6 +97,6 @@ A: Учебник «Convert Image to EPS Format» демонстрирует п�
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-02-25  
+**Тестировано с:** Aspose.Page 24.12 for .NET  
+**Автор:** Aspose

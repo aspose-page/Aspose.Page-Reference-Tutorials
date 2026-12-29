@@ -108,9 +108,9 @@ O: Biblioteka przetwarza strony na żądanie, co pozwala pracować z plikami wi�
 **P: Czy istnieje sposób na przetwarzanie wsadowe wielu dokumentów XPS?**  
 O: Tak — przeiteruj folder, załaduj każdy `Document`, zastosuj żądane zmiany i wywołaj `Save` dla każdego pliku.
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-04  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

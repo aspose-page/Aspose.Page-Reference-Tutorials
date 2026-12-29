@@ -261,9 +261,9 @@ Seguendo questi passaggi ora sai **come creare un file PostScript in Java** e im
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-11-19  
+**Testato con:** Aspose.Page for Java 24.11  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

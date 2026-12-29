@@ -243,9 +243,9 @@ W tym **aspose page .net tutorial** pokazaliśmy, jak **modyfikować dokumenty X
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-10  
+**Testowano z:** Aspose.Page 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

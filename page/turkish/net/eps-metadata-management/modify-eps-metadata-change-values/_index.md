@@ -247,9 +247,9 @@ C: Kesinlikle! Lisans seçenekleri için Aspose.Page satın alma sayfasını [
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-13  
+**Test Edilen Versiyon:** Aspose.Page 24.10 for .NET  
+**Yazar:** Aspose
 
 ```csharp
 finally

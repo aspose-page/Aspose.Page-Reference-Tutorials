@@ -142,9 +142,9 @@ Sammanfattningsvis ger Aspose.Page för Java‑handledningar om PostScript‑kon
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-10-20  
+**Testad med:** Aspose.Page for Java 24.11  
+**Författare:** Aspose  
 
 ```java
 import com.aspose.page.Document;

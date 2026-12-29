@@ -148,9 +148,9 @@ A: Für den Produktionseinsatz ist eine kommerzielle Lizenz erforderlich; eine k
 **Q: Welche Java‑Versionen werden unterstützt?**  
 A: Aspose.Page für Java unterstützt Java 8 und neuere Laufzeiten, einschließlich Java 11, Java 17 und den neuesten LTS‑Releases.
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-25  
+**Getestet mit:** Aspose.Page 24.12 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

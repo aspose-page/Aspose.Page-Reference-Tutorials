@@ -264,9 +264,9 @@ Seguindo os passos acima, você agora sabe **como adicionar metadados** a docume
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page for .NET 24.10  
-**Author:** Aspose
+**Última atualização:** 2026-07-24  
+**Testado com:** Aspose.Page for .NET 24.10  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

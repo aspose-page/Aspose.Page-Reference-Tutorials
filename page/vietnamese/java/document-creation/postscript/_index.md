@@ -261,9 +261,9 @@ Bằng cách làm theo các bước này, bạn đã biết **cách tạo tệp 
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-11-19  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

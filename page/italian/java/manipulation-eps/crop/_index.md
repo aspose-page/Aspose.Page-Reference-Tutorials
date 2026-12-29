@@ -178,9 +178,9 @@ Ora sai **come ritagliare file EPS** in Java usando Aspose.Page per **ridurre le
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-04  
+**Testato con:** Aspose.Page for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

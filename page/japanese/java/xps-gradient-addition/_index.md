@@ -113,9 +113,9 @@ A: グラデーションはベクターベースのため、ファイルサイ�
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for Java (latest version)  
-**Author:** Aspose
+**最終更新日:** 2026-06-04  
+**テスト環境:** Aspose.Page for Java (latest version)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

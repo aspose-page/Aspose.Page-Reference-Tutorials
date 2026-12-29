@@ -119,6 +119,6 @@ A: Yes. By lowering the opacity and choosing a semi‑transparent image, the til
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-03  
+**Тестировано с:** Aspose.Page for .NET (latest release)  
+**Автор:** Aspose  

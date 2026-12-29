@@ -143,9 +143,9 @@ Ismerje meg az Aspose.Page for Java erejét a képek EPS‑ként történő ment
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-20  
+**Tesztelve:** Aspose.Page for Java 24.11  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.page.Document;

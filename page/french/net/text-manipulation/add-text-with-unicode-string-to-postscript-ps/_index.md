@@ -130,6 +130,6 @@ Dans ce tutoriel, nous avons démontré comment **créer un document PostScript 
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-21  
+**Testé avec :** Aspose.Page 24.11 for .NET  
+**Auteur :** Aspose  

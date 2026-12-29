@@ -120,9 +120,9 @@ A: A könyvtár kényelmesen kezeli a **10 MB**-ig terjedő képeket; nagyobb 
 **Q: Hol találok további fejlett példákat?**  
 A: Látogassa meg az Aspose.Page for Java dokumentációt és a hivatalos kódpéldák tárolóját a mélyebb felhasználási esetekért.
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-04  
+**Tesztelve:** Aspose.Page for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatók
 

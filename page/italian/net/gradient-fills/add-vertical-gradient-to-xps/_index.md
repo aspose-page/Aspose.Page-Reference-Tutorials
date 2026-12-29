@@ -143,6 +143,6 @@ Ora sai come **creare un documento XPS**, **applicare un gradiente lineare** e *
 
 ---  
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-25  
+**Testato con:** Aspose.Page for .NET 24.11  
+**Autore:** Aspose  

@@ -107,6 +107,6 @@ Aspose.Page for Java विभिन्न इमेज फ़ॉर्मेट
 
 ---
 
-**Last Updated:** 2026-03-16  
+**अंतिम अपडेट:** 2026-03-16  
 **परीक्षण किया गया:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **लेखक:** Aspose  

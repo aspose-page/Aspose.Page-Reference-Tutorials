@@ -80,6 +80,6 @@ Odkryj dynamiczny świat przetwarzania dokumentów w .NET z Aspose.Page. Dowiedz
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-29  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  

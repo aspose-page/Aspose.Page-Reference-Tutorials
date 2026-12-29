@@ -97,6 +97,6 @@ A: Chắc chắn. Đặt logic chuyển đổi trong vòng lặp hoặc sử d�
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-08  
+**Kiểm tra với:** Aspose.Page for Java 24.12  
+**Tác giả:** Aspose  

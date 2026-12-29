@@ -163,9 +163,9 @@ Ahora ha dominado el **aspose.page xmp tutorial** para Java y puede cambiar con 
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-05-15  
+**Probado con:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ```java
 // Save document with changed XMP metadata

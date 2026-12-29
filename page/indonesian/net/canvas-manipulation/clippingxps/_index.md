@@ -268,9 +268,9 @@ A8: XPS sendiri tidak mendukung animasi; namun, Anda dapat menghasilkan serangka
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-25  
+**Diuji Dengan:** Aspose.Page 24.11 for .NET  
+**Penulis:** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");

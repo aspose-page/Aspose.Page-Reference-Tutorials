@@ -128,6 +128,6 @@ A: แม้ XPS เองจะไม่รองรับการเคลื
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-26  
+**ทดสอบด้วย:** Aspose.Page for .NET 24.11  
+**ผู้เขียน:** Aspose  

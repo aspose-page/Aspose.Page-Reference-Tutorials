@@ -173,6 +173,6 @@ A7: はい、XPS ファイルのコレクションをループし、各ファイ
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-03-29  
+**テスト環境:** Aspose.Page 24.12 for .NET  
+**作者:** Aspose  

@@ -221,9 +221,9 @@ Sebagai kesimpulan, Aspose.Page untuk .NET menyederhanakan tugas rumit **postscr
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-24  
+**Diuji Dengan:** Aspose.Page 24.12 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

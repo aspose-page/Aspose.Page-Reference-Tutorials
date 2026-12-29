@@ -136,6 +136,6 @@ Bây giờ bạn đã sẵn sàng tận dụng toàn bộ khả năng của Aspo
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-28  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

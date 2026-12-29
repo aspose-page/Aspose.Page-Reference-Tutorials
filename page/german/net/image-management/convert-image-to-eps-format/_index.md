@@ -118,6 +118,6 @@ Sie haben nun gesehen, wie einfach es ist, **save image as EPS** und **create EP
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-28  
+**Getestet mit:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  

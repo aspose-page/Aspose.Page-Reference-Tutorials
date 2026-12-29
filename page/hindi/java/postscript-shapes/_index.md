@@ -154,6 +154,6 @@ Aspose.Page for Java का उपयोग करके Java PostScript दस�
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-20  
+**परीक्षण किया गया:** Aspose.Page 24.11 for Java  
+**लेखक:** Aspose  

@@ -140,7 +140,7 @@ doc.insertPage(1, true);
 
 ---
 
-**Last Updated:** 2026-05-30  
+**Последнее обновление:** 2026-05-30  
 **Тестировано с:** Aspose.Page for Java 24.5 (latest at time of writing)  
 **Автор:** Aspose  
 

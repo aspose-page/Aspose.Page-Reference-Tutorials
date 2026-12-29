@@ -172,6 +172,6 @@ A: 当然！前往 [Aspose.Page forum](https://forum.aspose.com/c/page/39) 与�
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-02-25  
+**测试环境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose  

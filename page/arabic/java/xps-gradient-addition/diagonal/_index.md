@@ -155,9 +155,9 @@ A: فقط بشكل طفيف؛ تعريفات التدرج هي إدخالات XM
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-05-25  
+**تم الاختبار مع:** Aspose.Page for Java 24.11  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

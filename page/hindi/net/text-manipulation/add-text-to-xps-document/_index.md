@@ -130,8 +130,8 @@ A: आप `XpsGlyphs` ऑब्जेक्ट पर ट्रांसफ़�
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-21  
+**परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
+**लेखक:** Aspose  
 
 ---

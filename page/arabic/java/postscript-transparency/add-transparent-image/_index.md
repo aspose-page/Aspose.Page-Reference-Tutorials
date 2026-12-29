@@ -131,6 +131,6 @@ A: راجع [الوثائق الشاملة](https://reference.aspose.com/page/ja
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11 (latest)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-05  
+**تم الاختبار مع:** Aspose.Page for Java 24.11 (latest)  
+**المؤلف:** Aspose  

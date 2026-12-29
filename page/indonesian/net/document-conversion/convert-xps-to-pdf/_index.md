@@ -241,9 +241,9 @@ J: Tentu – Aspose.Page untuk .NET bekerja dengan .NET Core, .NET 5, .NET 6, da
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-24  
+**Diuji Dengan:** Aspose.Page 24.11 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

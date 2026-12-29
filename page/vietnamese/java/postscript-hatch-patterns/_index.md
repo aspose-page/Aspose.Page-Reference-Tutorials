@@ -152,9 +152,9 @@ A: Bạn có thể render tài liệu sang PDF hoặc định dạng ảnh trư�
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-23  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

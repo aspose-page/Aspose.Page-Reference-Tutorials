@@ -210,9 +210,9 @@ A: แน่นอน, Aspose.Page for Java ถูกออกแบบให้
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-19  
+**ทดสอบด้วย:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

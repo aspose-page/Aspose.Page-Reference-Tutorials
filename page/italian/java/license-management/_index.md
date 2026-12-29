@@ -184,9 +184,9 @@ Esplora l'integrazione senza soluzione di continuità di Aspose.Page con Java. C
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-12-08  
+**Testato con:** Aspose.Page for Java 24.12  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

@@ -171,6 +171,6 @@ Aspose.Page kullanarak **PostScript belgesi .NET** oluşturmayı ve hem opak hem
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-26  
+**Test Edilen Versiyon:** Aspose.Page 24.12 for .NET  
+**Yazar:** Aspose  

@@ -210,9 +210,9 @@ document.Save();
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-19  
+**Тестировано с:** Aspose.Page 24.11 for .NET  
+**Автор:** Aspose  
 
 ## Связанные учебники
 

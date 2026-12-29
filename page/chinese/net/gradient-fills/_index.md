@@ -91,8 +91,8 @@ A: 完整的 Aspose.Page for .NET API 文档可在 Aspose 官方网站上获取�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**最后更新：** 2026-02-23  
+**测试环境：** Aspose.Page for .NET latest release  
+**作者：** Aspose  
 
 ---

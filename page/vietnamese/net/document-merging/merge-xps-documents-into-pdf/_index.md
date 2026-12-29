@@ -203,9 +203,9 @@ Bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho môi trường s�
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-20  
+**Kiểm tra với:** Aspose.Page 23.12 for .NET  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

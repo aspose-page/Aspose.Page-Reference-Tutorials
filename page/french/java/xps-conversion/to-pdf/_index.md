@@ -119,6 +119,6 @@ Consultez [this link](https://purchase.aspose.com/temporary-license/) pour les d
 ### Where can I purchase the Aspose.Page for Java license?
 Vous pouvez acheter la licence [here](https://purchase.aspose.com/buy).
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-13  
+**Testé avec :** Aspose.Page for Java 24.11  
+**Auteur :** Aspose  

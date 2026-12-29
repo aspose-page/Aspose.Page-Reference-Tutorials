@@ -135,6 +135,6 @@ document.save();
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-02-18  
+**تم الاختبار مع:** Aspose.Page for Java 24.12 (latest)  
+**المؤلف:** Aspose  

@@ -123,6 +123,6 @@ A: Ja, Sie können Ihre Lizenz bei Bedarf auf einen anderen Rechner übertragen.
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-02-23  
+**Getestet mit:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose

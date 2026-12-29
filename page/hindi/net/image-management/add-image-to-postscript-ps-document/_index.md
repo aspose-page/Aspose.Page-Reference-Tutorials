@@ -151,6 +151,6 @@ A5: Aspose.Page for .NET PS दस्तावेज़ों से इमे�
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-28  
+**परीक्षण किया गया:** Aspose.Page for .NET (latest release)  
+**लेखक:** Aspose  

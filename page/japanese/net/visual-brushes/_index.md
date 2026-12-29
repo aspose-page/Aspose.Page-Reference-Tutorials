@@ -79,6 +79,6 @@ Aspose.Page を使用して .NET の文書処理のダイナミックな世界�
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-03-29  
+**テスト環境:** Aspose.Page 24.11 for .NET  
+**作者:** Aspose  

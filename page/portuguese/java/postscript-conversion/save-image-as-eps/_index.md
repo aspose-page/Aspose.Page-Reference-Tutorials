@@ -110,6 +110,6 @@ Sinta‑se à vontade para explorar mais recursos do Aspose.Page para Java consu
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-02-10  
+**Testado com:** Aspose.Page 24.12 for Java  
+**Autor:** Aspose  

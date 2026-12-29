@@ -110,6 +110,6 @@ R: Visita el [foro](https://forum.aspose.com/c/page/39) de la comunidad Aspose.P
 
 ---
 
-**Last Updated:** 2025-12-25  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2025-12-25  
+**Probado con:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

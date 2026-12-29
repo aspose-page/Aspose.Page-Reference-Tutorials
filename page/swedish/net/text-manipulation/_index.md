@@ -67,9 +67,9 @@ Utforska en steg‑för‑steg‑guide om att lägga till text i XPS‑dokument 
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-19  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose  
 
 ---
 

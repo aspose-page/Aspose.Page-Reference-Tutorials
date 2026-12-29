@@ -164,6 +164,6 @@ Chúc mừng! Bạn đã thiết lập thành công giấy phép bằng cách s�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-23  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

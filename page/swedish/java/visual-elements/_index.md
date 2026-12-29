@@ -94,6 +94,6 @@ A: Ja. Ställ in penselns opacitet eller linjens streck‑opacitet för att uppn
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-05  
+**Testad med:** Aspose.Page for Java 24.11  
+**Författare:** Aspose

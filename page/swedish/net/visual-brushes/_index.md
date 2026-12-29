@@ -79,6 +79,6 @@ Utforska den dynamiska världen av dokumentbehandling i .NET med Aspose.Page. L�
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-29  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose  

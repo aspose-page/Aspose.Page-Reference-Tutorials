@@ -224,9 +224,9 @@ A: Εγγραφείτε στο φόρουμ της κοινότητας Aspose.P
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java latest (as of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-09  
+**Δοκιμή με:** Aspose.Page for Java latest (as of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

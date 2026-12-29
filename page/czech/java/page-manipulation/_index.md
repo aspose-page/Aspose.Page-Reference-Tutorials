@@ -149,9 +149,9 @@ Naučte se provádět pokročilé transformace stránek v Javě pomocí Aspose.P
 
 ---
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-12-25  
+**Testováno s:** Aspose.Page 24.12 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

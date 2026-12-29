@@ -154,9 +154,9 @@ A: Puedes renderizar el documento a PDF o a un formato de imagen primero; la apa
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-08-23  
+**Probado con:** Aspose.Page for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

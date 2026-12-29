@@ -97,6 +97,6 @@ A: Tentu saja. Bungkus logika konversi dalam loop atau gunakan parallel streams 
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-08  
+**Diuji Dengan:** Aspose.Page for Java 24.12  
+**Penulis:** Aspose  

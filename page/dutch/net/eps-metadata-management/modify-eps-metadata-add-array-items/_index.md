@@ -176,9 +176,9 @@ A: Raadpleeg de officiële [documentation](https://reference.aspose.com/page/net
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-08  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose
 
 ```csharp
 // ExStart:6

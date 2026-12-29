@@ -189,6 +189,6 @@ Now that you’ve mastered adding ellipses and rectangles, explore other shape p
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-02-20  
+**测试环境：** Aspose.Page 24.11 for Java  
+**作者：** Aspose  

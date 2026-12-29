@@ -134,6 +134,6 @@ A: `PsDocument` をロードした後、`document.PagesCount` を使用します
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-01-28  
+**テスト環境:** Aspose.Page 24.12 for .NET  
+**作者:** Aspose  

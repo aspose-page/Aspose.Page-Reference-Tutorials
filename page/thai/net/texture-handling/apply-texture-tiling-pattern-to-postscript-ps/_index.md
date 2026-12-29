@@ -168,6 +168,6 @@ document.Save();
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-26  
+**ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
+**ผู้เขียน:** Aspose  

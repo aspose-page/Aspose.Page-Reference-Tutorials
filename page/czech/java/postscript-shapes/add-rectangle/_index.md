@@ -136,6 +136,6 @@ V tomto průvodci jsme ukázali, jak **how to draw rectangle** tvary v Java Post
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-18  
+**Testováno s:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  

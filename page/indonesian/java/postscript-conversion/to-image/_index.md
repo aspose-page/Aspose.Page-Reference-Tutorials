@@ -201,9 +201,9 @@ Anda kini memiliki resep lengkap dan siap produksi untuk **mengonversi ps ke png
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-20  
+**Diuji Dengan:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

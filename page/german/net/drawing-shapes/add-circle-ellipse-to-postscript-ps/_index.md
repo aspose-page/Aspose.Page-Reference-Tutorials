@@ -210,9 +210,9 @@ Herzlichen Glückwunsch! Sie haben das **asp page postscript tutorial** erfolgre
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-19  
+**Getestet mit:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

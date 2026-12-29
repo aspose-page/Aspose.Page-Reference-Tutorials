@@ -132,8 +132,8 @@ Az Aspose.Page for .NET egyszerűsíti az XPS dokumentumok átlós színátmenet
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-23  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose  
 
 ---

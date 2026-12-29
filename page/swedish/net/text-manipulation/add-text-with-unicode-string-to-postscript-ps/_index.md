@@ -131,6 +131,6 @@ I den här handledningen har vi demonstrerat hur man **create a PostScript docum
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-21  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose  

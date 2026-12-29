@@ -132,6 +132,6 @@ Aspose.Page untuk .NET menyederhanakan proses meningkatkan dokumen XPS dengan gr
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-02-23  
+**Diuji Dengan:** Aspose.Page 24.11 for .NET  
+**Penulis:** Aspose

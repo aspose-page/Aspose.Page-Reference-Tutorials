@@ -86,6 +86,6 @@ A: Вы можете извлечь XML билета и отобразить е�
 **Q: Какие операционные системы совместимы?**  
 A: Все платформы, поддерживаемые .NET (Windows, Linux, macOS), могут использовать Aspose.Page для управления печатными билетами.
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-19  
+**Тестировано с:** Aspose.Page for .NET (latest release)  
+**Автор:** Aspose  

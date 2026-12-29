@@ -92,6 +92,6 @@ A: Yes. Set the brush’s opacity or the line’s stroke opacity to achieve semi
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-03-05  
+**テスト環境:** Aspose.Page for Java 24.11  
+**作者:** Aspose

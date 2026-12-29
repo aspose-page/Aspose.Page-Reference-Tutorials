@@ -202,9 +202,9 @@ document.save();
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-09  
+**Δοκιμή με:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

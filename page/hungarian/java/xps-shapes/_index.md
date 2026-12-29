@@ -92,6 +92,6 @@ Tanulja meg, hogyan adjon hozzá téglalapokat Java XPS‑ben az Aspose.Page seg
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-24  
+**Tesztelve:** Aspose.Page for Java 24.11  
+**Szerző:** Aspose  

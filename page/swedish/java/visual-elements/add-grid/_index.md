@@ -135,6 +135,6 @@ Skaffa en [tillfällig licens](https://purchase.aspose.com/temporary-license/) f
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-05  
+**Testad med:** Aspose.Page for Java (latest release)  
+**Författare:** Aspose

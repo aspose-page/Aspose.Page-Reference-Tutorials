@@ -144,9 +144,9 @@ A: Включите сжатие в `PdfSaveOptions` и понизьте раз�
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-10-20  
+**Тестировано с:** Aspose.Page for Java 24.11  
+**Автор:** Aspose  
 
 ```java
 import com.aspose.page.Document;

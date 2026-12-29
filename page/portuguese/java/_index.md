@@ -232,9 +232,9 @@ A: Aspose oferece licenças perpétuas, planos de assinatura e licenças por uso
 
 ---
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.Page for Java (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-12-19  
+**Testado com:** Aspose.Page for Java (latest)  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

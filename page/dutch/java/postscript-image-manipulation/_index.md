@@ -169,9 +169,9 @@ A: De grootte van het resulterende PostScript‑bestand hangt af van de beeldres
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-14  
+**Getest met:** Aspose.Page for Java 24.12 (latest)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

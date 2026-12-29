@@ -109,6 +109,6 @@ doc.Save(dataDir + "AddPages_out.xps");
 
 ---
 
-**Last Updated:** 2026-03-16  
+**Τελευταία ενημέρωση:** 2026-03-16  
 **Δοκιμασμένο με:** Aspose.Page for .NET latest release  
 **Συγγραφέας:** Aspose  

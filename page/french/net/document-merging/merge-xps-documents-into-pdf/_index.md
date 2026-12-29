@@ -201,9 +201,9 @@ Vous disposez maintenant d’un flux de travail complet, prêt pour la productio
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-20  
+**Testé avec :** Aspose.Page 23.12 for .NET  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

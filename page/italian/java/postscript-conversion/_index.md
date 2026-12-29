@@ -142,9 +142,9 @@ In conclusione, i tutorial di Aspose.Page per Java sulla conversione PostScript 
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-20  
+**Testato con:** Aspose.Page for Java 24.11  
+**Autore:** Aspose  
 
 ```java
 import com.aspose.page.Document;

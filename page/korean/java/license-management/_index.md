@@ -185,9 +185,9 @@ Aspose.Page와 Java의 원활한 통합을 탐색하십시오. 메터드 라이�
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-12-08  
+**테스트 환경:** Aspose.Page for Java 24.12  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

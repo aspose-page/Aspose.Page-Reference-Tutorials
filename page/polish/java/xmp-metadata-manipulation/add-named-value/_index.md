@@ -211,9 +211,9 @@ W tym przewodniku pokazaliśmy, jak **Aspose.Page for Java** ułatwia **dodawani
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-19  
+**Testowano z:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

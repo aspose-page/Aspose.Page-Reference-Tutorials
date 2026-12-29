@@ -91,6 +91,6 @@ Scopri come aggiungere rettangoli in Java XPS usando Aspose.Page. Segui la nostr
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-24  
+**Testato con:** Aspose.Page for Java 24.11  
+**Autore:** Aspose  

@@ -122,6 +122,6 @@ A5: कम्युनिटी सपोर्ट के लिए **[Aspose.Pa
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-01-28  
+**परीक्षण किया गया:** Aspose.Page for .NET 24.11  
+**लेखक:** Aspose

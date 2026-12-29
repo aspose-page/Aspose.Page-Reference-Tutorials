@@ -185,9 +185,9 @@ A: Masuk ke akun Aspose Anda, navigasikan ke bagian **Licensing**, dan tinjau da
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-12-08  
+**Diuji Dengan:** Aspose.Page for Java 24.12  
+**Penulis:** Aspose  
 
 ## Tutorial terkait
 

@@ -245,9 +245,9 @@ V: Ideiglenes licencet szerezhet [here](https://purchase.aspose.com/temporary-
 **K: Megvásárolhatom az Aspose.Page for .NET-et?**  
 V: Természetesen! Látogassa meg az Aspose.Page vásárlási oldalt [here](https://purchase.aspose.com/buy) a licencelési lehetőségekért.
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-13  
+**Tesztelve:** Aspose.Page 24.10 for .NET  
+**Szerző:** Aspose
 
 ```csharp
 finally

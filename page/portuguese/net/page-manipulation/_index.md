@@ -72,6 +72,6 @@ A: A documentação do Aspose.Page inclui exemplos prontos para execução tanto
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-03-16  
+**Testado com:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose

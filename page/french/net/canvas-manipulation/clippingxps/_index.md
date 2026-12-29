@@ -276,9 +276,9 @@ R8: XPS ne supporte pas l’animation ; toutefois, vous pouvez générer une s
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-25  
+**Testé avec :** Aspose.Page 24.11 for .NET  
+**Auteur :** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");

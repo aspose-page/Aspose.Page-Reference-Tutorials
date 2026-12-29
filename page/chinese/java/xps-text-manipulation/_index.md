@@ -108,9 +108,9 @@ Aspose.Page for Java 让开发者轻松操作 XPS 文档。无论您是经验丰
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**最后更新：** 2026-05-30  
+**测试环境：** Aspose.Page for Java 24.10  
+**作者：** Aspose  
 
 ## 相关教程
 

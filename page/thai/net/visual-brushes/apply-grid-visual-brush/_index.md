@@ -162,6 +162,6 @@ doc.Save(dataDir + "AddGrid_out.xps");
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-03  
+**ทดสอบด้วย:** Aspose.Page 24.12 for .NET  
+**ผู้เขียน:** Aspose  

@@ -202,9 +202,9 @@ Neste guia construímos um **radial gradient example** completo para um document
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-09-09  
+**Testado com:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

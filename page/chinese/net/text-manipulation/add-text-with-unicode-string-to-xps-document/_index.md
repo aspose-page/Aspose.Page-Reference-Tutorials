@@ -108,6 +108,6 @@ A: 有，您可以在 [Aspose.Page forum](https://forum.aspose.com/c/page/39) �
 **Q: 在购买前是否有试用版可供使用？**  
 A: 当然！从 [here](https://releases.aspose.com/) 下载免费试用版以评估该库。
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-03-21  
+**测试环境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose  

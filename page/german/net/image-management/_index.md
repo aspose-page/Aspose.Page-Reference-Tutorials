@@ -95,8 +95,8 @@ Lernen Sie, wie Sie JPEG‑Bilder mit Aspose.Page für .NET in das EPS‑Format 
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-25  
+**Getestet mit:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  
 
 ---

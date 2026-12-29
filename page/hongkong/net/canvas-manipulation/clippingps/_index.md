@@ -254,9 +254,9 @@ A：您可以在此取得臨時授權 [此處](https://purchase.aspose.com/tempo
 
 A：請前往 [Aspose.Page 論壇](https://forum.aspose.com/c/page/39) 取得社群支援與討論。
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-06-25  
+**測試環境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

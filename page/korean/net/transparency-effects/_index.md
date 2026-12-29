@@ -76,6 +76,6 @@ A: Aspose.Page 문서와 공식 API 레퍼런스를 방문하면 보다 심도 �
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-24  
+**테스트 환경:** Aspose.Page 24.11 for .NET  
+**작성자:** Aspose  

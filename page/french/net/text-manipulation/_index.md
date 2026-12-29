@@ -68,9 +68,9 @@ Explorez un guide pas à pas sur l’ajout de texte aux documents XPS à l’aid
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-19  
+**Testé avec :** Aspose.Page 24.11 for .NET  
+**Auteur :** Aspose  
 
 ---
 

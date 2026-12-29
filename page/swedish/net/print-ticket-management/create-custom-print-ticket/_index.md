@@ -126,8 +126,8 @@ Vi har gått igenom **how to add ticket**‑stöd för ett XPS‑dokument med As
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-19  
+**Testad med:** Aspose.Page for .NET (latest stable version)  
+**Författare:** Aspose  
 
 ---

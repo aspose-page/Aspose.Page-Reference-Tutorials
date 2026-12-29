@@ -142,6 +142,6 @@ Explorez le guide étape par étape pour ajouter des rectangles vibrants aux doc
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-20  
+**Testé avec :** Aspose.Page 24.11 for Java  
+**Auteur :** Aspose  

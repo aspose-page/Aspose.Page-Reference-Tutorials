@@ -120,6 +120,6 @@ A: 可以，您可依需求將授權轉移至其他機器。
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-02-23  
+**測試環境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose

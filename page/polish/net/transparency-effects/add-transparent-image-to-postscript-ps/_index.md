@@ -171,6 +171,6 @@ We’ve demonstrated how to **create a PostScript document .NET** and embed both
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-26  
+**Testowano z:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  

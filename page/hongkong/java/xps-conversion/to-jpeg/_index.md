@@ -136,6 +136,6 @@ A: Yes, you can get a temporary license [here](https://purchase.aspose.com/tempo
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page 24.11 for Java (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-03-13  
+**測試環境：** Aspose.Page 24.11 for Java (latest at time of writing)  
+**作者：** Aspose  

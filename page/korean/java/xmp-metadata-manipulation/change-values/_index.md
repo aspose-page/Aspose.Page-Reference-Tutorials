@@ -163,9 +163,9 @@ A: 물론입니다—저장 후 문서를 닫기 전에 `xmp.get("dc:creator")`(
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-25  
+**테스트 환경:** Aspose.Page for Java (latest release)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

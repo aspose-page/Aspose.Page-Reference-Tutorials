@@ -91,9 +91,9 @@ Cải thiện việc tổ chức tài liệu EPS với Aspose.Page for .NET. Th�
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-05  
+**Kiểm tra với:** Aspose.Page 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

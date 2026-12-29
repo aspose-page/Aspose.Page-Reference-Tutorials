@@ -180,9 +180,9 @@ Most már tudja, **hogyan vágjon le EPS** fájlokat Java-ban az Aspose.Page seg
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-04  
+**Tesztelve:** Aspose.Page for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

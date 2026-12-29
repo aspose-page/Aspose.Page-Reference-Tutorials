@@ -197,9 +197,9 @@ Vous disposez maintenant d’un exemple complet, de bout en bout, de **aspose.pa
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 23.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-23  
+**Testé avec :** Aspose.Page for Java 23.11  
+**Auteur :** Aspose  
 
 ```java
 document.closePage();

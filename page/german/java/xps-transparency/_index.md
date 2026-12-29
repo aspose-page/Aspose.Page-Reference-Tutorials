@@ -158,9 +158,9 @@ Entdecken Sie die Möglichkeiten, Opazitätsmasken in Java XPS mit Aspose.Page z
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-30  
+**Getestet mit:** Aspose.Page for Java (latest 2026 release)  
+**Autor:** Aspose  
 
 ---
 

@@ -175,6 +175,6 @@ A: No. You can specify any alpha value from `0` (completely transparent) to `255
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-03-26  
+**テスト環境:** Aspose.Page 24.12 for .NET  
+**作者:** Aspose  

@@ -261,9 +261,9 @@ Postupem podle těchto kroků nyní umíte **vytvořit soubor PostScript v Javě
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-11-19  
+**Testováno s:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

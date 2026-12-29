@@ -106,9 +106,9 @@ A: Confira as seções “Explorando Técnicas Avançadas” e “Otimização d
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**Última atualização:** 2026-05-30  
+**Testado com:** Aspose.Page for Java 24.10  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

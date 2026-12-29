@@ -78,6 +78,6 @@ A: Načtěte fonty jednou, znovu použijte objekty `TextState` a vyhněte se vyt
 
 ---
 
-**Last Updated:** 2025-12-12  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2025-12-12  
+**Testováno s:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  

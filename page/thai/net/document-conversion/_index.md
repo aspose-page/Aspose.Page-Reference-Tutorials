@@ -119,9 +119,9 @@ A: Aspose.Page จะเรนเดอร์ส่วนที่รองร�
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-24  
+**ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## การสอนที่เกี่ยวข้อง
 

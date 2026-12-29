@@ -167,6 +167,6 @@ A: हाँ, आप `Stroke` क्लास और `Color` क्लास क
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-20  
+**परीक्षण किया गया:** Aspose.Page for Java 23.12 (latest)  
+**लेखक:** Aspose  

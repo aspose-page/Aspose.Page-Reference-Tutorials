@@ -150,6 +150,6 @@ A10: The license file is typically a few kilobytes, so the impact on assembly si
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-02-23  
+**تم الاختبار مع:** Aspose.Page 24.12 for .NET  
+**المؤلف:** Aspose  

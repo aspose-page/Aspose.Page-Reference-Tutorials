@@ -211,9 +211,9 @@ A: बिल्कुल, Aspose.Page for Java को बड़े‑पैम�
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-19  
+**परीक्षण किया गया:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

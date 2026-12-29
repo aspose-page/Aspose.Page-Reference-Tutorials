@@ -158,9 +158,9 @@ Ontdek de kracht van het instellen van doorzichtigheidsmaskers in Java XPS met A
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-30  
+**Getest met:** Aspose.Page for Java (latest 2026 release)  
+**Auteur:** Aspose  
 
 ---
 

@@ -167,9 +167,9 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 **Q:** Apa persyaratan sistem untuk Aspose.Page for Java?  
 **A:** Lihat [Aspose.Page Java documentation](https://reference.aspose.com/page/java/) untuk persyaratan sistem detail.
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-04  
+**Diuji Dengan:** Aspose.Page for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

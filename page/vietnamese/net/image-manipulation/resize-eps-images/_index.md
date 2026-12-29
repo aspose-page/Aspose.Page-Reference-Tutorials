@@ -209,6 +209,6 @@ A10: Chúng được thu phóng tỷ lệ cùng với nội dung vector, giữ n
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-03  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

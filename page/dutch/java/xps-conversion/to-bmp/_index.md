@@ -128,6 +128,6 @@ A: Bezoek het [Aspose.Page Forum](https://forum.aspose.com/c/page/39) voor commu
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-08  
+**Getest met:** Aspose.Page for Java 24.12  
+**Auteur:** Aspose  

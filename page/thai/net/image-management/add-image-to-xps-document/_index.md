@@ -133,6 +133,6 @@ A5: เยี่ยมชม [Aspose.Page for .NET forum](https://forum.aspose.c
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-28  
+**ทดสอบด้วย:** Aspose.Page for .NET 24.12  
+**ผู้เขียน:** Aspose  

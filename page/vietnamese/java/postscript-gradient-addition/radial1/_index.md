@@ -225,9 +225,9 @@ Bạn giờ đã biết **cách tạo gradient dạng tròn** trong tài liệu 
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java latest (as of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-09  
+**Kiểm tra với:** Aspose.Page for Java latest (as of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

@@ -122,9 +122,9 @@ A: Az Aspose.Page megjeleníti a támogatott elemeket, és kihagyja az ismeretle
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-24  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

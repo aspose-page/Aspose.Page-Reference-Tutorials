@@ -178,9 +178,9 @@ Agora você tem um fluxo de trabalho completo e pronto para produção de docume
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-07-10  
+**Testado com:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

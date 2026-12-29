@@ -168,6 +168,6 @@ A: Khám phá tài liệu đầy đủ [tại đây](https://reference.aspose.co
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-03  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

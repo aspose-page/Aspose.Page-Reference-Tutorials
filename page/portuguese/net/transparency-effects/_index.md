@@ -77,6 +77,6 @@ A: Visite a documentação do Aspose.Page e a referência oficial da API para ce
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-03-24  
+**Testado com:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  

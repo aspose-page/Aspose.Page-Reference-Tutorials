@@ -134,6 +134,6 @@ document.save(device, options);
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**آخر تحديث:** 2025-11-29  
+**تم الاختبار مع:** Aspose.Page for Java 24.10  
+**المؤلف:** Aspose  

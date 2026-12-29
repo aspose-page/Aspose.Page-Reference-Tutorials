@@ -126,6 +126,6 @@ We hebben behandeld **hoe een ticket toe te voegen** ondersteuning aan een XPSâ€
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-19  
+**Getest met:** Aspose.Page for .NET (latest stable version)  
+**Auteur:** Aspose

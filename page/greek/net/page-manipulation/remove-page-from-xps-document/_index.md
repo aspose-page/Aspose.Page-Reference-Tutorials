@@ -128,6 +128,6 @@ A6: Η μέθοδος `RemovePageAt` διατηρεί αυτόματα τα αρ
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-19  
+**Δοκιμή με:** Aspose.Page 24.12 for .NET  
+**Συγγραφέας:** Aspose  

@@ -183,9 +183,9 @@ A: समुदाय सहायता के लिए [Aspose.Page forum](ht
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-19  
+**परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
+**लेखक:** Aspose  
 
 ```csharp
 // The path to the documents directory.

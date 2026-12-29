@@ -204,9 +204,9 @@ Vous disposez maintenant d’une recette complète, prête pour la production, p
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-20  
+**Testé avec :** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

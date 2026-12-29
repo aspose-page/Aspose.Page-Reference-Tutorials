@@ -131,9 +131,9 @@ weight: 13
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-25  
+**Δοκιμή με:** Aspose.Page for Java 24.12 (latest)  
+**Συγγραφέας:** Aspose
 
 ```java
 import com.aspose.xps.XpsDocument;

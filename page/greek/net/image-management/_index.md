@@ -97,8 +97,8 @@ Explore the tutorial: [Μετατροπή Εικόνας σε Μορφή EPS μ�
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-02-25  
+**Δοκιμή με:** Aspose.Page 24.12 for .NET  
+**Συγγραφέας:** Aspose  
 
 ---

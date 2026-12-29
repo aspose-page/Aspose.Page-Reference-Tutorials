@@ -99,6 +99,6 @@ Fejlessze PostScript (PS) dokumentumait textúra csempézési mintákkal az Aspo
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-24  
+**Tesztelve:** Aspose.Page for .NET (latest release)  
+**Szerző:** Aspose

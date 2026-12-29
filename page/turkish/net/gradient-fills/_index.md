@@ -92,8 +92,8 @@ C: Resmi Aspose.Page for .NET API dokümantasyonu Aspose web sitesinde mevcuttur
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-23  
+**Test Edilen Versiyon:** Aspose.Page for .NET latest release  
+**Yazar:** Aspose  
 
 ---

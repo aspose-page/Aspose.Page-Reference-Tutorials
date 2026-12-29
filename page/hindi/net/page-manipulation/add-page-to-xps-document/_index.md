@@ -110,6 +110,6 @@ A5: परीक्षण उद्देश्यों के लिए अस
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-16  
+**परीक्षण किया गया:** Aspose.Page for .NET latest release  
+**लेखक:** Aspose  

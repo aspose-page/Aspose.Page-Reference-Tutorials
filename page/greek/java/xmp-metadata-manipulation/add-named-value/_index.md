@@ -211,9 +211,9 @@ A: Απόλυτα, το Aspose.Page for Java έχει σχεδιαστεί γι�
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-19  
+**Δοκιμή με:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

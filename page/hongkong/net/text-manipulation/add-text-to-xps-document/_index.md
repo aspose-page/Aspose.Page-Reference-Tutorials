@@ -127,8 +127,8 @@ A：可以，只要對 `doc.AddGlyphs` 使用不同座標呼叫多次即可。
 **Q：Aspose.Page 支援文字旋轉嗎？**  
 A：您可以對 `XpsGlyphs` 物件套用變換矩陣，以旋轉或斜切文字。
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-03-21  
+**測試環境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose  
 
 ---

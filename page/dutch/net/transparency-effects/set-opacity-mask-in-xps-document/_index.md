@@ -129,6 +129,6 @@ A: Hoewel XPS zelf geen animatie ondersteunt, kunt u een reeks XPS‑pagina's ge
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-26  
+**Getest met:** Aspose.Page for .NET 24.11  
+**Auteur:** Aspose  

@@ -80,6 +80,6 @@ Fedezze fel a .NET‑es dokumentumfeldolgozás dinamikus világát az Aspose.Pag
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-29  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose  

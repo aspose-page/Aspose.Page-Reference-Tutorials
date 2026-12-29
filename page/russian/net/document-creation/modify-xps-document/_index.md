@@ -242,8 +242,8 @@ document.Save(dir + "input1_out.xps");
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 for .NET (latest at time of writing)  
+**Последнее обновление:** 2026-07-10  
+**Тестировано с:** Aspose.Page 24.11 for .NET (latest at time of writing)  
 **Автор:** Aspose
 
 ## Связанные руководства

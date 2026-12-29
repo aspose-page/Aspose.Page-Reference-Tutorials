@@ -118,6 +118,6 @@ Evet, kütüphaneyi ücretsiz deneme ile keşfedebilirsiniz. Bunu [buradan](http
 
 ---
 
-**Last Updated:** 2025-12-23  
-**Tested With:** Aspose.Page Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2025-12-23  
+**Test Edilen Versiyon:** Aspose.Page Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  

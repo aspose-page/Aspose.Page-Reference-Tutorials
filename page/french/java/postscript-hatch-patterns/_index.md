@@ -155,9 +155,9 @@ R : Vous pouvez d’abord rendre le document en PDF ou dans un format d’imag
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-23  
+**Testé avec :** Aspose.Page for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

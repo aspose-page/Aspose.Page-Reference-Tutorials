@@ -148,6 +148,6 @@ Tak, możesz dołączyć do społeczności na [forum Aspose.Page](https://forum.
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.10 (latest)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-08  
+**Testowano z:** Aspose.Page for Java 24.10 (latest)  
+**Autor:** Aspose  

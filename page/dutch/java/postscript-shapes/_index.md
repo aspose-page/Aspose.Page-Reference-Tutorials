@@ -141,6 +141,6 @@ Ontdek de stap‑voor‑stap‑gids voor het toevoegen van levendige rechthoeken
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-20  
+**Getest met:** Aspose.Page 24.11 for Java  
+**Auteur:** Aspose  

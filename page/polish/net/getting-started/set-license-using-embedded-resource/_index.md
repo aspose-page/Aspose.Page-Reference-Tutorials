@@ -150,6 +150,6 @@ A10: Plik licencji ma zazwyczaj kilka kilobajtów, więc wpływ na rozmiar zesta
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-23  
+**Testowano z:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  

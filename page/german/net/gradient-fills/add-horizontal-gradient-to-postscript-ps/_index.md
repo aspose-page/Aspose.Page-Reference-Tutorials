@@ -160,6 +160,6 @@ Herzlichen Glückwunsch! Sie haben erfolgreich ein **lineares Farbverlaufsrechte
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-25  
+**Getestet mit:** Aspose.Page 24.10 for .NET  
+**Autor:** Aspose  

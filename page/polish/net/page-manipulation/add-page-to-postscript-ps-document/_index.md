@@ -132,6 +132,6 @@ A4: Przejdź do [tego linku](https://purchase.aspose.com/temporary-license/), ab
 **Q5: Gdzie mogę uzyskać wsparcie społeczności lub zadać pytania?**  
 A5: Dołącz do [forum społeczności Aspose.Page](https://forum.aspose.com/c/page/39), aby połączyć się z innymi programistami, podzielić się doświadczeniami i uzyskać pomoc.
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-03  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  

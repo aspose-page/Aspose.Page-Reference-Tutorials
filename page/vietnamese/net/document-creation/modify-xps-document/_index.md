@@ -243,9 +243,9 @@ Trong **aspose page .net tutorial** này, chúng tôi đã trình bày cách **c
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 cho .NET (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-10  
+**Kiểm tra với:** Aspose.Page 24.11 cho .NET (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

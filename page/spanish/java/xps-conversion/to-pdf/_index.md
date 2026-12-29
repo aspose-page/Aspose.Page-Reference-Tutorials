@@ -121,6 +121,6 @@ Puede comprar la licencia [here](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-03-13  
+**Probado con:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  

@@ -96,6 +96,6 @@ A: ใช้เมทริกซ์การแปลงผ่านอ็อ�
 **Q: Can I combine multiple images on a single page?**  
 A: แน่นอน. เรียก `addImage` ซ้ำหลายครั้งพร้อมสี่เหลี่ยมหรือการตั้งค่าการแปลงที่ต่างกัน
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-16  
+**ทดสอบด้วย:** Aspose.Page for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose  

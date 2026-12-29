@@ -160,9 +160,9 @@ Du har nu en komplett, produktionsklar metod för **hur du slår samman XPS** me
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-11-19  
+**Testad med:** Aspose.Page for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

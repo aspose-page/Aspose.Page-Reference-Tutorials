@@ -156,9 +156,9 @@ A: 目前（截至 2026 年）的最新穩定版完整支援透明度功能。�
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**最後更新：** 2026-06-30  
+**測試環境：** Aspose.Page for Java (latest 2026 release)  
+**作者：** Aspose  
 
 ---
 

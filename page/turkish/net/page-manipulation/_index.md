@@ -72,6 +72,6 @@ A: The Aspose.Page documentation includes ready‑to‑run examples for both PS 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-16  
+**Test Edilen Versiyon:** Aspose.Page 24.12 for .NET  
+**Yazar:** Aspose

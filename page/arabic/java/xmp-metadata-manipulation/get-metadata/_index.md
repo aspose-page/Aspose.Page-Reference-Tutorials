@@ -156,9 +156,9 @@ if (xmp.containsKey("xmpMM:DocumentID"))
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**آخر تحديث:** 2026-05-25  
+**تم الاختبار مع:** Aspose.Page for Java 24.12 (latest)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

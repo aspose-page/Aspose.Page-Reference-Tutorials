@@ -128,6 +128,6 @@ You’ve now learned how to **remove page xps** documents and **delete page at i
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-19  
+**Testad med:** Aspose.Page 24.12 for .NET  
+**Författare:** Aspose  

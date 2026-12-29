@@ -119,6 +119,6 @@ Ví dụ sử dụng độ phân giải 300 DPI, nhưng bạn có thể điề
 
 ---
 
-**Last Updated:** 2025-12-23  
-**Tested With:** Aspose.Page Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-23  
+**Kiểm tra với:** Aspose.Page Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  

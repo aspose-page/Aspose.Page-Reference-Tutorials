@@ -225,7 +225,7 @@ Sie wissen jetzt **wie man radialen Farbverlauf** in einem Java‑PostScript‑D
 
 ---
 
-**Last Updated:** 2026-09-09  
+**Zuletzt aktualisiert:** 2026-09-09  
 **Getestet mit:** Aspose.Page for Java latest (as of writing)  
 **Autor:** Aspose
 

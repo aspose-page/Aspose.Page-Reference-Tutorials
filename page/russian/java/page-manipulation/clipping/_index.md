@@ -172,9 +172,9 @@ weight: 10
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-29  
+**Тестировано с:** Aspose.Page for Java 24.11  
+**Автор:** Aspose  
 
 ```java
 import java.awt.BasicStroke;

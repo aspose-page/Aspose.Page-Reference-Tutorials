@@ -155,9 +155,9 @@ A: Verifiera att skrivarens PostScript‑nivå matchar de funktioner som använd
 
 ---
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-19  
+**Testad med:** Aspose.Page for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

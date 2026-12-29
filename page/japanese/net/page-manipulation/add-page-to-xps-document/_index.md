@@ -107,6 +107,6 @@ In conclusion, Aspose.Page for .NET provides a straightforward solution for dyna
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**最終更新日:** 2026-03-16  
+**テスト環境:** Aspose.Page for .NET latest release  
+**作者:** Aspose  

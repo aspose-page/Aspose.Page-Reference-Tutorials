@@ -114,7 +114,7 @@ A: Os gradientes são baseados em vetores, portanto adicionam tamanho mínimo ao
 
 ---
 
-**Last Updated:** 2026-06-04  
+**Última atualização:** 2026-06-04  
 **Testado com:** Aspose.Page for Java (última versão)  
 **Autor:** Aspose
 

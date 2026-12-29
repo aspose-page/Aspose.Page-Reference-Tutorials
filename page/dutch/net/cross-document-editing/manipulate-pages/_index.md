@@ -184,9 +184,9 @@ A: Aspose.Page ondersteunt momenteel geen versleutelde XPS‑bestanden; u moet z
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page for .NET 24.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-24  
+**Getest met:** Aspose.Page for .NET 24.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -168,6 +168,6 @@ A: Ναι, μπορείτε να προσαρμόσετε το πλάτος κα
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-02-20  
+**Δοκιμή με:** Aspose.Page for Java 23.12 (latest)  
+**Συγγραφέας:** Aspose  

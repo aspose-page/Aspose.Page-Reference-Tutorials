@@ -125,6 +125,6 @@ Chúng ta đã tìm hiểu **cách thêm ticket** vào tài liệu XPS bằng As
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-19  
+**Kiểm tra với:** Aspose.Page for .NET (latest stable version)  
+**Tác giả:** Aspose

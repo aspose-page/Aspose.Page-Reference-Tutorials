@@ -107,9 +107,9 @@ A: ตรวจสอบส่วน “Exploring Advanced Techniques” แล�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-30  
+**ทดสอบด้วย:** Aspose.Page for Java 24.10  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

@@ -237,9 +237,9 @@ document.Save(device, options);
 **س: هل تدعم المكتبة .NET Core؟**  
 ج: بالتأكيد – Aspose.Page for .NET يعمل مع .NET Core، .NET 5، .NET 6، والإصدارات الأحدث.
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-24  
+**تم الاختبار مع:** Aspose.Page 24.11 for .NET  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

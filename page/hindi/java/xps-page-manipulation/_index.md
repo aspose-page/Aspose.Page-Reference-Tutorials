@@ -141,9 +141,9 @@ Aspose.Page for Java एकल Maven आर्टिफैक्ट (`com.aspose
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-30  
+**परीक्षण किया गया:** Aspose.Page for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

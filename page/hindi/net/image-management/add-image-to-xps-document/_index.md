@@ -128,6 +128,6 @@ A5: समुदाय से जुड़ने और सहायता प�
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-28  
+**परीक्षण किया गया:** Aspose.Page for .NET 24.12  
+**लेखक:** Aspose  

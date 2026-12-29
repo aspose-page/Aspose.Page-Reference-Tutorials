@@ -174,6 +174,6 @@ A: Természetesen – a `xmp.put(key, value)` használatával frissíthet vagy �
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-08  
+**Tesztelve:** Aspose.Page for Java 24.12 (latest)  
+**Szerző:** Aspose  

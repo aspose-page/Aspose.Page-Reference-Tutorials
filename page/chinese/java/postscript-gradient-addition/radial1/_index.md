@@ -222,7 +222,7 @@ document.save();
 
 ---
 
-**Last Updated:** 2026-09-09  
+**最后更新：** 2026-09-09  
 **测试环境：** Aspose.Page for Java latest (as of writing)  
 **作者：** Aspose
 

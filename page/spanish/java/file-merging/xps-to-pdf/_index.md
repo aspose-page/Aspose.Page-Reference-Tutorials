@@ -133,6 +133,6 @@ By leveraging **Aspose.Page Java**, you can effortlessly **save XPS as PDF** and
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**Última actualización:** 2025-11-29  
+**Probado con:** Aspose.Page for Java 24.10  
+**Autor:** Aspose  

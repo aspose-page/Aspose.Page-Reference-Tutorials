@@ -100,6 +100,6 @@ A: Natürlich. Rufen Sie `addImage` mehrfach mit unterschiedlichen Rechtecken od
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-16  
+**Getestet mit:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  

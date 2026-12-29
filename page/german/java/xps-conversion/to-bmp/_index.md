@@ -128,6 +128,6 @@ A: Besuchen Sie das [Aspose.Page Forum](https://forum.aspose.com/c/page/39) für
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-08  
+**Getestet mit:** Aspose.Page for Java 24.12  
+**Autor:** Aspose  

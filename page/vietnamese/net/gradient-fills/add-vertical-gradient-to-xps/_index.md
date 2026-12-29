@@ -142,6 +142,6 @@ Bây giờ bạn đã biết cách **tạo tài liệu XPS**, **áp dụng gradi
 
 ---  
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-25  
+**Kiểm tra với:** Aspose.Page for .NET 24.11  
+**Tác giả:** Aspose  

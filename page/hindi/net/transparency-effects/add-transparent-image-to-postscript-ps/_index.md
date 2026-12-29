@@ -170,6 +170,6 @@ A: नहीं। आप `0` (पूरी तरह पारदर्शी) 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षण किया गया:** Aspose.Page 24.12 for .NET  
+**लेखक:** Aspose  

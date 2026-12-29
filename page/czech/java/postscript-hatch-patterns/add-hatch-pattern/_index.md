@@ -199,7 +199,7 @@ A: Ověřte, že výstupní stream ukazuje na zapisovatelný adresář a že `do
 
 ---
 
-**Last Updated:** 2026-08-18  
+**Poslední aktualizace:** 2026-08-18  
 **Testováno s:** Aspose.Page for Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose
 

@@ -123,9 +123,9 @@ A: Verwenden Sie dieselbe `Document`‑API, rufen Sie jedoch `Save` mit der Opti
 **Q: Gibt es Größenbeschränkungen für XPS‑ oder PostScript‑Dateien?**  
 A: Die Bibliothek verarbeitet große Dateien effizient; bei extrem großen Dokumenten sollten Sie das Streaming von Inhalten in Betracht ziehen und `Document.OptimizeResources()` verwenden.
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-15  
+**Getestet mit:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

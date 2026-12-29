@@ -200,9 +200,9 @@ A: [Aspose.Page forum](https://forum.aspose.com/c/page/39)에서 토론에 참�
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-09  
+**테스트 환경:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

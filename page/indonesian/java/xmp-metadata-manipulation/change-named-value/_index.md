@@ -186,9 +186,9 @@ J: Untuk membeli Aspose.Page for Java, kunjungi **[halaman pembelian](https://pu
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Page for Java (rilisan terbaru)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-15  
+**Diuji Dengan:** Aspose.Page for Java (rilisan terbaru)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

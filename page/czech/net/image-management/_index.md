@@ -95,8 +95,8 @@ Naučte se, jak převést JPEG obrázky do formátu EPS pomocí Aspose.Page pro 
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-25  
+**Testováno s:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  
 
 ---

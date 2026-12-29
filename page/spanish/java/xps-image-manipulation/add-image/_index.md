@@ -108,6 +108,6 @@ Visite el [foro de Aspose.Page](https://forum.aspose.com/c/page/39) para buscar 
 
 ---
 
-**Last Updated:** 2026-03-16  
+**Última actualización:** 2026-03-16  
 **Probado con:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **Autor:** Aspose  

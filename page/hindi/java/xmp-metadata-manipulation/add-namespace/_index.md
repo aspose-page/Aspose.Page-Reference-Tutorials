@@ -146,6 +146,6 @@ Yes, you can engage with the community on the [Aspose.Page forum](https://forum.
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.10 (latest)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-08  
+**परीक्षण किया गया:** Aspose.Page for Java 24.10 (latest)  
+**लेखक:** Aspose  

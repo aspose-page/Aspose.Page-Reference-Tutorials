@@ -151,6 +151,6 @@ A5: Aspose.Page for .NET biedt methoden om afbeeldingen te extraheren uit PS‑d
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-28  
+**Getest met:** Aspose.Page for .NET (latest release)  
+**Auteur:** Aspose  

@@ -174,9 +174,9 @@ A: 최신 릴리스 노트와 다운로드 링크는 공식 [문서](https://ref
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-08  
+**테스트 환경:** Aspose.Page 24.11 for .NET  
+**작성자:** Aspose
 
 ```csharp
 // ExStart:6

@@ -131,8 +131,8 @@ A: Sie können eine Transformationsmatrix auf das `XpsGlyphs`‑Objekt anwenden,
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-21  
+**Getestet mit:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  
 
 ---

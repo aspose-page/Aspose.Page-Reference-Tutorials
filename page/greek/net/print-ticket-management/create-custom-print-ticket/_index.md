@@ -127,8 +127,8 @@ xDocs.Save(dir + "output1.xps");
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-19  
+**Δοκιμή με:** Aspose.Page for .NET (latest stable version)  
+**Συγγραφέας:** Aspose  
 
 ---

@@ -131,6 +131,6 @@ A: Yes, you can visit the [Aspose.Page forum](https://forum.aspose.com/c/page/39
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-13  
+**Тестировано с:** Aspose.Page for Java 24.11  
+**Автор:** Aspose  

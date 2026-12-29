@@ -143,6 +143,6 @@ Anda kini tahu cara **membuat dokumen XPS**, **menerapkan gradien linear**, dan 
 
 ---  
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page untuk .NET 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-25  
+**Diuji Dengan:** Aspose.Page untuk .NET 24.11  
+**Penulis:** Aspose  

@@ -97,6 +97,6 @@ A: ใช้ภาพ PNG ที่มีช่องอัลฟา; ควา�
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-24  
+**ทดสอบด้วย:** Aspose.Page for .NET (latest release)  
+**ผู้เขียน:** Aspose

@@ -135,6 +135,6 @@ A: `PsDocument` लोड करने के बाद `document.PagesCount` �
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-01-28  
+**परीक्षण किया गया:** Aspose.Page 24.12 for .NET  
+**लेखक:** Aspose  

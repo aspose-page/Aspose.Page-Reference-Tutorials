@@ -97,6 +97,6 @@ Aspose.Page for .NET을 사용해 PostScript (PS) 문서에 텍스처 타일링 
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-24  
+**테스트 환경:** Aspose.Page for .NET (latest release)  
+**작성자:** Aspose

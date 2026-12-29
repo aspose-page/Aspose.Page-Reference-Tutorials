@@ -210,9 +210,9 @@ Congratulazioni! Hai completato con successo il **asp page postscript tutorial**
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-19  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

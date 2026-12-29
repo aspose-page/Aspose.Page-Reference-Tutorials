@@ -99,6 +99,6 @@ A: Absolut. Anropa `addImage` upprepade gånger med olika rektanglar eller trans
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-16  
+**Testad med:** Aspose.Page for Java 24.12 (latest)  
+**Författare:** Aspose  

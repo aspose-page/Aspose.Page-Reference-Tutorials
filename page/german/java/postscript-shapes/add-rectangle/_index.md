@@ -136,6 +136,6 @@ In diesem Leitfaden haben wir gezeigt, **how to draw rectangle** Formen in einem
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-18  
+**Getestet mit:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  

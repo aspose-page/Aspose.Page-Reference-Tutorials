@@ -204,9 +204,9 @@ In diesem Leitfaden haben wir ein vollständiges **radiales Farbverlauf‑Beispi
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-09  
+**Getestet mit:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

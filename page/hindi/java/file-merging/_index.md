@@ -168,9 +168,9 @@ Aspose.Page for Java आपको **merge PDF files java**, XPS को PDF म�
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-11-05  
+**परीक्षण किया गया:** Aspose.Page for Java 24.11  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

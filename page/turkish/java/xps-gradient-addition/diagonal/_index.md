@@ -153,9 +153,9 @@ C: Kesinlikle. `createPathGeometry` ile herhangi bir geometri tanımlayın ve ar
 **S: Degrade dosya boyutunu önemli ölçüde etkiler mi?**  
 C: Yalnızca çok az; degrade tanımları XPS paketindeki hafif XML girdileri olarak yer alır.
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-25  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

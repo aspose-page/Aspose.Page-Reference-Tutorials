@@ -170,6 +170,6 @@ document.Save();
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-26  
+**تم الاختبار مع:** Aspose.Page 24.12 for .NET  
+**المؤلف:** Aspose  

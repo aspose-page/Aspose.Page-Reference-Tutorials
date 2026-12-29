@@ -156,6 +156,6 @@ R: Absolutamente – você pode usar `xmp.put(key, value)` para atualizar ou adi
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Última atualização:** 2026-03-08  
+**Testado com:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  

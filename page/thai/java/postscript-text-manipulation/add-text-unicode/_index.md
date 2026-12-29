@@ -148,9 +148,9 @@ doc.save(dataDir + "AddEncodingText_out.xps");
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-20  
+**ทดสอบด้วย:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

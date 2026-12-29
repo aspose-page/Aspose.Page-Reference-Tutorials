@@ -133,6 +133,6 @@ A: Obwohl XPS selbst keine Animation unterstützt, können Sie eine Reihe von XP
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-26  
+**Getestet mit:** Aspose.Page for .NET 24.11  
+**Autor:** Aspose  

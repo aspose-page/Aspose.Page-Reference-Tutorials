@@ -145,6 +145,6 @@ Jelajahi panduan langkah demi langkah tentang menambahkan persegi panjang yang h
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-20  
+**Diuji Dengan:** Aspose.Page 24.11 for Java  
+**Penulis:** Aspose  

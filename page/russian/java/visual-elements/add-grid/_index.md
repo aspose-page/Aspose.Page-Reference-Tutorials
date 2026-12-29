@@ -136,8 +136,8 @@ doc.save(dataDir + "AddGrid_out.xps");
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-05  
+**Тестировано с:** Aspose.Page for Java (latest release)  
+**Автор:** Aspose  
 
 ---

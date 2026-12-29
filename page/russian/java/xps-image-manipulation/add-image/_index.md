@@ -109,6 +109,6 @@ Aspose.Page for Java поддерживает различные форматы 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-16  
+**Тестировано с:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**Автор:** Aspose  

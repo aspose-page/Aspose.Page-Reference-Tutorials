@@ -133,6 +133,6 @@ A: 一時ライセンスは [こちら](https://purchase.aspose.com/temporary-li
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**最終更新日:** 2025-11-29  
+**テスト環境:** Aspose.Page for Java 24.10  
+**作者:** Aspose  

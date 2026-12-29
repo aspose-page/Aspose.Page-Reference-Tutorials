@@ -128,6 +128,6 @@ A: Kunjungi [Aspose.Page Forum](https://forum.aspose.com/c/page/39) untuk dukung
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-08  
+**Diuji Dengan:** Aspose.Page for Java 24.12  
+**Penulis:** Aspose  

@@ -143,9 +143,9 @@ Podsumowując, samouczki Aspose.Page dla Java dotyczące konwersji PostScript um
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-10-20  
+**Testowano z:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.page.Document;

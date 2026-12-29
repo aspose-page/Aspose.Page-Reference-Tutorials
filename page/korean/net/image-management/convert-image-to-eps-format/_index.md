@@ -117,6 +117,6 @@ A: [purchase page](https://purchase.aspose.com/buy)에서 라이브러리를 구
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-28  
+**테스트 환경:** Aspose.Page 24.12 for .NET  
+**작성자:** Aspose  

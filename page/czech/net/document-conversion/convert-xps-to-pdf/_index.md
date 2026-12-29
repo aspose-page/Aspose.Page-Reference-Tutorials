@@ -239,9 +239,9 @@ A: Převod zachovává vektorová data; stačí se vyhnout rasterizaci obrázků
 **Q: Podporuje knihovna .NET Core?**  
 A: Rozhodně – Aspose.Page pro .NET funguje s .NET Core, .NET 5, .NET 6 a novějšími verzemi.
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 pro .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-24  
+**Testováno s:** Aspose.Page 24.11 pro .NET  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

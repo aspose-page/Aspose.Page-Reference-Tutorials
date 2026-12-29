@@ -118,9 +118,9 @@ A: 請參閱 Aspose.Page for Java 文件與官方程式碼範例倉庫，以取�
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**最後更新：** 2026-10-04  
+**測試環境：** Aspose.Page for Java 24.11  
+**作者：** Aspose
 
 ## 相關教學
 

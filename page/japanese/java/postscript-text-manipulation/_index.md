@@ -77,6 +77,6 @@ A: 適切なスクリプトを含む Unicode 文字列を提供し、`TextState`
 **Q: 大規模な PostScript ファイルのパフォーマンス上の考慮点は何ですか？**  
 A: フォントは一度だけロードし、`TextState` オブジェクトを再利用し、不要な一時ページの作成を避けてください。
 
-**Last Updated:** 2025-12-12  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**最終更新日:** 2025-12-12  
+**テスト環境:** Aspose.Page for Java 24.11  
+**作者:** Aspose  

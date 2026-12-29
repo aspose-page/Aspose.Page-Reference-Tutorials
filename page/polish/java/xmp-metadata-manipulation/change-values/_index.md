@@ -165,9 +165,9 @@ Gratulacje! Opanowałeś **how to modify xmp** w dokumentach EPS przy użyciu As
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-25  
+**Testowano z:** Aspose.Page for Java (latest release)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

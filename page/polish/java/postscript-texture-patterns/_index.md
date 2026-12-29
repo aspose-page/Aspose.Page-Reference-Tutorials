@@ -106,6 +106,6 @@ Oficjalna dokumentacja Aspose oraz przykładowe projekty dołączone do pliku JA
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-20  
+**Testowano z:** Aspose.Page for Java 24.12  
+**Autor:** Aspose  

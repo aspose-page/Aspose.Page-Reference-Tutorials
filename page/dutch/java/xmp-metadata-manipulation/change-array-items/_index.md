@@ -163,9 +163,9 @@ Je hebt nu de **aspose.page xmp tutorial** voor Java onder de knie en kunt met v
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-15  
+**Getest met:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ```java
 // Save document with changed XMP metadata

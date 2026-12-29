@@ -170,9 +170,9 @@ Aspose.Page für Java ermöglicht es Ihnen, **PDF-Dateien in Java zusammenzufüh
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-11-05  
+**Getestet mit:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

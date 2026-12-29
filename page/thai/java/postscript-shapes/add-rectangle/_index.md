@@ -134,6 +134,6 @@ A: รองรับ API มีเมธอดเช่น `drawEllipse` แล
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-18  
+**ทดสอบด้วย:** Aspose.Page for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose  

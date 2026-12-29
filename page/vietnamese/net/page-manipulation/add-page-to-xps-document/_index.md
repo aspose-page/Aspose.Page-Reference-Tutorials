@@ -109,6 +109,6 @@ Kết luận, Aspose.Page cho .NET cung cấp giải pháp đơn giản để **
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-16  
+**Kiểm tra với:** Aspose.Page for .NET latest release  
+**Tác giả:** Aspose  

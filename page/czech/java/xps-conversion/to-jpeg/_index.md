@@ -137,6 +137,6 @@ Nyní ovládáte **jak převést XPS na JPEG** pomocí **Aspose.Page Java**. Dod
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page 24.11 for Java (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-13  
+**Testováno s:** Aspose.Page 24.11 for Java (latest at time of writing)  
+**Autor:** Aspose  

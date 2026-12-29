@@ -142,6 +142,6 @@ A: コミュニティサポートは [Aspose.Page forum](https://forum.aspose.co
 
 ---  
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**最終更新日:** 2026-02-25  
+**テスト環境:** Aspose.Page for .NET 24.11  
+**作者:** Aspose  

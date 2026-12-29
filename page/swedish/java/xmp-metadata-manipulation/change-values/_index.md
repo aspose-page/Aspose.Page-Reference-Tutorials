@@ -164,9 +164,9 @@ Grattis! Du har nu bemästrat **hur man ändrar xmp**‑värden i EPS‑dokument
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-25  
+**Testad med:** Aspose.Page for Java (latest release)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

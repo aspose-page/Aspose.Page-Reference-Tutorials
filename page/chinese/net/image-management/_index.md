@@ -99,8 +99,8 @@ A: “Convert Image to EPS Format” 教程展示了跳过文档创建的直接�
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-02-25  
+**测试环境：** Aspose.Page 24.12 for .NET  
+**作者：** Aspose  
 
 ---

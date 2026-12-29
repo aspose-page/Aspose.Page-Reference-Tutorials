@@ -72,6 +72,6 @@ A: Aspose.Page‑dokumentationen innehåller färdiga exempel för både PS‑ o
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-16  
+**Testad med:** Aspose.Page 24.12 for .NET  
+**Författare:** Aspose

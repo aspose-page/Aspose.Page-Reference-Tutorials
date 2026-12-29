@@ -93,6 +93,6 @@ A: Có. Đặt độ trong suốt của brush hoặc độ trong suốt của st
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-05  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose

@@ -95,8 +95,8 @@ Học cách chuyển đổi hình ảnh JPEG sang định dạng EPS bằng Aspo
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-25  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  
 
 ---

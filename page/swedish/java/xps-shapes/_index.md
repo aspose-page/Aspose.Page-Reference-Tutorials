@@ -90,6 +90,6 @@ Lär dig hur du lägger till rektanglar i Java XPS med Aspose.Page. Följ vår s
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-24  
+**Testad med:** Aspose.Page for Java 24.11  
+**Författare:** Aspose  

@@ -70,6 +70,6 @@ Aspose.Page for .NET 確保每個維度的精確度。無論您使用點、英�
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-02-28  
+**測試環境：** Aspose.Page for .NET 24.11  
+**作者：** Aspose  

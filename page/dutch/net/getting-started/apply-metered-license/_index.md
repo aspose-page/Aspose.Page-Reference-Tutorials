@@ -135,6 +135,6 @@ A: Gebruik `document.PagesCount` na het laden van de `PsDocument`.
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-01-28  
+**Getest met:** Aspose.Page 24.12 for .NET  
+**Auteur:** Aspose  

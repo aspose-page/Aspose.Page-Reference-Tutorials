@@ -109,6 +109,6 @@ Na závěr, Aspose.Page pro .NET poskytuje jednoduché řešení pro dynamické 
 
 ---
 
-**Last Updated:** 2026-03-16  
+**Poslední aktualizace:** 2026-03-16  
 **Testováno s:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Autor:** Aspose  

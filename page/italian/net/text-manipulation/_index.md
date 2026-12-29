@@ -69,9 +69,9 @@ Esplora una guida passo‑passo su come aggiungere testo ai documenti XPS usando
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-19  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose  
 
 ---
 

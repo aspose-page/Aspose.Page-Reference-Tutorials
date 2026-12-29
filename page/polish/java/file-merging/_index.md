@@ -170,9 +170,9 @@ Aspose.Page for Java umożliwia **merge PDF files java**, konwersję XPS do PDF 
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-11-05  
+**Testowano z:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

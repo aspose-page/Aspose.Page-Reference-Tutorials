@@ -132,6 +132,6 @@ A: Aspose.Page for Java hakkında ayrıntılı bilgi için kapsamlı [belgelere]
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11 (latest)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-05  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.11 (latest)  
+**Yazar:** Aspose  

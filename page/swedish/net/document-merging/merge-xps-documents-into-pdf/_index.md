@@ -202,9 +202,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för att **konvertera XPS 
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-20  
+**Testad med:** Aspose.Page 23.12 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

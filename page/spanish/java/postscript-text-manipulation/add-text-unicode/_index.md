@@ -148,9 +148,9 @@ Ahora dominas **cómo agregar texto Unicode** a un documento Java PostScript (XP
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-05-20  
+**Probado con:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

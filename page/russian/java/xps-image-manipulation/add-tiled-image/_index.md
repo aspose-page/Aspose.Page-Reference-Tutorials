@@ -169,9 +169,9 @@ doc.save(dataDir + "AddTiledImage_out.xps");
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-30  
+**Тестировано с:** Aspose.Page for Java 24.12 (latest)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

@@ -256,9 +256,9 @@ A: Kesinlikle. Unicode dizgilerini `drawString` metoduna geçirmeniz yeterlidir;
 **Q: Üretim dağıtımları için hangi lisans seçenekleri mevcuttur?**  
 A: Aspose, sürekli lisanslar, abonelik planları ve ölçülü kullanım lisansları sunar. Test için ücretsiz bir değerlendirme anahtarı mevcuttur.
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.Page for Java (latest)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-19  
+**Test Edilen Versiyon:** Aspose.Page for Java (latest)  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

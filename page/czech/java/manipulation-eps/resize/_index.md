@@ -169,7 +169,7 @@ A: Ano, podívejte se do dokumentace **[Aspose.Page Java API reference](https://
 
 ---
 
-**Last Updated:** 2026-08-29  
+**Poslední aktualizace:** 2026-08-29  
 **Testováno s:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose
 

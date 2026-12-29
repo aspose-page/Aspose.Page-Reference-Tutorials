@@ -90,6 +90,6 @@ A: API бросает `FileFormatException`. Перехватите исключ
 **Q: Нужно ли закрывать какие‑либо ресурсы вручную?**  
 A: Класс `Page` реализует `Closeable`; используйте блок try‑with‑resources или вызовите `page.close()` для освобождения памяти.
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-05  
+**Тестировано с:** Aspose.Page for Java 24.11  
+**Автор:** Aspose  

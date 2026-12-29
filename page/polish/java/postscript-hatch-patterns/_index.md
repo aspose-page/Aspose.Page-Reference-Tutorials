@@ -154,9 +154,9 @@ A: Możesz najpierw wyrenderować dokument do PDF lub formatu obrazu; wygląd wi
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-23  
+**Testowano z:** Aspose.Page for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

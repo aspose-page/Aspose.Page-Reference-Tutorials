@@ -187,9 +187,9 @@ R : Aspose.Page ne prend actuellement pas en charge les fichiers XPS chiffrés
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page for .NET 24.10  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-24  
+**Testé avec :** Aspose.Page for .NET 24.10  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

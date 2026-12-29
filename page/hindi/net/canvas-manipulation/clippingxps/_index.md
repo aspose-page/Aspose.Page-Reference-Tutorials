@@ -268,9 +268,9 @@ A8: XPS itself does not support animation; however, you can generate a series of
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-25  
+**परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
+**लेखक:** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");

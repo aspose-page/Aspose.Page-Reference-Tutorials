@@ -243,7 +243,7 @@ In questo **aspose page .net tutorial** abbiamo dimostrato come **modificare doc
 
 ---
 
-**Last Updated:** 2026-07-10  
+**Ultimo aggiornamento:** 2026-07-10  
 **Testato con:** Aspose.Page 24.11 for .NET (latest at time of writing)  
 **Autore:** Aspose
 

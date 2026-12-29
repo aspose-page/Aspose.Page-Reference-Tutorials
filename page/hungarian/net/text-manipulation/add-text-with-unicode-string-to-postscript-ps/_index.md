@@ -130,6 +130,6 @@ Ebben az útmutatóban bemutattuk, hogyan **hozzunk létre PostScript dokumentum
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-21  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose  

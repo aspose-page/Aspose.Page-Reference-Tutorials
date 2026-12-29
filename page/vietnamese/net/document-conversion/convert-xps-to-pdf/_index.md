@@ -238,9 +238,9 @@ A: Absolutely – Aspose.Page for .NET works with .NET Core, .NET 5, .NET 6, and
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-24  
+**Kiểm tra với:** Aspose.Page 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

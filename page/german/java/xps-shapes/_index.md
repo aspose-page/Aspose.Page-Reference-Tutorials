@@ -91,6 +91,6 @@ Erfahren Sie, wie Sie Rechtecke in Java XPS mit Aspose.Page hinzufügen. Folgen 
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-24  
+**Getestet mit:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  

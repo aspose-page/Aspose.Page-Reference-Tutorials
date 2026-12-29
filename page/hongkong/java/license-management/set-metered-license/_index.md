@@ -242,9 +242,9 @@ A：可以，在呼叫 `document.save(...)` 前設定 `ImageSaveOptions`（例�
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested with:** Aspose.Page 24.12 for Java (latest)  
-**Author:** Aspose
+**最後更新：** 2026-12-14  
+**測試環境：** Aspose.Page 24.12 for Java (latest)  
+**作者：** Aspose
 
 ## 相關教學
 

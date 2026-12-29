@@ -275,9 +275,9 @@ O: XPS sam w sobie nie obsługuje animacji; jednak możesz wygenerować serię s
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-25  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");

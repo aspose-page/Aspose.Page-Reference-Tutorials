@@ -97,6 +97,6 @@ A: Absolutely. Wrap the conversion logic in a loop or use Java’s parallel stre
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-08  
+**Testé avec :** Aspose.Page for Java 24.12  
+**Auteur :** Aspose  

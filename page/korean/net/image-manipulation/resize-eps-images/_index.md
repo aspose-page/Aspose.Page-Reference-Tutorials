@@ -208,6 +208,6 @@ A10: 벡터 콘텐츠와 비례하여 스케일링되며, 품질이 유지됩니
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-03  
+**테스트 환경:** Aspose.Page 24.12 for .NET  
+**작성자:** Aspose  

@@ -164,9 +164,9 @@ Parabéns! Você dominou **como modificar valores xmp** em documentos EPS usando
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Última atualização:** 2026-05-25  
+**Testado com:** Aspose.Page for Java (latest release)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

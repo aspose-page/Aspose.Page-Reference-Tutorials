@@ -250,9 +250,9 @@ A: Tymczasową licencję możesz pobrać [tutaj](https://purchase.aspose.com/tem
 ### Q5: Gdzie mogę uzyskać wsparcie lub dyskutować o zapytaniach związanych z Aspose.Page?
 A: Odwiedź [fora Aspose.Page](https://forum.aspose.com/c/page/39) w celu uzyskania wsparcia społeczności i dyskusji.
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-25  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

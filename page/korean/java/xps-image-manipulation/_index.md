@@ -99,6 +99,6 @@ A: 물론 가능합니다. 서로 다른 사각형이나 변환 설정을 사용
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-16  
+**테스트 환경:** Aspose.Page for Java 24.12 (latest)  
+**작성자:** Aspose  

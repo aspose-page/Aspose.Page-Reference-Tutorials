@@ -110,9 +110,9 @@ C: Evet—bir klasörde döngü oluşturun, her `Document`'i yükleyin, istenen 
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-04  
+**Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

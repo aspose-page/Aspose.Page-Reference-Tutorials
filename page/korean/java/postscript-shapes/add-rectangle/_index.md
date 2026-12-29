@@ -134,6 +134,6 @@ In this guide we demonstrated **how to draw rectangle** shapes in a Java PostScr
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-18  
+**테스트 환경:** Aspose.Page for Java 24.12 (latest)  
+**작성자:** Aspose  

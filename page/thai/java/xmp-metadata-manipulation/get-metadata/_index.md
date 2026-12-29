@@ -155,9 +155,9 @@ Aspose.Page สามารถอ่าน XMP จาก **กว่า 20** ร
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-25  
+**ทดสอบด้วย:** Aspose.Page for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -171,9 +171,9 @@ Genom att behärska **create postscript file java**, **how to clip shapes**, **s
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-29  
+**Testad med:** Aspose.Page for Java 24.11  
+**Författare:** Aspose  
 
 ```java
 import java.awt.BasicStroke;

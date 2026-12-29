@@ -134,6 +134,6 @@ Neste guia demonstramos como **how to draw rectangle** formas em um documento Ja
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Última atualização:** 2026-02-18  
+**Testado com:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  

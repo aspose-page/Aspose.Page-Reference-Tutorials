@@ -133,6 +133,6 @@ A: Farklı lisans seçeneklerini inceleyip **[buradan](https://purchase.aspose.c
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-20  
+**Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
+**Yazar:** Aspose  

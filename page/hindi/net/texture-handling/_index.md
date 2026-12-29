@@ -98,8 +98,8 @@ Aspose.Page for .NET का उपयोग करके अपने PostScript
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-24  
+**परीक्षण किया गया:** Aspose.Page for .NET (latest release)  
+**लेखक:** Aspose  
 
 ---

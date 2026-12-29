@@ -160,6 +160,6 @@ using (Stream outPsStream = new FileStream(dataDir + "HorizontalGradient_outPS.p
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-02-25  
+**Δοκιμή με:** Aspose.Page 24.10 for .NET  
+**Συγγραφέας:** Aspose  

@@ -118,6 +118,6 @@ Bây giờ bạn đã biết **how to use Aspose** để thêm một hình ảnh
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-03  
+**Kiểm tra với:** Aspose.Page for .NET (latest release)  
+**Tác giả:** Aspose  

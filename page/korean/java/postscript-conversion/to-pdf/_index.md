@@ -181,6 +181,6 @@ Java 8, 11 및 최신 버전을 완전 지원합니다. 최상의 성능을 �
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-10  
+**테스트 환경:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  

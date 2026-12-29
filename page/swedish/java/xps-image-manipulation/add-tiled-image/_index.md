@@ -171,9 +171,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **how to create XPS**
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-30  
+**Testad med:** Aspose.Page for Java 24.12 (latest)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

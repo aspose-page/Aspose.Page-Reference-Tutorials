@@ -200,9 +200,9 @@ document.save();
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-09-09  
+**測試環境：** Aspose.Page for Java 24.11 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 

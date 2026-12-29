@@ -203,9 +203,9 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **mengonversi XPS
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-20  
+**Diuji Dengan:** Aspose.Page 23.12 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

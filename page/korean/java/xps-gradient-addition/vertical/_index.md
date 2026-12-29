@@ -110,6 +110,6 @@ A: Aspose.Page 커뮤니티 [forum](https://forum.aspose.com/c/page/39)을 방�
 
 ---
 
-**Last Updated:** 2025-12-25  
-**Tested With:** Aspose.Page for Java 24.12 (작성 시 최신 버전)  
-**Author:** Aspose  
+**마지막 업데이트:** 2025-12-25  
+**테스트 환경:** Aspose.Page for Java 24.12 (작성 시 최신 버전)  
+**작성자:** Aspose  

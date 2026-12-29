@@ -123,8 +123,8 @@ Vous avez maintenant maîtrisé **comment charger une licence** pour Aspose.Page
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-01-28  
+**Testé avec :** Aspose.Page for .NET 24.11  
+**Auteur :** Aspose  
 
 ---

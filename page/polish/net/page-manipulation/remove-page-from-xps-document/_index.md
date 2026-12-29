@@ -129,6 +129,6 @@ Teraz wiesz, jak **usuwać stronę xps** w dokumentach i **usuwać stronę o ind
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-19  
+**Testowano z:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  

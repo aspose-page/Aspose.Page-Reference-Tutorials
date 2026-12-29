@@ -135,6 +135,6 @@ I den här guiden demonstrerade vi **how to draw rectangle** former i ett Java P
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-18  
+**Testad med:** Aspose.Page for Java 24.12 (latest)  
+**Författare:** Aspose  

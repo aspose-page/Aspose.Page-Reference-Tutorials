@@ -123,6 +123,6 @@ Sie haben nun gelernt, **wie man Lizenzdateien** für Aspose.Page in C# lädt. I
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-01-28  
+**Getestet mit:** Aspose.Page for .NET 24.11  
+**Autor:** Aspose

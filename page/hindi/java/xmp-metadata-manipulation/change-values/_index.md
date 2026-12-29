@@ -165,9 +165,9 @@ A: बिल्कुल—सहेजने के बाद और दस्�
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-25  
+**परीक्षण किया गया:** Aspose.Page for Java (latest release)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

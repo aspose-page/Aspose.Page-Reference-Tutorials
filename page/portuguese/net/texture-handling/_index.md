@@ -98,6 +98,6 @@ Aprimore seus documentos PostScript (PS) com padrões de mosaico de textura usan
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**Última atualização:** 2026-03-24  
+**Testado com:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose

@@ -211,9 +211,9 @@ Dalam panduan ini kami menunjukkan bagaimana **Aspose.Page for Java** memudahkan
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-19  
+**Diuji Dengan:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

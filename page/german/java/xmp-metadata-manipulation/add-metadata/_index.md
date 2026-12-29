@@ -157,6 +157,6 @@ A: Absolut – Sie können `xmp.put(key, value)` verwenden, um Einträge zu aktu
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-08  
+**Getestet mit:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  

@@ -137,6 +137,6 @@ Artık **Aspose.Page Java** kullanarak **XPS’yi JPEG’e nasıl dönüştürec
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page 24.11 for Java (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-13  
+**Test Edilen Versiyon:** Aspose.Page 24.11 for Java (latest at time of writing)  
+**Yazar:** Aspose  

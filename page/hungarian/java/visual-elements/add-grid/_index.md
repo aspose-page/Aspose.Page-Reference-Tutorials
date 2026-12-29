@@ -136,6 +136,6 @@ Szerezz egy [ideiglenes licencet](https://purchase.aspose.com/temporary-license/
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-05  
+**Tesztelve:** Aspose.Page for Java (latest release)  
+**Szerző:** Aspose

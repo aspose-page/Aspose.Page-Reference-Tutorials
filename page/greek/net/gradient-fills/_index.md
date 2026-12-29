@@ -94,8 +94,8 @@ A: Η επίσημη τεκμηρίωση Aspose.Page for .NET API είναι δ
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-02-23  
+**Δοκιμή με:** Aspose.Page for .NET latest release  
+**Συγγραφέας:** Aspose  
 
 ---

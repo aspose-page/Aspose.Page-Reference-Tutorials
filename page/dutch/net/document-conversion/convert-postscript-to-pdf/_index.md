@@ -219,9 +219,9 @@ Kortom, Aspose.Page voor .NET vereenvoudigt de complexe taak van **postscript na
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-24  
+**Getest met:** Aspose.Page 24.12 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

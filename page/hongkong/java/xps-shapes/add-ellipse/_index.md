@@ -146,6 +146,6 @@ A: 有，請加入 [Aspose.Page 社群論壇](https://forum.aspose.com/c/page/39
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-04-24  
+**測試環境：** Aspose.Page for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

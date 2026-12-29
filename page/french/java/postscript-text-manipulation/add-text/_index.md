@@ -169,6 +169,6 @@ Félicitations ! Vous savez maintenant comment **set text color java**, **chan
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-20  
+**Testé avec :** Aspose.Page for Java 23.12 (latest)  
+**Auteur :** Aspose  

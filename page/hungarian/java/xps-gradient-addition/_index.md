@@ -112,9 +112,9 @@ A: A színátmenetek vektoralapúak, így minimális fájlméret növekedést é
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for Java (latest version)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-04  
+**Tesztelve:** Aspose.Page for Java (latest version)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

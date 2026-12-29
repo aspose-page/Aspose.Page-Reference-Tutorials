@@ -135,8 +135,8 @@ Nhận [giấy phép tạm thời](https://purchase.aspose.com/temporary-license
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-05  
+**Kiểm tra với:** Aspose.Page for Java (latest release)  
+**Tác giả:** Aspose  
 
 ---

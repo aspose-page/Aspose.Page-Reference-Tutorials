@@ -208,9 +208,9 @@ A: Ano, konverze automaticky zachová XPS anotace a vložené zdroje.
 **Q: Jak řešit chybějící písma po konverzi?**  
 A: Ujistěte se, že požadovaná písma jsou nainstalována na serveru nebo je vložte pomocí možností `FontEmbedding` před uložením.
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-04  
+**Testováno s:** Aspose.Page for .NET 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

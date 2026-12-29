@@ -167,9 +167,9 @@ In Java, istanzi un oggetto `DocumentMerger`, gli fornisci i file di origine e c
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page 24.11 for .NET & Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-08  
+**Testato con:** Aspose.Page 24.11 for .NET & Java  
+**Autore:** Aspose
 
 ```csharp
 using Aspose.Page;

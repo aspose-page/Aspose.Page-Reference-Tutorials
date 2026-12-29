@@ -130,6 +130,6 @@ Console.WriteLine("License set successfully.");
 **Q: สามารถอัปเกรดเป็นแผนใบอนุญาตอื่นได้หรือไม่?**  
 **A:** สำรวจตัวเลือกการให้ใบอนุญาตและอัปเกรด **[here](https://purchase.aspose.com/buy)**
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-20  
+**ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
+**ผู้เขียน:** Aspose  

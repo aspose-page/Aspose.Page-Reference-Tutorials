@@ -108,9 +108,9 @@ A: Sim — percorra uma pasta, carregue cada `Document`, aplique as edições de
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-06-04  
+**Testado com:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

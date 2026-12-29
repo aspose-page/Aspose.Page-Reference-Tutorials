@@ -175,6 +175,6 @@ A7: Ja, du kan loopa igenom en samling XPS‑filer och anropa `doc.Save(...".pdf
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-29  
+**Testad med:** Aspose.Page 24.12 for .NET  
+**Författare:** Aspose  

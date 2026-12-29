@@ -264,9 +264,9 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách thêm s
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page for .NET 24.10  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-24  
+**Kiểm tra với:** Aspose.Page for .NET 24.10  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

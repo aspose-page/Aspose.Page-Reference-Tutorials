@@ -246,9 +246,9 @@ Oblicz wymiary prostokąta w czasie wykonywania i przekaż te wartości zarówno
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Page for Java 24.11 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-14  
+**Testowano z:** Aspose.Page for Java 24.11 (latest)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

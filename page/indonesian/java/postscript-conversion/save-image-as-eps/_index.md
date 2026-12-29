@@ -110,6 +110,6 @@ Jelajahi lebih banyak fitur Aspose.Page untuk Java dengan merujuk ke [dokumentas
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-10  
+**Diuji Dengan:** Aspose.Page 24.12 for Java  
+**Penulis:** Aspose  

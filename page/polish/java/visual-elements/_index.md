@@ -94,6 +94,6 @@ A: Tak. Ustaw przezroczystość pędzla lub przezroczystość kreski, aby uzyska
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-05  
+**Testowano z:** Aspose.Page for Java 24.11  
+**Autor:** Aspose

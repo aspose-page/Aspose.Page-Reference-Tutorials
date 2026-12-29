@@ -114,9 +114,9 @@ A: Градиенты основаны на векторной графике, �
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for Java (latest version)  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-04  
+**Тестировано с:** Aspose.Page for Java (latest version)  
+**Автор:** Aspose
 
 ## Связанные учебники
 

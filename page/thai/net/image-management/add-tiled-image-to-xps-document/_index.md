@@ -117,6 +117,6 @@ You now know **how to use Aspose** to add a tiled image to an XPS document, cont
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-03  
+**ทดสอบด้วย:** Aspose.Page for .NET (latest release)  
+**ผู้เขียน:** Aspose  

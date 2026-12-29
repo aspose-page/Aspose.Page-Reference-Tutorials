@@ -129,6 +129,6 @@ A: Aunque XPS en sí no admite animación, puede generar una serie de páginas X
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-03-26  
+**Probado con:** Aspose.Page for .NET 24.11  
+**Autor:** Aspose  

@@ -91,6 +91,6 @@ A: API rzuca `FileFormatException`. Przechwyć wyjątek i zweryfikuj plik źród
 **Q: Czy muszę ręcznie zamykać jakieś zasoby?**  
 A: Klasa `Page` implementuje `Closeable`; użyj bloku try‑with‑resources lub wywołaj `page.close()`, aby zwolnić pamięć.
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-05  
+**Testowano z:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  

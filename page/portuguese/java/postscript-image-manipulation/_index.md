@@ -169,9 +169,9 @@ A: O tamanho do arquivo PostScript resultante depende da resolução da imagem e
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-09-14  
+**Testado com:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

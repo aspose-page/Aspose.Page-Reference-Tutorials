@@ -171,9 +171,9 @@ Je beschikt nu over een complete, productie‑klare workflow voor **hoe XPS**‑
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-30  
+**Getest met:** Aspose.Page for Java 24.12 (latest)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -207,9 +207,9 @@ Aspose.Page for Java ทำให้การ **ตั้งสีการว�
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-31  
+**ทดสอบด้วย:** Aspose.Page for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

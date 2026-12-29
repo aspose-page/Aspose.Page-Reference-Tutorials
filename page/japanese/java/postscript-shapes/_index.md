@@ -142,6 +142,6 @@ Explore the step‑by‑step guide on adding vibrant rectangles to Java PostScri
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-02-20  
+**テスト環境:** Aspose.Page 24.11 for Java  
+**作者:** Aspose  

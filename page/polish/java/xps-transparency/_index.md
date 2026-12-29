@@ -158,9 +158,9 @@ Odkryj moc ustawiania masek przezroczystości w Java XPS z Aspose.Page. Skorzyst
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-30  
+**Testowano z:** Aspose.Page for Java (latest 2026 release)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

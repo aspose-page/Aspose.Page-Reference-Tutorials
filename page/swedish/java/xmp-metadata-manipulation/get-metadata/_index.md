@@ -155,9 +155,9 @@ Du har nu bemästrat **hur man läser XMP**‑metadata med Java och Aspose.Page.
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-25  
+**Testad med:** Aspose.Page for Java 24.12 (latest)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

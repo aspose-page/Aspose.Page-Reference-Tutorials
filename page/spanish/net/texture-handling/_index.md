@@ -98,6 +98,6 @@ Mejora tus documentos PostScript (PS) con patrones de mosaico de textura usando 
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**Última actualización:** 2026-03-24  
+**Probado con:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose

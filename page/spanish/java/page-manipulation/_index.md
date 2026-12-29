@@ -149,9 +149,9 @@ A: Aspose.Page for Java soporta Java 8 y versiones de tiempo de ejecución má
 
 ---
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-12-25  
+**Probado con:** Aspose.Page 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

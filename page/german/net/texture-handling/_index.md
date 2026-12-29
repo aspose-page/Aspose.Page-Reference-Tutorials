@@ -98,8 +98,8 @@ Verbessern Sie Ihre PostScript‑(PS)‑Dokumente mit Texturkachelmustern mithil
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-24  
+**Getestet mit:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose  
 
 ---

@@ -72,6 +72,6 @@ A: La documentazione di Aspose.Page include esempi pronti all'uso per la manipol
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-03-16  
+**Testato con:** Aspose.Page 24.12 for .NET  
+**Autore:** Aspose

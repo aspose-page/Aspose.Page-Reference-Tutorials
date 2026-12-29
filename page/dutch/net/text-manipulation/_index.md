@@ -67,9 +67,9 @@ Verken een stap‑voor‑stap gids over het toevoegen van tekst aan XPS‑docume
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-19  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose  
 
 ---
 

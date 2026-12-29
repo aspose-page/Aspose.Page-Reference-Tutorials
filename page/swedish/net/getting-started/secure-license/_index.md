@@ -122,6 +122,6 @@ A: Ja, du kan överföra din licens till en annan maskin vid behov.
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-02-23  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose

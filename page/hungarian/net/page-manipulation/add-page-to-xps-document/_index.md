@@ -110,6 +110,6 @@ A5: Látogasd meg a [temporary license page](https://purchase.aspose.com/tempora
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-16  
+**Tesztelve:** Aspose.Page for .NET latest release  
+**Szerző:** Aspose  

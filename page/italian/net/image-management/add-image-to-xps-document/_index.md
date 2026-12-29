@@ -127,6 +127,6 @@ In questo tutorial, abbiamo esplorato come sfruttare Aspose.Page per .NET per in
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-28  
+**Testato con:** Aspose.Page for .NET 24.12  
+**Autore:** Aspose  

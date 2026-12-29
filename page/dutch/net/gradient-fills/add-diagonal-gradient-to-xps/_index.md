@@ -132,8 +132,8 @@ Aspose.Page voor .NET vereenvoudigt het proces van het verrijken van XPS‑docum
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-23  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose  
 
 ---

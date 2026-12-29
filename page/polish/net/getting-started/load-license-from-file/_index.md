@@ -122,6 +122,6 @@ Teraz opanowałeś **jak ładować licencje** dla Aspose.Page w C#. Ustawiając 
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-01-28  
+**Testowano z:** Aspose.Page for .NET 24.11  
+**Autor:** Aspose

@@ -109,6 +109,6 @@ En conclusion, Aspose.Page pour .NET offre une solution simple pour **ajouter un
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-16  
+**Testé avec :** Aspose.Page for .NET latest release  
+**Auteur :** Aspose  

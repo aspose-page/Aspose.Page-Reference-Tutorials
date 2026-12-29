@@ -94,6 +94,6 @@ A: हाँ। ब्रश की अपारदर्शिता या ल
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-05  
+**परीक्षण किया गया:** Aspose.Page for Java 24.11  
+**लेखक:** Aspose

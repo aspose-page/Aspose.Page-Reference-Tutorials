@@ -151,6 +151,6 @@ A5: Aspose.Page para .NET proporciona métodos para extraer imágenes de documen
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Última actualización:** 2026-02-28  
+**Probado con:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose  

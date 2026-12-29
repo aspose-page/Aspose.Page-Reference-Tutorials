@@ -202,9 +202,9 @@ Agora você tem um fluxo de trabalho completo e pronto para produção para **co
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-06-20  
+**Testado com:** Aspose.Page 23.12 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

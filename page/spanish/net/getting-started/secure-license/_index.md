@@ -125,6 +125,6 @@ R: Sí, puede transferir su licencia a otra máquina según sea necesario.
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-02-23  
+**Probado con:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose

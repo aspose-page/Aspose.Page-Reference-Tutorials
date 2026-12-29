@@ -127,6 +127,6 @@ A5: 커뮤니티와 지원을 위해 [Aspose.Page for .NET forum](https://forum.
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-28  
+**테스트 환경:** Aspose.Page for .NET 24.12  
+**작성자:** Aspose  

@@ -132,6 +132,6 @@ Aspose.Page for .NET은 XPS 문서에 대각선 그라디언트를 적용하는 
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-02-23  
+**테스트 환경:** Aspose.Page 24.11 for .NET  
+**작성자:** Aspose

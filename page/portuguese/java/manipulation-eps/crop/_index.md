@@ -178,9 +178,9 @@ Agora você sabe **como recortar arquivos EPS** em Java usando Aspose.Page para 
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-09-04  
+**Testado com:** Aspose.Page for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

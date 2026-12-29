@@ -107,6 +107,6 @@ Aspose.Page for Java は TIFF、JPEG、PNG、GIF など、さまざまな画像�
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-16  
+**テスト環境:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**作者:** Aspose  

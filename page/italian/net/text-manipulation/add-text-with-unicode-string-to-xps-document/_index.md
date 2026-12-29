@@ -111,6 +111,6 @@ A: Certamente! Scarica la versione di prova gratuita da [here](https://releases.
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-21  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose  

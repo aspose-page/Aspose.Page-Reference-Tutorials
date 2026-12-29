@@ -158,9 +158,9 @@ Fedezze fel az átlátszósági maszkok beállításának erejét Java XPS-ben a
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-30  
+**Tesztelve:** Aspose.Page for Java (latest 2026 release)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

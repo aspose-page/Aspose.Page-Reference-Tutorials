@@ -108,6 +108,6 @@ Sonuç olarak, Aspose.Page for .NET, dinamik olarak **add page to XPS** belgeler
 
 ---
 
-**Last Updated:** 2026-03-16  
+**Son Güncelleme:** 2026-03-16  
 **Test Edilen:** Aspose.Page for .NET latest release  
 **Yazar:** Aspose  

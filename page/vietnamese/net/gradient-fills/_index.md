@@ -92,8 +92,8 @@ A: Tài liệu API chính thức của Aspose.Page for .NET có sẵn trên tran
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-23  
+**Kiểm tra với:** Aspose.Page for .NET latest release  
+**Tác giả:** Aspose  
 
 ---

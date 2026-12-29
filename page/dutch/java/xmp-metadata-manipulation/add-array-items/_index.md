@@ -124,6 +124,6 @@ Ja, je kunt een tijdelijke licentie [hier](https://purchase.aspose.com/temporary
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-05  
+**Getest met:** Aspose.Page for Java (latest 2026 release)  
+**Auteur:** Aspose  

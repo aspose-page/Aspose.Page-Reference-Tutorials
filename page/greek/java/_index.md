@@ -235,9 +235,9 @@ A: Το Aspose προσφέρει διαρκείς άδειες, συνδρομ�
 
 ---
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.Page for Java (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-19  
+**Δοκιμή με:** Aspose.Page for Java (latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικοί οδηγοί
 

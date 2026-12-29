@@ -149,9 +149,9 @@ A: Το API υποστηρίζει στυλ Regular, Bold, Italic και BoldIta
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-20  
+**Δοκιμή με:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

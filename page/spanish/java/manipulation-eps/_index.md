@@ -91,6 +91,6 @@ A: La API lanza una `FileFormatException`. Captura la excepción y valida el arc
 **Q: ¿Necesito cerrar manualmente algún recurso?**  
 A: La clase `Page` implementa `Closeable`; usa un bloque try‑with‑resources o llama a `page.close()` para liberar memoria.
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-02-05  
+**Probado con:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  

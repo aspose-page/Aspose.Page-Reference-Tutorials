@@ -124,6 +124,6 @@ Sì, puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temp
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-05  
+**Testato con:** Aspose.Page for Java (latest 2026 release)  
+**Autore:** Aspose  

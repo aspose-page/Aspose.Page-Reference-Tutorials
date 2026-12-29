@@ -173,9 +173,9 @@ Jelajahi [Dokumentasi Aspose.Page](https://reference.aspose.com/page/java/), ata
 
 ---
 
-**Last updated:** 2026-10-25  
-**Tested with:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-10-25  
+**Diuji Dengan:** Aspose.Page for Java 24.10  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

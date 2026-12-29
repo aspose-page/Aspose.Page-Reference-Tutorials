@@ -243,9 +243,9 @@ Ja, configureer `ImageSaveOptions` (bijv. `options.setCompressionLevel(9)`) v√≥√
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested with:** Aspose.Page 24.12 for Java (latest)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-14  
+**Getest met:** Aspose.Page 24.12 for Java (latest)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

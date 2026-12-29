@@ -120,9 +120,9 @@ A: Visite la documentación de Aspose.Page for Java y el repositorio oficial de 
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-10-04  
+**Probado con:** Aspose.Page for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

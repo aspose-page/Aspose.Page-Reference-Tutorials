@@ -184,9 +184,9 @@ A: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)
 **Q: Aspose.Page for Java를 어디서 구매할 수 있나요?**  
 A: Aspose.Page for Java를 구매하려면 [purchase page](https://purchase.aspose.com/buy)를 방문하십시오.
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-15  
+**테스트 환경:** Aspose.Page for Java (latest release)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 - [Java를 사용한 XMP 메타데이터 읽기 – Aspose.Page 가이드](/page/java/xmp-metadata-manipulation/get-metadata/)

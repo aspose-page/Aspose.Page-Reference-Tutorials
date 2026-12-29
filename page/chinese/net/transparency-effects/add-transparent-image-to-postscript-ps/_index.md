@@ -169,6 +169,6 @@ A: 没有。您可以指定任意 alpha 值，范围从 `0`（完全透明）到
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.Page 24.12 for .NET  
+**作者：** Aspose  

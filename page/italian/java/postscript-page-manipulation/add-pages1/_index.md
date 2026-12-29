@@ -166,9 +166,9 @@ Aspose.Page per Java rende **add postscript page java** semplice. Puoi creare pa
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-31  
+**Testato con:** Aspose.Page 24.11 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -132,6 +132,6 @@ R: Consulta la completa [documentazione](https://reference.aspose.com/page/java/
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-05  
+**Testato con:** Aspose.Page for Java 24.11 (latest)  
+**Autore:** Aspose  

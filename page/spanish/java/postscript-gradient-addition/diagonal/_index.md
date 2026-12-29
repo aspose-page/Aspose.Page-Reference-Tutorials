@@ -203,9 +203,9 @@ R: Visite el foro de la comunidad‑run [Aspose.Page forum](https://forum.aspose
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Última actualización:** 2026-09-04  
+**Probado con:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

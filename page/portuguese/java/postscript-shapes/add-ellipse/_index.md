@@ -208,9 +208,9 @@ Aspose.Page for Java torna simples **definir a cor de pintura**, **preencher eli
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-10-31  
+**Testado com:** Aspose.Page for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

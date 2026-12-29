@@ -108,6 +108,6 @@ Aspose.Page for Java은 TIFF, JPEG, PNG, GIF 등 다양한 이미지 포맷을 �
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-16  
+**테스트 환경:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**작성자:** Aspose  

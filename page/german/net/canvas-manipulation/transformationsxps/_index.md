@@ -285,8 +285,8 @@ A: Kaufen Sie direkt im Aspose‑Store: [Aspose.Page Buy](https://purchase.aspos
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 für .NET  
+**Zuletzt aktualisiert:** 2026-06-25  
+**Getestet mit:** Aspose.Page 24.11 für .NET  
 **Autor:** Aspose
 
 ## Verwandte Tutorials

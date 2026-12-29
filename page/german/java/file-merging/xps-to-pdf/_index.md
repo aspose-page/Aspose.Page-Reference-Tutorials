@@ -134,6 +134,6 @@ Durch die Nutzung von **Aspose.Page Java** können Sie mühelos **XPS als PDF sp
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2025-11-29  
+**Getestet mit:** Aspose.Page for Java 24.10  
+**Autor:** Aspose  

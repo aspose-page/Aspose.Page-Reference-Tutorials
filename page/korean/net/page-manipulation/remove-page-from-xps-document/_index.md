@@ -129,6 +129,6 @@ A6: `RemovePageAt` 메서드는 원본 메타데이터를 자동으로 유지합
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-19  
+**테스트 환경:** Aspose.Page 24.12 for .NET  
+**작성자:** Aspose  

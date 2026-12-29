@@ -210,7 +210,7 @@ En esta guía demostramos cómo **Aspose.Page for Java** facilita **agregar valo
 
 ---
 
-**Last Updated:** 2026-09-19  
+**Última actualización:** 2026-09-19  
 **Probado con:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose
 

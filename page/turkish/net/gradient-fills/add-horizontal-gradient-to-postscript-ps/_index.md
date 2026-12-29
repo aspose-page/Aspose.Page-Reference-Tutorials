@@ -160,6 +160,6 @@ Tebrikler! Bir PostScript belgesine **lineer gradyan dikdörtgen** başarıyla e
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-25  
+**Test Edilen Versiyon:** Aspose.Page 24.10 for .NET  
+**Yazar:** Aspose  

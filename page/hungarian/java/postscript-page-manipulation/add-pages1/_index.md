@@ -167,9 +167,9 @@ Az Aspose.Page for Java egyszerűvé teszi a **add postscript page java** folyam
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-31  
+**Tesztelve:** Aspose.Page 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

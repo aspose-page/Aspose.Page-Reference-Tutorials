@@ -287,9 +287,9 @@ A: Mua trực tiếp từ cửa hàng Aspose: [Aspose.Page Buy](https://purchase
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-25  
+**Kiểm tra với:** Aspose.Page 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

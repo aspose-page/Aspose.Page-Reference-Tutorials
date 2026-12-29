@@ -127,6 +127,6 @@ A: Přestože XPS sám o sobě nepodporuje animaci, můžete vygenerovat sérii 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-26  
+**Testováno s:** Aspose.Page for .NET 24.11  
+**Autor:** Aspose  

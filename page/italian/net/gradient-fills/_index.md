@@ -93,8 +93,8 @@ A: La documentazione ufficiale dell'API di Aspose.Page per .NET è disponibile s
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-23  
+**Testato con:** Aspose.Page for .NET latest release  
+**Autore:** Aspose  
 
 ---

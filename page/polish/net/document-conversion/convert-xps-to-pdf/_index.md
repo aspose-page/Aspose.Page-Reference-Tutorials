@@ -238,9 +238,9 @@ A: Konwersja zachowuje dane wektorowe; wystarczy unikać rasteryzacji obrazów, 
 **Q: Czy biblioteka obsługuje .NET Core?**  
 A: Oczywiście – Aspose.Page for .NET działa z .NET Core, .NET 5, .NET 6 i nowszymi wersjami.
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-24  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

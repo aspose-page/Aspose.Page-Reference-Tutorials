@@ -204,9 +204,9 @@ Ebben az útmutatóban egy komplett **radiális színátmenet példát** építe
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-09  
+**Tesztelve:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

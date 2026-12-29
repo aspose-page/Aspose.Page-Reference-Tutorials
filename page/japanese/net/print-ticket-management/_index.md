@@ -87,6 +87,6 @@ A: All platforms supported by .NET (Windows, Linux, macOS) can use Aspose.Page t
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-19  
+**テスト環境:** Aspose.Page for .NET (latest release)  
+**作者:** Aspose  

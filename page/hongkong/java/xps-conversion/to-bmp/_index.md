@@ -126,6 +126,6 @@ A：前往 [Aspose.Page Forum](https://forum.aspose.com/c/page/39) 取得社群�
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-03-08  
+**測試環境：** Aspose.Page for Java 24.12  
+**作者：** Aspose  

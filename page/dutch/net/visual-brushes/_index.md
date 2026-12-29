@@ -78,6 +78,6 @@ Ontdek de dynamische wereld van documentverwerking in .NET met Aspose.Page. Leer
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-29  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose  

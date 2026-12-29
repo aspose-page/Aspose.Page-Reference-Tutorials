@@ -285,9 +285,9 @@ A: Koop direct via de Aspose‑winkel: [Aspose.Page Buy](https://purchase.aspose
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-25  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde Tutorials
 

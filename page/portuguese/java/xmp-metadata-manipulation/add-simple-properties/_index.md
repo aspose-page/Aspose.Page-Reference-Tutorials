@@ -171,9 +171,9 @@ A: Você pode comprar o produto **[aqui](https://purchase.aspose.com/buy)**.
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-05-20  
+**Testado com:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

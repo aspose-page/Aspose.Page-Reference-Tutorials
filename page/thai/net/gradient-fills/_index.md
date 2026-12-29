@@ -92,8 +92,8 @@ A: The official Aspose.Page for .NET API docs are available on the Aspose websit
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-23  
+**ทดสอบด้วย:** Aspose.Page for .NET latest release  
+**ผู้เขียน:** Aspose  
 
 ---

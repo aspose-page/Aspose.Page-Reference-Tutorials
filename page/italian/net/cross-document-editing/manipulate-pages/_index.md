@@ -186,9 +186,9 @@ R: Attualmente Aspose.Page non supporta file XPS criptati; devi decrittarli prim
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page for .NET 24.10  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-24  
+**Testato con:** Aspose.Page for .NET 24.10  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

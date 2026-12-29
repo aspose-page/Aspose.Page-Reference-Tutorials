@@ -94,6 +94,6 @@ R : Oui. Réglez l’opacité du pinceau ou l’opacité du trait de la ligne 
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-03-05  
+**Testé avec :** Aspose.Page for Java 24.11  
+**Auteur :** Aspose

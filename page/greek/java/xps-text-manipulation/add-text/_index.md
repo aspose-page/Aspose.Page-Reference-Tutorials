@@ -124,6 +124,6 @@ doc.save(dataDir + "AddText_out.xps");
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page 23.12 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-24  
+**Δοκιμή με:** Aspose.Page 23.12 for Java  
+**Συγγραφέας:** Aspose  

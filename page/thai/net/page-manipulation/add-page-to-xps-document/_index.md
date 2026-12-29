@@ -108,6 +108,6 @@ A5: Visit the [temporary license page](https://purchase.aspose.com/temporary-lic
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-16  
+**ทดสอบด้วย:** Aspose.Page for .NET latest release  
+**ผู้เขียน:** Aspose  

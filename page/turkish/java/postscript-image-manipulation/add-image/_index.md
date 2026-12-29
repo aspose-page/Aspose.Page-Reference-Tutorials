@@ -193,9 +193,9 @@ Artık **aspose.page image manipulation java** kullanarak bir PostScript dosyas�
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 23.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-23  
+**Test Edilen Versiyon:** Aspose.Page for Java 23.11  
+**Yazar:** Aspose  
 
 ```java
 document.closePage();

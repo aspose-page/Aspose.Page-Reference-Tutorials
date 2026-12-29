@@ -142,6 +142,6 @@ A: Используйте `Document.append()` для комбинировани�
 [Java PostScript Pages](./add-pages1/)  
 [Adding Pages in PostScript](./add-pages2/)
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-23  
+**Тестировано с:** Aspose.Page for Java 24.12  
+**Автор:** Aspose

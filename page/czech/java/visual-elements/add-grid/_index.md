@@ -135,8 +135,8 @@ Získejte [temporary license](https://purchase.aspose.com/temporary-license/) pr
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-05  
+**Testováno s:** Aspose.Page for Java (latest release)  
+**Autor:** Aspose  
 
 ---

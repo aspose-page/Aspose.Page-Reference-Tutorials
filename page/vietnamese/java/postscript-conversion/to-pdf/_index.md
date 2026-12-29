@@ -182,6 +182,6 @@ Phiên bản mới nhất luôn có trên trang tải về chính thức đã đ
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-10  
+**Kiểm tra với:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  

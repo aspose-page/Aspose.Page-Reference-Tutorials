@@ -127,6 +127,6 @@ Kami telah membahas dukungan **how to add ticket** pada dokumen XPS menggunakan 
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-19  
+**Diuji Dengan:** Aspose.Page for .NET (latest stable version)  
+**Penulis:** Aspose

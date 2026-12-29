@@ -149,7 +149,7 @@ A: API는 로드하는 모든 TrueType 또는 OpenType 폰트에 대해 Regular,
 ---
 
 **마지막 업데이트:** 2026-05-20  
-**Tested With:** Aspose.Page for Java 23.12 (작성 시 최신 버전)  
+**테스트 환경:** Aspose.Page for Java 23.12 (작성 시 최신 버전)  
 **작성자:** Aspose  
 
 ## 관련 튜토리얼

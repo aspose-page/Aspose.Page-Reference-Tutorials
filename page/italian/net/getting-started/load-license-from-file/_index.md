@@ -122,8 +122,8 @@ Ora hai imparato a **caricare i file di licenza** per Aspose.Page in C#. Imposta
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-01-28  
+**Testato con:** Aspose.Page for .NET 24.11  
+**Autore:** Aspose  
 
 ---

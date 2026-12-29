@@ -77,6 +77,6 @@ A: Visita la documentazione di Aspose.Page e il riferimento API ufficiale per sc
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-24  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose  

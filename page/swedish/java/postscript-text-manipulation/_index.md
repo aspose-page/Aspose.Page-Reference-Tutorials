@@ -80,6 +80,6 @@ A: Läs in teckensnitt en gång, återanvänd `TextState`‑objekt och undvik at
 
 ---
 
-**Last Updated:** 2025-12-12  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-12  
+**Testad med:** Aspose.Page for Java 24.11  
+**Författare:** Aspose  

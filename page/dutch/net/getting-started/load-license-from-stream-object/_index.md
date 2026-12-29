@@ -133,6 +133,6 @@ A: Verken verschillende licentie‑opties en upgrade **[hier](https://purchase.a
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-20  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose  

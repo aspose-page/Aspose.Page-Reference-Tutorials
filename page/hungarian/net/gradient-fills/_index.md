@@ -94,8 +94,8 @@ A: Az Aspose.Page for .NET hivatalos API dokumentációja elérhető az Aspose w
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-23  
+**Tesztelve:** Aspose.Page for .NET latest release  
+**Szerző:** Aspose  
 
 ---

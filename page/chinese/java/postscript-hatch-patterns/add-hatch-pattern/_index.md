@@ -197,9 +197,9 @@ A: 完全可以。将 `PsSaveOptions` 更改为 `PdfSaveOptions`（或等效对�
 **Q: 如果生成的文件为空该怎么办？**  
 A: 验证输出流指向可写目录，并确保在所有绘图操作后调用 `document.save()`。
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**最后更新：** 2026-08-18  
+**测试环境：** Aspose.Page for Java 24.12 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相关教程
 

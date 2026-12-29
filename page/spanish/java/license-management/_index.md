@@ -186,9 +186,9 @@ A: Inicie sesión en su cuenta de Aspose, navegue a la sección **Licensing** y 
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-12-08  
+**Probado con:** Aspose.Page for Java 24.12  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

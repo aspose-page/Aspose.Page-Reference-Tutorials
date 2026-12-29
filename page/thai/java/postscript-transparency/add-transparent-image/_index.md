@@ -131,6 +131,6 @@ A: ดูเอกสารอย่างละเอียดใน [documenta
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-05  
+**ทดสอบด้วย:** Aspose.Page for Java 24.11 (latest)  
+**ผู้เขียน:** Aspose  

@@ -162,9 +162,9 @@ A: Ano, můžete si stáhnout zkušební verzi **[Aspose trial download](https:/
 **Q: Jak získám dočasnou licenci pro testování?**  
 A: Navštivte **[temporary license request](https://purchase.aspose.com/temporary-license/)** a požádejte o časově omezenou licenci, která odstraní omezení zkušební verze.
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-09-14  
+**Testováno s:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  
 
 ```java
 import java.awt.BasicStroke;

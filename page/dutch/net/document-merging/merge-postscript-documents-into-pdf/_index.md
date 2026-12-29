@@ -213,9 +213,9 @@ A: Schaf een tijdelijke licentie aan via [temporary license purchase](https://pu
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-14  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

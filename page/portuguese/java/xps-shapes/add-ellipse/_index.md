@@ -148,6 +148,6 @@ A: Sim, participe do [Aspose.Page community forum](https://forum.aspose.com/c/pa
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-04-24  
+**Testado com:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

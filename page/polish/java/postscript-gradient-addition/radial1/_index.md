@@ -225,9 +225,9 @@ Teraz wiesz **jak utworzyć gradient promienisty** w dokumencie Java PostScript 
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java latest (as of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-09  
+**Testowano z:** Aspose.Page for Java latest (as of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

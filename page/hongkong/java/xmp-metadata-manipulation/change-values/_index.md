@@ -163,9 +163,9 @@ A: 當然可以——在儲存且關閉文件前，呼叫 `xmp.get("dc:creator")
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java（最新版本）  
-**Author:** Aspose
+**最後更新：** 2026-05-25  
+**測試環境：** Aspose.Page for Java（最新版本）  
+**作者：** Aspose
 
 ## 相關教學
 

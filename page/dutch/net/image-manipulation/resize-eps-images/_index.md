@@ -209,6 +209,6 @@ A10: Ze worden proportioneel geschaald met de vectorinhoud, waardoor de kwalitei
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-03  
+**Getest met:** Aspose.Page 24.12 for .NET  
+**Auteur:** Aspose  

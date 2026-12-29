@@ -141,9 +141,9 @@ Aspose.Page for Java를 활용하여 이미지를 EPS로 손쉽게 저장하는 
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-10-20  
+**테스트 환경:** Aspose.Page for Java 24.11  
+**작성자:** Aspose  
 
 ```java
 import com.aspose.page.Document;

@@ -168,9 +168,9 @@ weight: 31
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-11-05  
+**Δοκιμή με:** Aspose.Page for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά μαθήματα
 

@@ -168,6 +168,6 @@ document.save();
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-20  
+**Тестировано с:** Aspose.Page for Java 23.12 (latest)  
+**Автор:** Aspose  

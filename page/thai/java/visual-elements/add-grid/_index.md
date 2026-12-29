@@ -134,8 +134,8 @@ Acquire a [temporary license](https://purchase.aspose.com/temporary-license/) fo
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-05  
+**ทดสอบด้วย:** Aspose.Page for Java (latest release)  
+**ผู้เขียน:** Aspose  
 
 ---

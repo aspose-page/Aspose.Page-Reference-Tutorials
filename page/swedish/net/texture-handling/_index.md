@@ -98,6 +98,6 @@ Förbättra dina PostScript (PS)-dokument med texture tiling patterns med Aspose
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-24  
+**Testad med:** Aspose.Page for .NET (latest release)  
+**Författare:** Aspose

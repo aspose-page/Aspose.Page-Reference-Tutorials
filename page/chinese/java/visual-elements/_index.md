@@ -92,6 +92,6 @@ A: 支持。设置刷子的不透明度或线条笔触的不透明度即可实�
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-03-05  
+**测试环境：** Aspose.Page for Java 24.11  
+**作者：** Aspose

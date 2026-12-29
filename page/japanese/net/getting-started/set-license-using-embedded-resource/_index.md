@@ -148,6 +148,6 @@ A10: ライセンス ファイルは数キロバイト程度なので、アセ�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-02-23  
+**テスト環境:** Aspose.Page 24.12 for .NET  
+**作者:** Aspose  

@@ -149,9 +149,9 @@ Sie haben nun gelernt, **wie man Unicode**‑Text zu einem Java‑PostScript‑ 
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-20  
+**Getestet mit:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

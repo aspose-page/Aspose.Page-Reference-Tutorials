@@ -148,6 +148,6 @@ Sì, puoi interagire con la community sul [forum Aspose.Page](https://forum.aspo
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.10 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-08  
+**Testato con:** Aspose.Page for Java 24.10 (latest)  
+**Autore:** Aspose  

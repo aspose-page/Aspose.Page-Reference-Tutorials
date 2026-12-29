@@ -206,9 +206,9 @@ Aspose.Page for Java 使**设置绘图颜色**、**填充椭圆**和**绘制椭�
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-10-31  
+**测试环境：** Aspose.Page for Java 24.11  
+**作者：** Aspose
 
 ## 相关教程
 

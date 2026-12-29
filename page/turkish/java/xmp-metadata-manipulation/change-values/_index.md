@@ -164,9 +164,9 @@ Tebrikler! Aspose.Page for Java kullanarak EPS belgelerinde **how to modify xmp*
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-25  
+**Test Edilen Versiyon:** Aspose.Page for Java (latest release)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

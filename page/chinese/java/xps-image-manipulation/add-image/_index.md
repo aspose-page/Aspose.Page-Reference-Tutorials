@@ -107,6 +107,6 @@ Visit the [Aspose.Page forum](https://forum.aspose.com/c/page/39) to seek help, 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-03-16  
+**测试环境：** Aspose.Page for Java 23.12 (latest at time of writing)  
+**作者：** Aspose  

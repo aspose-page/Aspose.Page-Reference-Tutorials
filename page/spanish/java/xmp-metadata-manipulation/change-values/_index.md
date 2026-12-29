@@ -164,9 +164,9 @@ Absolutamente—simplemente llama a `xmp.get("dc:creator")` (o la clave correspo
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Última actualización:** 2026-05-25  
+**Probado con:** Aspose.Page for Java (latest release)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

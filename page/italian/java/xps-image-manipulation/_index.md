@@ -100,6 +100,6 @@ A: Assolutamente. Chiama `addImage` ripetutamente con rettangoli o impostazioni 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-16  
+**Testato con:** Aspose.Page for Java 24.12 (latest)  
+**Autore:** Aspose  

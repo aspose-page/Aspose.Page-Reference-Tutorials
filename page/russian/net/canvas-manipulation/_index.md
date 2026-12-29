@@ -137,9 +137,9 @@ A: For large PS/XPS files, process pages individually and release resources afte
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-25  
+**Тестировано с:** Aspose.Page for .NET 24.11  
+**Автор:** Aspose
 
 ## Related Tutorials
 

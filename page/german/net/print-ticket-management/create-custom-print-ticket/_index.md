@@ -127,6 +127,6 @@ Wir haben die **how to add ticket**‑Unterstützung für ein XPS‑Dokument mit
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-03-19  
+**Getestet mit:** Aspose.Page for .NET (latest stable version)  
+**Autor:** Aspose

@@ -123,6 +123,6 @@ Ahora dominas **cómo cargar archivos de licencia** para Aspose.Page en C#. Al e
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-01-28  
+**Probado con:** Aspose.Page for .NET 24.11  
+**Autor:** Aspose

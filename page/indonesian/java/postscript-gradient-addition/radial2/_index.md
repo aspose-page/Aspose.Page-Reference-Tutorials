@@ -204,9 +204,9 @@ Dalam panduan ini kami membangun contoh **gradien radial** lengkap untuk dokumen
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-09  
+**Diuji Dengan:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

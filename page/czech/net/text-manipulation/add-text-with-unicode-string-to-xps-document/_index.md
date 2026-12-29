@@ -111,6 +111,6 @@ A: Samozřejmě! Stáhněte si bezplatnou zkušební verzi [here](https://releas
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-21  
+**Testováno s:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  

@@ -118,6 +118,6 @@ Most már látta, milyen egyszerű **kép mentése EPS‑ként** és **EPS fájl
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-28  
+**Tesztelve:** Aspose.Page 24.12 for .NET  
+**Szerző:** Aspose  

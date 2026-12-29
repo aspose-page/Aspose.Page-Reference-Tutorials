@@ -175,6 +175,6 @@ A: Chắc chắn – bạn có thể sử dụng `xmp.put(key, value)` để c�
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-08  
+**Kiểm tra với:** Aspose.Page for Java 24.12 (latest)  
+**Tác giả:** Aspose  

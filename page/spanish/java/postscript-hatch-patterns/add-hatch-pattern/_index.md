@@ -197,9 +197,9 @@ A: Absolutely. Change the `PsSaveOptions` to `PdfSaveOptions` (or the equivalent
 **Q: ¿Qué debo hacer si el archivo generado está vacío?**  
 A: Verify that the output stream points to a writable directory and that `document.save()` is called after all drawing operations.
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-08-18  
+**Probado con:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -175,9 +175,9 @@ A: Evet, [free trial page](https://releases.aspose.com/) adresinden Aspose.Pageâ
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Son GÃ¼ncelleme:** 2026-08-29  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.11  
+**Yazar:** Aspose  
 
 ```java
 import java.awt.BasicStroke;

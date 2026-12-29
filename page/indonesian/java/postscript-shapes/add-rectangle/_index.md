@@ -136,6 +136,6 @@ Dalam panduan ini kami menunjukkan **how to draw rectangle** dalam dokumen Java 
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-18  
+**Diuji Dengan:** Aspose.Page for Java 24.12 (latest)  
+**Penulis:** Aspose  

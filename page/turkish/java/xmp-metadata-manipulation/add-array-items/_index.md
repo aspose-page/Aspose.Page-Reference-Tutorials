@@ -124,6 +124,6 @@ Evet, geçici bir lisans alabilirsiniz [buradan](https://purchase.aspose.com/tem
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-05  
+**Test Edilen Versiyon:** Aspose.Page for Java (latest 2026 release)  
+**Yazar:** Aspose  

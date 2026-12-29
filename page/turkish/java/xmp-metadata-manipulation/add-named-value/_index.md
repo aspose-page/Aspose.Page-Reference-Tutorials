@@ -210,9 +210,9 @@ Bu rehberde **Aspose.Page for Java** kullanarak **EPS dosyalarında XMP meta ver
 
 ---
 
-**Last Updated:** 2026-09-19  
+**Son Güncelleme:** 2026-09-19  
 **Test Edildiği Versiyon:** Aspose.Page for Java 24.12 (yazım anındaki en son sürüm)  
-**Author:** Aspose
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -196,9 +196,9 @@ Je hebt nu een volledig voorbeeld van **aspose.page image manipulation java** da
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 23.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-23  
+**Getest met:** Aspose.Page for Java 23.11  
+**Auteur:** Aspose  
 
 ```java
 document.closePage();

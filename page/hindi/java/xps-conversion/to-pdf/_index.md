@@ -119,6 +119,6 @@ document.save(device, options);
 ### Aspose.Page for Java लाइसेंस कहाँ खरीद सकता हूँ?
 आप लाइसेंस [here](https://purchase.aspose.com/buy) खरीद सकते हैं।
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-13  
+**परीक्षण किया गया:** Aspose.Page for Java 24.11  
+**लेखक:** Aspose  

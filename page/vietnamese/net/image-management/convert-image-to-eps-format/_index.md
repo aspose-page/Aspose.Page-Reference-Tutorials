@@ -119,6 +119,6 @@ Bây giờ bạn đã thấy việc **lưu hình ảnh dưới dạng EPS** và 
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-28  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

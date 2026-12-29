@@ -110,9 +110,9 @@ A: Ya—lakukan loop melalui folder, muat setiap `Document`, terapkan edit yang 
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-04  
+**Diuji Dengan:** Aspose.Page 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

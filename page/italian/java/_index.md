@@ -233,9 +233,9 @@ A: Aspose offre licenze perpetue, piani di abbonamento e licenze a consumo. È d
 
 ---
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.Page for Java (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-19  
+**Testato con:** Aspose.Page for Java (latest)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

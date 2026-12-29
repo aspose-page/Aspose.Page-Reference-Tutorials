@@ -143,6 +143,6 @@ Ovládněte tvorbu úchvatných PostScript dokumentů v Javě s Aspose.Page. Nau
 ### [Add Rectangle in Java PostScript](./add-rectangle/)
 Prozkoumejte podrobný návod krok za krokem, jak přidat živé obdélníky do Java PostScript dokumentů pomocí Aspose.Page pro Java. Vylepšete přizpůsobení svých dokumentů bez námahy!
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-20  
+**Testováno s:** Aspose.Page 24.11 for Java  
+**Autor:** Aspose  

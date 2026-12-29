@@ -112,9 +112,9 @@ A: 漸層採向量方式，僅增加極少的檔案大小且渲染快速。對�
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for Java (latest version)  
-**Author:** Aspose
+**最後更新：** 2026-06-04  
+**測試環境：** Aspose.Page for Java (latest version)  
+**作者：** Aspose
 
 ## 相關教學
 

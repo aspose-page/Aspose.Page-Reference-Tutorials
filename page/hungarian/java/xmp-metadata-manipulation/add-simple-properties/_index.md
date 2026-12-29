@@ -172,9 +172,9 @@ A: A terméket **[itt](https://purchase.aspose.com/buy)** vásárolhatod meg.
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-20  
+**Tesztelve:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

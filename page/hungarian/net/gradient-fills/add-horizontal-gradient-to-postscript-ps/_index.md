@@ -161,6 +161,6 @@ Gratulálunk! Sikeresen hozzáadott egy **linear gradient rectangle** elemet egy
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-25  
+**Tesztelve:** Aspose.Page 24.10 for .NET  
+**Szerző:** Aspose  

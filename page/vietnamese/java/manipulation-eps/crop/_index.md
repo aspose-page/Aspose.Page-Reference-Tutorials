@@ -176,9 +176,9 @@ You now know **how to crop EPS** files in Java using Aspose.Page to **reduce EPS
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-04  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

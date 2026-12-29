@@ -110,6 +110,6 @@ A: अस्थायी लाइसेंस [यहाँ](https://purchase.a
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-10  
+**परीक्षण किया गया:** Aspose.Page 24.12 for Java  
+**लेखक:** Aspose  

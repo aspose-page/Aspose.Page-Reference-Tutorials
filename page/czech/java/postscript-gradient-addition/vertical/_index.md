@@ -245,9 +245,9 @@ A: Vypočítejte rozměry obdélníku za běhu a předávejte tyto hodnoty jak d
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Page for Java 24.11 (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-14  
+**Testováno s:** Aspose.Page for Java 24.11 (latest)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

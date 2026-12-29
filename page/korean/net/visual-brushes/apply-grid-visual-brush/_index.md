@@ -168,6 +168,6 @@ A: 포괄적인 문서는 [여기](https://reference.aspose.com/page/net/)에서
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-03  
+**테스트 환경:** Aspose.Page 24.12 for .NET  
+**작성자:** Aspose  

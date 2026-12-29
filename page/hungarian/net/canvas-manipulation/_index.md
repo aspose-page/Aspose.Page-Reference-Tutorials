@@ -134,9 +134,9 @@ A: A transzformáció alkalmazása után használhatod az Aspose.PDF vagy az Asp
 **Q: Vannak‑e teljesítménybeli szempontok nagy dokumentumok esetén?**  
 A: Nagy PS/XPS fájlok esetén érdemes oldalanként feldolgozni, és minden oldal után felszabadítani az erőforrásokat a memóriahasználat alacsonyan tartása érdekében.
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-25  
+**Tesztelve:** Aspose.Page for .NET 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

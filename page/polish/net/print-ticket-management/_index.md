@@ -89,6 +89,6 @@ A: Wszystkie platformy wspierane przez .NET (Windows, Linux, macOS) mogą korzys
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-19  
+**Testowano z:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose  

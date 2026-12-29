@@ -210,9 +210,9 @@ A: Compra Aspose.Page para .NET en la [página de compra](https://purchase.aspos
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-07-19  
+**Probado con:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

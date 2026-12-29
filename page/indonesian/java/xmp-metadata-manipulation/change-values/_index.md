@@ -164,9 +164,9 @@ Selamat! Anda telah menguasai **cara memodifikasi xmp** dalam dokumen EPS menggu
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-25  
+**Diuji Dengan:** Aspose.Page for Java (latest release)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

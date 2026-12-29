@@ -92,6 +92,6 @@ A: คลาส `Page` implements `Closeable`; ใช้บล็อก try‑wi
 
 ---
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-05  
+**ทดสอบด้วย:** Aspose.Page for Java 24.11  
+**ผู้เขียน:** Aspose  

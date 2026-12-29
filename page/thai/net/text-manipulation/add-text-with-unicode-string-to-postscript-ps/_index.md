@@ -129,6 +129,6 @@ A: ได้, คุณสามารถปรับฟอนต์, ขนา�
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-21  
+**ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
+**ผู้เขียน:** Aspose  

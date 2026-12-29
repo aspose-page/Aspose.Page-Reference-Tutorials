@@ -208,9 +208,9 @@ Aspose.Page for Java maakt het eenvoudig om **verfkleur in te stellen**, **een e
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-31  
+**Getest met:** Aspose.Page for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

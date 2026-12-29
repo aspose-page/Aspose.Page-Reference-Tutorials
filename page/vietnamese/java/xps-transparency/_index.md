@@ -158,9 +158,9 @@ Khám phá sức mạnh của việc đặt mặt nạ độ trong suốt trong 
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-30  
+**Kiểm tra với:** Aspose.Page for Java (latest 2026 release)  
+**Tác giả:** Aspose  
 
 ---
 

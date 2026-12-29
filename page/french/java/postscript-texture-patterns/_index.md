@@ -105,6 +105,6 @@ R : La documentation officielle d’Aspose et les projets d’exemple fournis 
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-20  
+**Testé avec :** Aspose.Page for Java 24.12  
+**Auteur :** Aspose  

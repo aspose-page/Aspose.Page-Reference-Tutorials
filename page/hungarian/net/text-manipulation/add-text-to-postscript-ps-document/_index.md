@@ -159,6 +159,6 @@ V: Látogasd meg az [Aspose.Page Fórumot](https://forum.aspose.com/c/page/39), 
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-21  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose

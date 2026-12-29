@@ -207,9 +207,9 @@ A: 可以，转换会自动保留 XPS 注释和嵌入资源。
 **Q: 转换后字体缺失该如何排查？**  
 A: 确保服务器上已安装所需字体，或在保存前使用 `FontEmbedding` 选项将字体嵌入。
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose
+**最后更新：** 2026-06-04  
+**测试环境：** Aspose.Page for .NET 24.12  
+**作者：** Aspose
 
 ## 相关教程
 

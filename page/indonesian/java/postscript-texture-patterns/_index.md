@@ -105,6 +105,6 @@ A: Dokumentasi resmi Aspose dan proyek contoh yang disertakan dalam JAR berisi k
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-20  
+**Diuji Dengan:** Aspose.Page for Java 24.12  
+**Penulis:** Aspose  

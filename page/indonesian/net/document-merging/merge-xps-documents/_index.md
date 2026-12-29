@@ -121,9 +121,9 @@ Anda kini memiliki panduan lengkap yang siap produksi tentang **how to merge xps
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Page for .NET (latest version)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-15  
+**Diuji Dengan:** Aspose.Page for .NET (latest version)  
+**Penulis:** Aspose  
 
 ```csharp
 using Aspose.Page.XPS;

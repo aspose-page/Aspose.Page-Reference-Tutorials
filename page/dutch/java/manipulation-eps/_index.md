@@ -93,6 +93,6 @@ A: De `Page`‑klasse implementeert `Closeable`; gebruik een try‑with‑resour
 
 ---
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-05  
+**Getest met:** Aspose.Page for Java 24.11  
+**Auteur:** Aspose  

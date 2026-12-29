@@ -98,6 +98,6 @@ Améliorez vos documents PostScript (PS) avec des motifs de mosaïque de texture
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-03-24  
+**Testé avec :** Aspose.Page for .NET (latest release)  
+**Auteur :** Aspose

@@ -175,9 +175,9 @@ Bằng cách nắm vững **tạo tệp postscript java**, **cách cắt hình d
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-29  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose  
 
 ```java
 import java.awt.BasicStroke;

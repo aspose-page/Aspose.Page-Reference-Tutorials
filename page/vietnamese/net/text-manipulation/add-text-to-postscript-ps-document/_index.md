@@ -158,6 +158,6 @@ A: Visit the [Aspose.Page Forum](https://forum.aspose.com/c/page/39) to connect 
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-21  
+**Kiểm tra với:** Aspose.Page 24.11 for .NET  
+**Tác giả:** Aspose

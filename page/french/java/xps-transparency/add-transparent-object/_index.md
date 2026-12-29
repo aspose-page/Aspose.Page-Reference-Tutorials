@@ -169,9 +169,9 @@ A: Yes—Aspose.Page works alongside libraries like Apache PDFBox or Java AWT; y
 **Q: Where can I find more samples and support?**  
 A: Visit the [Aspose.Page Java Forum](https://forum.aspose.com/c/page/39) for community help and explore the full API reference **[here](https://reference.aspose.com/page/java/)**.
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-04  
+**Testé avec :** Aspose.Page for Java 24.12  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

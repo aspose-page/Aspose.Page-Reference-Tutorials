@@ -160,6 +160,6 @@ Gefeliciteerd! Je hebt met succes een **lineaire gradient rechthoek** toegevoegd
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-25  
+**Getest met:** Aspose.Page 24.10 for .NET  
+**Auteur:** Aspose  

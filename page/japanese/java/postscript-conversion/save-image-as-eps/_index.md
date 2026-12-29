@@ -109,6 +109,6 @@ A: [こちら](https://purchase.aspose.com/temporary-license/) から一時ラ�
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-02-10  
+**テスト環境:** Aspose.Page 24.12 for Java  
+**作者:** Aspose  

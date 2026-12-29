@@ -118,6 +118,6 @@ Nyní víte **jak použít Aspose** k přidání dlaždicového obrázku do XPS 
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-03  
+**Testováno s:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose  

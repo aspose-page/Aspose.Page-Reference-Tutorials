@@ -100,6 +100,6 @@ A: Конечно. Вызывайте `addImage` последовательно 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-16  
+**Тестировано с:** Aspose.Page for Java 24.12 (latest)  
+**Автор:** Aspose  

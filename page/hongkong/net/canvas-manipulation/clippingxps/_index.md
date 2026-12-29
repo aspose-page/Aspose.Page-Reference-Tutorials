@@ -274,9 +274,9 @@ A8: XPS 本身不支援動畫；不過您可以產生一系列具有不同裁剪
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-06-25  
+**測試環境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");

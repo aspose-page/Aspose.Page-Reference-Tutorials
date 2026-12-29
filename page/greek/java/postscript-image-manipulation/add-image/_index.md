@@ -197,9 +197,9 @@ A: Μπορείτε να αγοράσετε τη βιβλιοθήκη **[Aspose.
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 23.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-23  
+**Δοκιμή με:** Aspose.Page for Java 23.11  
+**Συγγραφέας:** Aspose  
 
 ```java
 document.closePage();

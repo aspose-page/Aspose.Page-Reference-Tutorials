@@ -167,6 +167,6 @@ Chúc mừng! Bạn đã biết cách **set text color java**, **change font siz
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-20  
+**Kiểm tra với:** Aspose.Page for Java 23.12 (latest)  
+**Tác giả:** Aspose  
