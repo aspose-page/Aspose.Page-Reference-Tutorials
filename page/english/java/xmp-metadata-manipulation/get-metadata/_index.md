@@ -139,15 +139,14 @@ You can get a temporary license [here](https://purchase.aspose.com/temporary-lic
 ### Are there additional resources for Aspose.Page for Java?
 Explore the complete [documentation](https://reference.aspose.com/page/java/) and download the library [here](https://releases.aspose.com/page/java/).
 
-## Additional FAQ
-**Q: Does this approach work with PDF files that contain XMP?**  
-A: Yes, Aspose.Page can read XMP from PDF, EPS, and several image formats.
+### Does this approach work with PDF files that contain XMP?
+Yes, Aspose.Page can read XMP from PDF, EPS, and several image formats.
 
-**Q: Can I modify XMP metadata after reading it?**  
-A: Absolutely. The `XmpMetadata` object is mutable; you can add, update, or remove keys and then save the document.
+### Can I modify XMP metadata after reading it?
+Absolutely. The `XmpMetadata` object is mutable; you can add, update, or remove keys and then save the document.
 
-**Q: Is there a way to extract all thumbnail images, not just dimensions?**  
-A: You can retrieve the binary data from the `xmpGImg:data` property of each thumbnail entry and write it to a file.
+### Is there a way to extract all thumbnail images, not just dimensions?
+You can retrieve the binary data from the `xmpGImg:data` property of each thumbnail entry and write it to a file.
 
 ## Conclusion
 You've now mastered **how to read XMP** metadata using Java and Aspose.Page. By following these steps you can extract creator tools, timestamps, thumbnails, format information, and document IDs—giving you full insight into the embedded metadata of your EPS files. Feel free to experiment with additional XMP namespaces to pull even richer data for your applications.

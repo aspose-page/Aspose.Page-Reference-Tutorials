@@ -181,22 +181,20 @@ Obtenha uma licença temporária através da **página de solicitação de licen
 ### Onde posso buscar suporte da comunidade ou fazer perguntas sobre Aspose.Page para Java?
 Visite o [fórum Aspose.Page para Java](https://forum.aspose.com/c/page/39) para discussões da comunidade, trechos de código e dicas de solução de problemas.
 
-## Perguntas frequentes
+### Qual a diferença entre `translate` e `scale`?
+`translate` move a origem do sistema de coordenadas, enquanto `scale` altera o tamanho dos objetos desenhados ao longo dos eixos X e/ou Y.
 
-**Q: Qual a diferença entre `translate` e `scale`?**  
-A: `translate` move a origem do sistema de coordenadas, enquanto `scale` altera o tamanho dos objetos desenhados ao longo dos eixos X e/ou Y.
+### Posso combinar múltiplas transformações em um único estado gráfico?
+Sim—chamando `translate`, `scale`, `rotate` ou `shear` sequencialmente antes de desenhar, você cria uma transformação afim combinada.
 
-**Q: Posso combinar múltiplas transformações em um único estado gráfico?**  
-A: Sim—chamando `translate`, `scale`, `rotate` ou `shear` sequencialmente antes de desenhar, você cria uma transformação afim combinada.
+### Como redefino as transformações após desenhar uma forma?
+Use `writeGraphicsRestore()` para reverter ao estado gráfico previamente salvo.
 
-**Q: Como redefino as transformações após desenhar uma forma?**  
-A: Use `writeGraphicsRestore()` para reverter ao estado gráfico previamente salvo.
+### É possível girar um retângulo ao redor de seu centro?
+Absolutamente. Traduza o retângulo para a origem, aplique `rotate(angle)`, então traduza de volta antes de desenhar.
 
-**Q: É possível girar um retângulo ao redor de seu centro?**  
-A: Absolutamente. Traduza o retângulo para a origem, aplique `rotate(angle)`, então traduza de volta antes de desenhar.
-
-**Q: O Aspose.Page suporta anti‑aliasing para gráficos mais suaves?**  
-A: Sim—defina as opções de renderização apropriadas em `PsSaveOptions` para habilitar anti‑aliasing.
+### O Aspose.Page suporta anti‑aliasing para gráficos mais suaves?
+Sim—defina as opções de renderização apropriadas em `PsSaveOptions` para habilitar anti‑aliasing.
 
 ---
 

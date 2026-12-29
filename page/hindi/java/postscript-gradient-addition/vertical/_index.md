@@ -232,8 +232,6 @@ A: आप Aspose.Page for Java खरीद सकते हैं [Aspose.Page 
 **Q: क्या Aspose.Page के लिए कोई फ़ोरम है?**  
 A: हाँ, आप समुदाय फ़ोरम में शामिल हो सकते हैं [Aspose.Page community forum](https://forum.aspose.com/c/page/39)।
 
-## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
-
 **Q: क्या मैं अन्य ग्रेडिएंट दिशाएँ (हॉरिज़ॉन्टल, डायगोनल) बना सकता हूँ?**  
 A: बिल्कुल। `LinearGradientPaint` में प्रारंभ और समाप्ति बिंदुओं को समायोजित करें और `AffineTransform` में रोटेशन एंगल बदलें।
 

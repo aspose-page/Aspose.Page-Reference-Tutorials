@@ -257,16 +257,14 @@ A4: Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.co
 ### Q5: Apakah ada percobaan gratis untuk Aspose.Page untuk .NET?
 A5: Ya, Anda dapat menjelajahi percobaan gratis [di sini](https://releases.aspose.com/).
 
-## Pertanyaan Tambahan yang Sering Diajukan
+### Q6: Bisakah saya menggabungkan beberapa geometri clip pada satu kanvas?
+A6: Ya, Anda dapat menetapkan `PathGeometry` kompleks yang berisi beberapa sub‑jalur ke properti `Clip`, memungkinkan masking berlapis.
 
-**Q: Bisakah saya menggabungkan beberapa geometri clip pada satu kanvas?**  
-A: Ya, Anda dapat menetapkan `PathGeometry` kompleks yang berisi beberapa sub‑jalur ke properti `Clip`, memungkinkan masking berlapis.
+### Q7: Apakah pemotongan memengaruhi konversi PDF?
+A7: Ketika Anda kemudian mengonversi XPS ke PDF menggunakan Aspose.PDF, geometri clip dipertahankan, sehingga hasil visual tetap identik.
 
-**Q: Apakah pemotongan memengaruhi konversi PDF?**  
-A: Ketika Anda kemudian mengonversi XPS ke PDF menggunakan Aspose.PDF, geometri clip dipertahankan, sehingga hasil visual tetap identik.
-
-**Q: Apakah memungkinkan untuk menganimasikan pemotongan di XPS?**  
-A: XPS sendiri tidak mendukung animasi; namun, Anda dapat menghasilkan serangkaian halaman XPS dengan bentuk clip yang berbeda untuk mensimulasikan gerakan.
+### Q8: Apakah memungkinkan untuk menganimasikan pemotongan di XPS?
+A8: XPS sendiri tidak mendukung animasi; namun, Anda dapat menghasilkan serangkaian halaman XPS dengan bentuk clip yang berbeda untuk mensimulasikan gerakan.
 
 ---
 

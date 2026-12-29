@@ -166,42 +166,45 @@ public static void ResizeInPercents()
 
 ## 常見問答
 
-### Q1：我可以同時調整多個 EPS 圖片的大小嗎？
+### Q1: 我可以同時調整多個 EPS 圖片的大小嗎？
 
-A1：可以，您只需在迴圈中遍歷 EPS 檔案集合，依序套用調整大小的方法即可。
+A1: 可以，您只需在迴圈中遍歷 EPS 檔案集合，依序套用調整大小的方法即可。
 
-### Q2：Aspose.Page 是否相容其他影像格式？
+### Q2: Aspose.Page 是否相容其他影像格式？
 
-A2：Aspose.Page 主要聚焦於 PostScript 與 EPS 格式。若需處理其他影像格式，建議使用 Aspose.Imaging。
+A2: Aspose.Page 主要聚焦於 PostScript 與 EPS 格式。若需處理其他影像格式，建議使用 Aspose.Imaging。
 
-### Q3：商業專案的授權有何注意事項？
+### Q3: 商業專案的授權有何注意事項？
 
-A3：需要購買有效授權。請前往 [here](https://purchase.aspose.com/buy) 了解授權細節。
+A3: 需要購買有效授權。請前往 [here](https://purchase.aspose.com/buy) 了解授權細節。
 
-### Q4：我可以在購買前先試用 Aspose.Page 嗎？
+### Q4: 我可以在購買前先試用 Aspose.Page 嗎？
 
-A4：當然可以！您可在 [here](https://releases.aspose.com/) 取得免費試用版。
+A4: 當然可以！您可在 [here](https://releases.aspose.com/) 取得免費試用版。
 
-### Q5：若需要額外協助或討論問題，該去哪裡？
+### Q5: 若需要額外協助或討論問題，該去哪裡？
 
-A5：請造訪 [Aspose.Page forum](https://forum.aspose.com/c/page/39) 與社群互動，獲得協助。
+A5: 請造訪 [Aspose.Page forum](https://forum.aspose.com/c/page/39) 與社群互動，獲得協助。
 
-## 常見問題
+### Q6: 這段程式碼能在 .NET Core 6 上執行嗎？
 
-**Q: 這段程式碼能在 .NET Core 6 上執行嗎？**  
-A: 能。此 API 相容於 .NET Framework 4.5+、.NET Core 3.1+、.NET 5+ 與 .NET 6+。
+A6: 能。此 API 相容於 .NET Framework 4.5+、.NET Core 3.1+、.NET 5+ 與 .NET 6+。
 
-**Q: 如何保留原始的色彩描述檔？**  
-A: `ResizeEps` 方法不會更改色彩資料，只會調整邊界框。
+### Q7: 如何保留原始的色彩描述檔？
 
-**Q: 能否在不將整個檔案載入記憶體的情況下調整 EPS？**  
-A: 如範例所示使用串流 (stream) 可降低記憶體使用量，文件會即時處理。
+A7: `ResizeEps` 方法不會更改色彩資料，只會調整邊界框。
 
-**Q: 可以串接多個調整大小的操作嗎？**  
-A: 可以。只要在同一個 `PsDocument` 實例上依序呼叫 `ResizeEps` 即可。
+### Q8: 能否在不將整個檔案載入記憶體的情況下調整 EPS？
 
-**Q: EPS 內嵌的影像會發生什麼變化？**  
-A: 內嵌影像會隨向量內容等比例縮放，仍能保持品質。
+A8: 如範例所示使用串流 (stream) 可降低記憶體使用量，文件會即時處理。
+
+### Q9: 可以串接多個調整大小的操作嗎？
+
+A9: 可以。只要在同一個 `PsDocument` 實例上依序呼叫 `ResizeEps` 即可。
+
+### Q10: EPS 內嵌的影像會發生什麼變化？
+
+A10: 內嵌影像會隨向量內容等比例縮放，仍能保持品質。
 
 ---
 

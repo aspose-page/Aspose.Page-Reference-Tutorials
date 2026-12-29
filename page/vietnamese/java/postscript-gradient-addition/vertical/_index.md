@@ -232,8 +232,6 @@ A: Bạn có thể mua Aspose.Page cho Java tại [Aspose.Page purchase page](ht
 **Q: Có diễn đàn thảo luận về Aspose.Page không?**  
 A: Có, bạn có thể tham gia diễn đàn cộng đồng [Aspose.Page community forum](https://forum.aspose.com/c/page/39).
 
-## Câu hỏi thường gặp bổ sung
-
 **Q: Tôi có thể tạo các hướng gradient khác (ngang, chéo) không?**  
 A: Chắc chắn. Điều chỉnh các điểm bắt đầu và kết thúc trong `LinearGradientPaint` và thay đổi góc xoay trong `AffineTransform`.
 

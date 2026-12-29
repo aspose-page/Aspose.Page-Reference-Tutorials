@@ -133,19 +133,21 @@ A4: Tak, darmową wersję próbną znajdziesz [tutaj](https://releases.aspose.co
 
 A5: Tymczasową licencję można uzyskać pod [tym linkiem](https://purchase.aspose.com/temporary-license/).
 
-## Najczęściej zadawane pytania
+### Q6: Czy mogę używać tej techniki gradientu w dokumentach XPS, które już zawierają obrazy?
 
-**P: Czy mogę używać tej techniki gradientu w dokumentach XPS, które już zawierają obrazy?**  
-O: Oczywiście. Gradient jest nakładany na warstwę ścieżki, więc istniejące obrazy pozostają niezmienione.
+A6: Oczywiście. Gradient jest nakładany na warstwę ścieżki, więc istniejące obrazy pozostają niezmienione.
 
-**P: Czy można stworzyć gradient pionowy zamiast poziomego?**  
-O: Tak. Zmień punkty początkowe i końcowe `LinearGradientBrush`, aby miały różne współrzędne Y przy stałym X.
+### Q7: Czy można stworzyć gradient pionowy zamiast poziomego?
 
-**P: Czy Aspose.Page obsługuje .NET Core?**  
-O: Biblioteka jest w pełni kompatybilna z .NET Core, .NET 5 i nowszymi wersjami.
+A7: Tak. Zmień punkty początkowe i końcowe `LinearGradientBrush`, aby miały różne współrzędne Y przy stałym X.
 
-**P: Jak mogę ponownie użyć tego samego gradientu na wielu stronach?**  
-O: Utwórz jednorazowo obiekt `XpsLinearGradientBrush`, przechowaj go w zmiennej i przypisz do ścieżek na każdej stronie.
+### Q8: Czy Aspose.Page obsługuje .NET Core?
+
+A8: Biblioteka jest w pełni kompatybilna z .NET Core, .NET 5 i nowszymi wersjami.
+
+### Q9: Jak mogę ponownie użyć tego samego gradientu na wielu stronach?
+
+A9: Utwórz jednorazowo obiekt `XpsLinearGradientBrush`, przechowaj go w zmiennej i przypisz do ścieżek na każdej stronie.
 
 ## Zakończenie
 

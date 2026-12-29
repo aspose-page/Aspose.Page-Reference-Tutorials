@@ -133,19 +133,21 @@ A4: Yes, you can get a free trial from [here](https://releases.aspose.com/).
 
 A5: You can obtain a temporary license from [this link](https://purchase.aspose.com/temporary-license/).
 
-## Frequently Asked Questions
+### Q6: Can I use this gradient technique with XPS documents that already contain images?
 
-**Q: Can I use this gradient technique with XPS documents that already contain images?**  
-A: Absolutely. The gradient is applied to a path layer, so existing images remain untouched.
+A6: Absolutely. The gradient is applied to a path layer, so existing images remain untouched.
 
-**Q: Is it possible to create a vertical gradient instead?**  
-A: Yes. Change the `LinearGradientBrush` start and end points to have different Y‑coordinates while keeping X constant.
+### Q7: Is it possible to create a vertical gradient instead?
 
-**Q: Does Aspose.Page support .NET Core?**  
-A: The library is fully compatible with .NET Core, .NET 5, and later versions.
+A7: Yes. Change the `LinearGradientBrush` start and end points to have different Y‑coordinates while keeping X constant.
 
-**Q: How can I reuse the same gradient across multiple pages?**  
-A: Create the `XpsLinearGradientBrush` once, store it in a variable, and assign it to paths on each page.
+### Q8: Does Aspose.Page support .NET Core?
+
+A8: The library is fully compatible with .NET Core, .NET 5, and later versions.
+
+### Q9: How can I reuse the same gradient across multiple pages?
+
+A9: Create the `XpsLinearGradientBrush` once, store it in a variable, and assign it to paths on each page.
 
 ## Conclusion
 

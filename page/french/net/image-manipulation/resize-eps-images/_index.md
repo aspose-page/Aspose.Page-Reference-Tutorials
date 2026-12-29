@@ -167,42 +167,45 @@ Félicitations ! Vous avez maîtrisé **comment redimensionner des images EPS** 
 
 ## FAQ's
 
-### Q1 : Puis‑je redimensionner plusieurs images EPS simultanément ?
+### Q1: Puis‑je redimensionner plusieurs images EPS simultanément ?
 
-A1 : Oui, vous pouvez parcourir une collection de fichiers EPS, en appliquant les méthodes de redimensionnement en conséquence.
+A1: Oui, vous pouvez parcourir une collection de fichiers EPS, en appliquant les méthodes de redimensionnement en conséquence.
 
-### Q2 : Aspose.Page est‑il compatible avec d'autres formats d'image ?
+### Q2: Aspose.Page est‑il compatible avec d'autres formats d'image ?
 
-A2 : Aspose.Page se concentre principalement sur les formats PostScript et EPS. Pour d'autres formats d'image, envisagez d'utiliser Aspose.Imaging.
+A2: Aspose.Page se concentre principalement sur les formats PostScript et EPS. Pour d'autres formats d'image, envisagez d'utiliser Aspose.Imaging.
 
-### Q3 : Existe‑t‑il des considérations de licence pour les projets commerciaux ?
+### Q3: Existe‑t‑il des considérations de licence pour les projets commerciaux ?
 
-A3 : Oui, assurez‑vous de disposer d'une licence valide. Visitez [ici](https://purchase.aspose.com/buy) pour les détails de licence.
+A3: Oui, assurez‑vous de disposer d'une licence valide. Visitez [ici](https://purchase.aspose.com/buy) pour les détails de licence.
 
-### Q4 : Puis‑je essayer Aspose.Page avant d'acheter ?
+### Q4: Puis‑je essayer Aspose.Page avant d'acheter ?
 
-A4 : Absolument ! Vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
+A4: Absolument ! Vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
 
-### Q5 : Où puis‑je obtenir une aide supplémentaire ou discuter de problèmes ?
+### Q5: Où puis‑je obtenir une aide supplémentaire ou discuter de problèmes ?
 
-A5 : Visitez le [forum Aspose.Page](https://forum.aspose.com/c/page/39) pour rejoindre la communauté et obtenir de l'assistance.
+A5: Visitez le [forum Aspose.Page](https://forum.aspose.com/c/page/39) pour rejoindre la communauté et obtenir de l'assistance.
 
-## Frequently Asked Questions
+### Q6: Ce code fonctionne‑t‑il avec .NET Core 6 ?
 
-**Q : Ce code fonctionne‑t‑il avec .NET Core 6 ?**  
-A : Oui. L'API est compatible avec .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ et .NET 6+.
+A6: Oui. L'API est compatible avec .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ et .NET 6+.
 
-**Q : Comment puis‑je préserver le profil couleur original ?**  
-A : La méthode `ResizeEps` ne modifie pas les données couleur ; elle ne change que la boîte englobante.
+### Q7: Comment puis‑je préserver le profil couleur original ?
 
-**Q : Est‑il possible de redimensionner un EPS sans charger le fichier complet en mémoire ?**  
-A : Utiliser un flux comme indiqué maintient une faible consommation de mémoire ; le document est traité à la volée.
+A7: La méthode `ResizeEps` ne modifie pas les données couleur ; elle ne change que la boîte englobante.
 
-**Q : Puis‑je chaîner plusieurs opérations de redimensionnement ?**  
-A : Absolument. Appelez `ResizeEps` séquentiellement sur la même instance de `PsDocument`.
+### Q8: Est‑il possible de redimensionner un EPS sans charger le fichier complet en mémoire ?
 
-**Q : Que se passe‑t‑il avec les images intégrées à l'intérieur de l'EPS ?**  
-A : Elles sont redimensionnées proportionnellement au contenu vectoriel, préservant la qualité.
+A8: Utiliser un flux comme indiqué maintient une faible consommation de mémoire ; le document est traité à la volée.
+
+### Q9: Puis‑je chaîner plusieurs opérations de redimensionnement ?
+
+A9: Absolument. Appelez `ResizeEps` séquentiellement sur la même instance de `PsDocument`.
+
+### Q10: Que se passe‑t‑il avec les images intégrées à l'intérieur de l'EPS ?
+
+A10: Elles sont redimensionnées proportionnellement au contenu vectoriel, préservant la qualité.
 
 ---
 

@@ -136,47 +136,48 @@ if (suppressErrors) {
 ## 常见问答
 ### 能否使用 Aspose.Page for Java 一次性转换多个 PostScript 文件？
 可以，你可以遍历 PostScript 文件集合，对每个文件单独应用转换逻辑。  
+
 ### 使用 Aspose.Page for Java 有哪些系统要求？
 Aspose.Page for Java 与标准的 Java 开发环境兼容。确保已安装兼容的 JDK。  
+
 ### 能否自定义转换后 PDF 的外观？
 当然！Aspose.Page for Java 提供多种自定义选项，包括设置页面尺寸、图像格式和额外字体。  
+
 ### 是否提供 Aspose.Page for Java 的试用版？
 有的，你可以在[此处](https://releases.aspose.com/)下载免费试用版。  
+
 ### 在哪里可以找到 Aspose.Page for Java 的额外支持或社区讨论？
 访问 [Aspose.Page 论坛](https://forum.aspose.com/c/page/39)获取社区讨论、支持和有价值的见解。
 
-## 附加 FAQ（AI 优化）
+### Aspose.Page 是否支持在 Java 中将 EPS 转换为 PDF？
+是的，针对 PostScript 使用的相同 API 也适用于 EPS 文件，构成了一个多功能的 java convert eps pdf 解决方案。
 
-**问：Aspose.Page 是否支持在 Java 中将 EPS 转换为 PDF？**  
-答：是的，针对 PostScript 使用的相同 API 也适用于 EPS 文件，构成了一个多功能的 java convert eps pdf 解决方案。
+### Aspose.Page 库被视为 java pdf conversion library 吗？
+绝对是。它是专用的 Java PDF 转换库，能够高保真处理矢量图形、字体和布局。
 
-**问：Aspose.Page 库被视为 java pdf conversion library 吗？**  
-答：绝对是。它是专用的 Java PDF 转换库，能够高保真处理矢量图形、字体和布局。
+### 我可以在无头服务器环境中运行转换吗？
+可以，Aspose.Page 不需要 UI，完全可以在无头服务器或 Docker 容器中运行。
 
-**问：我可以在无头服务器环境中运行转换吗？**  
-答：可以，Aspose.Page 不需要 UI，完全可以在无头服务器或 Docker 容器中运行。
+### 如何为生产环境获取许可证？
+评估试用后，从 Aspose 获取许可证文件，并在应用启动时使用 `License license = new License(); license.setLicense("Aspose.Page.Java.lic");` 进行设置。
 
-**问：如何为生产环境获取许可证？**  
-答：评估试用后，从 Aspose 获取许可证文件，并在应用启动时使用 `License license = new License(); license.setLicense("Aspose.Page.Java.lic");` 进行设置。
+### 官方支持哪些 Java 版本？
+完整支持 Java 8、11 及更高版本；我们建议使用最新的 LTS 版本以获得最佳性能。
 
-**问：官方支持哪些 Java 版本？**  
-答：完整支持 Java 8、11 及更高版本；我们建议使用最新的 LTS 版本以获得最佳性能。
+### 如何在不耗尽内存的情况下处理大型 PostScript 文档？
+可以逐页处理文档或将其拆分为更小的批次，并在需要时增大 JVM 堆大小。  
 
-## FAQ
-**问：如何在不耗尽内存的情况下处理大型 PostScript 文档？**  
-答：可以逐页处理文档或将其拆分为更小的批次，并在需要时增大 JVM 堆大小。  
+### 如果转换过程中出现不支持的操作符警告怎么办？
+启用 `suppressErrors` 标志（如代码所示）以忽略非关键警告，或检查 `options.getExceptions()` 列表获取详细信息。  
 
-**问：如果转换过程中出现不支持的操作符警告怎么办？**  
-答：启用 `suppressErrors` 标志（如代码所示）以忽略非关键警告，或检查 `options.getExceptions()` 列表获取详细信息。  
+### 能否嵌入服务器上未安装的自定义字体？
+可以，使用 `options.setAdditionalFontsFolders(...)` 指向包含所需字体文件的目录。  
 
-**问：能否嵌入服务器上未安装的自定义字体？**  
-答：可以，使用 `options.setAdditionalFontsFolders(...)` 指向包含所需字体文件的目录。  
+### 能否在 Docker 容器中进行 PostScript 到 PDF 的转换？
+完全可以。由于 Aspose.Page 纯 Java 实现且无本地依赖，你可以在任何支持 Java 的容器中运行转换。  
 
-**问：能否在 Docker 容器中进行 PostScript 到 PDF 的转换？**  
-答：完全可以。由于 Aspose.Page 纯 Java 实现且无本地依赖，你可以在任何支持 Java 的容器中运行转换。  
-
-**问：在哪里可以找到最新版本的 Aspose.Page for Java？**  
-答：最新发布始终可在前文链接的官方下载页面获取。
+### 在哪里可以找到最新版本的 Aspose.Page for Java？
+最新发布始终可在前文链接的官方下载页面获取。
 
 ---
 

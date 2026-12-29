@@ -182,8 +182,6 @@ A: Igen, az Aspose.Page for .NET kiterjedt funkciókat kínál PDF manipuláció
 **Q: Támogatja az Aspose.Page for .NET a keresztplatformos fejlesztést?**  
 A: Igen, az Aspose.Page for .NET úgy lett tervezve, hogy zökkenőmentesen működjön Windows, Linux és macOS környezetekben.
 
-## Kiegészítő GYIK
-
 **Q: Hogyan tömöríthetem a PDF képeket a konverzió során?**  
 A: Állítsa be a `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` értéket, és opcionálisan módosítsa a `JpegQuality`-t a méret és minőség egyensúlyozásához.
 

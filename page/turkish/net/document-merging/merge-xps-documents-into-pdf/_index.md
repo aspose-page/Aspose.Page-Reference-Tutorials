@@ -171,8 +171,6 @@ Son olarak, belgeyi işleme aygıtını ve belirtilen seçenekleri kullanarak ka
 **Q: Aspose.Page for .NET çapraz platform geliştirmeyi destekliyor mu?**  
 **A:** Evet, Aspose.Page for .NET Windows, Linux ve macOS ortamlarında sorunsuz çalışacak şekilde tasarlanmıştır.
 
-## Ek SSS
-
 **Q: Dönüştürme sırasında PDF görüntülerini nasıl sıkıştırırım?**  
 **A:** `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` olarak ayarlayın ve isteğe bağlı olarak `JpegQuality` değerini boyut ve kalite dengesini sağlamak için düzenleyin.
 

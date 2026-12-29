@@ -141,15 +141,14 @@ Geçici lisansı [buradan](https://purchase.aspose.com/temporary-license/) temin
 ### Aspose.Page for Java için ek kaynaklar var mı?
 Tam [belgelendirmeyi](https://reference.aspose.com/page/java/) inceleyin ve kütüphaneyi [buradan](https://releases.aspose.com/page/java/) indirin.
 
-## Ek SSS
-**S: Bu yaklaşım XMP içeren PDF dosyalarında çalışır mı?**  
-C: Evet, Aspose.Page PDF, EPS ve çeşitli görüntü formatlarından XMP okuyabilir.
+### Bu yaklaşım XMP içeren PDF dosyalarında çalışır mı?
+Evet, Aspose.Page PDF, EPS ve çeşitli görüntü formatlarından XMP okuyabilir.
 
-**S: XMP meta verisini okuduktan sonra değiştirebilir miyim?**  
-C: Kesinlikle. `XmpMetadata` nesnesi değiştirilebilir; anahtar ekleyebilir, güncelleyebilir veya kaldırabilir ve ardından belgeyi kaydedebilirsiniz.
+### XMP meta verisini okuduktan sonra değiştirebilir miyim?
+Kesinlikle. `XmpMetadata` nesnesi değiştirilebilir; anahtar ekleyebilir, güncelleyebilir veya kaldırabilir ve ardından belgeyi kaydedebilirsiniz.
 
-**S: Yalnızca boyutlar değil, tüm küçük resim görüntülerini çıkarmanın bir yolu var mı?**  
-C: Her küçük resim girişinin `xmpGImg:data` özelliğinden ikili veriyi alıp bir dosyaya yazabilirsiniz.
+### Yalnızca boyutlar değil, tüm küçük resim görüntülerini çıkarmanın bir yolu var mı?
+Her küçük resim girişinin `xmpGImg:data` özelliğinden ikili veriyi alıp bir dosyaya yazabilirsiniz.
 
 ## Sonuç
 Java ve Aspose.Page kullanarak **XMP meta verisini nasıl okuyacağınızı** artık biliyorsunuz. Bu adımları izleyerek oluşturucu araçları, zaman damgalarını, küçük resimleri, format bilgisini ve belge kimliklerini çıkarabilir; EPS dosyalarınızın gömülü meta verileri hakkında tam bir içgörü elde edebilirsiniz. Uygulamalarınız için daha zengin veri çekmek amacıyla ek XMP ad alanlarını keşfetmekten çekinmeyin.

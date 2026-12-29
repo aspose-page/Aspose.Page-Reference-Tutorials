@@ -137,47 +137,48 @@ Agora você converteu com sucesso um arquivo PostScript para PDF usando Aspose.P
 ## Perguntas Frequentes
 ### Posso converter vários arquivos PostScript de uma vez usando Aspose.Page for Java?
 Sim, você pode percorrer uma coleção de arquivos PostScript e aplicar a lógica de conversão a cada arquivo individualmente.  
+
 ### Existem requisitos de sistema específicos para usar Aspose.Page for Java?
 Aspose.Page for Java é compatível com ambientes padrão de desenvolvimento Java. Certifique‑se de ter um JDK compatível instalado.  
+
 ### Posso personalizar a aparência dos arquivos PDF convertidos?
 Absolutamente! Aspose.Page for Java fornece várias opções de personalização, incluindo definição de tamanho de página, formato de imagem e fontes adicionais.  
+
 ### Existe uma versão de avaliação disponível para Aspose.Page for Java?
 Sim, você pode explorar as capacidades do Aspose.Page for Java baixando a versão de avaliação gratuita [aqui](https://releases.aspose.com/).  
+
 ### Onde posso encontrar suporte adicional ou discussões da comunidade relacionadas ao Aspose.Page for Java?
 Visite o [Aspose.Page Forum](https://forum.aspose.com/c/page/39) para discussões da comunidade, suporte e insights valiosos.
 
-## FAQ Adicional (Otimizado por IA)
+### O Aspose.Page suporta a conversão de EPS para PDF em Java?
+Yes, the same API used for PostScript works for EPS files, making it a versatile java convert eps pdf solution.
 
-**Q: O Aspose.Page suporta a conversão de EPS para PDF em Java?**  
-A: Yes, the same API used for PostScript works for EPS files, making it a versatile java convert eps pdf solution.
+### A biblioteca Aspose.Page é considerada uma java pdf conversion library?
+Absolutely. It is a dedicated Java PDF conversion library that handles vector graphics, fonts, and layout with high fidelity.
 
-**Q: A biblioteca Aspose.Page é considerada uma java pdf conversion library?**  
-A: Absolutely. It is a dedicated Java PDF conversion library that handles vector graphics, fonts, and layout with high fidelity.
+### Posso executar a conversão em um ambiente de servidor sem interface gráfica?
+Yes, Aspose.Page does not require a UI and works perfectly on headless servers or Docker containers.
 
-**Q: Posso executar a conversão em um ambiente de servidor sem interface gráfica?**  
-A: Yes, Aspose.Page does not require a UI and works perfectly on headless servers or Docker containers.
+### Como licenciar o produto para uso em produção?
+After evaluating the trial, obtain a license file from Aspose and set it at application startup using `License license = new License(); license.setLicense("Aspose.Page.Java.lic");`.
 
-**Q: Como licenciar o produto para uso em produção?**  
-A: After evaluating the trial, obtain a license file from Aspose and set it at application startup using `License license = new License(); license.setLicense("Aspose.Page.Java.lic");`.
+### Quais versões do Java são oficialmente suportadas?
+Java 8, 11, and newer versions are fully supported; we recommend using the latest LTS release for best performance.
 
-**Q: Quais versões do Java são oficialmente suportadas?**  
-A: Java 8, 11, and newer versions are fully supported; we recommend using the latest LTS release for best performance.
+### Como lidar com documentos PostScript grandes sem esgotar a memória?
+Process the document page‑by‑page or split it into smaller batches, and consider increasing the JVM heap size if needed.  
 
-## FAQ
-**Q: Como lidar com documentos PostScript grandes sem esgotar a memória?**  
-A: Process the document page‑by‑page or split it into smaller batches, and consider increasing the JVM heap size if needed.  
+### E se a conversão gerar avisos sobre operadores não suportados?
+Enable the `suppressErrors` flag (as shown in the code) to ignore non‑critical warnings, or review the `options.getExceptions()` list for details.  
 
-**Q: E se a conversão gerar avisos sobre operadores não suportados?**  
-A: Enable the `suppressErrors` flag (as shown in the code) to ignore non‑critical warnings, or review the `options.getExceptions()` list for details.  
+### Posso incorporar fontes personalizadas que não estão instaladas no servidor?
+Yes, use `options.setAdditionalFontsFolders(...)` to point to a directory containing the required font files.  
 
-**Q: Posso incorporar fontes personalizadas que não estão instaladas no servidor?**  
-A: Yes, use `options.setAdditionalFontsFolders(...)` to point to a directory containing the required font files.  
+### É possível converter PostScript para PDF em um contêiner Docker?
+Absolutely. Since Aspose.Page is pure Java with no native dependencies, you can run the conversion inside any Java‑enabled container.  
 
-**Q: É possível converter PostScript para PDF em um contêiner Docker?**  
-A: Absolutely. Since Aspose.Page is pure Java with no native dependencies, you can run the conversion inside any Java‑enabled container.  
-
-**Q: Onde posso encontrar a versão mais recente do Aspose.Page for Java?**  
-A: The latest release is always available on the official download page linked earlier.
+### Onde posso encontrar a versão mais recente do Aspose.Page for Java?
+The latest release is always available on the official download page linked earlier.
 
 **Última atualização:** 2026-02-10  
 **Testado com:** Aspose.Page for Java 24.11 (latest at time of writing)  

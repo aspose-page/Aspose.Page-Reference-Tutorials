@@ -231,8 +231,6 @@ A: 您可以在 [Aspose.Page purchase page](https://purchase.aspose.com/buy) 購
 **Q: 是否有 Aspose.Page 討論論壇？**  
 A: 是的，您可以加入社群論壇 [Aspose.Page community forum](https://forum.aspose.com/c/page/39)。
 
-## 其他常見問答
-
 **Q: 我可以建立其他方向的漸層（水平、對角線）嗎？**  
 A: 當然可以。調整 `LinearGradientPaint` 的起點與終點，並在 `AffineTransform` 中修改旋轉角度。
 

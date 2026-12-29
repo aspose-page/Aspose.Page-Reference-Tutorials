@@ -232,8 +232,6 @@ A: Sie können Aspose.Page for Java auf der [Aspose.Page Kauf‑Seite](https://p
 **F: Gibt es ein Forum für Aspose.Page‑Diskussionen?**  
 A: Ja, Sie können dem Community‑Forum beitreten: [Aspose.Page Community‑Forum](https://forum.aspose.com/c/page/39).
 
-## Zusätzliche häufig gestellte Fragen
-
 **F: Kann ich andere Gradient‑Richtungen (horizontal, diagonal) erstellen?**  
 A: Absolut. Passen Sie die Start‑ und Endpunkte in `LinearGradientPaint` an und ändern Sie den Rotationswinkel im `AffineTransform`.
 

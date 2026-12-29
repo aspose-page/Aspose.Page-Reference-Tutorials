@@ -232,7 +232,6 @@ A: Du kan köpa Aspose.Page for Java [Aspose.Page purchase page](https://purchas
 **Q: Finns det ett forum för Aspose.Page‑diskussioner?**  
 A: Ja, du kan gå med i community‑forumet [Aspose.Page community forum](https://forum.aspose.com/c/page/39).
 
-## Ytterligare vanliga frågor
 **Q: Kan jag skapa andra gradientriktningar (horisontell, diagonal)?**  
 A: Absolut. Justera start‑ och slutpunkterna i `LinearGradientPaint` och ändra rotationsvinkeln i `AffineTransform`.
 

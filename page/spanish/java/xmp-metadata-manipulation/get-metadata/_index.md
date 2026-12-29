@@ -140,15 +140,14 @@ Puede obtener una licencia temporal [here](https://purchase.aspose.com/temporary
 ### ¿Hay recursos adicionales para Aspose.Page para Java?
 Explore la [documentation](https://reference.aspose.com/page/java/) completa y descargue la biblioteca [here](https://releases.aspose.com/page/java/).
 
-## Preguntas frecuentes adicionales
-**Q: ¿Este enfoque funciona con archivos PDF que contienen XMP?**  
-A: Sí, Aspose.Page puede leer XMP de PDF, EPS y varios formatos de imagen.
+### ¿Este enfoque funciona con archivos PDF que contienen XMP?
+Sí, Aspose.Page puede leer XMP de PDF, EPS y varios formatos de imagen.
 
-**Q: ¿Puedo modificar los metadatos XMP después de leerlos?**  
-A: Absolutamente. El objeto `XmpMetadata` es mutable; puede agregar, actualizar o eliminar claves y luego guardar el documento.
+### ¿Puedo modificar los metadatos XMP después de leerlos?
+Absolutamente. El objeto `XmpMetadata` es mutable; puede agregar, actualizar o eliminar claves y luego guardar el documento.
 
-**Q: ¿Hay una forma de extraer todas las imágenes en miniatura, no solo sus dimensiones?**  
-A: Puede obtener los datos binarios de la propiedad `xmpGImg:data` de cada entrada de miniatura y escribirlos a un archivo.
+### ¿Hay una forma de extraer todas las imágenes en miniatura, no solo sus dimensiones?
+Puede obtener los datos binarios de la propiedad `xmpGImg:data` de cada entrada de miniatura y escribirlos a un archivo.
 
 ## Conclusión
 Ahora ha dominado **cómo leer XMP** metadatos usando Java y Aspose.Page. Siguiendo estos pasos puede extraer herramientas de creación, marcas de tiempo, miniaturas, información de formato y IDs de documento, brindándole una visión completa de los metadatos incrustados en sus archivos EPS. Siéntase libre de experimentar con espacios de nombres XMP adicionales para obtener datos aún más ricos para sus aplicaciones.

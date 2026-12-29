@@ -230,8 +230,6 @@ A: Aspose.Page for Java를 구매하려면 [Aspose.Page purchase page](https://p
 **Q: Aspose.Page 토론을 위한 포럼이 있나요?**  
 A: 예, 커뮤니티 포럼에 참여할 수 있습니다 [Aspose.Page community forum](https://forum.aspose.com/c/page/39).
 
-## 추가 자주 묻는 질문
-
 **Q: 다른 그라디언트 방향(수평, 대각선)을 만들 수 있나요?**  
 A: 물론 가능합니다. `LinearGradientPaint`의 시작점과 끝점을 조정하고 `AffineTransform`에서 회전 각도를 변경하면 됩니다.
 

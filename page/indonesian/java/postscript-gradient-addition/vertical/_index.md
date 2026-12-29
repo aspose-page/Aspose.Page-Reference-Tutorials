@@ -232,7 +232,6 @@ A: Anda dapat membeli Aspose.Page for Java [Aspose.Page purchase page](https://p
 **Q: Apakah ada forum untuk diskusi Aspose.Page?**  
 A: Ya, Anda dapat bergabung dengan forum komunitas [Aspose.Page community forum](https://forum.aspose.com/c/page/39).
 
-## Pertanyaan tambahan yang sering diajukan
 **Q: Bisakah saya membuat arah gradien lain (horizontal, diagonal)?**  
 A: Tentu saja. Sesuaikan titik awal dan akhir di `LinearGradientPaint` dan ubah sudut rotasi di `AffineTransform`.
 

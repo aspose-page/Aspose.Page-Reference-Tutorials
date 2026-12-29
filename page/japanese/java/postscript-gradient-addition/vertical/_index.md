@@ -230,8 +230,6 @@ A: 購入は [Aspose.Page purchase page](https://purchase.aspose.com/buy) から
 **Q: Aspose.Page に関するフォーラムはありますか？**  
 A: はい、コミュニティフォーラムは [Aspose.Page community forum](https://forum.aspose.com/c/page/39) で参加できます。
 
-## 追加のよくある質問
-
 **Q: 他のグラデーション方向（水平、対角線）も作成できますか？**  
 A: もちろんです。`LinearGradientPaint` の開始点と終了点を調整し、`AffineTransform` の回転角度を変更すれば実現できます。
 

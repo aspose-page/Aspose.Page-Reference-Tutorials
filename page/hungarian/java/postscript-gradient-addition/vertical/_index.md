@@ -232,8 +232,6 @@ A: Az Aspose.Page for Java megvásárolható a [Aspose.Page purchase page](https
 **Q: Van fórum az Aspose.Page megbeszélésekhez?**  
 A: Igen, csatlakozhat a közösségi fórumhoz a [Aspose.Page community forum](https://forum.aspose.com/c/page/39) oldalon.
 
-## További gyakran feltett kérdések
-
 **Q: Létrehozhatok más irányú színátmeneteket (vízszintes, átlós)?**  
 A: Természetesen. Állítsa be a kezdő és végpontokat a `LinearGradientPaint`‑ban, és módosítsa a forgatási szöget az `AffineTransform`‑ban.
 

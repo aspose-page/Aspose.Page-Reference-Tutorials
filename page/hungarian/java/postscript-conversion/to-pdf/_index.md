@@ -137,47 +137,48 @@ Most már sikeresen konvertált egy PostScript fájlt PDF‑be az Aspose.Page fo
 ## Gyakran feltett kérdések
 ### Konvertálhatok több PostScript fájlt egyszerre az Aspose.Page for Java segítségével?
 Igen, egy ciklusban bejárhatja a PostScript fájlok gyűjteményét, és a konverziós logikát minden egyes fájlra alkalmazhatja.  
+
 ### Vannak-e speciális rendszerkövetelmények az Aspose.Page for Java használatához?
 Az Aspose.Page for Java kompatibilis a szabványos Java fejlesztői környezetekkel. Győződjön meg róla, hogy megfelelő JDK‑t telepített.  
+
 ### Testreszabhatom a konvertált PDF fájlok megjelenését?
 Természetesen! Az Aspose.Page for Java számos testreszabási lehetőséget kínál, többek között az oldalméret, képformátum és további betűtípusok beállítását.  
+
 ### Van-e elérhető próba verzió az Aspose.Page for Java‑hoz?
 Igen, a funkcionalitást ingyenes próba verzióval is kipróbálhatja [itt](https://releases.aspose.com/).  
+
 ### Hol találok további támogatást vagy közösségi megbeszéléseket az Aspose.Page for Java‑ról?
 Látogassa meg az [Aspose.Page Forum](https://forum.aspose.com/c/page/39) oldalt a közösségi megbeszélések, támogatás és hasznos információkért.
 
-## További GYIK (AI‑optimalizált)
+### Támogatja-e az Aspose.Page az EPS‑ből PDF‑be konvertálást Java‑ban?
+Igen, a PostScript‑hez használt ugyanaz az API működik EPS fájlok esetén is, így egy sokoldalú java convert eps pdf megoldást kínál.
 
-**Q: Támogatja-e az Aspose.Page az EPS‑ből PDF‑be konvertálást Java‑ban?**  
-A: Igen, a PostScript‑hez használt ugyanaz az API működik EPS fájlok esetén is, így egy sokoldalú java convert eps pdf megoldást kínál.
+### Tekinthető‑e az Aspose.Page könyvtár egy java pdf conversion library‑nek?
+Teljes mértékben. Ez egy dedikált Java PDF konverziós könyvtár, amely vektorgrafikákat, betűtípusokat és elrendezést kezel magas hűséggel.
 
-**Q: Tekinthető‑e az Aspose.Page könyvtár egy java pdf conversion library‑nek?**  
-A: Teljes mértékben. Ez egy dedikált Java PDF konverziós könyvtár, amely vektorgrafikákat, betűtípusokat és elrendezést kezel magas hűséggel.
+### Futtatható‑e a konverzió headless szerverkörnyezetben?
+Igen, az Aspose.Page nem igényel UI‑t, és tökéletesen működik headless szervereken vagy Docker konténerekben.
 
-**Q: Futtatható‑e a konverzió headless szerverkörnyezetben?**  
-A: Igen, az Aspose.Page nem igényel UI‑t, és tökéletesen működik headless szervereken vagy Docker konténerekben.
+### Hogyan licenceljem a terméket termelési környezetben?
+A próba verzió értékelése után szerezze be a licencfájlt az Aspose‑tól, és állítsa be az alkalmazás indításakor a következő kóddal: `License license = new License(); license.setLicense("Aspose.Page.Java.lic");`.
 
-**Q: Hogyan licenceljem a terméket termelési környezetben?**  
-A: A próba verzió értékelése után szerezze be a licencfájlt az Aspose‑tól, és állítsa be az alkalmazás indításakor a következő kóddal: `License license = new License(); license.setLicense("Aspose.Page.Java.lic");`.
+### Mely Java verziók támogatottak hivatalosan?
+A Java 8, 11 és újabb verziók teljes körűen támogatottak; a legújabb LTS kiadás használatát ajánljuk a legjobb teljesítményért.
 
-**Q: Mely Java verziók támogatottak hivatalosan?**  
-A: A Java 8, 11 és újabb verziók teljes körűen támogatottak; a legújabb LTS kiadás használatát ajánljuk a legjobb teljesítményért.
+### Hogyan kezeljem a nagy PostScript dokumentumokat anélkül, hogy kifogytam a memóriából?
+Dolgoztassa a dokumentumot oldalanként, vagy ossza fel kisebb kötegekre, és szükség esetén növelje a JVM heap méretét.  
 
-## GYIK
-**Q: Hogyan kezeljem a nagy PostScript dokumentumokat anélkül, hogy kifogytam a memóriából?**  
-A: Dolgoztassa a dokumentumot oldalanként, vagy ossza fel kisebb kötegekre, és szükség esetén növelje a JVM heap méretét.  
+### Mi a teendő, ha a konverzió nem támogatott operátorok miatt figyelmeztetéseket ad?
+Kapcsolja be a `suppressErrors` flag‑et (ahogyan a kódban látható), hogy figyelmen kívül hagyja a nem kritikus figyelmeztetéseket, vagy tekintse át a `options.getExceptions()` listát a részletekért.  
 
-**Q: Mi a teendő, ha a konverzió nem támogatott operátorok miatt figyelmeztetéseket ad?**  
-A: Kapcsolja be a `suppressErrors` flag‑et (ahogyan a kódban látható), hogy figyelmen kívül hagyja a nem kritikus figyelmeztetéseket, vagy tekintse át a `options.getExceptions()` listát a részletekért.  
+### Beágyazhatok‑e egyedi betűtípusokat, amelyek nincsenek telepítve a szerveren?
+Igen, használja a `options.setAdditionalFontsFolders(...)` metódust, hogy egy olyan könyvtárra mutasson, amely a szükséges betűtípusfájlokat tartalmazza.  
 
-**Q: Beágyazhatok‑e egyedi betűtípusokat, amelyek nincsenek telepítve a szerveren?**  
-A: Igen, használja a `options.setAdditionalFontsFolders(...)` metódust, hogy egy olyan könyvtárra mutasson, amely a szükséges betűtípusfájlokat tartalmazza.  
+### Lehetséges‑e PostScript‑ből PDF‑be konvertálni Docker konténerben?
+Teljesen lehetséges. Mivel az Aspose.Page tiszta Java, natív függőségek nélkül, bármely Java‑képességgel rendelkező konténerben futtatható.  
 
-**Q: Lehetséges‑e PostScript‑ből PDF‑be konvertálni Docker konténerben?**  
-A: Teljesen lehetséges. Mivel az Aspose.Page tiszta Java, natív függőségek nélkül, bármely Java‑képességgel rendelkező konténerben futtatható.  
-
-**Q: Hol találom az Aspose.Page for Java legújabb verzióját?**  
-A: A legfrissebb kiadás mindig elérhető a korábban megadott hivatalos letöltési oldalon.
+### Hol találom az Aspose.Page for Java legújabb verzióját?
+A legfrissebb kiadás mindig elérhető a korábban megadott hivatalos letöltési oldalon.
 
 ---
 

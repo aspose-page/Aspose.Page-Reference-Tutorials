@@ -133,19 +133,21 @@ A4: Sim, você pode obter uma avaliação gratuita [aqui](https://releases.aspos
 
 A5: Você pode obter uma licença temporária neste [link](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas Frequentes Adicionais
+### Q6: Posso usar esta técnica de gradiente em documentos XPS que já contêm imagens?
 
-**P: Posso usar esta técnica de gradiente em documentos XPS que já contêm imagens?**  
-R: Absolutamente. O gradiente é aplicado a uma camada de caminho, portanto as imagens existentes permanecem intactas.
+A6: Absolutamente. O gradiente é aplicado a uma camada de caminho, portanto as imagens existentes permanecem intactas.
 
-**P: É possível criar um gradiente vertical em vez de horizontal?**  
-R: Sim. Altere os pontos de início e fim do `LinearGradientBrush` para ter coordenadas Y diferentes enquanto mantém X constante.
+### Q7: É possível criar um gradiente vertical em vez de horizontal?
 
-**P: O Aspose.Page suporta .NET Core?**  
-R: A biblioteca é totalmente compatível com .NET Core, .NET 5 e versões posteriores.
+A7: Sim. Altere os pontos de início e fim do `LinearGradientBrush` para ter coordenadas Y diferentes enquanto mantém X constante.
 
-**P: Como reutilizo o mesmo gradiente em várias páginas?**  
-R: Crie o `XpsLinearGradientBrush` uma única vez, armazene‑o em uma variável e atribua‑o aos caminhos em cada página.
+### Q8: O Aspose.Page suporta .NET Core?
+
+A8: A biblioteca é totalmente compatível com .NET Core, .NET 5 e versões posteriores.
+
+### Q9: Como reutilizo o mesmo gradiente em várias páginas?
+
+A9: Crie o `XpsLinearGradientBrush` uma única vez, armazene‑o em uma variável e atribua‑o aos caminhos em cada página.
 
 ## Conclusão
 

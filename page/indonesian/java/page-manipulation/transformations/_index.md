@@ -182,22 +182,20 @@ Dapatkan lisensi sementara melalui **halaman permintaan lisensi sementara**: [ha
 ### Di mana saya dapat mencari dukungan komunitas atau mengajukan pertanyaan tentang Aspose.Page untuk Java?
 Kunjungi [forum Aspose.Page untuk Java](https://forum.aspose.com/c/page/39) untuk diskusi komunitas, potongan kode, dan tips pemecahan masalah.
 
-## Pertanyaan yang Sering Diajukan
+### Apa perbedaan antara `translate` dan `scale`?
+`translate` memindahkan asal sistem koordinat, sedangkan `scale` mengubah ukuran objek yang digambar sepanjang sumbu X dan/atau Y.
 
-**Q: Apa perbedaan antara `translate` dan `scale`?**  
-**A:** `translate` memindahkan asal sistem koordinat, sedangkan `scale` mengubah ukuran objek yang digambar sepanjang sumbu X dan/atau Y.
+### Bisakah saya menggabungkan beberapa transformasi dalam satu keadaan grafik?
+Ya—dengan memanggil `translate`, `scale`, `rotate`, atau `shear` secara berurutan sebelum menggambar, Anda membuat transformasi affine gabungan.
 
-**Q: Bisakah saya menggabungkan beberapa transformasi dalam satu keadaan grafik?**  
-**A:** Ya—dengan memanggil `translate`, `scale`, `rotate`, atau `shear` secara berurutan sebelum menggambar, Anda membuat transformasi affine gabungan.
+### Bagaimana cara mereset transformasi setelah menggambar sebuah bentuk?
+Gunakan `writeGraphicsRestore()` untuk kembali ke keadaan grafik yang sebelumnya disimpan.
 
-**Q: Bagaimana cara mereset transformasi setelah menggambar sebuah bentuk?**  
-**A:** Gunakan `writeGraphicsRestore()` untuk kembali ke keadaan grafik yang sebelumnya disimpan.
+### Apakah memungkinkan memutar persegi panjang di sekitar pusatnya?
+Tentu saja. Translasi persegi panjang ke asal, terapkan `rotate(angle)`, lalu translasi kembali sebelum menggambar.
 
-**Q: Apakah memungkinkan memutar persegi panjang di sekitar pusatnya?**  
-**A:** Tentu saja. Translasi persegi panjang ke asal, terapkan `rotate(angle)`, lalu translasi kembali sebelum menggambar.
-
-**Q: Apakah Aspose.Page mendukung anti‑aliasing untuk grafik yang lebih halus?**  
-**A:** Ya—atur opsi rendering yang sesuai di `PsSaveOptions` untuk mengaktifkan anti‑aliasing.
+### Apakah Aspose.Page mendukung anti‑aliasing untuk grafik yang lebih halus?
+Ya—atur opsi rendering yang sesuai di `PsSaveOptions` untuk mengaktifkan anti‑aliasing.
 
 ---
 

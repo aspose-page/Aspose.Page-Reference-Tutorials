@@ -129,22 +129,25 @@ A4: Obtenha uma licença temporária [aqui](https://purchase.aspose.com/temporar
 
 A5: Você pode comprar o Aspose.Page [aqui](https://purchase.aspose.com/buy).
 
-## Perguntas Frequentes
+### Q6: Posso incorporar a licença em uma biblioteca de classes e ainda usá‑la a partir de um aplicativo console?
 
-**Q: Posso incorporar a licença em uma biblioteca de classes e ainda usá‑la a partir de um aplicativo console?**  
-A: Sim. Desde que a biblioteca que contém a licença incorporada seja referenciada, o aplicativo console localizará o recurso automaticamente.
+A6: Sim. Desde que a biblioteca que contém a licença incorporada seja referenciada, o aplicativo console localizará o recurso automaticamente.
 
-**Q: Preciso chamar `SetLicense` em cada thread?**  
-A: Não. A licença é aplicada a todo o processo após a primeira chamada bem‑sucedida.
+### Q7: Preciso chamar `SetLicense` em cada thread?
 
-**Q: O que acontece se a licença incorporada estiver corrompida?**  
-A: O Aspose.Page lançará uma `LicenseException`. Substitua o recurso corrompido por um novo arquivo de licença.
+A7: Não. A licença é aplicada a todo o processo após a primeira chamada bem‑sucedida.
 
-**Q: É possível alternar entre múltiplas licenças em tempo de execução?**  
-A: Você pode instanciar objetos `License` separados com diferentes arquivos de licença, mas apenas uma licença pode estar ativa por AppDomain.
+### Q8: O que acontece se a licença incorporada estiver corrompida?
 
-**Q: Incorporar a licença aumenta significativamente o tamanho do assembly?**  
-A: O arquivo de licença geralmente tem alguns kilobytes, portanto o impacto no tamanho do assembly é insignificante.
+A8: O Aspose.Page lançará uma `LicenseException`. Substitua o recurso corrompido por um novo arquivo de licença.
+
+### Q9: É possível alternar entre múltiplas licenças em tempo de execução?
+
+A9: Você pode instanciar objetos `License` separados com diferentes arquivos de licença, mas apenas uma licença pode estar ativa por AppDomain.
+
+### Q10: Incorporar a licença aumenta significativamente o tamanho do assembly?
+
+A10: O arquivo de licença geralmente tem alguns kilobytes, portanto o impacto no tamanho do assembly é insignificante.
 
 ---
 

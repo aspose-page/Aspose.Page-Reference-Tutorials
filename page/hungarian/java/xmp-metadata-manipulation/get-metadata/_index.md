@@ -141,15 +141,14 @@ Ideiglenes licencet [here](https://purchase.aspose.com/temporary-license/) kapha
 ### Vannak további források az Aspose.Page for Java-hoz?
 Fedezd fel a teljes [documentation](https://reference.aspose.com/page/java/) és töltsd le a könyvtárat [here](https://releases.aspose.com/page/java/).
 
-## További GYIK
-**Q: Működik ez a megközelítés PDF fájlokkal, amelyek XMP-t tartalmaznak?**  
-A: Igen, az Aspose.Page képes XMP-t olvasni PDF, EPS és több képformátumból.
+### Működik ez a megközelítés PDF fájlokkal, amelyek XMP-t tartalmaznak?
+Igen, az Aspose.Page képes XMP-t olvasni PDF, EPS és több képformátumból.
 
-**Q: Módosíthatom az XMP metaadatokat a beolvasás után?**  
-A: Teljesen. Az `XmpMetadata` objektum módosítható; kulcsokat hozzáadhatsz, frissíthetsz vagy eltávolíthatsz, majd elmentheted a dokumentumot.
+### Módosíthatom az XMP metaadatokat a beolvasás után?
+Teljesen. Az `XmpMetadata` objektum módosítható; kulcsokat hozzáadhatsz, frissíthetsz vagy eltávolíthatsz, majd elmentheted a dokumentumot.
 
-**Q: Van mód az összes bélyegkép kinyerésére, nem csak a méretekre?**  
-A: A `xmpGImg:data` tulajdonságból lekérheted a bináris adatot minden bélyegkép bejegyzésnél, és fájlba írhatod.
+### Van mód az összes bélyegkép kinyerésére, nem csak a méretekre?
+A `xmpGImg:data` tulajdonságból lekérheted a bináris adatot minden bélyegkép bejegyzésnél, és fájlba írhatod.
 
 ## Összegzés
 Most már elsajátítottad, **hogyan olvassuk be az XMP** metaadatokat Java és az Aspose.Page segítségével. A lépések követésével ki tudod nyerni a készítőeszközöket, időbélyegeket, bélyegképeket, formátuminformációkat és a dokumentumazonosítókat — teljes betekintést nyújtva az EPS fájlokba ágyazott metaadatokba. Nyugodtan kísérletezz további XMP névterekkel, hogy még gazdagabb adatokat nyerj ki alkalmazásaid számára.

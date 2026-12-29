@@ -133,19 +133,21 @@ A4: Sí, puede obtener una prueba gratuita [aquí](https://releases.aspose.com/)
 
 A5: Puede obtener una licencia temporal desde [este enlace](https://purchase.aspose.com/temporary-license/).
 
-## Preguntas frecuentes adicionales
+### Q6: ¿Puedo usar esta técnica de degradado con documentos XPS que ya contienen imágenes?
 
-**P: ¿Puedo usar esta técnica de degradado con documentos XPS que ya contienen imágenes?**  
-R: Absolutamente. El degradado se aplica a una capa de ruta, por lo que las imágenes existentes permanecen sin cambios.
+A6: Absolutamente. El degradado se aplica a una capa de ruta, por lo que las imágenes existentes permanecen sin cambios.
 
-**P: ¿Es posible crear un degradado vertical en su lugar?**  
-R: Sí. Cambie los puntos de inicio y fin del `LinearGradientBrush` para que tengan diferentes coordenadas Y mientras mantiene constante la X.
+### Q7: ¿Es posible crear un degradado vertical en su lugar?
 
-**P: ¿Aspose.Page es compatible con .NET Core?**  
-R: La biblioteca es totalmente compatible con .NET Core, .NET 5 y versiones posteriores.
+A7: Sí. Cambie los puntos de inicio y fin del `LinearGradientBrush` para que tengan diferentes coordenadas Y mientras mantiene constante la X.
 
-**P: ¿Cómo puedo reutilizar el mismo degradado en varias páginas?**  
-R: Cree el `XpsLinearGradientBrush` una vez, guárdelo en una variable y asígnelo a las rutas en cada página.
+### Q8: ¿Aspose.Page es compatible con .NET Core?
+
+A8: La biblioteca es totalmente compatible con .NET Core, .NET 5 y versiones posteriores.
+
+### Q9: ¿Cómo puedo reutilizar el mismo degradado en varias páginas?
+
+A9: Cree el `XpsLinearGradientBrush` una vez, guárdelo en una variable y asígnelo a las rutas en cada página.
 
 ## Conclusión
 

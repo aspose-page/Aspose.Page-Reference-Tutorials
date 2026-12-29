@@ -133,19 +133,21 @@ A4: Có, bạn có thể nhận bản dùng thử miễn phí [tại đây](http
 
 A5: Bạn có thể nhận giấy phép tạm thời từ [liên kết này](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp khác
+### Q6: Tôi có thể sử dụng kỹ thuật gradient này cho các tài liệu XPS đã có sẵn hình ảnh không?
 
-**Hỏi: Tôi có thể sử dụng kỹ thuật gradient này cho các tài liệu XPS đã có sẵn hình ảnh không?**  
-Đáp: Chắc chắn rồi. Gradient được áp dụng lên lớp path, vì vậy các hình ảnh hiện có sẽ không bị ảnh hưởng.
+A6: Chắc chắn rồi. Gradient được áp dụng lên lớp path, vì vậy các hình ảnh hiện có sẽ không bị ảnh hưởng.
 
-**Hỏi: Có thể tạo gradient dọc thay vì ngang không?**  
-Đáp: Có. Thay đổi các điểm bắt đầu và kết thúc của `LinearGradientBrush` để có tọa độ Y khác nhau trong khi giữ X không đổi.
+### Q7: Có thể tạo gradient dọc thay vì ngang không?
 
-**Hỏi: Aspose.Page có hỗ trợ .NET Core không?**  
-Đáp: Thư viện hoàn toàn tương thích với .NET Core, .NET 5 và các phiên bản sau này.
+A7: Có. Thay đổi các điểm bắt đầu và kết thúc của `LinearGradientBrush` để có tọa độ Y khác nhau trong khi giữ X không đổi.
 
-**Hỏi: Làm sao để tái sử dụng cùng một gradient trên nhiều trang?**  
-Đáp: Tạo một `XpsLinearGradientBrush` một lần, lưu vào biến và gán cho các path trên mỗi trang.
+### Q8: Aspose.Page có hỗ trợ .NET Core không?
+
+A8: Thư viện hoàn toàn tương thích với .NET Core, .NET 5 và các phiên bản sau này.
+
+### Q9: Làm sao để tái sử dụng cùng một gradient trên nhiều trang?
+
+A9: Tạo một `XpsLinearGradientBrush` một lần, lưu vào biến và gán cho các path trên mỗi trang.
 
 ## Kết luận
 

@@ -187,22 +187,25 @@ A4: Absoluut! Je kunt een gratis proefversie krijgen [here](https://releases.asp
 
 A5: Bezoek het [Aspose.Page forum](https://forum.aspose.com/c/page/39) om contact te leggen met de community en assistentie te krijgen.
 
-## Frequently Asked Questions
+### Q6: Werkt deze code met .NET Core 6?
 
-**Q: Werkt deze code met .NET Core 6?**  
-A: Ja. De API is compatibel met .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ en .NET 6+.
+A6: Ja. De API is compatibel met .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ en .NET 6+.
 
-**Q: Hoe kan ik het originele kleurprofiel behouden?**  
-A: De `ResizeEps`‑methode wijzigt geen kleurgegevens; ze verandert alleen de omhullende box.
+### Q7: Hoe kan ik het originele kleurprofiel behouden?
 
-**Q: Is het mogelijk een EPS te schalen zonder het volledige bestand in het geheugen te laden?**  
-A: Het gebruik van een stream zoals getoond houdt het geheugenverbruik laag; het document wordt on‑the‑fly verwerkt.
+A7: De `ResizeEps`‑methode wijzigt geen kleurgegevens; ze verandert alleen de omhullende box.
 
-**Q: Kan ik meerdere schaalbewerkingen achter elkaar uitvoeren?**  
-A: Absoluut. Roep `ResizeEps` opeenvolgend aan op dezelfde `PsDocument`‑instantie.
+### Q8: Is het mogelijk een EPS te schalen zonder het volledige bestand in het geheugen te laden?
 
-**Q: Wat gebeurt er met ingesloten afbeeldingen binnen de EPS?**  
-A: Ze worden proportioneel geschaald met de vectorinhoud, waardoor de kwaliteit behouden blijft.
+A8: Het gebruik van een stream zoals getoond houdt het geheugenverbruik laag; het document wordt on‑the‑fly verwerkt.
+
+### Q9: Kan ik meerdere schaalbewerkingen achter elkaar uitvoeren?
+
+A9: Absoluut. Roep `ResizeEps` opeenvolgend aan op dezelfde `PsDocument`‑instantie.
+
+### Q10: Wat gebeurt er met ingesloten afbeeldingen binnen de EPS?
+
+A10: Ze worden proportioneel geschaald met de vectorinhoud, waardoor de kwaliteit behouden blijft.
 
 ---
 

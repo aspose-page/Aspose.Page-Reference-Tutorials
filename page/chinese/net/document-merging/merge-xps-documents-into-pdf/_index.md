@@ -180,8 +180,6 @@ A: 是的，Aspose.Page for .NET 提供了丰富的 PDF 操作功能。请查阅
 **Q: Aspose.Page for .NET 是否支持跨平台开发？**  
 A: 是的，Aspose.Page for .NET 旨在在 Windows、Linux 和 macOS 环境中无缝运行。
 
-## 附加常见问题
-
 **Q: 在转换过程中如何压缩 PDF 图像？**  
 A: 将 `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg`，并可选地调整 `JpegQuality` 以在大小和质量之间取得平衡。
 

@@ -182,8 +182,6 @@ A: Tak, Aspose.Page dla .NET oferuje rozbudowane funkcje manipulacji PDF. Sprawd
 **Q: Czy Aspose.Page dla .NET wspiera rozwój wieloplatformowy?**  
 A: Tak, Aspose.Page dla .NET jest zaprojektowany tak, aby działał płynnie na systemach Windows, Linux i macOS.
 
-## Dodatkowe FAQ
-
 **Q: Jak skompresować obrazy PDF podczas konwersji?**  
 A: Ustaw `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` i opcjonalnie dostosuj `JpegQuality`, aby zrównoważyć rozmiar i jakość.
 

@@ -182,22 +182,20 @@ Obtain a temporary license through the **temporary license request page**: [temp
 ### Where can I seek community support or ask questions about Aspose.Page for Java?
 Visit the [Aspose.Page for Java forum](https://forum.aspose.com/c/page/39) for community discussions, code snippets, and troubleshooting tips.
 
-## Frequently asked questions
+### What is the difference between `translate` and `scale`?
+`translate` moves the origin of the coordinate system, while `scale` changes the size of drawn objects along the X and/or Y axes.
 
-**Q: What is the difference between `translate` and `scale`?**  
-A: `translate` moves the origin of the coordinate system, while `scale` changes the size of drawn objects along the X and/or Y axes.
+### Can I combine multiple transformations in a single graphics state?
+Yes—by calling `translate`, `scale`, `rotate`, or `shear` sequentially before drawing, you create a combined affine transformation.
 
-**Q: Can I combine multiple transformations in a single graphics state?**  
-A: Yes—by calling `translate`, `scale`, `rotate`, or `shear` sequentially before drawing, you create a combined affine transformation.
+### How do I reset transformations after drawing a shape?
+Use `writeGraphicsRestore()` to revert to the previously saved graphics state.
 
-**Q: How do I reset transformations after drawing a shape?**  
-A: Use `writeGraphicsRestore()` to revert to the previously saved graphics state.
+### Is it possible to rotate a rectangle around its center?
+Absolutely. Translate the rectangle to the origin, apply `rotate(angle)`, then translate it back before drawing.
 
-**Q: Is it possible to rotate a rectangle around its center?**  
-A: Absolutely. Translate the rectangle to the origin, apply `rotate(angle)`, then translate it back before drawing.
-
-**Q: Does Aspose.Page support anti‑aliasing for smoother graphics?**  
-A: Yes—set the appropriate rendering options in `PsSaveOptions` to enable anti‑aliasing.
+### Does Aspose.Page support anti‑aliasing for smoother graphics?
+Yes—set the appropriate rendering options in `PsSaveOptions` to enable anti‑aliasing.
 
 ---
 

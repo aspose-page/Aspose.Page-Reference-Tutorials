@@ -128,22 +128,25 @@ A4: Geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license
 
 A5: Aspose.Page'i [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
-## Sık Sorulan Sorular
+### Q6: Lisansı bir sınıf kütüphanesine gömebilir ve yine de bir konsol uygulamasından kullanabilir miyim?
 
-**S: Lisansı bir sınıf kütüphanesine gömebilir ve yine de bir konsol uygulamasından kullanabilir miyim?**  
-C: Evet. Gömülü lisansı içeren kütüphane referans alındığı sürece, konsol uygulaması kaynağı otomatik olarak bulur.
+A6: Evet. Gömülü lisansı içeren kütüphane referans alındığı sürece, konsol uygulaması kaynağı otomatik olarak bulur.
 
-**S: `SetLicense` metodunu her iş parçacığında çağırmam gerekir mi?**  
-C: Hayır. Lisans, ilk başarılı çağrıdan sonra süreç çapında uygulanır.
+### Q7: `SetLicense` metodunu her iş parçacığında çağırmam gerekir mi?
 
-**S: Gömülü lisans bozulmuş olursa ne olur?**  
-C: Aspose.Page bir `LicenseException` fırlatır. Bozuk kaynağı yeni bir lisans dosyasıyla değiştirin.
+A7: Hayır. Lisans, ilk başarılı çağrıdan sonra süreç çapında uygulanır.
 
-**S: Çalışma zamanında birden fazla lisans arasında geçiş yapmak mümkün mü?**  
-C: Farklı lisans dosyalarıyla ayrı `License` nesneleri oluşturabilirsiniz, ancak her AppDomain başına yalnızca bir lisans aktif olabilir.
+### Q8: Gömülü lisans bozulmuş olursa ne olur?
 
-**S: Lisansı gömmek derleme boyutunu önemli ölçüde artırır mı?**  
-C: Lisans dosyası genellikle birkaç kilobayttır, bu yüzden derleme boyutuna etkisi ihmal edilebilir.
+A8: Aspose.Page bir `LicenseException` fırlatır. Bozuk kaynağı yeni bir lisans dosyasıyla değiştirin.
+
+### Q9: Çalışma zamanında birden fazla lisans arasında geçiş yapmak mümkün mü?
+
+A9: Farklı lisans dosyalarıyla ayrı `License` nesneleri oluşturabilirsiniz, ancak her AppDomain başına yalnızca bir lisans aktif olabilir.
+
+### Q10: Lisansı gömmek derleme boyutunu önemli ölçüde artırır mı?
+
+A10: Lisans dosyası genellikle birkaç kilobayttır, bu yüzden derleme boyutuna etkisi ihmal edilebilir.
 
 ---
 

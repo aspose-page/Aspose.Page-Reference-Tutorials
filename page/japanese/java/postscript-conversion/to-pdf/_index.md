@@ -136,47 +136,48 @@ if (suppressErrors) {
 ## FAQ
 ### Aspose.Page for Java で複数の PostScript ファイルを同時に変換できますか？
 はい、PostScript ファイルのコレクションをループして、各ファイルに対して変換ロジックを個別に適用できます。  
+
 ### Aspose.Page for Java のシステム要件はありますか？
 標準的な Java 開発環境で動作します。対応する JDK がインストールされていれば問題ありません。  
+
 ### 変換後の PDF の外観をカスタマイズできますか？
 もちろんです。ページサイズ、画像形式、追加フォントなど、さまざまなカスタマイズオプションが用意されています。  
+
 ### Aspose.Page for Java のトライアル版はありますか？
 はい、無料トライアル版は [こちら](https://releases.aspose.com/) からダウンロードできます。  
+
 ### Aspose.Page for Java に関するサポートやコミュニティはどこで得られますか？
 [Aspose.Page フォーラム](https://forum.aspose.com/c/page/39) でコミュニティディスカッションやサポート情報を確認できます。
 
-## 追加 FAQ（AI 最適化）
+### Aspose.Page は Java で EPS を PDF に変換できますか？
+はい、PostScript 用に使用したのと同じ API が EPS ファイルにも対応しており、汎用的な java convert eps pdf ソリューションとなります。
 
-**Q: Aspose.Page は Java で EPS を PDF に変換できますか？**  
-A: はい、PostScript 用に使用したのと同じ API が EPS ファイルにも対応しており、汎用的な java convert eps pdf ソリューションとなります。
+### Aspose.Page ライブラリは java pdf conversion library として評価されていますか？
+その通りです。ベクターグラフィック、フォント、レイアウトを高忠実度で処理する専用の Java PDF 変換ライブラリです。
 
-**Q: Aspose.Page ライブラリは java pdf conversion library として評価されていますか？**  
-A: その通りです。ベクターグラフィック、フォント、レイアウトを高忠実度で処理する専用の Java PDF 変換ライブラリです。
+### ヘッドレスサーバー環境で変換を実行できますか？
+はい、Aspose.Page は UI を必要とせず、ヘッドレスサーバーや Docker コンテナでも問題なく動作します。
 
-**Q: ヘッドレスサーバー環境で変換を実行できますか？**  
-A: はい、Aspose.Page は UI を必要とせず、ヘッドレスサーバーや Docker コンテナでも問題なく動作します。
+### 製品を本番環境で使用するにはどうライセンスすればよいですか？
+トライアル評価後に Aspose からライセンスファイルを取得し、アプリ起動時に `License license = new License(); license.setLicense("Aspose.Page.Java.lic");` と設定します。
 
-**Q: 製品を本番環境で使用するにはどうライセンスすればよいですか？**  
-A: トライアル評価後に Aspose からライセンスファイルを取得し、アプリ起動時に `License license = new License(); license.setLicense("Aspose.Page.Java.lic");` と設定します。
+### 公式にサポートされている Java バージョンは？
+Java 8、11、以降のバージョンが完全にサポートされています。ベストパフォーマンスのため、最新の LTS リリースの使用を推奨します。
 
-**Q: 公式にサポートされている Java バージョンは？**  
-A: Java 8、11、以降のバージョンが完全にサポートされています。ベストパフォーマンスのため、最新の LTS リリースの使用を推奨します。
+### 大容量の PostScript ドキュメントをメモリ不足なく処理するには？
+ページ単位で処理するか、バッチに分割して実行し、必要に応じて JVM のヒープサイズを増やしてください。  
 
-## FAQ
-**Q: 大容量の PostScript ドキュメントをメモリ不足なく処理するには？**  
-A: ページ単位で処理するか、バッチに分割して実行し、必要に応じて JVM のヒープサイズを増やしてください。  
+### 変換時に未対応のオペレータに関する警告が出た場合は？
+コード例のように `suppressErrors` フラグを有効にして非致命的な警告を無視するか、`options.getExceptions()` リストで詳細を確認します。  
 
-**Q: 変換時に未対応のオペレータに関する警告が出た場合は？**  
-A: コード例のように `suppressErrors` フラグを有効にして非致命的な警告を無視するか、`options.getExceptions()` リストで詳細を確認します。  
+### サーバーにインストールされていないカスタムフォントを埋め込めますか？
+はい、`options.setAdditionalFontsFolders(...)` でフォントファイルが格納されたディレクトリを指定できます。  
 
-**Q: サーバーにインストールされていないカスタムフォントを埋め込めますか？**  
-A: はい、`options.setAdditionalFontsFolders(...)` でフォントファイルが格納されたディレクトリを指定できます。  
+### Docker コンテナ内で PostScript を PDF に変換できますか？
+完全に可能です。Aspose.Page は純粋な Java 実装でネイティブ依存がないため、任意の Java 対応コンテナで実行できます。  
 
-**Q: Docker コンテナ内で PostScript を PDF に変換できますか？**  
-A: 完全に可能です。Aspose.Page は純粋な Java 実装でネイティブ依存がないため、任意の Java 対応コンテナで実行できます。  
-
-**Q: Aspose.Page for Java の最新バージョンはどこで入手できますか？**  
-A: 前述のダウンロードページに常に最新リリースが掲載されています。
+### Aspose.Page for Java の最新バージョンはどこで入手できますか？
+前述のダウンロードページに常に最新リリースが掲載されています。
 
 ---
 

@@ -131,19 +131,21 @@ A4: 是的，可在 [此处](https://releases.aspose.com/) 获取免费试用版
 
 A5: 可通过 [此链接](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
 
-## 常见问答
+### Q6: 我可以在已经包含图像的 XPS 文档中使用此渐变技术吗？
 
-**问：我可以在已经包含图像的 XPS 文档中使用此渐变技术吗？**  
-答：完全可以。渐变应用于路径层，现有图像不会受到影响。
+A6: 完全可以。渐变应用于路径层，现有图像不会受到影响。
 
-**问：能否创建垂直渐变？**  
-答：可以。只需将 `LinearGradientBrush` 的起止点 Y 坐标设为不同值，而 X 坐标保持不变。
+### Q7: 能否创建垂直渐变？
 
-**问：Aspose.Page 是否支持 .NET Core？**  
-答：该库完全兼容 .NET Core、.NET 5 及更高版本。
+A7: 可以。只需将 `LinearGradientBrush` 的起止点 Y 坐标设为不同值，而 X 坐标保持不变。
 
-**问：如何在多个页面上复用同一渐变？**  
-答：只需创建一次 `XpsLinearGradientBrush`，将其存入变量，然后在每页的路径上引用该变量即可。
+### Q8: Aspose.Page 是否支持 .NET Core？
+
+A8: 该库完全兼容 .NET Core、.NET 5 及更高版本。
+
+### Q9: 如何在多个页面上复用同一渐变？
+
+A9: 只需创建一次 `XpsLinearGradientBrush`，将其存入变量，然后在每页的路径上引用该变量即可。
 
 ## 结论
 

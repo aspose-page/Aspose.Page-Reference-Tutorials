@@ -144,30 +144,35 @@ Rectangles are fundamental shapes that contribute to the visual appeal of your d
 ## Frequently Asked Questions
 常见问题
 
-**Q: Can I draw multiple rectangles in a single document?**  
-A: Absolutely. Call the rectangle‑adding method repeatedly with different coordinates and styles.  
-**问：我可以在同一文档中绘制多个矩形吗？**  
-**答：当然可以。重复调用矩形添加方法，并使用不同的坐标和样式。**
+**Can I draw multiple rectangles in a single document?**  
+Absolutely. Call the rectangle‑adding method repeatedly with different coordinates and styles.  
 
-**Q: Does Aspose.Page support transparency for rectangles?**  
-A: Yes, you can set the alpha channel on fill colors to achieve semi‑transparent effects.  
-**问：Aspose.Page 是否支持矩形的透明度？**  
-**答：支持，您可以在填充颜色上设置 alpha 通道，实现半透明效果。**
+**我可以在同一文档中绘制多个矩形吗？**  
+当然可以。重复调用矩形添加方法，并使用不同的坐标和样式。**
 
-**Q: Is it possible to rotate a rectangle?**  
-A: You can apply a transformation matrix before drawing the shape to rotate, scale, or skew it.  
-**问：可以旋转矩形吗？**  
-**答：可以，在绘制形状之前应用变换矩阵，以实现旋转、缩放或倾斜。**
+**Does Aspose.Page support transparency for rectangles?**  
+Yes, you can set the alpha channel on fill colors to achieve semi‑transparent effects.  
 
-**Q: What file formats can I export after adding shapes?**  
-A: Besides native PostScript (.ps), you can convert to PDF, XPS, or image formats like PNG and JPEG.  
-**问：添加形状后可以导出哪些文件格式？**  
-**答：除了原生 PostScript (.ps)，还可以转换为 PDF、XPS 或 PNG、JPEG 等图像格式。**
+**Aspose.Page 是否支持矩形的透明度？**  
+支持，您可以在填充颜色上设置 alpha 通道，实现半透明效果。**
 
-**Q: Do I need a license for development use?**  
-A: A temporary evaluation license is sufficient for development and testing; a full license is required for production deployments.  
-**问：开发使用是否需要许可证？**  
-**答：临时评估许可证足以用于开发和测试，生产部署则需要正式许可证。**
+**Is it possible to rotate a rectangle?**  
+You can apply a transformation matrix before drawing the shape to rotate, scale, or skew it.  
+
+**可以旋转矩形吗？**  
+可以，在绘制形状之前应用变换矩阵，以实现旋转、缩放或倾斜。**
+
+**What file formats can I export after adding shapes?**  
+Besides native PostScript (.ps), you can convert to PDF, XPS, or image formats like PNG and JPEG.  
+
+**添加形状后可以导出哪些文件格式？**  
+除了原生 PostScript (.ps)，还可以转换为 PDF、XPS 或 PNG、JPEG 等图像格式。**
+
+**Do I need a license for development use?**  
+A temporary evaluation license is sufficient for development and testing; a full license is required for production deployments.  
+
+**开发使用是否需要许可证？**  
+临时评估许可证足以用于开发和测试，生产部署则需要正式许可证。**
 
 ## Next Steps
 下一步

@@ -189,22 +189,25 @@ A4: ¡Absolutamente! Puede obtener una prueba gratuita [here](https://releases.a
 
 A5: Visite el [Aspose.Page forum](https://forum.aspose.com/c/page/39) para conectarse con la comunidad y obtener asistencia.
 
-## Preguntas frecuentes
+### P6: Does this code work with .NET Core 6?
 
-**Q: Does this code work with .NET Core 6?**  
-A: Yes. The API is compatible with .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, and .NET 6+.
+A6: Yes. The API is compatible with .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, and .NET 6+.
 
-**Q: How can I preserve the original color profile?**  
-A: The `ResizeEps` method does not alter color data; it only changes the bounding box.
+### P7: How can I preserve the original color profile?
 
-**Q: Is it possible to resize an EPS without loading the entire file into memory?**  
-A: Using a stream as shown keeps memory usage low; the document is processed on‑the‑fly.
+A7: The `ResizeEps` method does not alter color data; it only changes the bounding box.
 
-**Q: Can I chain multiple resizing operations?**  
-A: Absolutely. Call `ResizeEps` sequentially on the same `PsDocument` instance.
+### P8: Is it possible to resize an EPS without loading the entire file into memory?
 
-**Q: What happens to embedded images inside the EPS?**  
-A: They are scaled proportionally with the vector content, preserving quality.
+A8: Using a stream as shown keeps memory usage low; the document is processed on‑the‑fly.
+
+### P9: Can I chain multiple resizing operations?
+
+A9: Absolutely. Call `ResizeEps` sequentially on the same `PsDocument` instance.
+
+### P10: What happens to embedded images inside the EPS?
+
+A10: They are scaled proportionally with the vector content, preserving quality.
 
 **Última actualización:** 2026-03-03  
 **Probado con:** Aspose.Page 24.12 for .NET  

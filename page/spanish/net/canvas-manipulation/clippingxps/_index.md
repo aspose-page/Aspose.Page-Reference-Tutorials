@@ -256,16 +256,14 @@ R4: Puedes obtener una licencia temporal [aquí](https://purchase.aspose.com/tem
 ### P5: ¿Hay una prueba gratuita disponible para Aspose.Page para .NET?
 R5: Sí, puedes explorar la prueba gratuita [aquí](https://releases.aspose.com/).
 
-## Preguntas frecuentes adicionales
+### P6: ¿Puedo combinar múltiples geometrías de recorte en un solo lienzo?
+R6: Sí, puedes asignar una `PathGeometry` compleja que contenga varias sub‑rutas a la propiedad `Clip`, lo que permite un enmascarado en capas.
 
-**P: ¿Puedo combinar múltiples geometrías de recorte en un solo lienzo?**  
-R: Sí, puedes asignar una `PathGeometry` compleja que contenga varias sub‑rutas a la propiedad `Clip`, lo que permite un enmascarado en capas.
+### P7: ¿El recorte afecta la conversión a PDF?
+R7: Cuando conviertes posteriormente el XPS a PDF usando Aspose.PDF, la geometría de recorte se conserva, por lo que el resultado visual permanece idéntico.
 
-**P: ¿El recorte afecta la conversión a PDF?**  
-R: Cuando conviertes posteriormente el XPS a PDF usando Aspose.PDF, la geometría de recorte se conserva, por lo que el resultado visual permanece idéntico.
-
-**P: ¿Es posible animar el recorte en XPS?**  
-R: XPS en sí no soporta animación; sin embargo, puedes generar una serie de páginas XPS con diferentes formas de recorte para simular movimiento.
+### P8: ¿Es posible animar el recorte en XPS?
+R8: XPS en sí no soporta animación; sin embargo, puedes generar una serie de páginas XPS con diferentes formas de recorte para simular movimiento.
 
 ---
 

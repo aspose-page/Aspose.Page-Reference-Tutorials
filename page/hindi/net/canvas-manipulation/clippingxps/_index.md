@@ -257,16 +257,14 @@ A4: You can get a temporary license [here](https://purchase.aspose.com/temporary
 ### Q5: क्या Aspose.Page for .NET के लिए मुफ्त ट्रायल उपलब्ध है?
 A5: Yes, you can explore the free trial [here](https://releases.aspose.com/).
 
-## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
+### Q6: क्या मैं एक ही कैनवास पर कई क्लिप जियोमेट्रीज़ को संयोजित कर सकता हूँ?
+A6: Yes, you can assign a complex `PathGeometry` that contains several sub‑paths to the `Clip` property, allowing layered masking.
 
-**Q: क्या मैं एक ही कैनवास पर कई क्लिप जियोमेट्रीज़ को संयोजित कर सकता हूँ?**  
-A: Yes, you can assign a complex `PathGeometry` that contains several sub‑paths to the `Clip` property, allowing layered masking.
+### Q7: क्या क्लिपिंग PDF रूपांतरण को प्रभावित करती है?
+A7: When you later convert the XPS to PDF using Aspose.PDF, the clip geometry is preserved, so the visual result remains identical.
 
-**Q: क्या क्लिपिंग PDF रूपांतरण को प्रभावित करती है?**  
-A: When you later convert the XPS to PDF using Aspose.PDF, the clip geometry is preserved, so the visual result remains identical.
-
-**Q: क्या XPS में क्लिपिंग को एनीमेट करना संभव है?**  
-A: XPS itself does not support animation; however, you can generate a series of XPS pages with different clip shapes to simulate motion.
+### Q8: क्या XPS में क्लिपिंग को एनीमेट करना संभव है?
+A8: XPS itself does not support animation; however, you can generate a series of XPS pages with different clip shapes to simulate motion.
 
 ---
 

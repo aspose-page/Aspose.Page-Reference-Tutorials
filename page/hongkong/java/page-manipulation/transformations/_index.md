@@ -177,22 +177,20 @@ document.writeGraphicsRestore();
 ### 如何取得 Aspose.Page for Java 的臨時授權？
 請前往 [Aspose.Page for Java forum](https://forum.aspose.com/c/page/39) 參與社群討論、取得程式碼片段與故障排除建議。
 
-## 常見問題
+### `translate` 與 `scale` 有何差異？
+`translate` 會移動座標系的原點，而 `scale` 則會改變繪製物件在 X 與/或 Y 軸上的大小。
 
-**Q: `translate` 與 `scale` 有何差異？**  
-A: `translate` 會移動座標系的原點，而 `scale` 則會改變繪製物件在 X 與/或 Y 軸上的大小。
+### 我可以在單一圖形狀態中結合多個變換嗎？
+可以——在繪製之前依序呼叫 `translate`、`scale`、`rotate` 或 `shear`，即可產生組合的仿射變換。
 
-**Q: 我可以在單一圖形狀態中結合多個變換嗎？**  
-A: 可以——在繪製之前依序呼叫 `translate`、`scale`、`rotate` 或 `shear`，即可產生組合的仿射變換。
+### 繪製形狀後如何重設變換？
+使用 `writeGraphicsRestore()` 還原至先前儲存的圖形狀態。
 
-**Q: 繪製形狀後如何重設變換？**  
-A: 使用 `writeGraphicsRestore()` 還原至先前儲存的圖形狀態。
+### 是否可以繞矩形中心旋轉？
+當然可以。先將矩形平移至原點，套用 `rotate(angle)`，再平移回原位置後繪製。
 
-**Q: 是否可以繞矩形中心旋轉？**  
-A: 當然可以。先將矩形平移至原點，套用 `rotate(angle)`，再平移回原位置後繪製。
-
-**Q: Aspose.Page 是否支援抗鋸齒以產生更平滑的圖形？**  
-A: 支援——在 `PsSaveOptions` 中設定相應的渲染選項即可啟用抗鋸齒。
+### Aspose.Page 是否支援抗鋸齒以產生更平滑的圖形？
+支援——在 `PsSaveOptions` 中設定相應的渲染選項即可啟用抗鋸齒。
 
 ---
 

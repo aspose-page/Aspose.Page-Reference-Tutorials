@@ -260,16 +260,17 @@ A4: You can **obtain a temporary license** at https://purchase.aspose.com/tempor
 
 A5: Yes, you can **download the free trial** at https://releases.aspose.com/.
 
-## Additional frequently asked questions
+### Q6: Can I combine multiple clip geometries on a single canvas?
 
-**Q: Can I combine multiple clip geometries on a single canvas?**  
-A: Yes, you can assign a complex `PathGeometry` that contains several sub‑paths to the `Clip` property, allowing layered masking.
+A6: Yes, you can assign a complex `PathGeometry` that contains several sub‑paths to the `Clip` property, allowing layered masking.
 
-**Q: Does clipping affect PDF conversion?**  
-A: When you later convert the XPS to PDF using Aspose.PDF, the clip geometry is preserved, so the visual result remains identical.
+### Q7: Does clipping affect PDF conversion?
 
-**Q: Is it possible to animate clipping in XPS?**  
-A: XPS itself does not support animation; however, you can generate a series of XPS pages with different clip shapes to simulate motion.
+A7: When you later convert the XPS to PDF using Aspose.PDF, the clip geometry is preserved, so the visual result remains identical.
+
+### Q8: Is it possible to animate clipping in XPS?
+
+A8: XPS itself does not support animation; however, you can generate a series of XPS pages with different clip shapes to simulate motion.
 
 ---
 

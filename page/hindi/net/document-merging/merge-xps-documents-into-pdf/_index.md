@@ -170,7 +170,6 @@ A: हाँ, Aspose.Page for .NET PDF मैनिपुलेशन के ल
 **Q: क्या Aspose.Page for .NET क्रॉस‑प्लेटफ़ॉर्म विकास का समर्थन करता है?**  
 A: हाँ, Aspose.Page for .NET को Windows, Linux, और macOS वातावरण में सहजता से काम करने के लिए डिज़ाइन किया गया है।
 
-## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
 **Q: रूपांतरण के दौरान PDF इमेज़ को कैसे संकुचित करूँ?**  
 A: `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` सेट करें और वैकल्पिक रूप से `JpegQuality` को समायोजित करके आकार और गुणवत्ता के बीच संतुलन बनाएं।
 

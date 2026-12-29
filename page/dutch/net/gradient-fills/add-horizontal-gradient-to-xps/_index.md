@@ -133,19 +133,21 @@ A4: Ja, u kunt een gratis proefversie krijgen [hier](https://releases.aspose.com
 
 A5: U kunt een tijdelijke licentie verkrijgen via [this link](https://purchase.aspose.com/temporary-license/).
 
-## Veelgestelde vragen
+### Q6: Kan ik deze gradient‑techniek gebruiken met XPS‑documenten die al afbeeldingen bevatten?
 
-**Q: Kan ik deze gradient‑techniek gebruiken met XPS‑documenten die al afbeeldingen bevatten?**  
-A: Absoluut. De gradient wordt toegepast op een pad‑laag, zodat bestaande afbeeldingen onaangeroerd blijven.
+A6: Absoluut. De gradient wordt toegepast op een pad‑laag, zodat bestaande afbeeldingen onaangeroerd blijven.
 
-**Q: Is het mogelijk om in plaats daarvan een verticale gradient te maken?**  
-A: Ja. Verander de start‑ en eindpunten van de `LinearGradientBrush` zodat ze verschillende Y‑coördinaten hebben terwijl X constant blijft.
+### Q7: Is het mogelijk om in plaats daarvan een verticale gradient te maken?
 
-**Q: Ondersteunt Aspose.Page .NET Core?**  
-A: De bibliotheek is volledig compatibel met .NET Core, .NET 5 en latere versies.
+A7: Ja. Verander de start‑ en eindpunten van de `LinearGradientBrush` zodat ze verschillende Y‑coördinaten hebben terwijl X constant blijft.
 
-**Q: Hoe kan ik dezelfde gradient hergebruiken op meerdere pagina's?**  
-A: Maak de `XpsLinearGradientBrush` één keer, sla deze op in een variabele en wijs hem toe aan paden op elke pagina.
+### Q8: Ondersteunt Aspose.Page .NET Core?
+
+A8: De bibliotheek is volledig compatibel met .NET Core, .NET 5 en latere versies.
+
+### Q9: Hoe kan ik dezelfde gradient hergebruiken op meerdere pagina's?
+
+A9: Maak de `XpsLinearGradientBrush` één keer, sla deze op in een variabele en wijs hem toe aan paden op elke pagina.
 
 ## Conclusie
 

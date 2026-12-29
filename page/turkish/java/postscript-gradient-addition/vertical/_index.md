@@ -233,8 +233,6 @@ A: Aspose.Page for Java'yi [Aspose.Page satın alma sayfası](https://purchase.a
 **Q: Aspose.Page tartışmaları için bir forum var mı?**  
 A: Evet, topluluk forumuna [Aspose.Page topluluk forumu](https://forum.aspose.com/c/page/39) adresinden katılabilirsiniz.
 
-## Ek sıkça sorulan sorular
-
 **Q: Başka gradyan yönleri (yatay, diyagonal) oluşturabilir miyim?**  
 A: Kesinlikle. `LinearGradientPaint` içindeki başlangıç ve bitiş noktalarını ayarlayın ve `AffineTransform` içindeki döndürme açısını değiştirin.
 

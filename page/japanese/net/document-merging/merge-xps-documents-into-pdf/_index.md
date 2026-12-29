@@ -182,8 +182,6 @@ document.Save(device, options);
 **Q: Aspose.Page for .NET はクロスプラットフォーム開発をサポートしていますか？**  
 **A:** はい、Aspose.Page for .NET は Windows、Linux、macOS 環境でシームレスに動作するよう設計されています。
 
-## 追加の FAQ
-
 **Q: 変換中に PDF 画像を圧縮するにはどうすればよいですか？**  
 **A:** `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` を設定し、必要に応じて `JpegQuality` を調整してサイズと品質のバランスを取ります。
 

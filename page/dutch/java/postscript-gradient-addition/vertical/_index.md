@@ -232,8 +232,6 @@ A: Je kunt Aspose.Page for Java kopen via de [Aspose.Page purchase page](https:/
 **Q: Is er een forum voor Aspose.Page discussies?**  
 A: Ja, je kunt deelnemen aan het communityforum via de [Aspose.Page community forum](https://forum.aspose.com/c/page/39).
 
-## Aanvullende veelgestelde vragen
-
 **Q: Kan ik andere gradientrichtingen maken (horizontaal, diagonaal)?**  
 A: Zeker. Pas de start- en eindpunten aan in `LinearGradientPaint` en wijzig de rotatiehoek in de `AffineTransform`.
 

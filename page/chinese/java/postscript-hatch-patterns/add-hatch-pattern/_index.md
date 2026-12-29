@@ -178,16 +178,22 @@ document.save();
 
 **Q: Can I use Aspose.Page Java with other Java frameworks?**  
 A: Yes, the library is framework‑agnostic and works with Spring, Jakarta EE, Android (limited), and plain Java SE.  
+
 **Q: 是否有 Aspose.Page Java 的试用版可用？**  
 A: 当然。下载免费 30 天试用 [Aspose trial download page](https://releases.aspose.com/)。  
+
 **Q: 如何获取开发用的临时许可证？**  
 A: 请求临时许可证 [temporary license request page](https://purchase.aspose.com/temporary-license/)。它会移除评估水印。  
+
 **Q: 在哪里可以找到更多教程和社区支持？**  
 A: 访问官方论坛 [Aspose.Page for Java forum](https://forum.aspose.com/c/page/39) 获取更多示例和问答。  
+
 **Q: 是否有所有类和方法的完整文档？**  
 A: 有，完整的 API 参考可在 [Aspose.Page Java API reference](https://reference.aspose.com/page/java/) 获取。  
+
 **Q: 能否将相同的网格填充图案渲染为 PDF 而不是 PostScript？**  
 A: 完全可以。将 `PsSaveOptions` 更改为 `PdfSaveOptions`（或等效对象），其余代码保持不变。  
+
 **Q: 如果生成的文件为空该怎么办？**  
 A: 验证输出流指向可写目录，并确保在所有绘图操作后调用 `document.save()`。
 

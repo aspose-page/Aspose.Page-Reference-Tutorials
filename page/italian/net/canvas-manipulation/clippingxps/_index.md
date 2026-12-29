@@ -262,16 +262,17 @@ A4: Puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/tempo
 
 A5: Sì, puoi esplorare la versione di prova gratuita [qui](https://releases.aspose.com/).
 
-## Domande frequenti aggiuntive
+### Q6: Posso combinare più geometrie di clip su una singola tela?
 
-**Q: Posso combinare più geometrie di clip su una singola tela?**  
-A: Sì, puoi assegnare una `PathGeometry` complessa che contiene diversi sotto‑percorsi alla proprietà `Clip`, consentendo mascheramenti a più livelli.
+A6: Sì, puoi assegnare una `PathGeometry` complessa che contiene diversi sotto‑percorsi alla proprietà `Clip`, consentendo mascheramenti a più livelli.
 
-**Q: Il clipping influisce sulla conversione PDF?**  
-A: Quando converti successivamente l'XPS in PDF usando Aspose.PDF, la geometria di clip viene preservata, quindi il risultato visivo rimane identico.
+### Q7: Il clipping influisce sulla conversione PDF?
 
-**Q: È possibile animare il clipping in XPS?**  
-A: XPS stesso non supporta l'animazione; tuttavia, puoi generare una serie di pagine XPS con diverse forme di clip per simulare il movimento.
+A7: Quando converti successivamente l'XPS in PDF usando Aspose.PDF, la geometria di clip viene preservata, quindi il risultato visivo rimane identico.
+
+### Q8: È possibile animare il clipping in XPS?
+
+A8: XPS stesso non supporta l'animazione; tuttavia, puoi generare una serie di pagine XPS con diverse forme di clip per simulare il movimento.
 
 ---
 

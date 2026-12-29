@@ -181,8 +181,6 @@ Finalmente, salve o documento usando o dispositivo de renderização e as opçõ
 **Q: Aspose.Page para .NET suporta desenvolvimento multiplataforma?**  
 **A:** Sim, Aspose.Page para .NET foi projetado para funcionar perfeitamente em ambientes Windows, Linux e macOS.
 
-## FAQ Adicional
-
 **Q: Como comprimir imagens PDF durante a conversão?**  
 **A:** Defina `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` e, opcionalmente, ajuste `JpegQuality` para equilibrar tamanho e qualidade.
 

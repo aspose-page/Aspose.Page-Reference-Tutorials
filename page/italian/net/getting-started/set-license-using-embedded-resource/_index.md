@@ -130,22 +130,25 @@ A4: Ottieni una licenza temporanea [qui](https://purchase.aspose.com/temporary-l
 
 A5: Puoi acquistare Aspose.Page [qui](https://purchase.aspose.com/buy).
 
-## Domande frequenti
+### Q6: Posso incorporare la licenza in una libreria di classi e usarla comunque da un'app console?
 
-**Q: Posso incorporare la licenza in una libreria di classi e usarla comunque da un'app console?**  
-A: Sì. Finché la libreria contenente la licenza incorporata è referenziata, l'app console individuerà automaticamente la risorsa.
+A6: Sì. Finché la libreria contenente la licenza incorporata è referenziata, l'app console individuerà automaticamente la risorsa.
 
-**Q: Devo chiamare `SetLicense` su ogni thread?**  
-A: No. La licenza viene applicata a livello di processo dopo la prima chiamata riuscita.
+### Q7: Devo chiamare `SetLicense` su ogni thread?
 
-**Q: Cosa succede se la licenza incorporata è corrotta?**  
-A: Aspose.Page genererà una `LicenseException`. Sostituisci la risorsa corrotta con un nuovo file di licenza.
+A7: No. La licenza viene applicata a livello di processo dopo la prima chiamata riuscita.
 
-**Q: È possibile passare da una licenza all'altra a runtime?**  
-A: Puoi istanziare oggetti `License` separati con file di licenza diversi, ma solo una licenza può essere attiva per AppDomain.
+### Q8: Cosa succede se la licenza incorporata è corrotta?
 
-**Q: L'incorporamento della licenza aumenta significativamente le dimensioni dell'assembly?**  
-A: Il file di licenza è tipicamente di pochi kilobyte, quindi l'impatto sulle dimensioni dell'assembly è trascurabile.
+A8: Aspose.Page genererà una `LicenseException`. Sostituisci la risorsa corrotta con un nuovo file di licenza.
+
+### Q9: È possibile passare da una licenza all'altra a runtime?
+
+A9: Puoi istanziare oggetti `License` separati con file di licenza diversi, ma solo una licenza può essere attiva per AppDomain.
+
+### Q10: L'incorporamento della licenza aumenta significativamente le dimensioni dell'assembly?
+
+A10: Il file di licenza è tipicamente di pochi kilobyte, quindi l'impatto sulle dimensioni dell'assembly è trascurabile.
 
 ---
 

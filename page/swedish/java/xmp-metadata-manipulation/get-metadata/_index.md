@@ -141,15 +141,14 @@ Du kan få en tillfällig licens [here](https://purchase.aspose.com/temporary-li
 ### Finns det ytterligare resurser för Aspose.Page för Java?
 Utforska den kompletta [documentation](https://reference.aspose.com/page/java/) och ladda ner biblioteket [here](https://releases.aspose.com/page/java/).
 
-## Ytterligare FAQ
-**Q: Fungerar detta tillvägagångssätt med PDF‑filer som innehåller XMP?**  
-A: Ja, Aspose.Page kan läsa XMP från PDF, EPS och flera bildformat.
+### Fungerar detta tillvägagångssätt med PDF‑filer som innehåller XMP?
+Ja, Aspose.Page kan läsa XMP från PDF, EPS och flera bildformat.
 
-**Q: Kan jag modifiera XMP‑metadata efter att ha läst dem?**  
-A: Absolut. `XmpMetadata`‑objektet är muterbart; du kan lägga till, uppdatera eller ta bort nycklar och sedan spara dokumentet.
+### Kan jag modifiera XMP‑metadata efter att ha läst dem?
+Absolut. `XmpMetadata`‑objektet är muterbart; du kan lägga till, uppdatera eller ta bort nycklar och sedan spara dokumentet.
 
-**Q: Finns det ett sätt att extrahera alla miniatyrbilder, inte bara dimensioner?**  
-A: Du kan hämta den binära datan från `xmpGImg:data`‑egenskapen för varje miniatyrpost och skriva den till en fil.
+### Finns det ett sätt att extrahera alla miniatyrbilder, inte bara dimensioner?
+Du kan hämta den binära datan från `xmpGImg:data`‑egenskapen för varje miniatyrpost och skriva den till en fil.
 
 ## Slutsats
 Du har nu bemästrat **hur man läser XMP**‑metadata med Java och Aspose.Page. Genom att följa dessa steg kan du extrahera verktyg för skapare, tidsstämplar, miniatyrbilder, formatinformation och dokument‑ID:n—vilket ger dig full insikt i den inbäddade metadata i dina EPS‑filer. Känn dig fri att experimentera med ytterligare XMP‑namnrymder för att hämta ännu rikare data till dina applikationer.

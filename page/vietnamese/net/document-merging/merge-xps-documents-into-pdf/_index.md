@@ -182,8 +182,6 @@ Cuối cùng, lưu tài liệu bằng thiết bị render và các tùy chọn �
 **H: Aspose.Page cho .NET có hỗ trợ phát triển đa nền tảng không?**  
 Đ: Có, Aspose.Page cho .NET được thiết kế để hoạt động liền mạch trên Windows, Linux và macOS.
 
-## Câu hỏi thường gặp bổ sung
-
 **H: Làm sao nén ảnh PDF trong quá trình chuyển đổi?**  
 Đ: Đặt `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` và tùy chọn điều chỉnh `JpegQuality` để cân bằng kích thước và chất lượng.
 

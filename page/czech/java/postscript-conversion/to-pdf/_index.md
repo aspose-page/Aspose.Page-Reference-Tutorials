@@ -146,23 +146,6 @@ Ano, můžete prozkoumat možnosti Aspose.Page for Java stažením bezplatné zk
 ### Kde najdu další podporu nebo komunitní diskuze související s Aspose.Page pro Java?
 Navštivte [Aspose.Page Forum](https://forum.aspose.com/c/page/39) pro komunitní diskuze, podporu a cenné postřehy.
 
-## Další FAQ (AI‑Optimalizováno)
-
-**Q: Podporuje Aspose.Page převod EPS na PDF v Javě?**  
-A: Ano, stejné API použité pro PostScript funguje i pro soubory EPS, což z něj činí univerzální java convert eps pdf řešení.
-
-**Q: Je knihovna Aspose.Page považována za java pdf conversion library?**  
-A: Rozhodně. Jedná se o dedikovanou Java PDF conversion library, která zpracovává vektorovou grafiku, písma a rozvržení s vysokou věrností.
-
-**Q: Mohu spustit převod v prostředí headless serveru?**  
-A: Ano, Aspose.Page nevyžaduje UI a funguje perfektně na headless serverech nebo v Docker kontejnerech.
-
-**Q: Jak licencuji produkt pro produkční použití?**  
-A: Po vyzkoušení trial verze získáte licenční soubor od Aspose a nastavíte jej při startu aplikace pomocí `License license = new License(); license.setLicense("Aspose.Page.Java.lic");`.
-
-**Q: Jaké verze Javy jsou oficiálně podporovány?**  
-A: Java 8, 11 a novější verze jsou plně podporovány; doporučujeme používat nejnovější LTS verzi pro nejlepší výkon.
-
 ## FAQ
 **Q: Jak zacházet s velkými PostScript dokumenty, aniž bych vyčerpával paměť?**  
 A: Zpracovávejte dokument stránku po stránce nebo jej rozdělte na menší dávky a zvažte zvýšení velikosti haldy JVM, pokud je to potřeba.  
@@ -178,6 +161,21 @@ A: Rozhodně. Protože Aspose.Page je čistě Java bez nativních závislostí, 
 
 **Q: Kde najdu nejnovější verzi Aspose.Page pro Java?**  
 A: Nejnovější vydání je vždy k dispozici na oficiální stránce ke stažení, odkázané dříve.
+
+**Q: Podporuje Aspose.Page převod EPS na PDF v Javě?**  
+A: Ano, stejné API použité pro PostScript funguje i pro soubory EPS, což z něj činí univerzální java convert eps pdf řešení.
+
+**Q: Je knihovna Aspose.Page považována za java pdf conversion library?**  
+A: Rozhodně. Jedná se o dedikovanou Java PDF conversion library, která zpracovává vektorovou grafiku, písma a rozvržení s vysokou věrností.
+
+**Q: Mohu spustit převod v prostředí headless serveru?**  
+A: Ano, Aspose.Page nevyžaduje UI a funguje perfektně na headless serverech nebo v Docker kontejnerech.
+
+**Q: Jak licencuji produkt pro produkční použití?**  
+A: Po vyzkoušení trial verze získáte licenční soubor od Aspose a nastavíte jej při startu aplikace pomocí `License license = new License(); license.setLicense("Aspose.Page.Java.lic");`.
+
+**Q: Jaké verze Javy jsou oficiálně podporovány?**  
+A: Java 8, 11 a novější verze jsou plně podporovány; doporučujeme používat nejnovější LTS verzi pro nejlepší výkon.
 
 ---
 

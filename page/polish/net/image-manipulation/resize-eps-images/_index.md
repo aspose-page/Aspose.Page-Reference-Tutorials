@@ -187,22 +187,25 @@ A4: Oczywiście! Bezpłatną wersję próbną możesz pobrać [tutaj](https://re
 
 A5: Odwiedź [forum Aspose.Page](https://forum.aspose.com/c/page/39), aby połączyć się ze społecznością i uzyskać wsparcie.
 
-## Najczęściej zadawane pytania
+### P6: Czy ten kod działa z .NET Core 6?
 
-**P: Czy ten kod działa z .NET Core 6?**  
-A: Tak. API jest kompatybilne z .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ oraz .NET 6+.
+A6: Tak. API jest kompatybilne z .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ oraz .NET 6+.
 
-**P: Jak mogę zachować oryginalny profil kolorów?**  
-A: Metoda `ResizeEps` nie zmienia danych kolorystycznych; zmienia jedynie ramkę ograniczającą.
+### P7: Jak mogę zachować oryginalny profil kolorów?
 
-**P: Czy możliwe jest zmienienie rozmiaru EPS bez ładowania całego pliku do pamięci?**  
-A: Użycie strumienia, jak pokazano, utrzymuje niskie zużycie pamięci; dokument jest przetwarzany w locie.
+A7: Metoda `ResizeEps` nie zmienia danych kolorystycznych; zmienia jedynie ramkę ograniczającą.
 
-**P: Czy mogę łączyć wiele operacji zmiany rozmiaru?**  
-A: Oczywiście. Wywołuj `ResizeEps` kolejno na tej samej instancji `PsDocument`.
+### P8: Czy możliwe jest zmienienie rozmiaru EPS bez ładowania całego pliku do pamięci?
 
-**P: Co się dzieje z osadzonymi obrazami wewnątrz EPS?**  
-A: Są one skalowane proporcjonalnie wraz z zawartością wektorową, zachowując jakość.
+A8: Użycie strumienia, jak pokazano, utrzymuje niskie zużycie pamięci; dokument jest przetwarzany w locie.
+
+### P9: Czy mogę łączyć wiele operacji zmiany rozmiaru?
+
+A9: Oczywiście. Wywołuj `ResizeEps` kolejno na tej samej instancji `PsDocument`.
+
+### P10: Co się dzieje z osadzonymi obrazami wewnątrz EPS?
+
+A10: Są one skalowane proporcjonalnie wraz z zawartością wektorową, zachowując jakość.
 
 ---
 

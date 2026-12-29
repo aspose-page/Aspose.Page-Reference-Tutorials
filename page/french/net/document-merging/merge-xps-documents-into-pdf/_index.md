@@ -180,22 +180,20 @@ R : Oui, Aspose.Page pour .NET offre de nombreuses fonctionnalités de manipul
 **Q : Aspose.Page pour .NET prend‑il en charge le développement multiplateforme ?**  
 R : Oui, Aspose.Page pour .NET est conçu pour fonctionner de manière transparente sous Windows, Linux et macOS.
 
-## FAQ supplémentaires
+**Q: Comment compresser les images PDF lors de la conversion ?**  
+R: Définissez `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` et ajustez éventuellement `JpegQuality` pour équilibrer taille et qualité.
 
-**Q : Comment compresser les images PDF lors de la conversion ?**  
-R : Définissez `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` et ajustez éventuellement `JpegQuality` pour équilibrer taille et qualité.
+**Q: Quelle est la meilleure façon de créer un PDF à partir de XPS dans un processus par lots ?**  
+R: Parcourez un répertoire de fichiers XPS, réutilisez une seule instance de `PdfDevice` et appelez `Render` pour chaque document afin de minimiser les frais généraux.
 
-**Q : Quelle est la meilleure façon de créer un PDF à partir de XPS dans un processus par lots ?**  
-R : Parcourez un répertoire de fichiers XPS, réutilisez une seule instance de `PdfDevice` et appelez `Render` pour chaque document afin de minimiser les frais généraux.
+**Q: La bibliothèque prend‑elle en charge les PDF protégés par mot de passe ?**  
+R: Oui, vous pouvez attribuer un mot de passe via `PdfSaveOptions.Password` avant l’enregistrement.
 
-**Q : La bibliothèque prend‑elle en charge les PDF protégés par mot de passe ?**  
-R : Oui, vous pouvez attribuer un mot de passe via `PdfSaveOptions.Password` avant l’enregistrement.
+**Q: Quels runtimes .NET sont officiellement pris en charge ?**  
+R: .NET Framework 4.5+, .NET Core 3.1+, et .NET 5/6/7 sont pleinement pris en charge.
 
-**Q : Quels runtimes .NET sont officiellement pris en charge ?**  
-R : .NET Framework 4.5+, .NET Core 3.1+, et .NET 5/6/7 sont pleinement pris en charge.
-
-**Q : Comment vérifier que la conversion a préservé les graphiques vectoriels ?**  
-R : Ouvrez le PDF résultant dans un visualiseur capable d’inspecter les types d’objets (par ex., Adobe Acrobat) et confirmez que le texte et les formes restent sélectionnables et évolutives.
+**Q: Comment vérifier que la conversion a préservé les graphiques vectoriels ?**  
+R: Ouvrez le PDF résultant dans un visualiseur capable d’inspecter les types d’objets (par ex., Adobe Acrobat) et confirmez que le texte et les formes restent sélectionnables et évolutives.
 
 ## Conclusion
 

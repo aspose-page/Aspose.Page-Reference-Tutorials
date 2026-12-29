@@ -184,22 +184,20 @@ Szerezz ideiglenes licencet a **temporary license request page** segítségével
 ### Hol kérhetek közösségi támogatást vagy tehetek fel kérdéseket az Aspose.Page for Java-ról?
 Látogasd meg az [Aspose.Page for Java fórumot](https://forum.aspose.com/c/page/39) a közösségi megbeszélések, kódrészletek és hibaelhárítási tippek érdekében.
 
-## Gyakran Ismételt Kérdések
+### Mi a különbség a `translate` és a `scale` között?
+A `translate` áthelyezi a koordináta‑rendszer origóját, míg a `scale` megváltoztatja a rajzolt objektumok méretét az X és/vagy Y tengelyek mentén.
 
-**Q: Mi a különbség a `translate` és a `scale` között?**  
-A: A `translate` áthelyezi a koordináta‑rendszer origóját, míg a `scale` megváltoztatja a rajzolt objektumok méretét az X és/vagy Y tengelyek mentén.
+### Kombinálhatok több transzformációt egyetlen grafikus állapotban?
+Igen—ha a rajzolás előtt sorban meghívod a `translate`, `scale`, `rotate` vagy `shear` metódusokat, egy kombinált affín transzformációt hozol létre.
 
-**Q: Kombinálhatok több transzformációt egyetlen grafikus állapotban?**  
-A: Igen—ha a rajzolás előtt sorban meghívod a `translate`, `scale`, `rotate` vagy `shear` metódusokat, egy kombinált affín transzformációt hozol létre.
+### Hogyan állíthatom vissza a transzformációkat egy alakzat rajzolása után?
+Használd a `writeGraphicsRestore()`‑t, hogy visszatérj az előzőleg mentett grafikus állapothoz.
 
-**Q: Hogyan állíthatom vissza a transzformációkat egy alakzat rajzolása után?**  
-A: Használd a `writeGraphicsRestore()`‑t, hogy visszatérj az előzőleg mentett grafikus állapothoz.
+### Lehetséges egy téglalapot a középpontja körül forgatni?
+Teljesen. Transzformáld a téglalapot az origóba, alkalmazd a `rotate(angle)`‑t, majd a rajzolás előtt helyezd vissza a kiindulási helyére.
 
-**Q: Lehetséges egy téglalapot a középpontja körül forgatni?**  
-A: Teljesen. Transzformáld a téglalapot az origóba, alkalmazd a `rotate(angle)`‑t, majd a rajzolás előtt helyezd vissza a kiindulási helyére.
-
-**Q: Támogatja az Aspose.Page az anti‑aliasing-et a simább grafikákhoz?**  
-A: Igen—állítsd be a megfelelő renderelési beállításokat a `PsSaveOptions`‑ban az anti‑aliasing engedélyezéséhez.
+### Támogatja az Aspose.Page az anti‑aliasing-et a simább grafikákhoz?
+Igen—állítsd be a megfelelő renderelési beállításokat a `PsSaveOptions`‑ban az anti‑aliasing engedélyezéséhez.
 
 **Utolsó frissítés:** 2026-10-20  
 **Tesztelve a következővel:** Aspose.Page for Java 24.12  
