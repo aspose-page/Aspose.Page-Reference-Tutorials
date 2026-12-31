@@ -9,10 +9,6 @@ url: /vi/net/image-management/convert-image-to-eps-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tệp EPS từ hình ảnh bằng Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -123,13 +119,6 @@ Bây giờ bạn đã thấy việc **lưu hình ảnh dưới dạng EPS** và 
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-02-28  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

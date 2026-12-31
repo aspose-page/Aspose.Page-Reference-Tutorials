@@ -57,10 +57,6 @@ schemas:
       for rich visual effects.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Drawing Shapes
 
 ## Introduction
@@ -160,11 +156,3 @@ A: Yes, both PS and XPS APIs include gradient brushes and alpha compositing for 
 - [How to Create PostScript Document with Aspose.Page for .NET](/page/net/document-creation/create-postscript-document/)
 - [Add Diagonal Gradient to PostScript (PS) with Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Save PostScript file with Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pt/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Recortar Imagens EPS com Aspose.Page para .NET
 
 ## Introdução
@@ -79,10 +75,3 @@ A: Sim, você pode percorrer um diretório, carregar cada EPS com Aspose.Page, a
 **Última atualização:** 2026-02-28  
 **Testado com:** Aspose.Page for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

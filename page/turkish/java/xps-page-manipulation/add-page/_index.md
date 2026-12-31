@@ -59,10 +59,6 @@ url: /tr/java/xps-page-manipulation/add-page/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS Belgelerini Düzenleme – Aspose.Page Java ile Sayfa Ekleme
 
 Programlı olarak **edit XPS** dosyalarını düzenlemeniz gerekiyorsa—özellikle yeni sayfalar eklemek için—bu öğretici, Aspose.Page for Java ile bunu tam olarak nasıl yapacağınızı gösterir. Birkaç dakika içinde mevcut bir XPS dosyasını açabilecek, bir veya daha fazla boş sayfa ekleyebilecek ve güncellenmiş belgeyi kaydedebileceksiniz, tüm bunlar harici görüntüleyiciler veya yazıcılar olmadan.
@@ -148,18 +144,11 @@ Bu adımları izleyerek, Aspose.Page for Java kullanarak yeni bir sayfa ekleyere
 **Test Edilen:** Aspose.Page for Java 24.5 (yazım zamanındaki en yeni sürüm)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java XPS Belgelerine Görüntü Ekleme – Aspose.Page ile Basit Rehber](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS Metin Ekleme - Aspose.Page Öğreticisi](/page/java/xps-text-manipulation/add-text/)
 - [Java’da Aspose.Page Java kullanarak XPS’yi PDF’ye Dönüştürme](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 doc.save(dataDir + "AddPages_out.xps");

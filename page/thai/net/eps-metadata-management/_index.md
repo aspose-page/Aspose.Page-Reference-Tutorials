@@ -20,10 +20,6 @@ url: /th/net/eps-metadata-management/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspas e.page eps metadata – การจัดการเมตาดาต้า EPS
 
 ## บทนำ
@@ -98,14 +94,8 @@ weight: 36
 **ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [เพิ่มเมตาดาต้าให้กับเอกสาร EPS ด้วย Aspose.Page for .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [สกัดเมตาดาต้าจากเอกสาร EPS ด้วย Aspose.Page for .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [เพิ่มคุณสมบัติง่ายด้วย Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

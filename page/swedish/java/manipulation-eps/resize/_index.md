@@ -47,10 +47,6 @@ url: /sv/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man Java-vektorändrar storlek på EPS-filer med Aspose.Page
 
 ## Introduktion
@@ -182,11 +178,3 @@ A: Ja, se dokumentationen **[Aspose.Page Java API-referens](https://reference.as
 - [Ändra storlek på EPS med Aspose.Page – Java EPS-manipulation](/page/java/manipulation-eps/)
 - [Hur man beskär EPS-filer i Java – Aspose.Page-guide](/page/java/manipulation-eps/crop/)
 - [Hur man skalar rektangel med Aspose.Page för Java](/page/java/page-manipulation/transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

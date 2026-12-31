@@ -8,10 +8,6 @@ url: /zh/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page 在 .NET 中创建 XPS 文档并添加文本
 
 在现代 .NET 开发中，能够以编程方式 **创建 XPS 文档 .NET** 文件是一项有价值的技能，尤其是当你需要生成可打印的报告、发票或自定义图形时。本教程将手把手教你使用 Aspose.Page **aspose.page add text** 向 XPS 文档添加文本，让你在 .NET 应用程序中完全掌控布局和样式。
@@ -123,22 +119,13 @@ A4：访问 [Aspose.Page 论坛](https://forum.aspose.com/c/page/39) 与社区�
 
 A5：当然！你可以在 [此处](https://releases.aspose.com/) 获取免费试用。
 
-**其他问答**
-
-**问：我可以在同一页上添加多个文本块吗？**  
+### Q6: 我可以在同一页上添加多个文本块吗？
 答：可以，只需对不同坐标多次调用 `doc.AddGlyphs` 即可。
 
-**问：Aspose.Page 支持文本旋转吗？**  
+### Q7: Aspose.Page 支持文本旋转吗？
 答：可以对 `XpsGlyphs` 对象应用变换矩阵，实现旋转或倾斜效果。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **最后更新：** 2026-03-21  
 **测试环境：** Aspose.Page 24.11 for .NET  

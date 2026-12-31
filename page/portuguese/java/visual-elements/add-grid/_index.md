@@ -9,10 +9,6 @@ url: /pt/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Grade usando Visual Brush em Java
 
 ## Introdução
@@ -136,13 +132,6 @@ Sim, você pode acessar o [teste gratuito](https://releases.aspose.com/) para ex
 
 ### Como obter uma licença temporária para Aspose.Page?
 Adquira uma [licença temporária](https://purchase.aspose.com/temporary-license/) para fins de teste.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -9,10 +9,6 @@ url: /ko/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용하여 XPS 문서에 다중 불투명도 마스크 설정
 
 ## Introduction
@@ -128,12 +124,10 @@ A4: 예, 여러 불투명도 마스크를 레이어링하여 복잡한 투명도
 
 A5: Aspose.Page는 주로 XPS 문서에 초점을 맞추지만, Aspose는 다양한 형식을 처리할 수 있는 제품군을 제공합니다.
 
-**추가 질문**
-
-**Q: 동일한 도형에 두 개의 다른 마스크를 어떻게 결합하나요?**  
+### Q6: 동일한 도형에 두 개의 다른 마스크를 어떻게 결합하나요?
 A: 두 개의 `XpsImageBrush`(또는 그라디언트 브러시) 객체를 생성하고, 하나를 `OpacityMask`에 할당한 뒤 도형을 `XpsCanvas`로 감싸고 두 번째 마스크를 캔버스에 적용합니다.
 
-**Q: API가 애니메이션 불투명도 변화를 지원하나요?**  
+### Q7: API가 애니메이션 불투명도 변화를 지원하나요?
 A: XPS 자체는 애니메이션을 지원하지 않지만, 마스크 불투명도가 다른 여러 XPS 페이지를 생성하여 애니메이션을 흉내낼 수 있습니다.
 
 ---
@@ -141,10 +135,3 @@ A: XPS 자체는 애니메이션을 지원하지 않지만, 마스크 불투명�
 **마지막 업데이트:** 2026-03-26  
 **테스트 환경:** Aspose.Page for .NET 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

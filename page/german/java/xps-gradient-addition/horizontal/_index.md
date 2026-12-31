@@ -10,11 +10,6 @@ url: /de/java/xps-gradient-addition/horizontal/
 weight: 11
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Farbverlauf hinzufügt – Horizontaler Farbverlauf in Java XPS
 
 ## Einführung
@@ -140,10 +135,3 @@ A: Ja, Sie können das [Aspose.Page‑Forum](https://forum.aspose.com/c/page/39)
 **Zuletzt aktualisiert:** 2026-03-13  
 **Getestet mit:** Aspose.Page für Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

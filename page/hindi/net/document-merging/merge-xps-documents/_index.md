@@ -32,10 +32,6 @@ url: /hi/net/document-merging/merge-xps-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ XPS दस्तावेज़ कैसे मर्ज करें
 
 ## परिचय
@@ -132,8 +128,6 @@ A: बिल्कुल। यह लाइब्रेरी .NET Core 3.1 �
 **परीक्षण किया गया:** Aspose.Page for .NET (latest version)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Page.XPS;
 ```
@@ -165,7 +159,3 @@ document.Merge(filesToMerge, outStream);
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ को PDF में मर्ज करें](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ बनाएं](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET के साथ XPS को PDF में कनवर्ट करें](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

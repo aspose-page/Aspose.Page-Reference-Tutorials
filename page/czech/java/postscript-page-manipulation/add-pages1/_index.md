@@ -45,10 +45,6 @@ url: /cs/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat stránku PostScript v Javě pomocí průvodce Aspose.Page
 
 V tomto tutoriálu se naučíte **jak přidat stránku PostScript v Javě** pomocí API Aspose.Page pro Java. Ať už potřebujete generovat faktury, vstupenky nebo složité vícestránkové zprávy, níže uvedené kroky vám poskytnou plnou kontrolu nad vytvářením stránek, vlastními rozměry a řízením orientace.
@@ -178,11 +174,3 @@ Aspose.Page pro Java usnadňuje **add postscript page java**. Můžete vytváře
 - [Manipulace se stránkou PostScript](/page/java/postscript-page-manipulation/)
 - [Jak nastavit velikost stránky A4 a vytvořit PostScript v Javě s Aspose.Page](/page/java/document-creation/postscript/)
 - [Jak nakreslit obdélník v Java PostScript s Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

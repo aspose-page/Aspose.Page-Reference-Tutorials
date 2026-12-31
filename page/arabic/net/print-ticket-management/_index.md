@@ -9,10 +9,6 @@ url: /ar/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة تذاكر الطباعة
 
 ## المقدمة
@@ -97,10 +93,3 @@ weight: 30
 **آخر تحديث:** 2026-03-19  
 **تم الاختبار مع:** Aspose.Page for .NET (latest release)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

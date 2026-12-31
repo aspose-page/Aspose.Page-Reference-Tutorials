@@ -10,16 +10,6 @@ url: /nl/java/postscript-gradient-addition/
 weight: 25
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een Radial Gradient – Gradient Addition in PostScript
 
 ## Introductie
@@ -124,10 +114,3 @@ A: Aspose biedt eeuwigdurende en abonnement‑licenties; een gratis evaluatielic
 **Laatst bijgewerkt:** 2026-02-10  
 **Getest met:** Aspose.Page for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

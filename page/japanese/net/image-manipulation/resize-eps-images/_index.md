@@ -9,10 +9,6 @@ url: /ja/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した EPS 画像のリサイズ方法
 
 ## はじめに
@@ -190,32 +186,28 @@ A4: もちろんです！無料トライアルは [here](https://releases.aspose
 
 A5: コミュニティと交流しサポートを受けるには、[Aspose.Page forum](https://forum.aspose.com/c/page/39) をご利用ください。
 
-## Frequently Asked Questions
+### Q6: このコードは .NET Core 6 でも動作しますか？
 
-**Q: このコードは .NET Core 6 でも動作しますか？**  
-A: はい。API は .NET Framework 4.5 以降、.NET Core 3.1 以降、.NET 5 以降、.NET 6 以降と互換性があります。
+A6: はい。API は .NET Framework 4.5 以降、.NET Core 3.1 以降、.NET 5 以降、.NET 6 以降と互換性があります。
 
-**Q: 元のカラープロファイルを保持するにはどうすればよいですか？**  
-A: `ResizeEps` メソッドはカラー データを変更せず、バウンディングボックスのみを変更します。
+### Q7: 元のカラープロファイルを保持するにはどうすればよいですか？
 
-**Q: EPS 全体をメモリに読み込まずにリサイズできますか？**  
-A: ストリームを使用することでメモリ使用量を抑え、ドキュメントはオンザフライで処理されます。
+A7: `ResizeEps` メソッドはカラー データを変更せず、バウンディングボックスのみを変更します。
 
-**Q: 複数のリサイズ操作をチェーンできますか？**  
-A: もちろんです。同じ `PsDocument` インスタンスで `ResizeEps` を順次呼び出せます。
+### Q8: EPS 全体をメモリに読み込まずにリサイズできますか？
 
-**Q: EPS 内に埋め込まれた画像はどうなりますか？**  
-A: ベクタ コンテンツと同様に比例してスケーリングされ、品質が保たれます。
+A8: ストリームを使用することでメモリ使用量を抑え、ドキュメントはオンザフライで処理されます。
+
+### Q9: 複数のリサイズ操作をチェーンできますか？
+
+A9: もちろんです。同じ `PsDocument` インスタンスで `ResizeEps` を順次呼び出せます。
+
+### Q10: EPS 内に埋め込まれた画像はどうなりますか？
+
+A10: ベクタ コンテンツと同様に比例してスケーリングされ、品質が保たれます。
 
 ---
 
 **最終更新日:** 2026-03-03  
 **テスト環境:** Aspose.Page 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

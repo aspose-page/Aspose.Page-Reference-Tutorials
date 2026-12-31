@@ -87,10 +87,6 @@ url: /vi/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng texture paint java để lặp lại trong PostScript
 
 ## Giới thiệu
@@ -243,10 +239,3 @@ document.save();
 - [Tạo mẫu texture trong PostScript với Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Tạo gradient dạng tròn trong PostScript với Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Hướng dẫn Transparency của Aspose.Page – Thêm độ trong suốt trong Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Κόψετε Εικόνες EPS με το Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -79,10 +75,3 @@ A: Ναι, μπορείτε να κάνετε βρόχο μέσω ενός κα�
 **Τελευταία Ενημέρωση:** 2026-02-28  
 **Δοκιμή Με:** Aspose.Page for .NET 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

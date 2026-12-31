@@ -12,10 +12,6 @@ url: /zh/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中添加 XPS 文本 – Aspose.Page 教程
 
 ## 介绍
@@ -115,24 +111,17 @@ doc.save(dataDir + "AddText_out.xps");
 ### 如何获取 Aspose.Page 的临时许可证？
 请在此获取临时许可证 [here](https://purchase.aspose.com/temporary-license/)。
 
-**Q: 我可以将图像与文本一起嵌入吗？**  
-A: 是的——使用 `XpsImage` 对象与字形一起创建丰富布局。
+### 我可以将图像与文本一起嵌入吗？
+是的——使用 `XpsImage` 对象与字形一起创建丰富布局。
 
-**Q: Aspose.Page 支持 Unicode 字符吗？**  
-A: 完全支持 Unicode，您可以添加任何语言的文本。
+### Aspose.Page 支持 Unicode 字符吗？
+完全支持 Unicode，您可以添加任何语言的文本。
 
-**Q: 测试使用的 Aspose.Page 版本是什么？**  
-A: 代码在 Aspose.Page 23.12 for Java 上进行测试。
+### 测试使用的 Aspose.Page 版本是什么？
+代码在 Aspose.Page 23.12 for Java 上进行测试。
 
 ---
 
 **最后更新：** 2026-04-24  
 **测试环境：** Aspose.Page 23.12 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

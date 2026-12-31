@@ -31,10 +31,6 @@ url: /ru/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрезать XPS с помощью Aspose.Page для .NET
 
 ## Введение
@@ -260,16 +256,14 @@ A4: Вы можете получить временную лицензию [here
 ### Q5: Доступна ли бесплатная пробная версия Aspose.Page for .NET?
 A5: Да, вы можете ознакомиться с бесплатной пробной версией [here](https://releases.aspose.com/).
 
-## Дополнительные часто задаваемые вопросы
+### Q6: Могу ли я комбинировать несколько геометрий обрезки на одном холсте?
+A6: Да, вы можете назначить сложный `PathGeometry`, содержащий несколько под‑контуров, свойству `Clip`, позволяя использовать многослойную маску.
 
-**Q: Могу ли я комбинировать несколько геометрий обрезки на одном холсте?**  
-A: Да, вы можете назначить сложный `PathGeometry`, содержащий несколько под‑контуров, свойству `Clip`, позволяя использовать многослойную маску.
+### Q7: Влияет ли обрезка на конвертацию в PDF?
+A7: При последующей конвертации XPS в PDF с помощью Aspose.PDF геометрия обрезки сохраняется, поэтому визуальный результат остаётся идентичным.
 
-**Q: Влияет ли обрезка на конвертацию в PDF?**  
-A: При последующей конвертации XPS в PDF с помощью Aspose.PDF геометрия обрезки сохраняется, поэтому визуальный результат остаётся идентичным.
-
-**Q: Можно ли анимировать обрезку в XPS?**  
-A: Сам XPS не поддерживает анимацию; однако вы можете создать серию страниц XPS с различными формами обрезки для имитации движения.
+### Q8: Можно ли анимировать обрезку в XPS?
+A8: Сам XPS не поддерживает анимацию; однако вы можете создать серию страниц XPS с различными формами обрезки для имитации движения.
 
 ---
 
@@ -286,10 +280,3 @@ doc.Save(dataDir + "output2.xps");
 - [How to Transform XPS with Aspose.Page for .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Add Rectangle to XPS Document with Aspose.Page for .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Convert XPS to PDF with Aspose.Page for .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

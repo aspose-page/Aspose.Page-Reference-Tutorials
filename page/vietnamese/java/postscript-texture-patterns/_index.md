@@ -9,10 +9,6 @@ url: /vi/java/postscript-texture-patterns/
 weight: 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mẫu Kết Cấu trong PostScript
 
 ## Giới thiệu
@@ -113,10 +109,3 @@ A: Tài liệu chính thức của Aspose và các dự án mẫu đi kèm với
 **Cập nhật lần cuối:** 2026-02-20  
 **Kiểm tra với:** Aspose.Page for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

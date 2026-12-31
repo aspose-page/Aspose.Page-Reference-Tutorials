@@ -9,10 +9,6 @@ url: /ar/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين أقنعة شفافية متعددة في مستند XPS باستخدام Aspose.Page لـ .NET
 
 ## المقدمة
@@ -122,21 +118,12 @@ doc.Save(dataDir + "OpacityMask_out.xps");
 ### س5: هل Aspose.Page متوافق مع صيغ مستندات أخرى؟
 ج5: يركز Aspose.Page أساسًا على مستندات XPS، لكن Aspose يقدم مجموعة من المنتجات لمعالجة صيغ مختلفة.
 
-**أسئلة إضافية**
-
-**س: كيف يمكنني دمج قناعين مختلفين على نفس الشكل؟**  
+### Q6: كيف يمكنني دمج قناعين مختلفين على نفس الشكل؟
 ج: أنشئ كائنين من نوع `XpsImageBrush` (أو فرشاة تدرج) ، عيّن أحدهما إلى `OpacityMask`، ثم ضع الشكل داخل `XpsCanvas` وطبق القناع الثاني على الـ canvas نفسه.
 
-**س: هل يدعم API تغييرات شفافية متحركة؟**  
+### Q7: هل يدعم API تغييرات شفافية متحركة؟
 ج: رغم أن XPS لا يدعم الرسوم المتحركة، يمكنك إنشاء سلسلة من صفحات XPS مع شفافية قناع متغيرة لمحاكاة الحركة.
 
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.Page لـ .NET 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

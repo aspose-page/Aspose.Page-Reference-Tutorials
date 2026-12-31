@@ -11,10 +11,6 @@ url: /pl/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać bilet: Utwórz niestandardowy bilet drukowania z Aspose.Page dla .NET
 
 ## Wstęp
@@ -128,13 +124,6 @@ O: Przeglądaj [dokumentację](https://reference.aspose.com/page/net/) w poszuki
 ## Zakończenie
 
 Omówiliśmy **jak dodać bilet** do dokumentu XPS przy użyciu Aspose.Page dla .NET. Postępując zgodnie z tymi krokami, możesz osadzić bogate instrukcje drukowania bezpośrednio w swoich plikach, uzyskując pełną kontrolę nad przepływem drukowania z poziomu aplikacji .NET. Zachęcamy do eksperymentowania z dodatkowymi ustawieniami biletu, aby dopasować je do konkretnego środowiska drukowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

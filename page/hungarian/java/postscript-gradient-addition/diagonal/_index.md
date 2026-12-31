@@ -54,10 +54,6 @@ url: /hu/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagonális színátmenet hozzáadása Java PostScriptben az Aspose.Page Java segítségével
 
 ## Bevezetés
@@ -216,11 +212,3 @@ A: Látogassa meg a közösség által működtetett [Aspose.Page fórumot](http
 - [Radialis színátmenet létrehozása PostScriptben az Aspose.Page for Java segítségével](/page/java/postscript-gradient-addition/)
 - [Hogyan adjunk hozzá színátmenetet Java PostScriptben lineáris Gradient Paint használatával](/page/java/postscript-gradient-addition/horizontal/)
 - [PostScript színátmenet létrehozása Java‑ban – Függőleges színátmenet hozzáadása](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

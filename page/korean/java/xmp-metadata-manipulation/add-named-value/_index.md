@@ -80,10 +80,6 @@ url: /ko/java/xmp-metadata-manipulation/add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP 메타데이터에 명명된 값 추가하기 (Java 사용)
 
 ## 소개
@@ -221,11 +217,3 @@ A: 물론입니다. Aspose.Page for Java는 대규모 프로젝트를 효율적�
 - [Aspose.Page를 사용하여 EPS 파일에 XMP 네임스페이스 추가하기 – Java 튜토리얼](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Java를 사용하여 EPS 파일에 XMP 메타데이터 추가](/page/java/xmp-metadata-manipulation/add-simple-properties/)
 - [Aspose.Page를 사용하여 XMP 읽기 – Java 가이드](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

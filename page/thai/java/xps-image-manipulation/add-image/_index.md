@@ -9,15 +9,6 @@ url: /th/java/xps-image-manipulation/add-image/
 weight: 10
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp asp – เพิ่มรูปภาพในเอกสาร Java XPS ด้วย Aspose.Page
 
 การเพิ่มรูปภาพลงในไฟล์ XPS เป็นความต้องการที่พบบ่อยสำหรับนักพัฒนา Java ที่ต้องการเสริมรายงาน ใบแจ้งหนี้ หรือเอกสารภาพใด ๆ ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีเพิ่มรูปภาพ** ลงในเอกสาร XPS ด้วยไลบรารี Aspose.Page for Java ที่ทรงพลัง และคุณจะเห็นว่าทำไมแนวทาง **asp asp** ทำให้กระบวนการมีความน่าเชื่อถือและรวดเร็ว เราจะเดินผ่านแต่ละขั้นตอน อธิบายว่าทำไมแต่ละบรรทัดจึงสำคัญ และให้เคล็ดลับปฏิบัติเพื่อหลีกเลี่ยงข้อผิดพลาดทั่วไป.
@@ -120,10 +111,3 @@ Aspose.Page for Java รองรับรูปแบบภาพต่าง �
 **อัปเดตล่าสุด:** 2026-03-16  
 **ทดสอบด้วย:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

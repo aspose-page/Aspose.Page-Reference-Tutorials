@@ -8,10 +8,6 @@ url: /zh/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 线性渐变画刷 C# 用于 PostScript (PS) 中的伪透明
 
 ## 介绍
@@ -165,10 +161,3 @@ using (Stream outPsStream = new FileStream(dataDir + "ShowPseudoTransparency_out
 **最后更新：** 2026-03-29  
 **测试版本：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

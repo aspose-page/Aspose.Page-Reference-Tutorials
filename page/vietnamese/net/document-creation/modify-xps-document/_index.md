@@ -48,10 +48,6 @@ url: /vi/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose.Page .NET: Chỉnh sửa tài liệu XPS
 
 ## Giới thiệu
@@ -247,20 +243,12 @@ Trong **aspose page .net tutorial** này, chúng tôi đã trình bày cách **c
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 cho .NET (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-10  
+**Kiểm tra với:** Aspose.Page 24.11 cho .NET (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Thêm văn bản vào tài liệu XPS với Aspose.Page cho .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Thêm hình ảnh vào tài liệu XPS với Aspose.Page cho .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Tạo tài liệu XPS – Aspose.Page cho .NET](/page/net/document-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

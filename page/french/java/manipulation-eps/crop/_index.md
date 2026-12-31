@@ -74,10 +74,6 @@ url: /fr/java/manipulation-eps/crop/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment recadrer les fichiers EPS en Java pour réduire la taille des fichiers EPS
 
 ## Introduction
@@ -193,10 +189,3 @@ Vous savez maintenant **comment recadrer des fichiers EPS** en Java en utilisant
 - [Comment redimensionner les fichiers EPS en Java avec Aspose.Page](/page/java/manipulation-eps/resize/)
 - [Convertir EPS en PNG avec Aspose.Page Java (Licence à compteurs)](/page/java/license-management/set-metered-license/)
 - [Tutoriel Aspose Page Java – Ajouter des métadonnées XMP aux fichiers EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

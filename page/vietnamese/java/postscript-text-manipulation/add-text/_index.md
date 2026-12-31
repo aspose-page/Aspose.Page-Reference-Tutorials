@@ -10,10 +10,6 @@ url: /vi/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Màu Văn Bản Java với Aspose.Page – Hướng Dẫn Thao Tác Văn Bản
 
 ## Giới thiệu
@@ -171,13 +167,6 @@ Chúc mừng! Bạn đã biết cách **set text color java**, **change font siz
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-02-20  
+**Kiểm tra với:** Aspose.Page for Java 23.12 (latest)  
+**Tác giả:** Aspose  

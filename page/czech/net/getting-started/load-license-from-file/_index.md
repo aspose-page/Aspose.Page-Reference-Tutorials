@@ -9,10 +9,6 @@ url: /cs/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst licenci ze souboru pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -126,15 +122,8 @@ Nyní jste zvládli **načíst licenční** soubory pro Aspose.Page v C#. Nastav
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-01-28  
+**Testováno s:** Aspose.Page for .NET 24.11  
+**Autor:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

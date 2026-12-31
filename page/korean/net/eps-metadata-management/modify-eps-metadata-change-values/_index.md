@@ -78,10 +78,6 @@ url: /ko/net/eps-metadata-management/modify-eps-metadata-change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page으로 .NET에서 eps 값 변경 – 튜토리얼
 
 ## 소개
@@ -264,10 +260,3 @@ finally
 - [Aspose.Page for .NET을 사용하여 EPS 문서에 메타데이터 추가](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET을 사용하여 EPS 문서에서 메타데이터 추출](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Aspose.Page for .NET을 사용하여 명명된 값 변경](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

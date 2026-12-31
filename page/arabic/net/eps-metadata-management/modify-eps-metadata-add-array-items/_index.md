@@ -71,10 +71,6 @@ url: /ar/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عناصر المصفوفة مع بيانات تعريف Aspose.Page EPS في .NET
 
 ## مقدمة
@@ -202,10 +198,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [تغيير عناصر المصفوفة باستخدام Aspose.Page لـ .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [إضافة خصائص بسيطة باستخدام Aspose.Page لـ .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [إضافة مساحة اسم باستخدام Aspose.Page لـ .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

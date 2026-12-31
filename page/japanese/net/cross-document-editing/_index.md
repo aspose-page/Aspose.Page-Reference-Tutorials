@@ -36,10 +36,6 @@ url: /ja/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS ドキュメントの作成 – クロスドキュメント編集
 
 ## はじめに
@@ -125,11 +121,3 @@ A: はい。フォルダーをループし、各 `Document` をロードして�
 - [Aspose.Page for .NET でグリフのクローンを追加し色を変更する](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Aspose.Page .NET で画像で塗りつぶしたグリフと外部画像を追加する](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Aspose.Page for .NET で XPS ドキュメントを変更する](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/net/transparency-effects/add-transparent-object-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт XPS в PDF – Добавление прозрачного объекта с помощью Aspose.Page
 
 ## Введение
@@ -175,8 +171,3 @@ A7: Да, вы можете перебрать коллекцию файлов X
 **Последнее обновление:** 2026-03-29  
 **Тестировано с:** Aspose.Page 24.12 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

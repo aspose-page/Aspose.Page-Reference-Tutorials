@@ -88,10 +88,6 @@ url: /zh-hant/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PostScript 漸層 Java – 垂直漸層
 
 ## 介紹
@@ -235,8 +231,6 @@ A: 您可以在 [Aspose.Page purchase page](https://purchase.aspose.com/buy) 購
 **Q: 是否有 Aspose.Page 討論論壇？**  
 A: 是的，您可以加入社群論壇 [Aspose.Page community forum](https://forum.aspose.com/c/page/39)。
 
-## 其他常見問答
-
 **Q: 我可以建立其他方向的漸層（水平、對角線）嗎？**  
 A: 當然可以。調整 `LinearGradientPaint` 的起點與終點，並在 `AffineTransform` 中修改旋轉角度。
 
@@ -257,11 +251,3 @@ A: 在執行時計算矩形尺寸，並將這些值傳遞給 `Rectangle2D` 與 `
 - [在 PostScript 中使用 Aspose.Page for Java 建立徑向漸層](/page/java/postscript-gradient-addition/)
 - [如何使用 Aspose.Page Java API 將 PostScript 轉換為 PDF](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page 透明度教學 – 在 Java PostScript 中加入透明度](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

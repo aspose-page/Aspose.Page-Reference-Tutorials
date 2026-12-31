@@ -14,10 +14,6 @@ url: /de/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radialverlauf‑Ellipse mit Aspose.Page hinzufügen
 
 ## Einleitung
@@ -154,10 +150,3 @@ A: Ja, treten Sie dem [Aspose.Page community forum](https://forum.aspose.com/c/p
 **Zuletzt aktualisiert:** 2026-04-24  
 **Getestet mit:** Aspose.Page für Java 24.11 (aktuell zum Zeitpunkt der Erstellung)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

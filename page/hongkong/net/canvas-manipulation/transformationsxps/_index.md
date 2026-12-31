@@ -79,10 +79,6 @@ url: /zh-hant/net/canvas-manipulation/transformationsxps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 轉換 XPS
 
 ## 介紹
@@ -296,10 +292,3 @@ A: 可直接於 Aspose 商店購買：[Aspose.Page 購買](https://purchase.aspo
 - [使用 Aspose.Page for .NET 建立 XPS 文件](/page/net/document-creation/create-xps-document/)
 - [如何使用 Aspose.Page for .NET 裁剪 XPS](/page/net/canvas-manipulation/clippingxps/)
 - [使用 Aspose.Page for .NET 將 XPS 轉換為 PDF](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

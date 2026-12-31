@@ -9,10 +9,6 @@ url: /th/net/page-manipulation/add-page-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหน้าในเอกสาร PostScript (PS) ด้วย Aspose.Page
 
 ## Introduction
@@ -141,10 +137,3 @@ A5: เข้าร่วม [Aspose.Page community forum](https://forum.aspose.
 **อัปเดตล่าสุด:** 2026-03-03  
 **ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

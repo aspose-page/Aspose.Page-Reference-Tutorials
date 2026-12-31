@@ -10,10 +10,6 @@ url: /el/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Visual Brush
 
 ## Εισαγωγή
@@ -84,13 +80,6 @@ weight: 35
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-03-29  
+**Δοκιμή με:** Aspose.Page 24.11 for .NET  
+**Συγγραφέας:** Aspose  

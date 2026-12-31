@@ -60,10 +60,6 @@ url: /cs/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp tutoriál: Změna položek pole v XMP pomocí Java
 
 ## Úvod
@@ -171,8 +167,6 @@ Nyní jste zvládli **aspose.page xmp tutoriál** pro Javu a můžete s jistotou
 **Testováno s:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -187,8 +181,3 @@ try {
 - [Přidání položek pole do XMP metadat pomocí Javy](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp tutoriál – Změna pojmenované hodnoty v XMP pomocí Javy](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [Jak číst XMP metadata pomocí Javy – Průvodce Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

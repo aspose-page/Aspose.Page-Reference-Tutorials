@@ -50,10 +50,6 @@ url: /sv/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här skalar du rektangel med Aspose.Page för Java
 
 ## Introduktion
@@ -210,11 +206,3 @@ A: Ja—ställ in lämpliga renderingsalternativ i `PsSaveOptions` för att akti
 - [Hur man ritar rektangel i Java PostScript med Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Skapa radialgradient i PostScript med Aspose.Page för Java](/page/java/postscript-gradient-addition/)
 - [PostScript‑sidmanipulation](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

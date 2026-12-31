@@ -10,10 +10,6 @@ url: /hu/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átlátszósági hatások
 
 ## Introduction
@@ -84,10 +80,3 @@ A: Látogassa meg az Aspose.Page dokumentációt és a hivatalos API‑referenci
 **Utolsó frissítés:** 2026-03-24  
 **Tesztelve:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

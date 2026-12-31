@@ -9,10 +9,6 @@ url: /ar/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة شبكة في جافا باستخدام Visual Brush
 
 ## مقدمة
@@ -77,13 +73,6 @@ weight: 41
 ## العناصر البصرية - دروس جافا
 ### [إضافة شبكة باستخدام Visual Brush في جافا](./add-grid/)
 حسّن مظهر مستندات جافا باستخدام Aspose.Page! تعلّم كيفية إضافة الشبكات باستخدام Visual Brush خطوة بخطوة. ارتقِ بجاذبية تطبيقك بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الأسئلة المتكررة
 

@@ -14,10 +14,6 @@ url: /pt/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Cor do Retângulo e Adicionar Retângulo em Java XPS
 
 ## Introdução
@@ -114,15 +110,8 @@ A: Yes, you can explore a [free trial](https://releases.aspose.com/) to evaluate
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-04-24  
+**Testado com:** Aspose.Page for Java 24.12  
+**Autor:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

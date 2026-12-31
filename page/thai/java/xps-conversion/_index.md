@@ -9,10 +9,6 @@ url: /th/java/xps-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลง Aspose Page XPS
 
 ## บทนำ
@@ -101,13 +97,6 @@ A: Absolutely. Wrap the conversion logic in a loop or use Java’s parallel stre
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-03-08  
+**ทดสอบด้วย:** Aspose.Page for Java 24.12  
+**ผู้เขียน:** Aspose  

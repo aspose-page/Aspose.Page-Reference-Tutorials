@@ -11,10 +11,6 @@ url: /id/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Ticket: Membuat Custom Print Ticket dengan Aspose.Page untuk .NET
 
 ## Introduction
@@ -129,15 +125,8 @@ A: Jelajahi [dokumentasi](https://reference.aspose.com/page/net/) untuk contoh p
 
 Kami telah membahas dukungan **how to add ticket** pada dokumen XPS menggunakan Aspose.Page untuk .NET. Dengan mengikuti langkah-langkah ini, Anda dapat menyematkan instruksi pencetakan yang kaya langsung ke dalam file Anda, memberi Anda kontrol penuh atas alur kerja pencetakan dari dalam aplikasi .NET Anda. Jangan ragu untuk bereksperimen dengan pengaturan ticket tambahan agar sesuai dengan lingkungan pencetakan spesifik Anda.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-19  
+**Diuji Dengan:** Aspose.Page for .NET (latest stable version)  
+**Penulis:** Aspose

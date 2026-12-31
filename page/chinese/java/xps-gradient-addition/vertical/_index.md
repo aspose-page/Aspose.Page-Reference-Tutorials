@@ -8,10 +8,6 @@ url: /zh/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java XPS 中添加垂直渐变
 
 ## 介绍
@@ -116,10 +112,3 @@ A: 访问 Aspose.Page 社区[论坛](https://forum.aspose.com/c/page/39)。
 **最后更新：** 2025-12-25  
 **测试环境：** Aspose.Page for Java 24.12（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

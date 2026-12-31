@@ -10,10 +10,6 @@ url: /el/java/postscript-transparency/add-transparent-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Χρώματος Φόντου Java: Προσθήκη Διαφανούς Εικόνας στο PS
 
 ## Εισαγωγή
@@ -137,10 +133,3 @@ A: Ανατρέξτε στην ολοκληρωμένη [τεκμηρίωση](h
 **Τελευταία Ενημέρωση:** 2026-03-05  
 **Δοκιμάστηκε Με:** Aspose.Page for Java 24.11 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

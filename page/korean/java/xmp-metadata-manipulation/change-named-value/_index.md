@@ -56,10 +56,6 @@ url: /ko/java/xmp-metadata-manipulation/change-named-value/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP 편집 방법 – Java를 사용하여 XMP 명명된 값 변경
 
 현대 문서 워크플로우에서 **Aspose.Page for Java**는 EPS 파일 내부의 XMP 메타데이터를 읽고, 편집하고, 기록하는 작업을 쉽게 해줍니다. **이 튜토리얼은 XMP** 메타데이터를 EPS 문서에서 Aspose.Page API를 사용하여 편집하는 방법을 보여주며, 문서 정보를 정확하고 검색 가능하며 업계 표준을 준수하도록 유지할 수 있습니다. 페이지 크기, 작성자 정보 또는 사용자 정의 태그를 업데이트하든, 아래 단계가 Java에서의 작업 과정을 안내합니다.
@@ -188,18 +184,11 @@ A: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)
 **Q: Aspose.Page for Java를 어디서 구매할 수 있나요?**  
 A: Aspose.Page for Java를 구매하려면 [purchase page](https://purchase.aspose.com/buy)를 방문하십시오.
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-15  
+**테스트 환경:** Aspose.Page for Java (latest release)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 - [Java를 사용한 XMP 메타데이터 읽기 – Aspose.Page 가이드](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [Aspose Page Java 튜토리얼 – EPS 파일에 XMP 메타데이터 추가](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page modify xmp – Java를 사용한 XMP 값 변경](/page/java/xmp-metadata-manipulation/change-values/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

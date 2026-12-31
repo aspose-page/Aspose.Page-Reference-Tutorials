@@ -10,10 +10,6 @@ url: /hi/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for Java के साथ PostScript में टेक्स्ट कैसे जोड़ें
 
 ## परिचय
@@ -87,10 +83,3 @@ A: फ़ॉन्ट्स को एक बार लोड करें, `Tex
 **अंतिम अपडेट:** 2025-12-12  
 **परीक्षण किया गया:** Aspose.Page for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

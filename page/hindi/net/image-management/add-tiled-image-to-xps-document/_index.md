@@ -10,10 +10,6 @@ url: /hi/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page का उपयोग करके XPS दस्तावेज़ में टाइल्ड इमेज कैसे जोड़ें
 
 ## परिचय
@@ -125,10 +121,3 @@ A: हाँ। अपारदर्शिता को कम करके औ
 **अंतिम अपडेट:** 2026-03-03  
 **परीक्षण किया गया:** Aspose.Page for .NET (नवीनतम रिलीज)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

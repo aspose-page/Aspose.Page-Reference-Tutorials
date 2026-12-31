@@ -58,10 +58,6 @@ url: /ar/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – رسم الأشكال
 
 ## المقدمة
@@ -165,10 +161,3 @@ Aspose.Page .NET هي مكتبة .NET تتيح لك إنشاء وتحرير مس
 - [كيفية إنشاء مستند PostScript باستخدام Aspose.Page لـ .NET](/page/net/document-creation/create-postscript-document/)
 - [إضافة تدرج قطري إلى PostScript (PS) باستخدام Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [حفظ ملف PostScript باستخدام تحويلات Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

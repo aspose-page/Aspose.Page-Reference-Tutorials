@@ -60,10 +60,6 @@ url: /cs/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření XPS dokumentu .NET – Přidání obdélníku pomocí Aspose.Page
 
 ## Úvod
@@ -185,11 +181,3 @@ A: Navštivte [forum Aspose.Page](https://forum.aspose.com/c/page/39) pro komuni
 - [Vytvoření XPS dokumentu pomocí Aspose.Page pro .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Kreslení tvarů](/page/net/drawing-shapes/)
 - [Přidání textu do XPS dokumentu pomocí Aspose.Page pro .NET](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

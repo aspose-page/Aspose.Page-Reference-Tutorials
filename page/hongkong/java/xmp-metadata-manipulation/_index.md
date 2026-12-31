@@ -8,12 +8,6 @@ url: /zh-hant/java/xmp-metadata-manipulation/
 weight: 42
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP 中繼資料操作 - Java
 
 使用 **Aspose.Page for Java**，您可以以程式方式 **新增 XMP 中繼資料** 到 EPS 檔案，為文件提供更豐富的描述、提升可搜尋性，並完全符合業界標準。在此中心，您會找到一步一步的教學，示範 **add xmp metadata java** 在各種情境下的應用，從簡單屬性到複雜陣列。
@@ -81,10 +75,3 @@ weight: 42
 提升 EPS 文件的 Aspose.Page for Java 功能。輕鬆修改 XMP 中繼資料，打造客製化且專業的內容。
 ### [使用 Java 從 XMP 取得中繼資料](./get-metadata/)
 釋放 Aspose.Page for Java 的威力，輕鬆擷取 XMP 中繼資料。透過我們的步驟指南提升文件分析！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

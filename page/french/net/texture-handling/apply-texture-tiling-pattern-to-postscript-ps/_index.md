@@ -10,10 +10,6 @@ url: /fr/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document PostScript .NET avec un motif de texture en mosaïque
 
 ## Comment créer un document PostScript .NET avec un motif de texture en mosaïque
@@ -175,10 +171,3 @@ Vous savez maintenant comment **créer un document PostScript .NET** et applique
 **Dernière mise à jour :** 2026-03-26  
 **Testé avec :** Aspose.Page 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

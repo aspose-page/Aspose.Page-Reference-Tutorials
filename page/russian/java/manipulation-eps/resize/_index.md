@@ -47,10 +47,6 @@ url: /ru/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить размер EPS файлов в Java с помощью Aspose.Page
 
 ## Введение
@@ -182,10 +178,3 @@ doc.resizeEps(outputEpsStream, new Dimension2D.Double(oldSize.width * 2, oldSize
 - [Изменить размер EPS с помощью Aspose.Page – Java EPS Manipulation](/page/java/manipulation-eps/)
 - [Как обрезать EPS‑файлы в Java – руководство Aspose.Page](/page/java/manipulation-eps/crop/)
 - [Как масштабировать прямоугольник с Aspose.Page для Java](/page/java/page-manipulation/transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

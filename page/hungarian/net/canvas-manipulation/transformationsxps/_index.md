@@ -81,10 +81,6 @@ url: /hu/net/canvas-manipulation/transformationsxps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alakítsuk át az XPS-t az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -296,10 +292,3 @@ A: Vásároljon közvetlenül az Aspose áruházban: [Aspose.Page Buy](https://p
 - [XPS dokumentum létrehozása az Aspose.Page for .NET segítségével](/page/net/document-creation/create-xps-document/)
 - [Hogyan vágjunk le XPS-t az Aspose.Page for .NET segítségével](/page/net/canvas-manipulation/clippingxps/)
 - [XPS konvertálása PDF-re az Aspose.Page for .NET segítségével](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

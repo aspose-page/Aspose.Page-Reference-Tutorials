@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 更改数组项
 
 ## 介绍
@@ -105,9 +101,3 @@ A1：Aspose.Page 主要处理 EPS 文件，但 Aspose 提供了不同的库来�
 ### Q5：我可以在哪里获得支持或与社区联系？
 
  A5：访问[Aspose.Page 论坛](https://forum.aspose.com/c/page/39)以获得社区支持和讨论。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

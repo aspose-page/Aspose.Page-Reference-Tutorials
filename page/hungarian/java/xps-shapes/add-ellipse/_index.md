@@ -14,10 +14,6 @@ url: /hu/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radial Gradient Ellipse hozzáadása az Aspose.Page segítségével
 
 ## Bevezetés
@@ -154,10 +150,3 @@ A: Igen, csatlakozzon az [Aspose.Page community forum](https://forum.aspose.com/
 **Utoljára frissítve:** 2026-04-24  
 **Tesztelve:** Aspose.Page for Java 24.11 (legújabb a kiadás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

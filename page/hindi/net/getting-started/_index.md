@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शुरू करना
 
 ## परिचय
@@ -44,9 +40,3 @@ Aspose.Page के साथ .NET में दस्तावेज़ हे�
 हमारे चरण-दर-चरण मार्गदर्शिका के साथ आसानी से .NET लाइसेंस के लिए अपने Aspose.Page को सुरक्षित करें। अपने .NET अनुप्रयोगों में निर्बाध पृष्ठ हेरफेर की पूरी क्षमता को अनलॉक करें।
 ### [.NET के लिए Aspose.Page के साथ एंबेडेड संसाधन का उपयोग करके लाइसेंस सेट करें](./set-license-using-embedded-resource/)
 .NET के लिए Aspose.Page के साथ एम्बेडेड संसाधनों का उपयोग करके लाइसेंस कैसे सेट करें सीखें। अनुपालन सुनिश्चित करें और दस्तावेज़ प्रसंस्करण की पूरी क्षमता को अनलॉक करें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

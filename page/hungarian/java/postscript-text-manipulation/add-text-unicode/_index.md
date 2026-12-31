@@ -53,10 +53,6 @@ url: /hu/java/postscript-text-manipulation/add-text-unicode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adhatunk Unicode szöveget Java PostScripthez az Aspose.Page segítségével
 
 ## Bevezetés
@@ -157,15 +153,8 @@ Most már elsajátítottad, **hogyan adhatunk Unicode** szöveget egy Java PostS
 **Tesztelve ezzel:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan adjunk hozzá szöveget PostScripthez az Aspose.Page for Java segítségével](/page/java/postscript-text-manipulation/)
 - [Szövegszín beállítása Java-ban az Aspose.Page – Szövegmanipulációs útmutató](/page/java/postscript-text-manipulation/add-text/)
 - [Oldalak hozzáadása PostScript Java‑ban – Zökkenőmentes útmutató az Aspose.Page‑del](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

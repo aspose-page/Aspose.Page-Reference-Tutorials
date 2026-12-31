@@ -49,10 +49,6 @@ url: /cs/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inicializace dokumentu Aspose.Page a přidání jmenného prostoru v .NET
 
 ## Úvod
@@ -230,15 +226,8 @@ A: Získejte dočasnou licenci na stránce [temporary Aspose.Page license](https
 **Testováno s:** Aspose.Page 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Přidat metadata do EPS dokumentu pomocí Aspose.Page pro .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Přidat jednoduché vlastnosti pomocí Aspose.Page pro .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Extrahovat metadata z EPS dokumentu pomocí Aspose.Page pro .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

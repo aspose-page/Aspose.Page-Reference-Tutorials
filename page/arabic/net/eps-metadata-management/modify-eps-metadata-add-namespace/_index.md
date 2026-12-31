@@ -48,10 +48,6 @@ url: /ar/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تهيئة مستند Aspose.Page وإضافة مساحة اسم في .NET
 
 ## مقدمة
@@ -229,14 +225,8 @@ A: زر [Aspose.Page forum](https://forum.aspose.com/c/page/39) للحصول ع�
 **تم الاختبار مع:** Aspose.Page 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إضافة بيانات وصفية إلى مستند EPS باستخدام Aspose.Page for .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [إضافة خصائص بسيطة باستخدام Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [استخراج البيانات الوصفية من مستند EPS باستخدام Aspose.Page for .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -21,10 +21,6 @@ url: /hu/net/eps-metadata-management/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspas e.page eps metadata – EPS metaadatkezelés
 
 ## Bevezetés
@@ -99,15 +95,8 @@ Fejlessze az EPS dokumentumok szervezését az Aspose.Page for .NET segítségé
 **Tesztelve a következővel:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Metaadatok hozzáadása EPS dokumentumhoz az Aspose.Page for .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Metaadatok kinyerése EPS dokumentumból az Aspose.Page for .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Egyszerű tulajdonságok hozzáadása az Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

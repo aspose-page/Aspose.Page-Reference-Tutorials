@@ -20,10 +20,6 @@ url: /ko/net/eps-metadata-management/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspas e.page eps metadata – EPS 메타데이터 관리
 
 ## 소개
@@ -98,14 +94,8 @@ Aspose.Page for .NET을 사용해 EPS 문서 조직을 강화하세요. 메타�
 **테스트 대상:** Aspose.Page 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Page for .NET을 사용한 EPS 문서에 메타데이터 추가](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET을 사용한 EPS 문서에서 메타데이터 추출](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Aspose.Page for .NET을 사용한 간단한 속성 추가](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

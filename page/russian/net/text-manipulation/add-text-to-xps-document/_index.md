@@ -9,10 +9,6 @@ url: /ru/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание XPS-документа .NET и добавление текста с помощью Aspose.Page
 
 В современном .NET-разработке возможность **create XPS document .NET** файлов программно является ценным навыком, особенно когда необходимо генерировать печатные отчёты, счета или пользовательскую графику. Этот учебник покажет, как использовать Aspose.Page для **aspose.page add text** в XPS-документ, предоставляя полный контроль над макетом и стилем — всё из вашего .NET‑приложения.
@@ -124,22 +120,13 @@ A4: Посетите [Aspose.Page forum](https://forum.aspose.com/c/page/39), ч
 
 A5: Конечно! Вы можете получить бесплатную пробную версию [здесь](https://releases.aspose.com/).
 
-**Дополнительные вопросы и ответы**
-
-**Q: Можно ли добавить несколько текстовых блоков на одной странице?**  
+### Q6: Можно ли добавить несколько текстовых блоков на одной странице?
 A: Да, просто вызывайте `doc.AddGlyphs` несколько раз с разными координатами.
 
-**Q: Позволяет ли Aspose.Page вращать текст?**  
+### Q7: Позволяет ли Aspose.Page вращать текст?
 A: Вы можете применить матрицу преобразования к объекту `XpsGlyphs`, чтобы вращать или наклонять текст.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Последнее обновление:** 2026-03-21  
 **Тестировано с:** Aspose.Page 24.11 for .NET  

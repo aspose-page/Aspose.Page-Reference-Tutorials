@@ -9,10 +9,6 @@ url: /tr/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPS'de Dikey Degrade Nasıl Eklenir
 
 ## Giriş
@@ -117,10 +113,3 @@ C: Aspose.Page topluluğu [forumuna](https://forum.aspose.com/c/page/39) göz at
 **Son Güncelleme:** 2025-12-25  
 **Test Edilen Sürüm:** Aspose.Page for Java 24.12 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

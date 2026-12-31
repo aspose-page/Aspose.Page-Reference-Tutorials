@@ -32,10 +32,6 @@ url: /pl/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przycinać XPS za pomocą Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -279,9 +275,9 @@ O: XPS sam w sobie nie obsługuje animacji; jednak możesz wygenerować serię s
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-25  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");
@@ -292,10 +288,3 @@ doc.Save(dataDir + "output2.xps");
 - [Jak przekształcić XPS za pomocą Aspose.Page dla .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Dodaj prostokąt do dokumentu XPS za pomocą Aspose.Page dla .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Konwertuj XPS do PDF za pomocą Aspose.Page dla .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /hu/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk PostScript-et PDF-be az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -221,8 +217,3 @@ A: Győződj meg róla, hogy a szükséges betűtípusok telepítve vannak a sze
 - [PostScript dokumentumok egyesítése PDF-be az Aspose.Page for .NET segítségével](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Téglalap hozzáadása PostScript (PS) dokumentumhoz az Aspose.Page for .NET segítségével](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Vízszintes színátmenet hozzáadása PostScript (PS) dokumentumhoz az Aspose.Page segítségével](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

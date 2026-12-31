@@ -47,10 +47,6 @@ url: /vi/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo EPS với XMP – thêm giá trị có tên bằng Aspose.Page
 
 ## Giới thiệu
@@ -164,11 +160,3 @@ A: Giấy phép tạm thời cho phép bạn đánh giá sản phẩm trong mộ
 - [Thêm Metadata vào Tài liệu EPS với Aspose.Page cho .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Thay đổi Giá trị có Tên với Aspose.Page cho .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Trích xuất Metadata từ Tài liệu EPS với Aspose.Page cho .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -15,10 +15,6 @@ url: /ar/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الأشكال - XPS
 
 ## مقدمة
@@ -98,10 +94,3 @@ weight: 35
 **آخر تحديث:** 2026-04-24  
 **تم الاختبار مع:** Aspose.Page for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

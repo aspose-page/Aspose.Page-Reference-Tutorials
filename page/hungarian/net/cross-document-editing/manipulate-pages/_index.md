@@ -73,10 +73,6 @@ url: /hu/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS dokumentumok egyesítése az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -198,10 +194,3 @@ A: Az Aspose.Page jelenleg nem támogatja a titkosított XPS fájlokat; az egyes
 - [XPS dokumentum létrehozása – Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Oldal hozzáadása XPS dokumentumhoz az Aspose.Page for .NET segítségével](/page/net/page-manipulation/add-page-to-xps-document/)
 - [XPS dokumentumok egyesítése PDF-be az Aspose.Page for .NET segítségével](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

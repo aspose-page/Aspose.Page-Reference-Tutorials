@@ -9,10 +9,6 @@ url: /zh-hant/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page 設定文字顏色 Java – 文字操作指南
 
 ## 介紹
@@ -173,10 +169,3 @@ A: 可以，您可分別使用 `Stroke` 類別與 `Color` 類別自訂描邊的�
 **最後更新：** 2026-02-20  
 **測試環境：** Aspose.Page for Java 23.12 (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

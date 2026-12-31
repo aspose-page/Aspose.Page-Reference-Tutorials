@@ -10,10 +10,6 @@ url: /id/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Grid di Java dengan Visual Brush
 
 ## Pendahuluan
@@ -78,13 +74,6 @@ Akhirnya, simpan dokumen dalam format yang Anda inginkan (mis., PDF). Grid akan 
 ## Elemen Visual - Tutorial Java
 ### [Menambahkan Grid menggunakan Visual Brush di Java](./add-grid/)
 Tingkatkan visual dokumen Java dengan Aspose.Page! Pelajari cara menambahkan grid menggunakan Visual Brush langkah demi langkah. Tingkatkan daya tarik aplikasi Anda dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Pertanyaan yang Sering Diajukan
 

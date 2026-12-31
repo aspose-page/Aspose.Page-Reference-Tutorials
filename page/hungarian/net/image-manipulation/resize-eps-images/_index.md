@@ -10,10 +10,6 @@ url: /hu/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezzünk át EPS képeket az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -192,32 +188,28 @@ A4: Természetesen! Ingyenes próbaverziót kaphatsz [here](https://releases.asp
 
 A5: Látogasd meg az [Aspose.Page fórumot](https://forum.aspose.com/c/page/39), hogy csatlakozz a közösséghez és segítséget kapj.
 
-## Gyakran Ismételt Kérdések
+### Q6: Ez a kód működik .NET Core 6‑tal?
 
-**Q: Ez a kód működik .NET Core 6‑tal?**  
-A: Igen. Az API kompatibilis a .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ és .NET 6+ verziókkal.
+A6: Igen. Az API kompatibilis a .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ és .NET 6+ verziókkal.
 
-**Q: Hogyan őrizhetem meg az eredeti színprofilt?**  
-A: A `ResizeEps` metódus nem módosítja a színadatokat; csak a határoló keretet változtatja meg.
+### Q7: Hogyan őrizhetem meg az eredeti színprofilt?
 
-**Q: Lehetséges-e EPS‑t átméretezni anélkül, hogy az egész fájlt memóriába tölteném?**  
-A: A bemutatott módon egy stream használata alacsony memóriahasználatot biztosít; a dokumentum a folyamat során kerül feldolgozásra.
+A7: A `ResizeEps` metódus nem módosítja a színadatokat; csak a határoló keretet változtatja meg.
 
-**Q: Láncolhatok több átméretezési műveletet?**  
-A: Természetesen. Hívd meg a `ResizeEps`‑t sorozatosan ugyanazon `PsDocument` példányon.
+### Q8: Lehetséges-e EPS‑t átméretezni anélkül, hogy az egész fájlt memóriába tölteném?
 
-**Q: Mi történik a beágyazott képekkel az EPS‑ben?**  
-A: Ezek arányosan skálázódnak a vektortartalommal, megőrizve a minőséget.
+A8: A bemutatott módon egy stream használata alacsony memóriahasználatot biztosít; a dokumentum a folyamat során kerül feldolgozásra.
+
+### Q9: Láncolhatok több átméretezési műveletet?
+
+A9: Természetesen. Hívd meg a `ResizeEps`‑t sorozatosan ugyanazon `PsDocument` példányon.
+
+### Q10: Mi történik a beágyazott képekkel az EPS‑ben?
+
+A10: Ezek arányosan skálázódnak a vektortartalommal, megőrizve a minőséget.
 
 ---
 
 **Utoljára frissítve:** 2026-03-03  
 **Tesztelve a következővel:** Aspose.Page 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

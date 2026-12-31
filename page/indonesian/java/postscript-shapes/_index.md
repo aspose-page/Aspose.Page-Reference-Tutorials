@@ -10,10 +10,6 @@ url: /id/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Rectangle Java di PostScript dengan Aspose.Page
 
 ## Pendahuluan
@@ -149,13 +145,6 @@ Jelajahi panduan langkah demi langkah tentang menambahkan persegi panjang yang h
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-02-20  
+**Diuji Dengan:** Aspose.Page 24.11 for Java  
+**Penulis:** Aspose  

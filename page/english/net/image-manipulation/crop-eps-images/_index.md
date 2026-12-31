@@ -8,10 +8,6 @@ url: /net/image-manipulation/crop-eps-images/
 date: 2026-03-16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Crop EPS Images with Aspose.Page for .NET
 
 ## Introduction
@@ -151,10 +147,3 @@ A5: Refer to the **[Aspose.Page .NET API documentation](https://reference.aspose
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

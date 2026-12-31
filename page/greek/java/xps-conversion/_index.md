@@ -9,10 +9,6 @@ url: /el/java/xps-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS Conversion
 
 ## Εισαγωγή
@@ -111,10 +107,3 @@ A: Απόλυτα. Τυλίξτε τη λογική μετατροπής σε β
 **Τελευταία ενημέρωση:** 2026-03-08  
 **Δοκιμή με:** Aspose.Page for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

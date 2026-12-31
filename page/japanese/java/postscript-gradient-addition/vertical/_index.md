@@ -88,10 +88,6 @@ url: /ja/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript グラデーション Java の作成 – 垂直グラデーション
 
 ## はじめに
@@ -234,8 +230,6 @@ A: 購入は [Aspose.Page purchase page](https://purchase.aspose.com/buy) から
 **Q: Aspose.Page に関するフォーラムはありますか？**  
 A: はい、コミュニティフォーラムは [Aspose.Page community forum](https://forum.aspose.com/c/page/39) で参加できます。
 
-## 追加のよくある質問
-
 **Q: 他のグラデーション方向（水平、対角線）も作成できますか？**  
 A: もちろんです。`LinearGradientPaint` の開始点と終了点を調整し、`AffineTransform` の回転角度を変更すれば実現できます。
 
@@ -256,11 +250,3 @@ A: 実行時に矩形の寸法を計算し、その値を `Rectangle2D` と `Aff
 - [Aspose.Page for Java を使用した PostScript の放射状グラデーションの作成](/page/java/postscript-gradient-addition/)
 - [Aspose.Page Java API を使用した PostScript から PDF への変換方法](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page 透過チュートリアル – Java PostScript に透過を追加](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

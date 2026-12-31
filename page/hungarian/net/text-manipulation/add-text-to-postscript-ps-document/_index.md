@@ -10,10 +10,6 @@ url: /hu/net/text-manipulation/add-text-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk ki szöveget PostScript (PS) dokumentumokban az Aspose.Page segítségével
 
 ## Bevezetés
@@ -161,15 +157,8 @@ V: Természetesen – egyszerűen változtasd meg a numerikus X/Y értékeket a 
 **K: Hol kérhetek segítséget az Aspose.Page‑hez kapcsolódó kérdésekben?**  
 V: Látogasd meg az [Aspose.Page Fórumot](https://forum.aspose.com/c/page/39), hogy a közösséggel kapcsolatba léphess és szakértői segítséget kapj.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-21  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose

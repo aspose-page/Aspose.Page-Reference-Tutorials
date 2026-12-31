@@ -76,10 +76,6 @@ url: /pt/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padrões de hachura - postscript
 
 ## Introdução
@@ -168,11 +164,3 @@ A: Você pode renderizar o documento para PDF ou um formato de imagem primeiro; 
 - [Gerar arquivos PostScript em Java – Criação de documentos Java com Aspose.Page](/page/java/document-creation/)
 - [Como adicionar padrão de hachura em Java PostScript com Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Criar padrão de textura em PostScript com Aspose.Page for Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

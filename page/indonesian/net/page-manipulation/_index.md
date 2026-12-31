@@ -10,14 +10,6 @@ url: /id/net/page-manipulation/
 weight: 29
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan halaman postscript .net – Manipulasi Halaman
 
 ## Pendahuluan
@@ -60,13 +52,6 @@ Tingkatkan aplikasi .NET Anda dengan mempelajari cara menambahkan halaman ke dok
 
 ### [Menghapus Halaman dari Dokumen XPS dengan Aspose.Page untuk .NET](./remove-page-from-xps-document/)
 Jelajahi tutorial komprehensif tentang menghapus halaman dari dokumen XPS menggunakan Aspose.Page untuk .NET. Pelajari proses langkah‑demi‑langkah, prasyarat, dan FAQ untuk manipulasi dokumen yang mulus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Pertanyaan yang Sering Diajukan
 

@@ -11,10 +11,6 @@ url: /hu/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csempézett háttér létrehozása – Textúra kezelés
 
 ## Introduction
@@ -101,15 +97,8 @@ A: Használjon alfa csatornával rendelkező PNG képeket; a mintát renderelés
 ### [Textúra csempézési minta alkalmazása PostScript (PS) dokumentumra Aspose.Page segítségével](./apply-texture-tiling-pattern-to-postscript-ps/)
 Fejlessze PostScript (PS) dokumentumait textúra csempézési mintákkal az Aspose.Page for .NET segítségével. Kövesse lépésről‑lépésre útmutatónkat a kreatív megjelenésért.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-24  
+**Tesztelve:** Aspose.Page for .NET (latest release)  
+**Szerző:** Aspose

@@ -54,10 +54,6 @@ url: /hu/net/canvas-manipulation/transformationsps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript dokumentum létrehozása ASP.NET‑ben az Aspose.Page‑el
 
 ## Bevezetés
@@ -206,8 +202,6 @@ A: Látogasd meg az [Aspose.Page fórumot](https://forum.aspose.com/c/page/39) a
 **Tesztelve a következővel:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 // The path to the documents directory.
 string dataDir = "Your Document Directory";
@@ -246,8 +240,3 @@ using (Stream outPsStream = new FileStream(dataDir + "Transformations_outPS.ps",
 - [PostScript dokumentum létrehozása .net – Téglalap hozzáadása az Aspose.Page‑el](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Kép hozzáadása PostScript (PS) dokumentumhoz az Aspose.Page‑el](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Oldal hozzáadása PostScript (PS) dokumentumhoz az Aspose.Page‑el](/page/net/page-manipulation/add-page-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

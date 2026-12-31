@@ -9,10 +9,6 @@ url: /ja/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # タイル背景の作成 – テクスチャ処理
 
 ## はじめに
@@ -98,13 +94,6 @@ A: アルファチャンネルを持つ PNG 画像を使用してください。
 ## テクスチャ処理チュートリアル
 ### [Aspose.Page を使用して PostScript (PS) にテクスチャタイルパターンを適用する](./apply-texture-tiling-pattern-to-postscript-ps/)
 Aspose.Page for .NET を使用して PostScript (PS) ドキュメントにテクスチャタイルパターンを追加し、創造的なタッチを加えましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

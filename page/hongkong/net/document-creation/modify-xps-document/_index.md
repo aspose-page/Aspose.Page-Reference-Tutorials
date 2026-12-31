@@ -44,10 +44,6 @@ url: /zh-hant/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET 教學：修改 XPS 文件
 
 ## 簡介
@@ -281,11 +277,3 @@ A: 請前往 **[Aspose.Page forum](https://forum.aspose.com/c/page/39)** 提問�
 - [使用 Aspose.Page for .NET 向 XPS 文件添加文字](/page/net/text-manipulation/add-text-to-xps-document/)
 - [使用 Aspose.Page for .NET 向 XPS 文件添加圖像](/page/net/image-management/add-image-to-xps-document/)
 - [建立 XPS 文件 – Aspose.Page for .NET](/page/net/document-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

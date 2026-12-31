@@ -34,10 +34,6 @@ url: /pl/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj metadane XMP do plików EPS przy użyciu Javy
 
 ## Wprowadzenie
@@ -177,15 +173,8 @@ psStream.close();
 **Testowano z:** Aspose.Page for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak odczytać metadane XMP przy użyciu Javy – przewodnik Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [samouczek aspose.page xmp – Dodaj przestrzeń nazw w XMP przy użyciu Javy](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Dodaj elementy tablicy w metadanych XMP przy użyciu Javy](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /it/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere una griglia usando Visual Brush in Java
 
 ## Introduzione
@@ -136,13 +132,6 @@ Sì, puoi accedere alla [prova gratuita](https://releases.aspose.com/) per esplo
 
 ### Come posso ottenere una licenza temporanea per Aspose.Page?
 Ottieni una [licenza temporanea](https://purchase.aspose.com/temporary-license/) per scopi di test.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

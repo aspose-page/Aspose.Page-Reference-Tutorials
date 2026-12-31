@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/eps-metadata-management/modify-eps-metadata-change-named-value/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Page के साथ नामांकित मान बदलें
 
 ## परिचय
@@ -106,9 +102,3 @@ A1: हां, Aspose.Page EPS, XPS और PDF सहित विभिन्�
 ### Q5: .NET उपयोगकर्ताओं के लिए Aspose.Page के लिए कौन से समर्थन विकल्प उपलब्ध हैं?
 
  A5: सामुदायिक मंच पर जाएँ[यहाँ](https://forum.aspose.com/c/page/39) समर्थन और चर्चा के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

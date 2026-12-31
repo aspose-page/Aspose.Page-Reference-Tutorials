@@ -32,10 +32,6 @@ url: /ar/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مستطيل إلى PostScript (PS) باستخدام Aspose.Page لـ .NET
 
 ## مقدمة
@@ -187,14 +183,8 @@ document.Save();
 **تم الاختبار مع:** Aspose.Page 24.12 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء مستند PostScript باستخدام Aspose.Page لـ .NET](/page/net/document-creation/create-postscript-document/)
 - [إضافة صورة إلى مستند PostScript (PS) باستخدام Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [إضافة نص إلى مستند PostScript (PS) باستخدام Aspose.Page](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

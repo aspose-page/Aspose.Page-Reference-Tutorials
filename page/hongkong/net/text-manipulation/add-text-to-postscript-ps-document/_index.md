@@ -8,10 +8,6 @@ url: /zh-hant/net/text-manipulation/add-text-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PostScript (PS) 文件中填充文字（使用 Aspose.Page）
 
 ## 介紹
@@ -158,13 +154,6 @@ A: 當然可以，只需變更 `FillText` 或 `OutlineText` 呼叫中的數值 X
 
 **Q: 我可以在哪裡取得 Aspose.Page 相關問題的協助？**  
 A: 前往 [Aspose.Page Forum](https://forum.aspose.com/c/page/39) 與社群互動，獲得專業支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

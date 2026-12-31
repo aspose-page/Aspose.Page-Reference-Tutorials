@@ -10,10 +10,6 @@ url: /id/java/postscript-transparency/add-transparent-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Warna Latar Belakang Java: Tambahkan Gambar Transparan ke PS
 
 ## Introduction
@@ -139,10 +135,3 @@ A: Lihat [documentation](https://reference.aspose.com/page/java/) yang komprehen
 **Terakhir Diperbarui:** 2026-03-05  
 **Diuji Dengan:** Aspose.Page for Java 24.11 (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

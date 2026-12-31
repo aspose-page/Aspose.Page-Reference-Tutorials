@@ -10,10 +10,6 @@ url: /sv/net/text-manipulation/add-text-with-unicode-string-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till Unicode‑text i XPS‑dokument med Aspose.Page
 
 ## Introduktion
@@ -118,10 +114,3 @@ A: Självklart! Ladda ner den kostnadsfria provversionen från [here](https://re
 **Senast uppdaterad:** 2026-03-21  
 **Testad med:** Aspose.Page 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

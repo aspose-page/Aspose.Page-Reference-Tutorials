@@ -76,10 +76,6 @@ url: /sv/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skraffärmönster - postscript
 
 ## Introduktion
@@ -168,11 +164,3 @@ A: Du kan rendera dokumentet till PDF eller ett bildformat först; den visuella 
 - [Generera PostScript‑filer i Java – Java‑dokumentskapande med Aspose.Page](/page/java/document-creation/)
 - [Hur man lägger till Hatch Pattern i Java PostScript med Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Skapa textur‑mönster i PostScript med Aspose.Page för Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

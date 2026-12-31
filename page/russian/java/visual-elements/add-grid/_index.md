@@ -10,10 +10,6 @@ url: /ru/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить сетку с помощью Visual Brush в Java
 
 ## Introduction
@@ -138,17 +134,10 @@ doc.save(dataDir + "AddGrid_out.xps");
 ### How can I obtain a temporary license for Aspose.Page?
 Получите [временную лицензию](https://purchase.aspose.com/temporary-license/) для целей тестирования.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-05  
+**Тестировано с:** Aspose.Page for Java (latest release)  
+**Автор:** Aspose  
 
 ---

@@ -9,10 +9,6 @@ url: /ko/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용한 EPS 이미지 크기 조정 방법
 
 ## 소개
@@ -190,32 +186,28 @@ A4: 물론입니다! 무료 체험은 [여기](https://releases.aspose.com/)에�
 
 A5: 커뮤니티와 소통하고 지원을 받으려면 [Aspose.Page 포럼](https://forum.aspose.com/c/page/39)을 방문하세요.
 
-## Frequently Asked Questions
+### Q6: 이 코드는 .NET Core 6에서도 작동하나요?
 
-**Q: 이 코드는 .NET Core 6에서도 작동하나요?**  
-A: 예. API는 .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, .NET 6+와 호환됩니다.
+A6: 예. API는 .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, .NET 6+와 호환됩니다.
 
-**Q: 원본 색상 프로파일을 유지하려면 어떻게 해야 하나요?**  
-A: `ResizeEps` 메서드는 색상 데이터를 변경하지 않으며, 경계 상자만 변경합니다.
+### Q7: 원본 색상 프로파일을 유지하려면 어떻게 해야 하나요?
 
-**Q: 전체 파일을 메모리에 로드하지 않고 EPS를 크기 조정할 수 있나요?**  
-A: 예시와 같이 스트림을 사용하면 메모리 사용량을 낮게 유지하면서 문서를 실시간으로 처리합니다.
+A7: `ResizeEps` 메서드는 색상 데이터를 변경하지 않으며, 경계 상자만 변경합니다.
 
-**Q: 여러 크기 조정 작업을 연속으로 적용할 수 있나요?**  
-A: 물론입니다. 동일 `PsDocument` 인스턴스에서 `ResizeEps`를 순차적으로 호출하면 됩니다.
+### Q8: 전체 파일을 메모리에 로드하지 않고 EPS를 크기 조정할 수 있나요?
 
-**Q: EPS 내부에 포함된 이미지들은 어떻게 처리되나요?**  
-A: 벡터 콘텐츠와 비례하여 스케일링되며, 품질이 유지됩니다.
+A8: 예시와 같이 스트림을 사용하면 메모리 사용량을 낮게 유지하면서 문서를 실시간으로 처리합니다.
+
+### Q9: 여러 크기 조정 작업을 연속으로 적용할 수 있나요?
+
+A9: 물론입니다. 동일 `PsDocument` 인스턴스에서 `ResizeEps`를 순차적으로 호출하면 됩니다.
+
+### Q10: EPS 내부에 포함된 이미지들은 어떻게 처리되나요?
+
+A10: 벡터 콘텐츠와 비례하여 스케일링되며, 품질이 유지됩니다.
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-03-03  
+**테스트 환경:** Aspose.Page 24.12 for .NET  
+**작성자:** Aspose  

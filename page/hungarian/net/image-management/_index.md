@@ -10,10 +10,6 @@ url: /hu/net/image-management/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép EPS konvertálása – Képek kezelése az Aspose.Page .NET segítségével
 
 ## Bevezetés
@@ -83,13 +79,6 @@ A: Használja az `EpsSaveOptions`-on a `ColorProfile` tulajdonságot egy ICC pro
 
 **Q: What if I need to convert a JPEG to EPS without first adding it to a document?**  
 A: A “Convert Image to EPS Format” oktatóanyag bemutat egy közvetlen konverziós munkafolyamatot, amely teljesen kihagyja a dokumentum létrehozását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Képek kezelése oktatóanyagok
 ### [Add Image to PostScript (PS) Document with Aspose.Page](./add-image-to-postscript-ps-document/)

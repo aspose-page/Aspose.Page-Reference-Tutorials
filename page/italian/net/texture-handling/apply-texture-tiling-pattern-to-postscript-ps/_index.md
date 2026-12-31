@@ -10,10 +10,6 @@ url: /it/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento PostScript .NET con piastrellatura di texture
 
 ## Come creare un documento PostScript .NET con piastrellatura di texture
@@ -175,10 +171,3 @@ Ora sai come **creare un documento PostScript .NET** e applicare un motivo di pi
 **Ultimo aggiornamento:** 2026-03-26  
 **Testato con:** Aspose.Page 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

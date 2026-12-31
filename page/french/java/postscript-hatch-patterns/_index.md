@@ -76,10 +76,6 @@ url: /fr/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Motifs de hachures - postscript
 
 ## Introduction
@@ -159,20 +155,12 @@ R : Vous pouvez d’abord rendre le document en PDF ou dans un format d’imag
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-23  
+**Testé avec :** Aspose.Page for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Générer des fichiers PostScript en Java – Création de documents Java avec Aspose.Page](/page/java/document-creation/)
 - [Comment ajouter un motif de hachure en Java PostScript avec Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Créer un motif de texture en PostScript avec Aspose.Page for Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /zh/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 调整 EPS 图像大小
 
 ## 介绍
@@ -190,32 +186,28 @@ A4: 当然！您可以在 [here](https://releases.aspose.com/) 获取免费试�
 
 A5: 访问 [Aspose.Page forum](https://forum.aspose.com/c/page/39) 与社区交流并获取支持。
 
-## 常见问答
+### Q6: 这段代码在 .NET Core 6 上能运行吗？
 
-**Q: 这段代码在 .NET Core 6 上能运行吗？**  
-A: 能。该 API 兼容 .NET Framework 4.5+、.NET Core 3.1+、.NET 5+ 和 .NET 6+。
+A6: 能。该 API 兼容 .NET Framework 4.5+、.NET Core 3.1+、.NET 5+ 和 .NET 6+。
 
-**Q: 如何保留原始的颜色配置文件？**  
-A: `ResizeEps` 方法不会更改颜色数据，只会修改边界框。
+### Q7: 如何保留原始的颜色配置文件？
 
-**Q: 能否在不将整个文件加载到内存的情况下调整 EPS 大小？**  
-A: 如示例所示使用流可以保持低内存占用，文档会在飞行中处理。
+A7: `ResizeEps` 方法不会更改颜色数据，只会修改边界框。
 
-**Q: 可以链式调用多个调整大小操作吗？**  
-A: 完全可以。对同一个 `PsDocument` 实例依次调用 `ResizeEps` 即可。
+### Q8: 能否在不将整个文件加载到内存的情况下调整 EPS 大小？
 
-**Q: EPS 中嵌入的图像会怎样？**  
-A: 它们会随矢量内容按比例缩放，保持质量。
+A8: 如示例所示使用流可以保持低内存占用，文档会在飞行中处理。
+
+### Q9: 可以链式调用多个调整大小操作吗？
+
+A9: 完全可以。对同一个 `PsDocument` 实例依次调用 `ResizeEps` 即可。
+
+### Q10: EPS 中嵌入的图像会怎样？
+
+A10: 它们会随矢量内容按比例缩放，保持质量。
 
 ---
 
 **最后更新：** 2026-03-03  
 **测试环境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

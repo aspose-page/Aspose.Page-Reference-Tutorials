@@ -48,10 +48,6 @@ url: /hu/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet Java-ban vektorosan átméretezni EPS fájlokat az Aspose.Page használatával
 
 ## Bevezetés
@@ -183,11 +179,3 @@ A: Igen, tekintse meg a dokumentációt a **[Aspose.Page Java API reference](htt
 - [EPS átméretezése Aspose.Page segítségével – Java EPS manipuláció](/page/java/manipulation-eps/)
 - [Hogyan vágjunk le EPS fájlokat Java-ban – Aspose.Page útmutató](/page/java/manipulation-eps/crop/)
 - [Hogyan méretezzünk skálát téglalapként az Aspose.Page for Java használatával](/page/java/page-manipulation/transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

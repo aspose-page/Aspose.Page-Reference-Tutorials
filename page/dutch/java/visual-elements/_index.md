@@ -10,10 +10,6 @@ url: /nl/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een raster toe te voegen in Java met Visual Brush
 
 ## Inleiding
@@ -78,13 +74,6 @@ Sla tenslotte het document op in het gewenste formaat (bijv. PDF). Het raster ve
 ## Visuele elementen - Java‑tutorials
 ### [Raster toevoegen met Visual Brush in Java](./add-grid/)
 Verbeter de Java‑documentvisuals met Aspose.Page! Leer stap‑voor‑stap rasters toe te voegen met Visual Brush. Verhoog de aantrekkingskracht van je applicatie moeiteloos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Veelgestelde vragen
 

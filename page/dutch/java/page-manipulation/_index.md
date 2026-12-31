@@ -56,10 +56,6 @@ url: /nl/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Java-pagina‑knip tutorial te maken met Aspose.Page
 
 ## Inleiding
@@ -150,20 +146,12 @@ A: Een commerciële licentie is vereist voor productie‑implementaties; een gra
 **Q: Welke Java‑versies worden ondersteund?**  
 A: Aspose.Page for Java ondersteunt Java 8 en nieuwere runtimes, inclusief Java 11, Java 17 en de nieuwste LTS‑releases.
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-25  
+**Getest met:** Aspose.Page 24.12 for Java  
+**Auteur:** Aspose
 
 ## Related Tutorials
 
 - [How to Scale Rectangle with Aspose.Page for Java](/page/java/page-manipulation/transformations/)
 - [How to Convert PostScript to PDF Using Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java Tutorial – set custom page size while Adding Pages in PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

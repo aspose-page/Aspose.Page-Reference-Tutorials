@@ -9,10 +9,6 @@ url: /pl/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić licencję przy użyciu zasobu osadzonego w Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -132,32 +128,28 @@ A4: Uzyskaj tymczasową licencję [tutaj](https://purchase.aspose.com/temporary-
 
 A5: Możesz zakupić Aspose.Page [tutaj](https://purchase.aspose.com/buy).
 
-## Najczęściej zadawane pytania
+### Q6: Czy mogę osadzić licencję w bibliotece klas i nadal używać jej z aplikacji konsolowej?
 
-**P:** Czy mogę osadzić licencję w bibliotece klas i nadal używać jej z aplikacji konsolowej?  
-**O:** Tak. O ile biblioteka zawierająca osadzoną licencję jest odwoływana, aplikacja konsolowa automatycznie znajdzie zasób.
+A6: Tak. O ile biblioteka zawierająca osadzoną licencję jest odwoływana, aplikacja konsolowa automatycznie znajdzie zasób.
 
-**P:** Czy muszę wywoływać `SetLicense` na każdym wątku?  
-**O:** Nie. Licencja jest stosowana na poziomie całego procesu po pierwszym udanym wywołaniu.
+### Q7: Czy muszę wywoływać `SetLicense` na każdym wątku?
 
-**P:** Co się stanie, jeśli osadzona licencja zostanie uszkodzona?  
-**O:** Aspose.Page zgłosi `LicenseException`. Zastąp uszkodzony zasób nowym plikiem licencji.
+A7: Nie. Licencja jest stosowana na poziomie całego procesu po pierwszym udanym wywołaniu.
 
-**P:** Czy można przełączać się między wieloma licencjami w czasie działania?  
-**O:** Możesz utworzyć oddzielne obiekty `License` z różnymi plikami licencji, ale w jednym AppDomain może być aktywna tylko jedna licencja.
+### Q8: Co się stanie, jeśli osadzona licencja zostanie uszkodzona?
 
-**P:** Czy osadzenie licencji znacząco zwiększa rozmiar zestawu?  
-**O:** Plik licencji ma zazwyczaj kilka kilobajtów, więc wpływ na rozmiar zestawu jest pomijalny.
+A8: Aspose.Page zgłosi `LicenseException`. Zastąp uszkodzony zasób nowym plikiem licencji.
+
+### Q9: Czy można przełączać się między wieloma licencjami w czasie działania?
+
+A9: Możesz utworzyć oddzielne obiekty `License` z różnymi plikami licencji, ale w jednym AppDomain może być aktywna tylko jedna licencja.
+
+### Q10: Czy osadzenie licencji znacząco zwiększa rozmiar zestawu?
+
+A10: Plik licencji ma zazwyczaj kilka kilobajtów, więc wpływ na rozmiar zestawu jest pomijalny.
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-02-23  
+**Testowano z:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  

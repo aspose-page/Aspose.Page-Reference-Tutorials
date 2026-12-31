@@ -39,10 +39,6 @@ url: /tr/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – .NET ve Java ile Belgeleri Birleştirme
 
 **Aspose.Page Eğitim Listesi**'ne hoş geldiniz, .NET ve Java platformları boyunca **Aspose.Page ile belgeleri birleştirme** konusunda uzmanlaşmanız için tek durak noktanız. Basit bir rapor ya da karmaşık çok sayfalı bir katalog oluşturuyor olun, bu adım adım rehberler PDF, PostScript, XPS ve EPS dosyalarını nasıl birleştireceğinizi, degradeler veya görüntüler eklemenizi ve metni ince ayar yapmanızı gösterecek — tüm bunları renderleme hattı üzerinde tam kontrol sahibi olarak.
@@ -70,9 +66,8 @@ Aspose.Page, tipik 10‑sayfalık PDF'ler için bellek içinde 200 ms'den kıs
 Kaynak dosyalarınızı yükleyin, isteğe bağlı olarak grafik veya metin değişiklikleri uygulayın ve ardından birkaç satır C# koduyla tek bir çıktı belgesi üretmek için `DocumentMerger` API'sini çağırın.  
 `DocumentMerger`, birden fazla Aspose.Page belgesini tek bir çıktı dosyasına birleştiren bir sınıftır. Aspose.Page for .NET, sayfa yeniden sıralama, kaynak çoğaltma önleme ve format korumasını otomatik olarak yöneterek birleştirme işlemini sorunsuz hâle getirir.
 
-{{% alert color="primary" %}}
-Aspose.Page for .NET eğitimlerimizle olasılıkların zenginliğini keşfedin. İster yeni bir kullanıcı, ister deneyimli bir kullanıcı olun, kapsamlı rehberlerimiz bu güçlü aracın tam potansiyelini ortaya çıkarmanıza olanak tanır. Başlangıç ve kanvas manipülasyonu gibi temel adımlardan çapraz‑belge düzenleme ve görüntü yönetimindeki ileri tekniklere kadar tüm konuları kapsar. Belge oluşturma, manipülasyon ve iyileştirme dünyasına kolayca dalın. Becerilerinizi yükseltin ve Aspose.Page for .NET ile belge işleme akışınızı sadeleştirin; her adım verimli ve etkili olur.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Page for .NET eğitimlerimizle olasılıkların zenginliğini keşfedin. İster yeni bir kullanıcı, ister deneyimli bir kullanıcı olun, kapsamlı rehberlerimiz bu güçlü aracın tam potansiyelini ortaya çıkarmanıza olanak tanır. Başlangıç ve kanvas manipülasyonu gibi temel adımlardan çapraz‑belge düzenleme ve görüntü yönetimindeki ileri tekniklere kadar tüm konuları kapsar. Belge oluşturma, manipülasyon ve iyileştirme dünyasına kolayca dalın. Becerilerinizi yükseltin ve Aspose.Page for .NET ile belge işleme akışınızı sadeleştirin; her adım verimli ve etkili olur.
 
 Bu, bazı faydalı kaynaklara yönlendiren bağlantılardır:
 
@@ -98,9 +93,8 @@ Bu, bazı faydalı kaynaklara yönlendiren bağlantılardır:
 Java'da bir `DocumentMerger` nesnesi oluşturur, kaynak dosyaları ona verir ve birleştirilmiş PDF veya XPS dosyasını elde etmek için `merge()` metodunu çağırırsınız.  
 `DocumentMerger`, birden fazla Aspose.Page belgesini tek bir çıktı dosyasına birleştiren bir sınıftır. API, yazı tipi gömme, görüntü kaynakları ve sayfa‑seviyesi meta verileri otomatik olarak çözer, her kaynak belgenin görsel bütünlüğünü koruyan tek bir çıktı sunar.
 
-{{% alert color="primary" %}}
-Aspose.Page eğitimleriyle Java belge manipülasyonunun sınırsız olasılıklarını keşfedin. İster deneyimli bir geliştirici, ister yeni başlayan olun, kapsamlı rehberlerimiz temel sayfa manipülasyonundan ileri dönüşümlere kadar karmaşık teknikleri ustalıkla öğrenmenizi sağlar. Aspose.Page for Java dünyasına dalın ve belge işleme becerilerinizi zahmetsizce geliştirin. Sayfa öğelerini özelleştirmeden sorunsuz format dönüşümlerine kadar her şeyi keşfederek görsel açıdan çarpıcı belgeler oluşturun. Kullanıcı‑dostu eğitimlerimizle Java programlama deneyiminizi yükseltin; karmaşık görevleri basitleştirir. Verimli belge oluşturma ve manipülasyon sanatını keşfedin – yolculuğunuz Aspose.Page for Java ile burada başlıyor.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Page eğitimleriyle Java belge manipülasyonunun sınırsız olasılıklarını keşfedin. İster deneyimli bir geliştirici, ister yeni başlayan olun, kapsamlı rehberlerimiz temel sayfa manipülasyonundan ileri dönüşümlere kadar karmaşık teknikleri ustalıkla öğrenmenizi sağlar. Aspose.Page for Java dünyasına dalın ve belge işleme becerilerinizi zahmetsizce geliştirin. Sayfa öğelerini özelleştirmeden sorunsuz format dönüşümlerine kadar her şeyi keşfederek görsel açıdan çarpıcı belgeler oluşturun. Kullanıcı‑dostu eğitimlerimizle Java programlama deneyiminizi yükseltin; karmaşık görevleri basitleştirir. Verimli belge oluşturma ve manipülasyon sanatını keşfedin – yolculuğunuz Aspose.Page for Java ile burada başlıyor.
 
 Bu, bazı faydalı kaynaklara yönlendiren bağlantılardır:
 
@@ -162,9 +156,3 @@ A: Kütüphane büyük dosyalarla çalışacak şekilde tasarlanmıştır; ancak
 **Son Güncelleme:** 2026-06-20  
 **Test Edilen:** Aspose.Page 24.11 for .NET & Java  
 **Yazar:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

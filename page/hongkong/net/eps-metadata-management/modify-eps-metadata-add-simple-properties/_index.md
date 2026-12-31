@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 新增簡單屬性
 
 ## 介紹
@@ -126,9 +122,3 @@ A3：Aspose.Page for .NET 支援各種屬性資料類型，包括整數、日期
 ### Q5：Aspose.Page for .NET 有免費試用版嗎？
 
  A5：是的，您可以免費試用[這裡](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

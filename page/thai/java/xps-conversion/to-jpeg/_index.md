@@ -9,10 +9,6 @@ url: /th/java/xps-conversion/to-jpeg/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง XPS เป็น JPEG ใน Java ด้วย Aspose.Page Java
 
 ## แนะนำ Aspose.Page Java
@@ -143,10 +139,3 @@ A: ใช่, คุณสามารถรับใบอนุญาตชั
 **อัปเดตล่าสุด:** 2026-03-13  
 **ทดสอบกับ:** Aspose.Page 24.11 for Java (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

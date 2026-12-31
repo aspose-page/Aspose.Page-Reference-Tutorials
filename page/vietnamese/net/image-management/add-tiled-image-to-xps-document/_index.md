@@ -10,10 +10,6 @@ url: /vi/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose.Page Để Thêm Hình Ảnh Lát Vào Tài Liệu XPS
 
 ## Giới thiệu
@@ -122,13 +118,6 @@ Bây giờ bạn đã biết **how to use Aspose** để thêm một hình ảnh
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-03-03  
+**Kiểm tra với:** Aspose.Page for .NET (latest release)  
+**Tác giả:** Aspose  

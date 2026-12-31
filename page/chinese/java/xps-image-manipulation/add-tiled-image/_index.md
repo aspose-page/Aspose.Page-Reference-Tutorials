@@ -58,10 +58,6 @@ url: /zh/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用平铺图像创建 XPS 文档
 
 ## 介绍
@@ -177,14 +173,8 @@ doc.save(dataDir + "AddTiledImage_out.xps");
 **测试环境:** Aspose.Page for Java 24.12 (latest)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何向 Java XPS 文档添加图像 – Aspose.Page 简单指南](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - 向 XPS 添加页面教程](/page/java/xps-page-manipulation/add-page/)
 - [使用 Aspose.Page Java 将 XPS 转换为 PDF](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

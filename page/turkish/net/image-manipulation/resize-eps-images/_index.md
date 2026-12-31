@@ -10,10 +10,6 @@ url: /tr/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile EPS Görüntülerini Yeniden Boyutlandırma
 
 ## Giriş
@@ -186,32 +182,23 @@ A4: Kesinlikle! Ücretsiz deneme sürümünü [buradan](https://releases.aspose.
 ### S5: Ek yardım almak ya da sorunları tartışmak için nereden ulaşabilirim?
 A5: Toplulukla bağlantı kurmak ve yardım almak için [Aspose.Page forumunu](https://forum.aspose.com/c/page/39) ziyaret edin.
 
-## Sık Sorulan Sorular
+### S6: Bu kod .NET Core 6 ile çalışıyor mu?
+A6: Evet. API .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ ve .NET 6+ ile uyumludur.
 
-**S: Bu kod .NET Core 6 ile çalışıyor mu?**  
-C: Evet. API .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ ve .NET 6+ ile uyumludur.
+### S7: Orijinal renk profilini nasıl koruyabilirim?
+A7: `ResizeEps` yöntemi renk verisini değiştirmez; yalnızca sınırlama kutusunu değiştirir.
 
-**S: Orijinal renk profilini nasıl koruyabilirim?**  
-C: `ResizeEps` yöntemi renk verisini değiştirmez; yalnızca sınırlama kutusunu değiştirir.
+### S8: Bir EPS dosyasını belleğe tamamen yüklemeden yeniden boyutlandırmak mümkün mü?
+A8: Gösterildiği gibi bir akış kullanmak bellek kullanımını düşük tutar; belge anlık olarak işlenir.
 
-**S: Bir EPS dosyasını belleğe tamamen yüklemeden yeniden boyutlandırmak mümkün mü?**  
-C: Gösterildiği gibi bir akış kullanmak bellek kullanımını düşük tutar; belge anlık olarak işlenir.
+### S9: Birden fazla yeniden boyutlandırma işlemini zincirleme yapabilir miyim?
+A9: Kesinlikle. Aynı `PsDocument` örneği üzerinde `ResizeEps` metodunu sırasıyla çağırın.
 
-**S: Birden fazla yeniden boyutlandırma işlemini zincirleme yapabilir miyim?**  
-C: Kesinlikle. Aynı `PsDocument` örneği üzerinde `ResizeEps` metodunu sırasıyla çağırın.
-
-**S: EPS içindeki gömülü görüntülere ne olur?**  
-C: Vektör içeriğiyle orantılı olarak ölçeklendirilirler ve kalite korunur.
+### S10: EPS içindeki gömülü görüntülere ne olur?
+A10: Vektör içeriğiyle orantılı olarak ölçeklendirilirler ve kalite korunur.
 
 ---
 
 **Son Güncelleme:** 2026-03-03  
 **Test Edilen Versiyon:** Aspose.Page 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

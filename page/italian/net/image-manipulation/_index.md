@@ -10,10 +10,6 @@ url: /it/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ritagliare le immagini EPS con Aspose.Page per .NET
 
 ## Introduzione
@@ -76,13 +72,6 @@ R: Sì, puoi iterare su una directory, caricare ogni EPS con Aspose.Page, applic
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page per .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ultimo aggiornamento:** 2026-02-28  
+**Testato con:** Aspose.Page per .NET 24.11  
+**Autore:** Aspose  

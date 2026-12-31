@@ -9,10 +9,6 @@ url: /pl/java/xps-conversion/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS Conversion
 
 ## Wprowadzenie
@@ -104,10 +100,3 @@ A: Oczywiście. Umieść logikę konwersji w pętli lub użyj równoległych str
 **Ostatnia aktualizacja:** 2026-03-08  
 **Testowano z:** Aspose.Page for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

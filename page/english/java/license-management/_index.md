@@ -66,10 +66,6 @@ url: /java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Aspose.Page Java license for aspose.page xps conversion
 
 ## How to set license – introduction
@@ -164,10 +160,10 @@ Once the license is active, Aspose automatically transmits usage data to the lic
 
 By mastering **how to set a license for Aspose.Page Java** and then **convert XPS to PDF**, you unlock a powerful, flexible, and cost‑effective way to handle document processing in Java. Follow the steps above, keep an eye on your usage, and you’ll be ready to scale your applications without worrying about licensing constraints.
 
-Ready to get started? {{< relref "set-metered-license/_index.md" >}} and witness the transformation in your Java development journey. Happy coding!
+Ready to get started? set-metered-license/ and witness the transformation in your Java development journey. Happy coding!
 
 ## License management tutorials
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 Explore the seamless integration of Aspose.Page with Java. Set up metered licenses effortlessly and enhance your document processing capabilities.
 
 ## Frequently asked questions
@@ -193,22 +189,8 @@ A: Log in to your Aspose account, navigate to the **Licensing** section, and rev
 **Tested With:** Aspose.Page for Java 24.12  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
 ## Related tutorials
 
 - [Aspose Page Conversion – How to Convert XPS to PDF in Java](/page/java/xps-conversion/to-pdf/)
 - [Set Metered License](/page/java/license-management/set-metered-license/)
 - [How to Compress PDF when Converting XPS to PDF in Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

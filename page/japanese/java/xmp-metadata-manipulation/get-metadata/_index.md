@@ -30,10 +30,6 @@ url: /ja/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して XMP からメタデータを取得する
 
 ## Aspose.Page (Java) を使用して XMP を読み取る方法
@@ -143,15 +139,14 @@ Aspose.Page は **20 以上** のファイル形式から XMP を読み取るこ
 ### Aspose.Page for Java の追加リソースはありますか？
 完全な[ドキュメント](https://reference.aspose.com/page/java/)を確認し、ライブラリは[here](https://releases.aspose.com/page/java/)からダウンロードしてください。
 
-## 追加 FAQ
-**Q: このアプローチは XMP を含む PDF ファイルでも機能しますか？**  
-A: はい、Aspose.Page は PDF、EPS、いくつかの画像形式から XMP を読み取れます。
+### このアプローチは XMP を含む PDF ファイルでも機能しますか？
+はい、Aspose.Page は PDF、EPS、いくつかの画像形式から XMP を読み取れます。
 
-**Q: 読み取った後に XMP メタデータを変更できますか？**  
-A: もちろんです。`XmpMetadata` オブジェクトは可変で、キーの追加、更新、削除が可能で、ドキュメントを保存できます。
+### 読み取った後に XMP メタデータを変更できますか？
+もちろんです。`XmpMetadata` オブジェクトは可変で、キーの追加、更新、削除が可能で、ドキュメントを保存できます。
 
-**Q: サイズだけでなく、すべてのサムネイル画像を抽出する方法はありますか？**  
-A: `xmpGImg:data` プロパティから各サムネイルエントリのバイナリデータを取得し、ファイルに書き出すことができます。
+### サイズだけでなく、すべてのサムネイル画像を抽出する方法はありますか？
+`xmpGImg:data` プロパティから各サムネイルエントリのバイナリデータを取得し、ファイルに書き出すことができます。
 
 ## 結論
 これで Java と Aspose.Page を使用した **XMP の読み取り** メタデータの方法を習得しました。これらの手順に従うことで、作成ツール、タイムスタンプ、サムネイル、フォーマット情報、DocumentID を抽出でき、EPS ファイルに埋め込まれたメタデータを完全に把握できます。さらに、追加の XMP 名前空間を試して、アプリケーション向けによりリッチなデータを取得してください。
@@ -167,8 +162,3 @@ A: `xmpGImg:data` プロパティから各サムネイルエントリのバイ�
 - [Aspose Page Java チュートリアル – EPS ファイルに XMP メタデータを追加](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page XMP チュートリアル – Java で XMP に名前空間を追加](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [aspose page XMP チュートリアル – Java で XMP の名前付き値を変更](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

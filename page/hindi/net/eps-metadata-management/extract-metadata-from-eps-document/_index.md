@@ -55,10 +55,6 @@ url: /hi/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ EPS दस्तावेज़ से मेटाडेटा निकालें
 
 ## परिचय
@@ -230,15 +226,8 @@ A: हाँ, लाइब्रेरी .NET Core 3.1, .NET 5, .NET 6 
 **परीक्षित संस्करण:** Aspose.Page for .NET 24.10  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Page for .NET के साथ EPS दस्तावेज़ में मेटाडेटा जोड़ें](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET के साथ नेमस्पेस जोड़ें](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [Aspose.Page for .NET के साथ सरल प्रॉपर्टीज़ जोड़ें](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

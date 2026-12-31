@@ -68,10 +68,6 @@ url: /zh-hant/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PostScript 轉換為 PDF（使用 Java 與 Aspose.Page）
 
 ## 簡介
@@ -295,10 +291,3 @@ A: Aspose 提供永久授權、訂閱方案與計量使用授權。亦提供免�
 - [如何在 Java 中新增 PostScript 頁面 – Aspose.Page 無縫指南](/page/java/postscript-page-manipulation/add-pages1/)
 
 Additional resources: [PostScript 轉換](./postscript-conversion/), [XPS 轉換](./xps-conversion/), [Java 文件建立](./document-creation/), [Java 中的 EPS 操作](./manipulation-eps/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

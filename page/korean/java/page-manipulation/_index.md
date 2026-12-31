@@ -56,10 +56,6 @@ url: /ko/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page를 사용한 java 페이지 클리핑 튜토리얼 수행 방법
 
 ## 소개
@@ -163,11 +159,3 @@ A: Aspose.Page for Java는 Java 8 및 그 이후 런타임을 지원하며, Ja
 - [Aspose.Page for Java로 사각형 크기 조정 방법](/page/java/page-manipulation/transformations/)
 - [Aspose.Page Java API를 사용해 PostScript를 PDF로 변환하는 방법](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java 튜토리얼 – PostScript에 페이지 추가 시 사용자 정의 페이지 크기 설정](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

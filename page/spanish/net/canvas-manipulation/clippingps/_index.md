@@ -68,10 +68,6 @@ url: /es/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar una ruta de recorte a PostScript con Aspose.Page para .NET
 
 ## Introducción
@@ -265,12 +261,3 @@ Visite los [foros de Aspose.Page](https://forum.aspose.com/c/page/39) para sopor
 - [Cómo crear un documento PostScript con Aspose.Page para .NET](/page/net/document-creation/create-postscript-document/)
 - [Guardar archivo PostScript con transformaciones de Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Crear documento postscript .net – Agregar rectángulo con Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

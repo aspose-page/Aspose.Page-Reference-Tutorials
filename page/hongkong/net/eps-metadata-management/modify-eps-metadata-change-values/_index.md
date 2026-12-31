@@ -76,10 +76,6 @@ url: /zh-hant/net/eps-metadata-management/modify-eps-metadata-change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page 更改 EPS 值的 .NET 教程
 
 ## 介紹
@@ -264,11 +260,3 @@ finally
 - [Add Metadata to EPS Document with Aspose.Page for .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Extract Metadata from EPS Document with Aspose.Page for .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Change Named Value with Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

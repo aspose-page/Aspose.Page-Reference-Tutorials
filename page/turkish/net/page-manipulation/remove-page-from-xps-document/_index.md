@@ -10,10 +10,6 @@ url: /tr/net/page-manipulation/remove-page-from-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile XPS Belgesinden Sayfa Kaldırma
 
 ## Giriş
@@ -135,10 +131,3 @@ Artık Aspose.Page for .NET kullanarak **remove page xps** belgelerini ve **dele
 **Son Güncelleme:** 2026-03-19  
 **Test Edilen:** Aspose.Page 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

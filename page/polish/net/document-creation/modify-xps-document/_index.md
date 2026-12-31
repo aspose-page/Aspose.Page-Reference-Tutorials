@@ -48,10 +48,6 @@ url: /pl/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET Samouczek: Modyfikacja dokumentu XPS
 
 ## Wprowadzenie
@@ -247,20 +243,12 @@ W tym **aspose page .net tutorial** pokazaliśmy, jak **modyfikować dokumenty X
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-10  
+**Testowano z:** Aspose.Page 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Dodaj tekst do dokumentu XPS przy użyciu Aspose.Page dla .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Dodaj obraz do dokumentu XPS przy użyciu Aspose.Page dla .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Utwórz dokument XPS – Aspose.Page dla .NET](/page/net/document-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

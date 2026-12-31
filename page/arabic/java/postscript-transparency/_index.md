@@ -47,10 +47,6 @@ url: /ar/java/postscript-transparency/
 weight: 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس شفافية Aspose.Page: إضافة الشفافية في Java PostScript
 
 في هذا الدرس ستتعلم **كيفية إنشاء شفافية شبه حقيقية في Java** باستخدام Aspose.Page. ستشاهد نهجين عمليين: تضمين صور PNG ذات قناة ألفا حقيقية ومحاكاة الشفافية عندما لا تتوفر قناة ألفا. في النهاية ستتمكن من إنتاج ملفات PostScript وPDF نابضة بالحياة تبدو مصقولة ومهنية.
@@ -131,11 +127,3 @@ weight: 39
 - [إنشاء تدرج شعاعي في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [إنشاء نمط نسيج في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [تحويل PS إلى PNG باستخدام Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

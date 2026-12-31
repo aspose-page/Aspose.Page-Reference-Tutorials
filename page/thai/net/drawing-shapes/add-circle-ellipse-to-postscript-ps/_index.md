@@ -48,10 +48,6 @@ url: /th/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp page postscript tutorial – เพิ่มวงรีวงกลม (PS)
 
 ## บทนำ
@@ -216,15 +212,8 @@ A: ซื้อ Aspose.Page สำหรับ .NET จาก [buy page](https:/
 **ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Aspose.Page .NET – วาดรูปทรง](/page/net/drawing-shapes/)
 - [สร้างเอกสาร postscript .net – เพิ่มสี่เหลี่ยมด้วย Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [วิธีสร้างเอกสาร PostScript ด้วย Aspose.Page สำหรับ .NET](/page/net/document-creation/create-postscript-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение элементов массива с помощью Aspose.Page для .NET
 
 ## Введение
@@ -105,9 +101,3 @@ A1: Aspose.Page в основном работает с файлами EPS, но
 ### Вопрос 5. Где я могу получить поддержку или связаться с сообществом?
 
  A5: Посетите[Форум Aspose.Page](https://forum.aspose.com/c/page/39) за поддержку сообщества и обсуждения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

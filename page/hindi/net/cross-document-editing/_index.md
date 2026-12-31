@@ -37,10 +37,6 @@ url: /hi/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS दस्तावेज़ बनाएं – क्रॉस-डॉक्यूमेंट एडिटिंग
 
 ## परिचय
@@ -117,10 +113,3 @@ Aspose.Page **30+ XPS फीचर** का समर्थन करता ह�
 - [Aspose.Page for .NET के साथ Glyph क्लोन जोड़ें और रंग बदलें](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Aspose.Page .NET के साथ इमेज‑फ़िल्ड Glyph और विदेशी इमेज जोड़ें](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ संशोधित करें](/page/net/document-creation/modify-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

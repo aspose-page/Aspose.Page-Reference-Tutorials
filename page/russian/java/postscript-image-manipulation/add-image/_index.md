@@ -75,10 +75,6 @@ url: /ru/java/postscript-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать aspose.page image manipulation java для добавления изображения
 
 ## Введение
@@ -212,11 +208,3 @@ document.save();
 - [Как конвертировать PostScript в PDF с помощью Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Как добавить градиент: Диагональный градиент в Java PostScript с использованием Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Как добавить штриховку в Java PostScript с Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

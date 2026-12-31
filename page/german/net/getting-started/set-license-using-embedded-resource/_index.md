@@ -10,10 +10,6 @@ url: /de/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenz mit eingebetteter Ressource in Aspose.Page für .NET festlegen
 
 ## Einführung
@@ -133,32 +129,28 @@ A4: Holen Sie sich eine temporäre Lizenz [hier](https://purchase.aspose.com/tem
 
 A5: Sie können Aspose.Page [hier](https://purchase.aspose.com/buy) erwerben.
 
-## Häufig gestellte Fragen
+### Q6: Kann ich die Lizenz in einer Klassenbibliothek einbetten und sie trotzdem von einer Konsolenanwendung verwenden?
 
-**Q: Kann ich die Lizenz in einer Klassenbibliothek einbetten und sie trotzdem von einer Konsolenanwendung verwenden?**  
-A: Ja. Solange die Bibliothek, die die eingebettete Lizenz enthält, referenziert wird, findet die Konsolenanwendung die Ressource automatisch.
+A6: Ja. Solange die Bibliothek, die die eingebettete Lizenz enthält, referenziert wird, findet die Konsolenanwendung die Ressource automatisch.
 
-**Q: Muss ich `SetLicense` in jedem Thread aufrufen?**  
-A: Nein. Die Lizenz wird prozessweit nach dem ersten erfolgreichen Aufruf angewendet.
+### Q7: Muss ich `SetLicense` in jedem Thread aufrufen?
 
-**Q: Was passiert, wenn die eingebettete Lizenz beschädigt ist?**  
-A: Aspose.Page wirft eine `LicenseException`. Ersetzen Sie die beschädigte Ressource durch eine neue Lizenzdatei.
+A7: Nein. Die Lizenz wird prozessweit nach dem ersten erfolgreichen Aufruf angewendet.
 
-**Q: Ist es möglich, zur Laufzeit zwischen mehreren Lizenzen zu wechseln?**  
-A: Sie können separate `License`‑Objekte mit unterschiedlichen Lizenzdateien instanziieren, jedoch kann pro AppDomain nur eine Lizenz aktiv sein.
+### Q8: Was passiert, wenn die eingebettete Lizenz beschädigt ist?
 
-**Q: Erhöht das Einbetten der Lizenz die Größe der Assembly signifikant?**  
-A: Die Lizenzdatei ist in der Regel nur wenige Kilobyte groß, sodass der Einfluss auf die Assembly‑Größe vernachlässigbar ist.
+A8: Aspose.Page wirft eine `LicenseException`. Ersetzen Sie die beschädigte Ressource durch eine neue Lizenzdatei.
+
+### Q9: Ist es möglich, zur Laufzeit zwischen mehreren Lizenzen zu wechseln?
+
+A9: Sie können separate `License`‑Objekte mit unterschiedlichen Lizenzdateien instanziieren, jedoch kann pro AppDomain nur eine Lizenz aktiv sein.
+
+### Q10: Erhöht das Einbetten der Lizenz die Größe der Assembly signifikant?
+
+A10: Die Lizenzdatei ist in der Regel nur wenige Kilobyte groß, sodass der Einfluss auf die Assembly‑Größe vernachlässigbar ist.
 
 ---
 
 **Zuletzt aktualisiert:** 2026-02-23  
 **Getestet mit:** Aspose.Page 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

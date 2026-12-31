@@ -68,10 +68,6 @@ url: /ja/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した XPS ドキュメントのマージ
 
 ## はじめに
@@ -197,10 +193,3 @@ A: 現在、Aspose.Page は暗号化された XPS ファイルをサポートし
 - [XPS ドキュメントの作成 – Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET を使用した XPS ドキュメントへのページ追加](/page/net/page-manipulation/add-page-to-xps-document/)
 - [Aspose.Page for .NET を使用した XPS ドキュメントの PDF へのマージ](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

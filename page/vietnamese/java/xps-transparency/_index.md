@@ -63,10 +63,6 @@ url: /vi/java/xps-transparency/
 weight: 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Độ trong suốt - XPS
 
 ## Giới thiệu
@@ -162,9 +158,9 @@ Khám phá sức mạnh của việc đặt mặt nạ độ trong suốt trong 
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-30  
+**Kiểm tra với:** Aspose.Page for Java (latest 2026 release)  
+**Tác giả:** Aspose  
 
 ---
 
@@ -173,9 +169,3 @@ Khám phá sức mạnh của việc đặt mặt nạ độ trong suốt trong 
 - [Đặt mặt nạ độ trong suốt trong Java XPS bằng Aspose.Page](/page/java/xps-transparency/set-opacity-mask/)
 - [Cách thêm hình ảnh vào tài liệu Java XPS – Hướng dẫn đơn giản với Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - Thêm trang vào hướng dẫn XPS](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

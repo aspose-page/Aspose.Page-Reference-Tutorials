@@ -10,10 +10,6 @@ url: /pt/net/image-management/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Imagem EPS – Gerenciamento de Imagens com Aspose.Page .NET
 
 ## Introduction
@@ -86,13 +82,6 @@ A: O tutorial “Convert Image to EPS Format” mostra um fluxo de conversão di
 
 ---
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Image Management Tutorials
 ### [Adicionar Imagem ao Documento PostScript (PS) com Aspose.Page](./add-image-to-postscript-ps-document/)
 Aprenda como melhorar seus documentos PostScript adicionando imagens usando Aspose.Page para .NET. Siga nosso guia passo a passo para uma experiência fluida.
@@ -108,6 +97,6 @@ Aprenda como converter imagens JPEG para o formato EPS usando Aspose.Page para .
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-02-25  
+**Testado com:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose

@@ -11,10 +11,6 @@ url: /it/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare Aspose.Page per aggiungere un'immagine a tasselli a un documento XPS
 
 ## Introduzione
@@ -126,10 +122,3 @@ Ora sai **come usare Aspose** per aggiungere un'immagine a tasselli a un documen
 **Ultimo aggiornamento:** 2026-03-03  
 **Testato con:** Aspose.Page for .NET (ultima release)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

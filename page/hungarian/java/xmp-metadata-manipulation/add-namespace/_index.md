@@ -11,10 +11,6 @@ url: /hu/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá XMP névteret EPS fájlokban az Aspose.Page – Java útmutatóval
 
 Ha módosítanod vagy bővítened kell az EPS fájlok metaadatait, ez a **how to add xmp** útmutató pontosan megmutatja, hogyan adhatunk hozzá XMP névteret Java és Aspose.Page használatával. A útmutató végére egy újrahasználható mintát kapsz az egyedi metaadatok bármely EPS dokumentumba történő beillesztéséhez.
@@ -155,10 +151,3 @@ Igen, a közösséggel a [Aspose.Page fórumon](https://forum.aspose.com/c/page/
 **Legutóbb frissítve:** 2026-03-08  
 **Tesztelve:** Aspose.Page for Java 24.10 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

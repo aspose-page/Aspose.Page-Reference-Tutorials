@@ -9,10 +9,6 @@ url: /th/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ามาสก์ความทึบหลายแบบในเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET
 
 ## การแนะนำ
@@ -122,23 +118,14 @@ A4: ได้, คุณสามารถซ้อนมาสก์ควา�
 ### Q5: Aspose.Page รองรับรูปแบบเอกสารอื่น ๆ หรือไม่?
 A5: Aspose.Page มุ่งเน้นที่เอกสาร XPS เป็นหลัก, แต่ Aspose มีผลิตภัณฑ์หลายประเภทสำหรับจัดการรูปแบบต่าง ๆ.
 
-**คำถามเพิ่มเติม**
-
-**Q: ฉันจะรวมมาสก์สองแบบที่แตกต่างกันบนรูปทรงเดียวกันได้อย่างไร?**  
+### Q6: ฉันจะรวมมาสก์สองแบบที่แตกต่างกันบนรูปทรงเดียวกันได้อย่างไร?
 A: สร้างอ็อบเจ็กต์ `XpsImageBrush` (หรือแปรงไล่สี) สองอัน, กำหนดอันหนึ่งให้กับ `OpacityMask`, จากนั้นห่อรูปทรงด้วย `XpsCanvas` และใช้มาสก์ที่สองกับ canvas เอง.
 
-**Q: API รองรับการเปลี่ยนความทึบแบบเคลื่อนไหวหรือไม่?**  
+### Q7: API รองรับการเปลี่ยนความทึบแบบเคลื่อนไหวหรือไม่?
 A: แม้ XPS เองจะไม่รองรับการเคลื่อนไหว, คุณสามารถสร้างชุดหน้าต่าง XPS ที่มีความทึบของมาสก์แตกต่างกันเพื่อจำลองการเคลื่อนไหวได้.
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-03-26  
+**ทดสอบด้วย:** Aspose.Page for .NET 24.11  
+**ผู้เขียน:** Aspose  

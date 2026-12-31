@@ -60,10 +60,6 @@ url: /sv/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar XPS-dokument med en kaklad bild i Java
 
 ## Introduktion
@@ -175,19 +171,12 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **how to create XPS**
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-05-30  
+**Testad med:** Aspose.Page for Java 24.12 (latest)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 
 - [Hur man lägger till bild i Java XPS-dokument – En enkel guide med Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java – Lägg till sidor i XPS‑handledning](/page/java/xps-page-manipulation/add-page/)
 - [Konvertera XPS till PDF i Java med Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

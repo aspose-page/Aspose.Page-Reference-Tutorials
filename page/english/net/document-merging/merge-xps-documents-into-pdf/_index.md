@@ -39,10 +39,6 @@ schemas:
       Linux, and macOS environments.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert XPS to PDF with Aspose.Page for .NET
 
 ## Introduction
@@ -184,8 +180,6 @@ A: Yes, Aspose.Page for .NET provides extensive features for PDF manipulation. C
 **Q: Does Aspose.Page for .NET support cross‑platform development?**  
 A: Yes, Aspose.Page for .NET is designed to work seamlessly across Windows, Linux, and macOS environments.
 
-## Additional FAQ
-
 **Q: How do I compress PDF images during conversion?**  
 A: Set `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` and optionally adjust `JpegQuality` to balance size and quality.
 
@@ -211,16 +205,7 @@ You now have a complete, production‑ready workflow to **convert XPS to PDF** u
 **Tested With:** Aspose.Page 23.12 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Create XPS Document with Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Modify XPS Document with Aspose.Page for .NET](/page/net/document-creation/modify-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

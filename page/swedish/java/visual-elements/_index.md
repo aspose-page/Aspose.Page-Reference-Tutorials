@@ -10,10 +10,6 @@ url: /sv/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så lägger du till rutnät i Java med Visual Brush
 
 ## Introduktion
@@ -79,13 +75,6 @@ Spara slutligen dokumentet i önskat format (t.ex. PDF). Rutnätet visas som ett
 ### [Lägg till rutnät med Visual Brush i Java](./add-grid/)
 Förbättra Java‑dokumentens visuella uttryck med Aspose.Page! Lär dig att lägga till rutnät med Visual Brush steg‑för‑steg. Höj din applikations attraktionskraft utan ansträngning.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Vanliga frågor
 
 **Q: Kan jag ändra rutnätsfärgen efter att den skapats?**  
@@ -105,6 +94,6 @@ A: Ja. Ställ in penselns opacitet eller linjens streck‑opacitet för att uppn
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-05  
+**Testad med:** Aspose.Page for Java 24.11  
+**Författare:** Aspose

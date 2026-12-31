@@ -9,14 +9,6 @@ url: /ar/java/xmp-metadata-manipulation/add-metadata/
 weight: 11
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة بيانات التعريف في XMP باستخدام Java
 
 ## المقدمة
@@ -167,10 +159,3 @@ psStream.close();
 **آخر تحديث:** 2026-03-08  
 **تم الاختبار مع:** Aspose.Page for Java 24.12 (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

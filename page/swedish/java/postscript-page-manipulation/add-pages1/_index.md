@@ -44,10 +44,6 @@ url: /sv/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till postscript-sida i Java med Aspose.Page‑guide
 
 I den här handledningen lär du dig **hur man lägger till postscript-sida i Java** med Aspose.Page för Java‑API. Oavsett om du behöver generera fakturor, biljetter eller komplexa flersidiga rapporter ger stegen nedan dig full kontroll över sidskapande, anpassade dimensioner och orienteringshantering.
@@ -175,11 +171,3 @@ Aspose.Page för Java gör **add postscript page java** enkelt. Du kan skapa sid
 - [Postscript‑sidhantering](/page/java/postscript-page-manipulation/)
 - [Hur man ställer in A4‑sidstorlek och skapar PostScript i Java med Aspose.Page](/page/java/document-creation/postscript/)
 - [Hur man ritar rektangel i Java PostScript med Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

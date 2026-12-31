@@ -54,10 +54,6 @@ url: /id/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan gradien diagonal dalam Java PostScript menggunakan Aspose.Page Java
 
 ## Pendahuluan
@@ -216,11 +212,3 @@ J: Kunjungi forum komunitas‑run [forum Aspose.Page](https://forum.aspose.com/c
 - [Buat Gradien Radial dalam PostScript dengan Aspose.Page untuk Java](/page/java/postscript-gradient-addition/)
 - [Cara Menambahkan Gradien dalam Java PostScript dengan Linear Gradient Paint](/page/java/postscript-gradient-addition/horizontal/)
 - [Buat Gradien PostScript dalam Java – Tambahkan Gradien Vertikal](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

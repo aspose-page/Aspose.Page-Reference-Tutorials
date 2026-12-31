@@ -72,10 +72,6 @@ url: /hi/java/page-manipulation/clipping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript फ़ाइल जावा बनाना – जावा पेज मैनिपुलेशन में क्लिपिंग
 
 ## परिचय
@@ -177,13 +173,6 @@ PsDocument मेमोरी में एक PostScript फ़ाइल का
 **परीक्षण किया गया:** Aspose.Page for Java 24.11  
 **लेखक:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -231,11 +220,3 @@ document.save();
 - [Aspose.Page के साथ जावा में पोस्टस्क्रिप्ट A4 कैसे बनाएं](/page/java/document-creation/postscript/)
 - [Java पेज क्लिपिंग ट्यूटोरियल – Aspose.Page](/page/java/page-manipulation/)
 - [Aspose.Page Java API का उपयोग करके पोस्टस्क्रिप्ट को PDF में कैसे कनवर्ट करें](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

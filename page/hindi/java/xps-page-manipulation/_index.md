@@ -51,10 +51,6 @@ url: /hi/java/xps-page-manipulation/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पृष्ठ हेरफेर - XPS
 
 ## परिचय
@@ -145,20 +141,12 @@ Aspose.Page for Java एकल Maven आर्टिफैक्ट (`com.aspose
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-30  
+**परीक्षण किया गया:** Aspose.Page for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
 - [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [How to Merge XPS Files in Java with Aspose.Page](/page/java/file-merging/xps-to-xps/)
 - [Convert XPS to PDF in Java using Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

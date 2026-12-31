@@ -90,10 +90,6 @@ url: /el/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία gradient PostScript Java – κάθετη κλίση
 
 ## Εισαγωγή
@@ -236,8 +232,6 @@ A: You can purchase Aspose.Page for Java [Aspose.Page purchase page](https://pur
 **Q: Υπάρχει φόρουμ για συζητήσεις σχετικά με το Aspose.Page;**  
 A: Yes, you can join the community forum [Aspose.Page community forum](https://forum.aspose.com/c/page/39).
 
-## Επιπλέον συχνές ερωτήσεις
-
 **Q: Μπορώ να δημιουργήσω άλλες κατευθύνσεις gradient (οριζόντια, διαγώνια);**  
 A: Absolutely. Adjust the start and end points in `LinearGradientPaint` and modify the rotation angle in the `AffineTransform`.
 
@@ -258,11 +252,3 @@ A: Calculate the rectangle dimensions at runtime and pass those values to both t
 - [Δημιουργία ακτινικού gradient σε PostScript με Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Πώς να μετατρέψετε PostScript σε PDF χρησιμοποιώντας το Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Μάθημα διαφάνειας Aspose.Page – Προσθήκη διαφάνειας σε Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

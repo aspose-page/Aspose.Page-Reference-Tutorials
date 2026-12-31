@@ -9,10 +9,6 @@ url: /ja/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET 用 Secure Aspose.Page ライセンス
 
 ## Introduction
@@ -126,17 +122,10 @@ A: はい、テンポラリライセンスは有効期間が限定されてお�
 **Q: Can I transfer my license to another machine?**  
 A: はい、必要に応じて別のマシンへライセンスを転送できます。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-02-23  
+**テスト環境:** Aspose.Page 24.11 for .NET  
+**作者:** Aspose  
 
 ---

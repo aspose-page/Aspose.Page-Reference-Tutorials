@@ -39,7 +39,6 @@ schemas:
       the values you need. Below are the most common fields.
   - name: Save EPS File with New XMP Metadata
     text: csharp // ExStart:11 document.Save("output_with_metadata.eps"); // ExEnd:11
-      CODE_BLOCK_PLACEHOLDER_20_END
   type: HowTo
 - questions:
   - answer: Yes, wrap the code in a `foreach (var file in Directory.GetFiles(folder,
@@ -69,10 +68,6 @@ title: Cara Menambahkan Metadata ke Dokumen EPS dengan Aspose.Page
 url: /id/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Menambahkan Metadata ke Dokumen EPS dengan Aspose.Page untuk .NET
 
@@ -133,7 +128,6 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 ```
-```
 
 PsDocument mewakili dokumen EPS dan menyediakan akses ke konten serta metadata-nya.
 
@@ -145,7 +139,6 @@ System.IO.FileStream psStream = new System.IO.FileStream(dataDir + "add_input.ep
 PsDocument document = new PsDocument(psStream);
 // ExEnd:3
 ```
-```
 
 ### Langkah 2: Dapatkan Metadata XMP
 
@@ -156,7 +149,6 @@ PsDocument document = new PsDocument(psStream);
 // ExStart:4
 XmpMetadata xmp = document.GetXmpMetadata();
 // ExEnd:4
-```
 ```
 
 ### Langkah 3: Periksa dan Atur Nilai Metadata
@@ -172,7 +164,6 @@ if (xmp.Contains("xmp:CreatorTool"))
     Console.WriteLine("CreatorTool: " + xmp["xmp:CreatorTool"].ToStringValue());
 // ExEnd:5
 ```
-```
 
 #### Dapatkan Nilai CreateDate
 
@@ -182,7 +173,6 @@ if (xmp.Contains("xmp:CreatorTool"))
 if (xmp.Contains("xmp:CreateDate"))
     Console.WriteLine("CreateDate: " + xmp["xmp:CreateDate"].ToStringValue());
 // ExEnd:6
-```
 ```
 
 #### Dapatkan Nilai Format
@@ -194,7 +184,6 @@ if (xmp.Contains("dc:format"))
     Console.WriteLine("Format: " + xmp["dc:format"].ToStringValue());
 // ExEnd:7
 ```
-```
 
 #### Dapatkan Nilai Title
 
@@ -204,7 +193,6 @@ if (xmp.Contains("dc:format"))
 if (xmp.Contains("dc:title"))
     Console.WriteLine("Title: " + xmp["dc:title"].ToArray()[0].ToStringValue());
 // ExEnd:8
-```
 ```
 
 #### Dapatkan Nilai Creator
@@ -216,7 +204,6 @@ if (xmp.Contains("dc:creator"))
     Console.WriteLine("Creator: " + xmp["dc:creator"].ToArray()[0].ToStringValue());
 // ExEnd:9
 ```
-```
 
 #### Dapatkan Nilai MetadataDate
 
@@ -226,7 +213,6 @@ if (xmp.Contains("dc:creator"))
 if (xmp.Contains("xmp:MetadataDate"))
     Console.WriteLine("MetadataDate: " + xmp["xmp:MetadataDate"].ToStringValue());
 // ExEnd:10
-```
 ```
 
 ### Langkah 4: Simpan File EPS dengan Metadata XMP Baru
@@ -238,11 +224,13 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
     document.Save(outPsStream);
 }
 // ExEnd:11
+```
+
 ```csharp
 // ExStart:11
 document.Save("output_with_metadata.eps");
 // ExEnd:11
-CODE_BLOCK_PLACEHOLDER_20_END
+```
 
 ## Masalah Umum dan Solusi
 
@@ -284,11 +272,3 @@ Dengan mengikuti langkah-langkah di atas, Anda kini tahu **cara menambahkan meta
 - [Extract Metadata from EPS Document with Aspose.Page for .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Add Simple Properties with Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Add Namespace with Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

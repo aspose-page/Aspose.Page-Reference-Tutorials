@@ -41,10 +41,6 @@ url: /hu/java/xps-text-manipulation/
 weight: 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS oktató – Szövegkezelés
 
 Készen állsz arra, hogy felszabadítsd Java XPS dokumentumaid teljes potenciálját az **aspose page xps tutorial** segítségével? Ez az útmutató végigvezet mindenen, amit tudnod kell a szöveg hozzáadásához, formázásához és kezeléséhez XPS fájlokban az Aspose.Page for Java használatával. A végére gyorsan és magabiztosan tudod majd fejleszteni a dokumentumaidat.
@@ -123,15 +119,8 @@ A: Nézd meg a fenti „Haladó technikák felfedezése” és „Teljesítmény
 **Tesztelve a következővel:** Aspose.Page for Java 24.10  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Aspose.Page Kép hozzáadása XPS – Képkezelési tutorial](/page/java/xps-image-manipulation/)
 - [Aspose.Page Java – Oldalak hozzáadása XPS tutorial](/page/java/xps-page-manipulation/add-page/)
 - [XPS konvertálása PDF-re Java-ban az Aspose.Page Java használatával](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

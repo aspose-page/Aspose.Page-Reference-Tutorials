@@ -13,10 +13,6 @@ url: /ko/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그리드 비주얼 브러시(.NET)를 사용하여 투명 사각형 추가
 
 ## 소개
@@ -172,13 +168,6 @@ A: 포괄적인 문서는 [여기](https://reference.aspose.com/page/net/)에서
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-04-03  
+**테스트 환경:** Aspose.Page 24.12 for .NET  
+**작성자:** Aspose  

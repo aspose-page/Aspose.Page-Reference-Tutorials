@@ -13,10 +13,6 @@ url: /ko/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page를 사용한 방사형 그라디언트 타원 추가
 
 ## 소개
@@ -153,10 +149,3 @@ A: 예, 다른 개발자와 교류하고 도움을 받으려면 [Aspose.Page com
 **마지막 업데이트:** 2026-04-24  
 **테스트 환경:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

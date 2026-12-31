@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/print-ticket-management/print-ticket-management/aspose.page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meglévő nyomtatási jegy szerkesztése az Aspose.Page segítségével .NET-hez
 
 ## Bevezetés
@@ -123,9 +119,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan szerkesztheti a meglévő nyomtatási
 ### 5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Page for .NET számára?
 
  A5: Látogassa meg[ez a link](https://purchase.aspose.com/temporary-license/) ideiglenes engedély megszerzéséhez.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

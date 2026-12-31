@@ -53,10 +53,6 @@ url: /de/java/postscript-text-manipulation/add-text-unicode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Unicode-Text in Java PostScript mit Aspose.Page hinzufügt
 
 ## Einleitung
@@ -153,19 +149,12 @@ Sie haben nun gelernt, **wie man Unicode**‑Text zu einem Java‑PostScript‑ 
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-05-20  
+**Getestet mit:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 
 - [Wie man Text in PostScript mit Aspose.Page für Java hinzufügt](/page/java/postscript-text-manipulation/)
 - [Textfarbe in Java mit Aspose.Page festlegen – Leitfaden zur Textmanipulation](/page/java/postscript-text-manipulation/add-text/)
 - [Seiten zu PostScript Java hinzufügen – Ein nahtloser Leitfaden mit Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

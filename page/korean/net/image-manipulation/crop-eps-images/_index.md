@@ -9,10 +9,6 @@ url: /ko/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용한 EPS 이미지 자르기 방법
 
 ## Introduction
@@ -149,13 +145,6 @@ A5: Refer to the documentation [here](https://reference.aspose.com/page/net/).
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-03-16  
+**테스트 환경:** Aspose.Page 24.11 for .NET  
+**작성자:** Aspose  

@@ -38,10 +38,6 @@ url: /hu/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS dokumentum létrehozása – Kereszt-dokumentum szerkesztés
 
 ## Bevezetés
@@ -82,7 +78,7 @@ Ebben az útmutatóban felfedezzük az Aspose.Page for .NET hihetetlen képessé
 Szabadítsd fel a dokumentumfeldolgozás valódi potenciálját .NET-ben ezzel az útmutatóval. Végigvezetünk a képpel kitöltött glifek hozzáadásának és külföldi képek beillesztésének folyamatán az Aspose.Page for .NET használatával. Emeld dokumentumaid vizuális megjelenését és egyszerűsítsd a munkafolyamatot. [Read More](./add-image-filled-glyph-and-foreign-image/)
 
 ## Oldalak kezelése az Aspose.Page for .NET segítségével
-A hatékony oldalkezelés .NET-ben könnyedén megvalósítható az Aspose.Page segítségével. Merülj el lépésről‑lépésre útmutatónkban, amely az XPS dokumentumok oldalainak kezelésének minden részletét bemutatja. Akár tartalmat szervezel, oldalakat átrendezel, vagy az elrendezést optimalizálod, ez az útmutató a szükséges ismereteket nyújtja a zökkenőmentes eredményekhez. [Read More](./manage‑pages/)
+A hatékony oldalkezelés .NET-ben könnyedén megvalósítható az Aspose.Page segítségével. Merülj el lépésről‑lépésre útmutatónkban, amely az XPS dokumentumok oldalainak kezelésének minden részletét bemutatja. Akár tartalmat szervezel, oldalakat átrendezel, vagy az elrendezést optimalizálod, ez az útmutató a szükséges ismereteket nyújtja a zökkenőmentes eredményekhez. [Read More](./manipulate-pages/)
 
 ## Kereszt‑dokumentum szerkesztési útmutatók
 ### [Glif klón hozzáadása és szín módosítása az Aspose.Page for .NET segítségével](./add-glyph-clone-and-change-color/)
@@ -121,11 +117,3 @@ A: Igen – iterálj egy mappán, tölts be minden `Document`-et, alkalmazd a k�
 - [Glif klón hozzáadása és szín módosítása az Aspose.Page for .NET segítségével](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Képpel kitöltött glif és külföldi kép hozzáadása az Aspose.Page .NET segítségével](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [XPS dokumentum módosítása az Aspose.Page for .NET segítségével](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

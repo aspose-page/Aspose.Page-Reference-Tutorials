@@ -10,11 +10,6 @@ url: /tr/net/gradient-fills/add-vertical-gradient-to-postscript-ps/
 weight: 14
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# Linear Gradient Brush – Aspose.Page ile PostScript (PS) Dosyasına Dikey Degrade Ekle
 
 ## Giriş
@@ -182,10 +177,3 @@ C: Elbette! Diğer geliştiricilerle bağlantı kurmak ve yardım almak için [A
 **Son Güncelleme:** 2026-02-25  
 **Test Edilen Sürüm:** Aspose.Page 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

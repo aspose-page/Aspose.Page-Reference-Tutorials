@@ -53,10 +53,6 @@ url: /cs/java/file-merging/xps-to-xps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sloučit XPS soubory v Javě pomocí knihovny Aspose.Page
 
 V tomto tutoriálu se naučíte **jak sloučit XPS** soubory pomocí API Aspose.Page pro Javu. Ať už potřebujete spojit několik zpráv, prezentací nebo archivovaných dokumentů do jednoho XPS balíčku, níže uvedené kroky vás provedou čistou, připravenou implementací pro produkci, která funguje na jakékoli platformě.
@@ -174,10 +170,3 @@ Nyní máte kompletní, připravenou metodu **jak sloučit XPS** pomocí Aspose.
 - [Aspose.Page Java – Přidání stránek do XPS tutoriál](/page/java/xps-page-manipulation/add-page/)
 - [Aspose Page průvodce konverzí XPS](/page/java/xps-conversion/)
 - [převod xps na pdf – Sloučení souborů v Javě](/page/java/file-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

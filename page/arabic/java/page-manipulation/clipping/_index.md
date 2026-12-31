@@ -72,10 +72,6 @@ url: /ar/java/page-manipulation/clipping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PostScript في Java – القص في معالجة صفحات Java
 
 ## المقدمة
@@ -183,13 +179,6 @@ weight: 10
 **تم الاختبار مع:** Aspose.Page for Java 24.11  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -237,11 +226,3 @@ document.save();
 - [كيفية إنشاء postscript a4 java باستخدام Aspose.Page](/page/java/document-creation/postscript/)
 - [دروس قص صفحات Java – Aspose.Page](/page/java/page-manipulation/)
 - [كيفية تحويل PostScript إلى PDF باستخدام Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

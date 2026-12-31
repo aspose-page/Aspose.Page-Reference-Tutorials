@@ -8,10 +8,6 @@ url: /java/xps-image-manipulation/
 date: 2026-03-16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Add Image XPS – Image Manipulation Tutorial
 
 ## Introduction
@@ -63,28 +59,28 @@ doc.save("output_with_image.xps");
 ```
 
 ## Adding images to java XPS documents
-### [Add image in Java XPS]({{< relref "add-image/_index.md" >}})
+### [Add image in Java XPS](add-image/)
 
 Are your XPS documents missing that visual appeal? Fret not! With Aspose.Page for Java, you can effortlessly add images, breathing life into your documents. No more mundane texts—our step‑by‑step guide empowers you to infuse vibrancy with every click. Elevate your document game and captivate your audience.
 
 Picture this: a few lines of code, and your XPS document transforms into a visual masterpiece. Our tutorial walks you through the process, ensuring you grasp every nuance. From the basics to advanced techniques, we’ve got you covered. Add images like a pro and witness the magic unfold.
 
-Ready to turn your XPS documents into a canvas of creativity? [Explore the add‑image tutorial]({{< relref "add-image/_index.md" >}})!
+Ready to turn your XPS documents into a canvas of creativity? [Explore the add‑image tutorial](add-image/)!
 
 ### Exploring tiled images in java XPS documents
-[Add Tiled Image in Java XPS]({{< relref "add-tiled-image/_index.md" >}})
+[Add Tiled Image in Java XPS](add-tiled-image/)
 
 Take your Java XPS document manipulation skills up a notch with tiled images. Aspose.Page empowers you to seamlessly integrate tiled images, providing a rich and immersive experience. Say goodbye to monotonous layouts—embrace the dynamic world of tiled images effortlessly.
 
 Our step‑by‑step guide is designed with simplicity in mind. Whether you’re a seasoned developer or just starting, our tutorial ensures you grasp the concept with ease. Uncover the secrets of adding tiled images to your Java XPS documents, creating a visual narrative that captivates your audience.
 
-Imagine the possibilities: intricate patterns, detailed designs, and a document that tells a story. Ready to transform your XPS documents into a visual journey? [Dive into the tiled‑image tutorial]({{< relref "add-tiled-image/_index.md" >}}) and unleash your creativity!
+Imagine the possibilities: intricate patterns, detailed designs, and a document that tells a story. Ready to transform your XPS documents into a visual journey? [Dive into the tiled‑image tutorial](add-tiled-image/) and unleash your creativity!
 
 ## Image manipulation - XPS tutorials
-### [Add image in Java XPS]({{< relref "add-image/_index.md" >}})
+### [Add image in Java XPS](add-image/)
 Learn how to effortlessly add images to XPS documents in Java using Aspose.Page. Elevate your document processing with this step‑by‑step guide.
 
-### [Add tiled image in Java XPS]({{< relref "add-tiled-image/_index.md" >}})
+### [Add tiled image in Java XPS](add-tiled-image/)
 Explore seamless Java XPS document manipulation with Aspose.Page. Learn to add tiled images effortlessly using this step‑by‑step guide.
 
 ## Common pitfalls & tips
@@ -122,10 +118,3 @@ A: Absolutely. Call `addImage` repeatedly with different rectangles or transform
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

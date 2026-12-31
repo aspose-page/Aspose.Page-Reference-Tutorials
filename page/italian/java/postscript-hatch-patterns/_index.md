@@ -76,10 +76,6 @@ url: /it/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Motivi a trama - PostScript
 
 ## Introduzione
@@ -165,11 +161,3 @@ R: Puoi renderizzare il documento in PDF o in un formato immagine prima; l'aspet
 - [Genera file PostScript in Java – Creazione di documenti Java con Aspose.Page](/page/java/document-creation/)
 - [Come aggiungere un motivo a trama in Java PostScript con Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Crea motivo di texture in PostScript con Aspose.Page per Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

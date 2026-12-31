@@ -9,10 +9,6 @@ url: /ru/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание диагонального градиентного XPS с помощью Aspose.Page для .NET
 
 ## Введение
@@ -133,13 +129,6 @@ A: Да — указывайте альфа‑значение при созда
 ## Заключение
 
 Aspose.Page для .NET упрощает процесс улучшения XPS‑документов с помощью диагональных градиентов. Это руководство провело вас от настройки требований до сохранения окончательного файла. Продолжайте экспериментировать с различными формами и цветовыми палитрами, чтобы ваши XPS‑отчёты, брошюры или счета действительно выделялись.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

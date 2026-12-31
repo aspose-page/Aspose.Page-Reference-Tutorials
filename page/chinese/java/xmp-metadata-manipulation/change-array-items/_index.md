@@ -58,10 +58,6 @@ url: /zh/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp 教程：使用 Java 更改 XMP 中的数组项
 
 ## 介绍
@@ -169,8 +165,6 @@ A: 不会。XMP 元数据与图形内容分开存储，不会改变 EPS 的渲�
 **测试环境：** Aspose.Page for Java 24.11 (latest at time of writing)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -185,8 +179,3 @@ try {
 - [使用 Java 向 XMP 元数据添加数组项](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp 教程 – 使用 Java 更改 XMP 中的命名值](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [如何使用 Java 读取 XMP 元数据 – Aspose.Page 指南](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /cs/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradientové výplně
 
 ## Úvod
@@ -78,13 +74,6 @@ Naučte se, jak přidat vizuálně atraktivní vertikální gradienty do PostScr
 ### [Přidání vertikálního gradientu do XPS pomocí Aspose.Page pro .NET](./add-vertical-gradient-to-xps/)
 Naučte se, jak vylepšit XPS dokumenty vertikálními gradienty pomocí Aspose.Page pro .NET. Postupujte podle našeho krok‑za‑krokem průvodce pro plynulou integraci.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Často kladené otázky
 
 **Q: Mohu tyto techniky gradientu použít v komerční aplikaci?**  
@@ -104,7 +93,7 @@ A: Oficiální dokumentace API Aspose.Page pro .NET je dostupná na webu Aspose.
 
 ---
 
-**Last Updated:** 2026-02-23  
+**Poslední aktualizace:** 2026-02-23  
 **Testováno s:** Aspose.Page for .NET latest release  
 **Autor:** Aspose  
 

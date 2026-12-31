@@ -40,10 +40,6 @@ url: /ar/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة تدرج لوني: تدرج قطري في Java XPS
 
 ## مقدمة
@@ -159,20 +155,12 @@ A: فقط بشكل طفيف؛ تعريفات التدرج هي إدخالات XM
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-05-25  
+**تم الاختبار مع:** Aspose.Page for Java 24.11  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [إضافة تدرج XPS في Aspose Page](/page/java/xps-gradient-addition/)
 - [إضافة نص XPS في Java - دليل Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [كيفية إضافة صورة إلى مستندات Java XPS – دليل بسيط مع Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

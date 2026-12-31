@@ -40,10 +40,6 @@ url: /fr/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un dégradé : dégradé diagonal dans Java XPS
 
 ## Introduction
@@ -168,11 +164,3 @@ A : Seulement marginalement ; les définitions de dégradé sont des entrée
 - [Ajout de dégradé XPS Aspose Page](/page/java/xps-gradient-addition/)
 - [Ajout de texte XPS Java - Tutoriel Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Comment ajouter une image aux documents Java XPS – Guide simple avec Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

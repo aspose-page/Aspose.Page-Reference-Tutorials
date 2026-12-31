@@ -9,10 +9,6 @@ url: /ja/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ビジュアルブラシ ドキュメントの作成
 
 ## はじめに
@@ -83,13 +79,6 @@ Aspose.Page を使用して .NET の文書処理のダイナミックな世界�
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-29  
+**テスト環境:** Aspose.Page 24.11 for .NET  
+**作者:** Aspose  

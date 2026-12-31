@@ -56,10 +56,6 @@ url: /ar/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء برنامج تعليمي لقص صفحات جافا باستخدام Aspose.Page
 
 ## مقدمة
@@ -161,10 +157,3 @@ weight: 20
 - [كيفية تحجيم المستطيل باستخدام Aspose.Page لجافا](/page/java/page-manipulation/transformations/)
 - [كيفية تحويل PostScript إلى PDF باستخدام Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [دروس Aspose.Page جافا – تعيين حجم صفحة مخصص أثناء إضافة صفحات في PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

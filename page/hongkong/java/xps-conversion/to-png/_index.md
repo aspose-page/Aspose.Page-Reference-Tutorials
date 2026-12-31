@@ -63,10 +63,6 @@ url: /zh-hant/java/xps-conversion/to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 XPS 轉換為 PNG
 
 ## 介紹
@@ -186,11 +182,3 @@ for (int i = 0; i < device.getResult().length; i++) {
 - [在 Java 中使用 Aspose.Page Java 將 XPS 轉換為 PDF](/page/java/file-merging/xps-to-pdf/)
 - [在 Java 中使用 Aspose.Page Java 將 XSP 轉換為 TIFF](/page/java/xps-conversion/to-tiff/)
 - [如何在 Java 中使用 Aspose.Page 合併 XPS 檔案](/page/java/file-merging/xps-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

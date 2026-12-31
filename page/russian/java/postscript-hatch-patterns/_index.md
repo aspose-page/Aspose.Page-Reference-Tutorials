@@ -76,10 +76,6 @@ url: /ru/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шаблоны штриховки - postscript
 
 ## Введение
@@ -160,19 +156,12 @@ A: Вы можете сначала отрендерить документ в P
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-23  
+**Тестировано с:** Aspose.Page for Java 24.11  
+**Автор:** Aspose
 
 ## Связанные учебники
 
 - [Создание файлов PostScript в Java – Создание Java‑документов с Aspose.Page](/page/java/document-creation/)
 - [Как добавить шаблон штриховки в Java PostScript с Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Создание текстурного шаблона в PostScript с Aspose.Page for Java](/page/java/postscript-texture-patterns/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /ko/java/postscript-gradient-addition/radial2/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript에서 방사형 채우기로 그라디언트 만들기
 
 ## 소개
@@ -204,20 +200,12 @@ A: [Aspose.Page forum](https://forum.aspose.com/c/page/39)에서 토론에 참�
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-09  
+**테스트 환경:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Java에서 PostScript 그라디언트 만들기 – 수직 그라디언트 추가](/page/java/postscript-gradient-addition/vertical/)
 - [Aspose.Page for Java를 사용한 PostScript 텍스처 패턴 만들기](/page/java/postscript-texture-patterns/)
 - [Aspose.Page 투명도 튜토리얼 – Java PostScript에 투명도 추가](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /el/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε το PostScript σε PDF με το Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -221,8 +217,3 @@ weight: 10
 - [Συγχώνευση Εγγράφων PostScript σε PDF με το Aspose.Page για .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Προσθήκη Ορθογωνίου στο PostScript (PS) με το Aspose.Page για .NET](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Προσθήκη Οριζόντιας Διαβάθμισης στο PostScript (PS) με το Aspose.Page](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

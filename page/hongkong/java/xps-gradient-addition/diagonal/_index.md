@@ -39,10 +39,6 @@ url: /zh-hant/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java XPS 中加入漸層：對角漸層
 
 ## 介紹
@@ -167,11 +163,3 @@ A: 只會略微增加；漸層定義在 XPS 套件中是輕量的 XML 條目。
 - [Aspose Page XPS Gradient Addition](/page/java/xps-gradient-addition/)
 - [Java XPS Text Addition - Aspose.Page Tutorial](/page/java/xps-text-manipulation/add-text/)
 - [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /ar/java/postscript-page-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PostScript إلى PDF – إضافة صفحات باستخدام Aspose.Page
 
 ## مقدمة
@@ -149,10 +145,3 @@ A: استخدم `Document.append()` لدمج المستندات المصدرية
 **آخر تحديث:** 2026-08-23  
 **تم الاختبار مع:** Aspose.Page for Java 24.12  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

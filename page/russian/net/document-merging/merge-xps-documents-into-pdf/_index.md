@@ -41,10 +41,6 @@ url: /ru/net/document-merging/merge-xps-documents-into-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование XPS в PDF с помощью Aspose.Page для .NET
 
 ## Введение
@@ -210,13 +206,7 @@ A: Откройте полученный PDF в просмотрщике, спо
 **Тестировано с:** Aspose.Page 23.12 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать XPS‑документ с помощью Aspose.Page для .NET](/page/net/document-creation/create-xps-document/)
 - [Изменить XPS‑документ с помощью Aspose.Page для .NET](/page/net/document-creation/modify-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

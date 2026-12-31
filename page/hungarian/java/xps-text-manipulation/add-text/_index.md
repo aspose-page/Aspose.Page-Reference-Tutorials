@@ -14,10 +14,6 @@ url: /hu/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá XPS szöveget Java‑ban – Aspose.Page útmutató
 
 ## Bevezetés
@@ -117,13 +113,13 @@ Igen, elérhető ingyenes próba [here](https://releases.aspose.com/).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Page‑hez?
 Ideiglenes licencet szerezhet [here](https://purchase.aspose.com/temporary-license/).
 
-**Q: Beágyazhatok képeket a szöveggel együtt?**  
+### Beágyazhatok képeket a szöveggel együtt?
 **A:** Igen – használja a `XpsImage` objektumokat a glifek mellett, hogy gazdag elrendezéseket hozzon létre.
 
-**Q: Támogatja az Aspose.Page a Unicode karaktereket?**  
+### Támogatja az Aspose.Page a Unicode karaktereket?
 **A:** Teljes mértékben támogatja a Unicode‑ot, lehetővé téve a szöveg hozzáadását bármely nyelven.
 
-**Q: Melyik Aspose.Page verziót használták a teszteléshez?**  
+### Melyik Aspose.Page verziót használták a teszteléshez?
 **A:** A kódot az Aspose.Page 23.12 for Java verzióval tesztelték.
 
 ---
@@ -131,10 +127,3 @@ Ideiglenes licencet szerezhet [here](https://purchase.aspose.com/temporary-licen
 **Utoljára frissítve:** 2026-04-24  
 **Tesztelve:** Aspose.Page 23.12 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

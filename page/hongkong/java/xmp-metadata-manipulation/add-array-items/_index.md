@@ -8,10 +8,6 @@ url: /zh-hant/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 XMP Metadata 中新增陣列項目
 
 ## 介紹
@@ -129,10 +125,3 @@ try {
 **最後更新：** 2026-03-05  
 **測試環境：** Aspose.Page for Java（最新 2026 版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

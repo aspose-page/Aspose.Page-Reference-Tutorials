@@ -8,10 +8,6 @@ url: /net/gradient-fills/add-horizontal-gradient-to-xps/
 date: 2026-02-25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create XPS Gradient – Add Horizontal Gradient to XPS with Aspose.Page for .NET
 
 ## Introduction
@@ -136,30 +132,25 @@ A4: Yes, you can get a free trial from the [Aspose free trial download page](htt
 
 A5: You can obtain a temporary license from the [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## Frequently asked questions
+### Q6: Can I use this gradient technique with XPS documents that already contain images?
 
-**Q: Can I use this gradient technique with XPS documents that already contain images?**  
-A: Absolutely. The gradient is applied to a path layer, so existing images remain untouched.
+A6: Absolutely. The gradient is applied to a path layer, so existing images remain untouched.
 
-**Q: Is it possible to create a vertical gradient instead?**  
-A: Yes. Change the `LinearGradientBrush` start and end points to have different Y‑coordinates while keeping X constant.
+### Q7: Is it possible to create a vertical gradient instead?
 
-**Q: Does Aspose.Page support .NET Core?**  
-A: The library is fully compatible with .NET Core, .NET 5, and later versions.
+A7: Yes. Change the `LinearGradientBrush` start and end points to have different Y‑coordinates while keeping X constant.
 
-**Q: How can I reuse the same gradient across multiple pages?**  
-A: Create the `XpsLinearGradientBrush` once, store it in a variable, and assign it to paths on each page.
+### Q8: Does Aspose.Page support .NET Core?
+
+A8: The library is fully compatible with .NET Core, .NET 5, and later versions.
+
+### Q9: How can I reuse the same gradient across multiple pages?
+
+A9: Create the `XpsLinearGradientBrush` once, store it in a variable, and assign it to paths on each page.
 
 ## Conclusion
 
 Enhancing your XPS documents with gradients not only improves visual appeal but also delivers a more engaging user experience. With Aspose.Page for .NET, you can **create XPS gradient** fills quickly and reliably, giving your reports, brochures, or e‑books a professional polish.
-
-
-
-
-
-
-
 
 ---
 
@@ -168,10 +159,3 @@ Enhancing your XPS documents with gradients not only improves visual appeal but 
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

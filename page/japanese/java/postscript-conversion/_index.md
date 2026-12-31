@@ -49,10 +49,6 @@ url: /ja/java/postscript-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 変換 - PostScript
 
 ## はじめに
@@ -67,13 +63,13 @@ weight: 21
 - **複数のファイルを一度に処理できますか？** はい。フォルダーをループし、各ドキュメントに同じ変換呼び出しを適用できます。
 
 ### 便利なチュートリアル
-### [JavaでPostScriptを画像に変換]({{< relref "to-image/_index.md" >}})
+### [JavaでPostScriptを画像に変換](to-image/)
 Aspose.Page の `Document` と `ImageSaveOptions` クラスを使用して、PostScript ページを PNG または JPEG 画像としてレンダリングする方法を学びます。
 
-### [JavaでPostScriptをPDFに変換]({{< relref "to-pdf/_index.md" >}})
+### [JavaでPostScriptをPDFに変換](to-pdf/)
 ベクターグラフィックとフォントを保持しながら、PostScript ドキュメント全体を PDF にエクスポートする手順をステップバイステップで説明します。
 
-### [Javaで画像をEPSとして保存]({{< relref "save-image-as-eps/_index.md" >}})
+### [Javaで画像をEPSとして保存](save-image-as-eps/)
 レンダリングされた画像やページを高解像度印刷向けのスケーラブルな EPS ファイルに変換するガイドです。
 
 ## asp page conversion java とは？
@@ -132,13 +128,13 @@ Aspose.Page はテキスト、ベクタグラフィック、埋め込みフォ�
 **A:** `PdfSaveOptions` で圧縮を有効にし、解像度が不要な場合は画像をダウンサンプリングします。
 
 ## 変換 - postScript チュートリアル
-### [JavaでPostScriptを画像に変換]({{< relref "to-image/_index.md" >}})
+### [JavaでPostScriptを画像に変換](to-image/)
 Aspose.Page を使用した Java での PostScript 画像変換に関する包括的なチュートリアルをご紹介します。ステップバイステップのガイド、FAQ、必須前提条件が含まれています。
 
-### [JavaでPostScriptをPDFに変換]({{< relref "to-pdf/_index.md" >}})
+### [JavaでPostScriptをPDFに変換](to-pdf/)
 Aspose.Page を使用して Java で PostScript を PDF に簡単に変換できます。シームレスな統合のためのステップバイステップガイドに従ってください。今すぐ Aspose.Page をダウンロード！
 
-### [Javaで画像をEPSとして保存]({{< relref "save-image-as-eps/_index.md" >}})
+### [Javaで画像をEPSとして保存](save-image-as-eps/)
 Aspose.Page for Java の力を活かし、画像を EPS として簡単に保存する方法をご紹介します。この多用途な Java ライブラリでグラフィックと印刷機能を向上させましょう。
 
 結論として、Aspose.Page for Java の PostScript 変換チュートリアルは、開発者がドキュメント処理スキルを新たなレベルへ引き上げることを可能にします。これらのガイドに取り組み、シームレスな統合、FAQ、必須前提条件を確認して、Aspose.Page が Java プログラミングの世界でゲームチェンジャーとなる理由を体感してください。今すぐ能力を向上させましょう！
@@ -146,11 +142,6 @@ Aspose.Page for Java の力を活かし、画像を EPS として簡単に保存
 **最終更新日:** 2026-10-20  
 **テスト環境:** Aspose.Page for Java 24.11  
 **作者:** Aspose  
-
-
-
-
-
 
 ```java
 import com.aspose.page.Document;
@@ -181,11 +172,3 @@ public class ConvertPsToImage {
 - [Aspose.Page Java API を使用して PostScript を PDF に変換する方法](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java API で PS を PNG に変換](/page/java/postscript-conversion/to-image/)
 - [Aspose.Page を使用して Java で A4 ページサイズを設定し PostScript を作成する方法](/page/java/document-creation/postscript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

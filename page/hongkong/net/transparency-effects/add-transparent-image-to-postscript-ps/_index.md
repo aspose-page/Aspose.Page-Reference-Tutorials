@@ -8,10 +8,6 @@ url: /zh-hant/net/transparency-effects/add-transparent-image-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用透明圖像建立 PostScript 文件 .NET（Aspose.Page）
 
 ## 簡介
@@ -176,10 +172,3 @@ A: 沒有。您可以指定任意 alpha 值，範圍從 `0`（完全透明）到
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

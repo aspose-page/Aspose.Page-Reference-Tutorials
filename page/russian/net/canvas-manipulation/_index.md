@@ -44,10 +44,6 @@ url: /ru/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрезать PS и преобразовать XPS – Манипуляция канвасом
 
 ## Введение
@@ -141,19 +137,12 @@ A: For large PS/XPS files, process pages individually and release resources afte
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-06-25  
+**Тестировано с:** Aspose.Page for .NET 24.11  
+**Автор:** Aspose
 
 ## Related Tutorials
 
 - [How to Clip XPS with Aspose.Page for .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Save PostScript file with Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [How to Transform XPS with Aspose.Page for .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

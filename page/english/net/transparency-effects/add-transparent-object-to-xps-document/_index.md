@@ -8,10 +8,6 @@ url: /net/transparency-effects/add-transparent-object-to-xps-document/
 date: 2026-03-29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export XPS to PDF – Add Transparent Object with Aspose.Page
 
 ## Introduction
@@ -180,8 +176,3 @@ A7: Yes, you can loop through a collection of XPS files and call `doc.Save(...".
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

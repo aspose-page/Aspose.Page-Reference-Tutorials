@@ -32,10 +32,6 @@ url: /fr/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment découper XPS avec Aspose.Page pour .NET
 
 ## Introduction
@@ -246,42 +242,43 @@ rect.StrokeThickness = 2;
 
 ## Questions fréquemment posées
 
-### Q1 : Puis‑je utiliser Aspose.Page pour .NET avec d’autres formats de documents ?
+### Q1: Puis‑je utiliser Aspose.Page pour .NET avec d’autres formats de documents ?
 
-R1 : Aspose.Page pour .NET se concentre principalement sur les documents XPS, mais Aspose propose d’autres bibliothèques pour divers formats de documents.
+R1: Aspose.Page pour .NET se concentre principalement sur les documents XPS, mais Aspose propose d’autres bibliothèques pour divers formats de documents.
 
-### Q2 : Aspose.Page pour .NET convient‑il aux débutants ?
+### Q2: Aspose.Page pour .NET convient‑il aux débutants ?
 
-R2 : Oui, Aspose.Page pour .NET est conçu pour être convivial, et les débutants peuvent rapidement comprendre ses fonctionnalités grâce à une documentation appropriée.
+R2: Oui, Aspose.Page pour .NET est conçu pour être convivial, et les débutants peuvent rapidement comprendre ses fonctionnalités grâce à une documentation appropriée.
 
-### Q3 : Où puis‑je trouver plus d’exemples et de ressources ?
+### Q3: Où puis‑je trouver plus d’exemples et de ressources ?
 
-R3 : Consultez la [documentation](https://reference.aspose.com/page/net/) et le [forum Aspose.Page](https://forum.aspose.com/c/page/39) pour de nombreuses ressources et exemples.
+R3: Consultez la [documentation](https://reference.aspose.com/page/net/) et le [forum Aspose.Page](https://forum.aspose.com/c/page/39) pour de nombreuses ressources et exemples.
 
-### Q4 : Comment obtenir une licence temporaire pour Aspose.Page pour .NET ?
+### Q4: Comment obtenir une licence temporaire pour Aspose.Page pour .NET ?
 
-R4 : Vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
+R4: Vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
-### Q5 : Existe‑t‑il un essai gratuit disponible pour Aspose.Page pour .NET ?
+### Q5: Existe‑t‑il un essai gratuit disponible pour Aspose.Page pour .NET ?
 
-R5 : Oui, vous pouvez explorer l’essai gratuit [ici](https://releases.aspose.com/).
+R5: Oui, vous pouvez explorer l’essai gratuit [ici](https://releases.aspose.com/).
 
-## Questions fréquentes supplémentaires
+### Q6: Puis‑je combiner plusieurs géométries de découpe sur un même canevas ?
 
-**Q : Puis‑je combiner plusieurs géométries de découpe sur un même canevas ?**  
-R : Oui, vous pouvez affecter une `PathGeometry` complexe contenant plusieurs sous‑chemins à la propriété `Clip`, permettant un masquage en couches.
+R6: Oui, vous pouvez affecter une `PathGeometry` complexe contenant plusieurs sous‑chemins à la propriété `Clip`, permettant un masquage en couches.
 
-**Q : La découpe affecte‑t‑elle la conversion en PDF ?**  
-R : Lorsque vous convertissez ensuite le XPS en PDF avec Aspose.PDF, la géométrie de clip est conservée, de sorte que le résultat visuel reste identique.
+### Q7: La découpe affecte‑t‑elle la conversion en PDF ?
 
-**Q : Est‑il possible d’animer la découpe dans XPS ?**  
-R : XPS ne supporte pas l’animation ; toutefois, vous pouvez générer une série de pages XPS avec des formes de clip différentes pour simuler un mouvement.
+R7: Lorsque vous convertissez ensuite le XPS en PDF avec Aspose.PDF, la géométrie de clip est conservée, de sorte que le résultat visuel reste identique.
+
+### Q8: Est‑il possible d’animer la découpe dans XPS ?
+
+R8: XPS ne supporte pas l’animation ; toutefois, vous pouvez générer une série de pages XPS avec des formes de clip différentes pour simuler un mouvement.
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-25  
+**Testé avec :** Aspose.Page 24.11 for .NET  
+**Auteur :** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");
@@ -292,10 +289,3 @@ doc.Save(dataDir + "output2.xps");
 - [Comment transformer XPS avec Aspose.Page pour .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Ajouter un rectangle au document XPS avec Aspose.Page pour .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Convertir XPS en PDF avec Aspose.Page pour .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

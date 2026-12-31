@@ -68,10 +68,6 @@ url: /ar/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة مسار قص إلى PostScript باستخدام Aspose.Page لـ .NET
 
 ## مقدمة
@@ -270,11 +266,3 @@ document.Save();
 - [كيفية إنشاء مستند PostScript باستخدام Aspose.Page لـ .NET](/page/net/document-creation/create-postscript-document/)
 - [حفظ ملف PostScript باستخدام تحويلات Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [إنشاء مستند postscript .net – إضافة مستطيل باستخدام Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

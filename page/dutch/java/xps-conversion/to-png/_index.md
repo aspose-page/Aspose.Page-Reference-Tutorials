@@ -64,10 +64,6 @@ url: /nl/java/xps-conversion/to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe XPS naar PNG converteren in Java
 
 ## Introductie
@@ -189,11 +185,3 @@ for (int i = 0; i < device.getResult().length; i++) {
 - [XPS naar PDF converteren in Java met Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
 - [XSP naar TIFF converteren in Java met Aspose.Page Java](/page/java/xps-conversion/to-tiff/)
 - [Hoe XPS‑bestanden samenvoegen in Java met Aspose.Page](/page/java/file-merging/xps-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

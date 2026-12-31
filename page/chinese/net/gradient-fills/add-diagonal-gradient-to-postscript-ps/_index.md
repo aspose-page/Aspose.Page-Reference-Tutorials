@@ -9,10 +9,6 @@ url: /zh/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加渐变：使用 Aspose.Page .NET 为 PostScript (PS) 添加对角线渐变
 
 ## 介绍
@@ -193,10 +189,3 @@ using (Stream outPsStream = new FileStream(dataDir + "DiagonaGradient_outPS.ps",
 **最后更新：** 2026-02-23  
 **测试环境：** Aspose.Page for .NET（最新稳定版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

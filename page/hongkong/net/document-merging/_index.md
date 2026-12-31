@@ -59,10 +59,6 @@ url: /zh-hant/net/document-merging/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件合併
 
 **Aspose.Page for .NET** 是一個 .NET 函式庫，提供對 XPS 與 PDF 格式的原生支援，實現高保真度的文件轉換與合併。  
@@ -174,15 +170,8 @@ A: Aspose 提供免費試用供評估，並有多種商業授權模式供正式�
 **測試環境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Page for .NET 合併 XPS 文件為 PDF](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [使用 Aspose.Page for .NET 建立 XPS 文件](/page/net/document-creation/create-xps-document/)
 - [使用 Aspose.Page for .NET 修改 XPS 文件](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

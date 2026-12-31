@@ -32,10 +32,6 @@ url: /el/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτήστε Μεταδεδομένα από XMP χρησιμοποιώντας Java
 
 ## Πώς να διαβάσετε XMP χρησιμοποιώντας Aspose.Page (Java)?
@@ -145,33 +141,26 @@ if (xmp.containsKey("xmpMM:DocumentID"))
 ### Υπάρχουν πρόσθετοι πόροι για το Aspose.Page για Java;
 Εξερευνήστε την πλήρη [documentation](https://reference.aspose.com/page/java/) και κατεβάστε τη βιβλιοθήκη [here](https://releases.aspose.com/page/java/).
 
-## Πρόσθετες Συχνές Ερωτήσεις
-**Q: Λειτουργεί αυτή η προσέγγιση με αρχεία PDF που περιέχουν XMP;**  
-A: Ναι, το Aspose.Page μπορεί να διαβάσει XMP από PDF, EPS και αρκετές μορφές εικόνας.
+### Λειτουργεί αυτή η προσέγγιση με αρχεία PDF που περιέχουν XMP;
+Ναι, το Aspose.Page μπορεί να διαβάσει XMP από PDF, EPS και αρκετές μορφές εικόνας.
 
-**Q: Μπορώ να τροποποιήσω τα μεταδεδομένα XMP μετά την ανάγνωσή τους;**  
-A: Απόλυτα. Το αντικείμενο `XmpMetadata` είναι μεταβλητό· μπορείτε να προσθέσετε, ενημερώσετε ή αφαιρέσετε κλειδιά και στη συνέχεια να αποθηκεύσετε το έγγραφο.
+### Μπορώ να τροποποιήσω τα μεταδεδομένα XMP μετά την ανάγνωσή τους;
+Απόλυτα. Το αντικείμενο `XmpMetadata` είναι μεταβλητό· μπορείτε να προσθέσετε, ενημερώσετε ή αφαιρέσετε κλειδιά και στη συνέχεια να αποθηκεύσετε το έγγραφο.
 
-**Q: Υπάρχει τρόπος να εξάγω όλες τις εικόνες μικρογραφιών, όχι μόνο τις διαστάσεις;**  
-A: Μπορείτε να ανακτήσετε τα δυαδικά δεδομένα από την ιδιότητα `xmpGImg:data` κάθε καταχώρησης μικρογραφίας και να τα γράψετε σε αρχείο.
+### Υπάρχει τρόπος να εξάγω όλες τις εικόνες μικρογραφιών, όχι μόνο τις διαστάσεις;
+Μπορείτε να ανακτήσετε τα δυαδικά δεδομένα από την ιδιότητα `xmpGImg:data` κάθε καταχώρησης μικρογραφίας και να τα γράψετε σε αρχείο.
 
 ## Συμπέρασμα
 Τώρα έχετε κατακτήσει **πώς να διαβάσετε XMP** μεταδεδομένα χρησιμοποιώντας Java και Aspose.Page. Ακολουθώντας αυτά τα βήματα μπορείτε να εξάγετε εργαλεία δημιουργού, χρονικές σφραγίδες, μικρογραφίες, πληροφορίες μορφής και τα Document IDs—σας παρέχοντας πλήρη εικόνα των ενσωματωμένων μεταδεδομένων των αρχείων EPS σας. Μη διστάσετε να πειραματιστείτε με πρόσθετα namespaces XMP για να εξάγετε ακόμη πιο πλούσια δεδομένα για τις εφαρμογές σας.
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-25  
+**Δοκιμή με:** Aspose.Page for Java 24.12 (latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Aspose Page Java Tutorial – Προσθήκη XMP Metadata σε Αρχεία EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page xmp tutorial – Προσθήκη Namespace στο XMP χρησιμοποιώντας Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [aspose page xmp tutorial – Αλλαγή Named Value στο XMP χρησιμοποιώντας Java](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

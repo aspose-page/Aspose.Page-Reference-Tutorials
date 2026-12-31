@@ -44,10 +44,6 @@ url: /hi/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ PostScript दस्तावेज़ कैसे बनाएं
 
 ## परिचय
@@ -212,15 +208,8 @@ A7: हाँ, यदि आवश्यक हो तो आप `PsSaveOptions.
 **परीक्षित संस्करण:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Postscript दस्तावेज़ .net बनाएं – Aspose.Page के साथ आयत जोड़ें](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Aspose.Page के साथ PostScript (PS) दस्तावेज़ में इमेज जोड़ें](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Aspose.Page for .NET के साथ PostScript को PDF में बदलें](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /vi/java/xps-conversion/to-tiff/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi XSP sang TIFF trong Java bằng Aspose.Page Java
 
 Trong môi trường phần mềm nhanh chóng ngày nay, **aspose page java** giúp việc chuyển đổi tài liệu Java trở nên đơn giản và đáng tin cậy. Cho dù bạn cần **convert XPS to TIFF** để lưu trữ, in ấn, hoặc xử lý hàng loạt, hướng dẫn này sẽ đưa bạn qua các bước cụ thể, giải thích “tại sao” đằng sau mỗi hành động, và cung cấp các mẹo thực tế mà bạn có thể áp dụng ngay lập tức.
@@ -123,13 +119,6 @@ Ví dụ sử dụng độ phân giải 300 DPI, nhưng bạn có thể điề
 
 ---
 
-**Last Updated:** 2025-12-23  
-**Tested With:** Aspose.Page Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2025-12-23  
+**Kiểm tra với:** Aspose.Page Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  

@@ -9,10 +9,6 @@ url: /el/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Πολλαπλών Μάσκων Αδιαφάνειας σε Έγγραφο XPS με Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -128,12 +124,10 @@ A4: Ναι, μπορείτε να στρώσετε πολλαπλές μάσκε
 
 A5: Το Aspose.Page εστιάζει κυρίως σε έγγραφα XPS, αλλά η Aspose προσφέρει μια σειρά προϊόντων για τη διαχείριση διαφορετικών μορφών.
 
-**Πρόσθετες Ερωτήσεις**
-
-**Q: Πώς συνδυάζω δύο διαφορετικές μάσκες στο ίδιο σχήμα;**  
+### Q6: Πώς συνδυάζω δύο διαφορετικές μάσκες στο ίδιο σχήμα;
 A: Δημιουργήστε δύο αντικείμενα `XpsImageBrush` (ή gradient brush), αναθέστε ένα στο `OpacityMask`, στη συνέχεια τυλίξτε το σχήμα σε ένα `XpsCanvas` και εφαρμόστε τη δεύτερη μάσκα στο ίδιο το canvas.
 
-**Q: Υποστηρίζει το API αλλαγές αδιαφάνειας με animation;**  
+### Q7: Υποστηρίζει το API αλλαγές αδιαφάνειας με animation;
 A: Ενώ το XPS δεν υποστηρίζει animation, μπορείτε να δημιουργήσετε μια σειρά σελίδων XPS με διαφορετική διαφάνεια μάσκας για να προσομοιώσετε animation.
 
 ---
@@ -141,10 +135,3 @@ A: Ενώ το XPS δεν υποστηρίζει animation, μπορείτε ν�
 **Τελευταία ενημέρωση:** 2026-03-26  
 **Δοκιμασμένο με:** Aspose.Page για .NET 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

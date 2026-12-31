@@ -37,10 +37,6 @@ url: /sv/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa XPS-dokument – korsdokumentredigering
 
 ## Introduktion
@@ -123,11 +119,3 @@ A: Ja—loopa igenom en mapp, ladda varje `Document`, tillämpa önskade ändrin
 - [Lägg till glyfklon och ändra färg med Aspose.Page för .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Lägg till bildfylld glyf & främmande bild med Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Modifiera XPS-dokument med Aspose.Page för .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

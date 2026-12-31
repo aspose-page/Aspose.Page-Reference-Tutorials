@@ -34,10 +34,6 @@ url: /el/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη μεταδεδομένων XMP σε αρχεία EPS χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -173,19 +169,12 @@ A: Μπορείτε να αγοράσετε το προϊόν **[εδώ](https:/
 
 ---
 
-**Last Updated:** 2026-05-20  
+**Τελευταία ενημέρωση:** 2026-05-20  
 **Δοκιμή με:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να διαβάσετε μεταδεδομένα XMP χρησιμοποιώντας Java – Οδηγός Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp tutorial – Προσθήκη Namespace σε XMP χρησιμοποιώντας Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Προσθήκη στοιχείων πίνακα σε μεταδεδομένα XMP χρησιμοποιώντας Java](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

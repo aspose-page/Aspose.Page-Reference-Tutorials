@@ -10,11 +10,6 @@ url: /hu/net/gradient-fills/add-vertical-gradient-to-xps/
 weight: 15
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Függőleges színátmenet hozzáadása XPS-hez az Aspose.Page for .NET segítségével
 
 ## Introduction
@@ -151,10 +146,3 @@ Most már tudod, hogyan **hozz létre XPS dokumentumot**, **alkalmazz lineáris 
 **Utolsó frissítés:** 2026-02-25  
 **Tesztelve ezzel:** Aspose.Page for .NET 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /th/net/page-manipulation/
 weight: 29
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหน้า PostScript .net – การจัดการหน้า
 
 ## Introduction
@@ -58,13 +52,6 @@ Aspose.Page for .NET เป็นโซลูชันที่ดีที่�
 
 ### [ลบหน้าในเอกสาร XPS ด้วย Aspose.Page for .NET](./remove-page-from-xps-document/)
 สำรวจบทเรียนที่ครอบคลุมเกี่ยวกับการลบหน้าในเอกสาร XPS ด้วย Aspose.Page for .NET เรียนรู้กระบวนการแบบขั้นตอน, ข้อกำหนดเบื้องต้น, และคำถามที่พบบ่อยสำหรับการจัดการเอกสารอย่างไร้รอยต่อ  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## คำถามที่พบบ่อย
 

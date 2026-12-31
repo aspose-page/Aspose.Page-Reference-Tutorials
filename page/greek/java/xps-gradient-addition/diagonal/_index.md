@@ -41,10 +41,6 @@ url: /el/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Διαβάθμιση: Διαγώνια Διαβάθμιση σε Java XPS
 
 ## Εισαγωγή
@@ -169,11 +165,3 @@ A: Μόνο ελαφρώς· οι ορισμοί διαβάθμισης είνα
 - [Προσθήκη Διαβάθμισης XPS με Aspose Page](/page/java/xps-gradient-addition/)
 - [Προσθήκη Κειμένου XPS σε Java - Μάθημα Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Πώς να Προσθέσετε Εικόνα σε Έγγραφα Java XPS – Ένας Απλός Οδηγός με Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -90,10 +90,6 @@ url: /vi/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo gradient postscript java – gradient dọc
 
 ## Giới thiệu
@@ -236,8 +232,6 @@ A: Bạn có thể mua Aspose.Page cho Java tại [Aspose.Page purchase page](ht
 **Q: Có diễn đàn thảo luận về Aspose.Page không?**  
 A: Có, bạn có thể tham gia diễn đàn cộng đồng [Aspose.Page community forum](https://forum.aspose.com/c/page/39).
 
-## Câu hỏi thường gặp bổ sung
-
 **Q: Tôi có thể tạo các hướng gradient khác (ngang, chéo) không?**  
 A: Chắc chắn. Điều chỉnh các điểm bắt đầu và kết thúc trong `LinearGradientPaint` và thay đổi góc xoay trong `AffineTransform`.
 
@@ -258,11 +252,3 @@ A: Tính toán kích thước hình chữ nhật tại thời gian chạy và tr
 - [Tạo Gradient Hình Tròn trong PostScript với Aspose.Page cho Java](/page/java/postscript-gradient-addition/)
 - [Cách Chuyển Đổi PostScript sang PDF Sử Dụng Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Hướng Dẫn Transparency của Aspose.Page – Thêm Transparency trong PostScript Java](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

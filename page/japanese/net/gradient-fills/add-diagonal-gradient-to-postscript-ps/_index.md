@@ -9,11 +9,6 @@ url: /ja/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/
 weight: 10
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET を使用した PostScript (PS) への対角グラデーションの追加方法
 
 ## はじめに
@@ -194,10 +189,3 @@ A: サポートやディスカッションは、[forum](https://forum.aspose.com
 **最終更新日:** 2026-02-23  
 **テスト環境:** Aspose.Page for .NET (最新の安定版リリース)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

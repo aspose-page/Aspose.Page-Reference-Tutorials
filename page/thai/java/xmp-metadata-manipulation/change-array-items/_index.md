@@ -59,10 +59,6 @@ url: /th/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp tutorial: การเปลี่ยนรายการอาเรย์ใน XMP ด้วย Java
 
 ## บทนำ
@@ -170,8 +166,6 @@ A: ไม่เลย เมตาดาต้า XMP ถูกเก็บแ�
 **ทดสอบกับ:** Aspose.Page for Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -186,8 +180,3 @@ try {
 - [เพิ่มรายการอาเรย์ในเมตาดาต้า XMP ด้วย Java](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp tutorial – การเปลี่ยนค่า Named Value ใน XMP ด้วย Java](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [วิธีอ่านเมตาดาต้า XMP ด้วย Java – คู่มือ Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

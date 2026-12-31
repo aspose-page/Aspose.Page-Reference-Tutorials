@@ -11,10 +11,6 @@ url: /hu/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a licencet beágyazott erőforrással az Aspose.Page for .NET használatával
 
 ## Bevezetés
@@ -134,32 +130,28 @@ A4: Ideiglenes licencet szerezhetsz [innen](https://purchase.aspose.com/temporar
 
 A5: Az Aspose.Page-et megvásárolhatod [innen](https://purchase.aspose.com/buy).
 
-## Gyakran feltett kérdések
+### Q6: Beágyazhatom a licencet egy osztálykönyvtárba, és mégis használhatom konzolalkalmazásból?
 
-**Q: Beágyazhatom a licencet egy osztálykönyvtárba, és mégis használhatom konzolalkalmazásból?**  
-A: Igen. Amíg a beágyazott licencet tartalmazó könyvtár hivatkozásként szerepel, a konzolalkalmazás automatikusan megtalálja az erőforrást.
+A6: Igen. Amíg a beágyazott licencet tartalmazó könyvtár hivatkozásként szerepel, a konzolalkalmazás automatikusan megtalálja az erőforrást.
 
-**Q: Minden szálon hívnom kell a `SetLicense`‑t?**  
-A: Nem. A licenc a folyamat egészére érvényes az első sikeres hívás után.
+### Q7: Minden szálon hívnom kell a `SetLicense`‑t?
 
-**Q: Mi történik, ha a beágyazott licenc megsérül?**  
-A: Az Aspose.Page `LicenseException`‑t dob. Cseréld le a sérült erőforrást egy új licencfájlra.
+A7: Nem. A licenc a folyamat egészére érvényes az első sikeres hívás után.
 
-**Q: Lehetséges több licenc közötti váltás futásidőben?**  
-A: Létrehozhatsz külön `License` objektumokat különböző licencfájlokkal, de egy AppDomain‑en csak egy licenc lehet aktív.
+### Q8: Mi történik, ha a beágyazott licenc megsérül?
 
-**Q: Jelentősen megnöveli a licenc beágyazása az assembly méretét?**  
-A: A licencfájl általában néhány kilobájt, így az assembly méretére gyakorolt hatás elhanyagolható.
+A8: Az Aspose.Page `LicenseException`‑t dob. Cseréld le a sérült erőforrást egy új licencfájlra.
+
+### Q9: Lehetséges több licenc közötti váltás futásidőben?
+
+A9: Létrehozhatsz külön `License` objektumokat különböző licencfájlokkal, de egy AppDomain‑en csak egy licenc lehet aktív.
+
+### Q10: Jelentősen megnöveli a licenc beágyazása az assembly méretét?
+
+A10: A licencfájl általában néhány kilobájt, így az assembly méretére gyakorolt hatás elhanyagolható.
 
 ---
 
 **Utolsó frissítés:** 2026-02-23  
 **Tesztelve:** Aspose.Page 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

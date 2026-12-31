@@ -87,10 +87,6 @@ url: /de/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man texture paint java für Kachelung in PostScript verwendet
 
 ## Einleitung
@@ -240,10 +236,3 @@ document.save();
 - [Texture Pattern in PostScript mit Aspose.Page for Java erstellen](/page/java/postscript-texture-patterns/)
 - [Radial Gradient in PostScript mit Aspose.Page for Java erstellen](/page/java/postscript-gradient-addition/)
 - [Aspose.Page Transparency Tutorial – Transparenz in Java PostScript hinzufügen](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

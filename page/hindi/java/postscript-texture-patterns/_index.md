@@ -10,10 +10,6 @@ url: /hi/java/postscript-texture-patterns/
 weight: 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript में टेक्सचर पैटर्न बनाएं
 
 ## परिचय
@@ -113,10 +109,3 @@ Aspose.Page for Java के साथ PostScript दस्तावेज़ो�
 **अंतिम अपडेट:** 2026-02-20  
 **परीक्षित संस्करण:** Aspose.Page for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

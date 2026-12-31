@@ -34,10 +34,6 @@ url: /it/java/xmp-metadata-manipulation/change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica i valori XMP usando Java
 
 ## Introduzione
@@ -177,11 +173,3 @@ Congratulazioni! Hai imparato **come modificare xmp** nei documenti EPS usando A
 - [Tutorial Aspose Page Java – Aggiungi metadati XMP ai file EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [Come leggere i metadati XMP usando Java – Guida Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp java - Modifica gli elementi dell'array in XMP usando Java](/page/java/xmp-metadata-manipulation/change-array-items/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

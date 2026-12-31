@@ -9,10 +9,6 @@ url: /ja/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET のストリームオブジェクトからライセンスをロードする方法
 
 ## Introduction
@@ -136,13 +132,6 @@ A: 各種ライセンスオプションを確認し、**[こちら](https://purc
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-02-20  
+**テスト環境:** Aspose.Page 24.11 for .NET  
+**作者:** Aspose  

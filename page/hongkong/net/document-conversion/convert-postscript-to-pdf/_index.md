@@ -59,10 +59,6 @@ url: /zh-hant/net/document-conversion/convert-postscript-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postscript 轉 PDF 轉換（使用 Aspose.Page for .NET）
 
 ## 介紹
@@ -223,19 +219,12 @@ A1: 您可以在 [here](https://purchase.aspose.com/temporary-license/) 取得�
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-07-24  
+**測試環境：** Aspose.Page 24.12 for .NET  
+**作者：** Aspose  
 
 ## 相關教學
 
 - [如何使用 Aspose.Page for .NET 建立 PostScript 文件](/page/net/document-creation/create-postscript-document/)
 - [建立 PDF PostScript – 使用 Aspose.Page for .NET 合併 PostScript 文件為 PDF](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [使用 Aspose.Page for .NET 將 XPS 轉換為 PDF](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

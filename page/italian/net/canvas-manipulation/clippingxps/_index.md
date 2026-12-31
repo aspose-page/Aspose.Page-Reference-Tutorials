@@ -32,10 +32,6 @@ url: /it/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ritagliare XPS con Aspose.Page per .NET
 
 ## Introduzione
@@ -266,22 +262,23 @@ A4: Puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/tempo
 
 A5: Sì, puoi esplorare la versione di prova gratuita [qui](https://releases.aspose.com/).
 
-## Domande frequenti aggiuntive
+### Q6: Posso combinare più geometrie di clip su una singola tela?
 
-**Q: Posso combinare più geometrie di clip su una singola tela?**  
-A: Sì, puoi assegnare una `PathGeometry` complessa che contiene diversi sotto‑percorsi alla proprietà `Clip`, consentendo mascheramenti a più livelli.
+A6: Sì, puoi assegnare una `PathGeometry` complessa che contiene diversi sotto‑percorsi alla proprietà `Clip`, consentendo mascheramenti a più livelli.
 
-**Q: Il clipping influisce sulla conversione PDF?**  
-A: Quando converti successivamente l'XPS in PDF usando Aspose.PDF, la geometria di clip viene preservata, quindi il risultato visivo rimane identico.
+### Q7: Il clipping influisce sulla conversione PDF?
 
-**Q: È possibile animare il clipping in XPS?**  
-A: XPS stesso non supporta l'animazione; tuttavia, puoi generare una serie di pagine XPS con diverse forme di clip per simulare il movimento.
+A7: Quando converti successivamente l'XPS in PDF usando Aspose.PDF, la geometria di clip viene preservata, quindi il risultato visivo rimane identico.
+
+### Q8: È possibile animare il clipping in XPS?
+
+A8: XPS stesso non supporta l'animazione; tuttavia, puoi generare una serie di pagine XPS con diverse forme di clip per simulare il movimento.
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-25  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");
@@ -292,10 +289,3 @@ doc.Save(dataDir + "output2.xps");
 - [Come trasformare XPS con Aspose.Page per .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Aggiungere un rettangolo al documento XPS con Aspose.Page per .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Convertire XPS in PDF con Aspose.Page per .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

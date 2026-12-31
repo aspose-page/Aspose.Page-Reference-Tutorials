@@ -126,10 +126,6 @@ url: /ru/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать файл PostScript в Java с размером A4
 
 ## Введение
@@ -278,10 +274,3 @@ A: Конечно — установите `multiPaged` в `true` в Шаге 
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

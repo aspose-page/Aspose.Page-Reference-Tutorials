@@ -40,10 +40,6 @@ url: /it/net/document-merging/merge-xps-documents-into-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti XPS in PDF con Aspose.Page per .NET
 
 ## Introduzione
@@ -185,8 +181,6 @@ R: Sì, Aspose.Page per .NET offre funzionalità estese per la manipolazione dei
 **D: Aspose.Page per .NET supporta lo sviluppo cross‑platform?**  
 R: Sì, Aspose.Page per .NET è progettato per funzionare senza problemi su ambienti Windows, Linux e macOS.
 
-## FAQ Aggiuntive
-
 **D: Come comprimere le immagini PDF durante la conversione?**  
 R: Imposta `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` e, opzionalmente, regola `JpegQuality` per bilanciare dimensione e qualità.
 
@@ -212,14 +206,7 @@ Ora disponi di un flusso di lavoro completo, pronto per la produzione, per **con
 **Testato con:** Aspose.Page 23.12 per .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Correlati
 
 - [Crea documento XPS con Aspose.Page per .NET](/page/net/document-creation/create-xps-document/)
 - [Modifica documento XPS con Aspose.Page per .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

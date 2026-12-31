@@ -10,10 +10,6 @@ url: /cs/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření dlaždicového pozadí – Správa textur
 
 ## Úvod
@@ -99,13 +95,6 @@ Na závěr, naše tutoriály o správě textur, zaměřené na aplikaci texturov
 ## Tutoriály správy textur
 ### [Použít texturový dlaždicový vzor v PostScript (PS) s Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Vylepšete své PostScript (PS) dokumenty pomocí texturových dlaždicových vzorů s Aspose.Page pro .NET. Postupujte podle našeho krok za krokem průvodce pro kreativní dotek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

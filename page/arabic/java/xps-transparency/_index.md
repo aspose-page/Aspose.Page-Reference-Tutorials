@@ -63,10 +63,6 @@ url: /ar/java/xps-transparency/
 weight: 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الشفافية - XPS
 
 ## المقدمة
@@ -171,8 +167,3 @@ Discover the power of setting opacity masks in Java XPS with Aspose.Page. Follow
 - [تعيين قناع شفافية في XPS باستخدام Java عبر Aspose.Page](/page/java/xps-transparency/set-opacity-mask/)
 - [كيفية إضافة صورة إلى مستندات XPS في Java – دليل بسيط مع Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - إضافة صفحات إلى دليل XPS](/page/java/xps-page-manipulation/add-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

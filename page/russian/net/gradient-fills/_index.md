@@ -10,10 +10,6 @@ url: /ru/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Градиентные заливки
 
 ## Введение
@@ -77,13 +73,6 @@ weight: 27
 Узнайте, как добавить визуально привлекательные вертикальные градиенты в документы PostScript (PS) в .NET с помощью Aspose.Page. Поднимите создание документов с этим пошаговым руководством.
 ### [Добавить вертикальный градиент в XPS с Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Узнайте, как улучшить XPS‑документы с помощью вертикальных градиентов, используя Aspose.Page for .NET. Следуйте нашему пошаговому руководству для бесшовной интеграции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Часто задаваемые вопросы
 

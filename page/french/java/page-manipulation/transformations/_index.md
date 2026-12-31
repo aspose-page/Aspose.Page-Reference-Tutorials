@@ -53,10 +53,6 @@ url: /fr/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment mettre à l'échelle un rectangle avec Aspose.Page pour Java
 
 ## Introduction
@@ -186,22 +182,20 @@ Obtenez une licence temporaire via la **temporary license request page** : [te
 ### Où puis‑je obtenir du support communautaire ou poser des questions sur Aspose.Page pour Java ?
 Visitez le [forum Aspose.Page pour Java](https://forum.aspose.com/c/page/39) pour des discussions communautaires, des extraits de code et des conseils de dépannage.
 
-## Questions fréquemment posées
+### Quelle est la différence entre `translate` et `scale` ?
+`translate` déplace l’origine du système de coordonnées, tandis que `scale` modifie la taille des objets dessinés le long des axes X et/ou Y.
 
-**Q : Quelle est la différence entre `translate` et `scale` ?**  
-R : `translate` déplace l’origine du système de coordonnées, tandis que `scale` modifie la taille des objets dessinés le long des axes X et/ou Y.
+### Puis‑je combiner plusieurs transformations dans un même état graphique ?
+Oui—en appelant `translate`, `scale`, `rotate` ou `shear` séquentiellement avant le dessin, vous créez une transformation affine combinée.
 
-**Q : Puis‑je combiner plusieurs transformations dans un même état graphique ?**  
-R : Oui—en appelant `translate`, `scale`, `rotate` ou `shear` séquentiellement avant le dessin, vous créez une transformation affine combinée.
+### Comment réinitialiser les transformations après avoir dessiné une forme ?
+Utilisez `writeGraphicsRestore()` pour revenir à l’état graphique précédemment enregistré.
 
-**Q : Comment réinitialiser les transformations après avoir dessiné une forme ?**  
-R : Utilisez `writeGraphicsRestore()` pour revenir à l’état graphique précédemment enregistré.
+### Est‑il possible de faire pivoter un rectangle autour de son centre ?
+Absolument. Translatez le rectangle vers l’origine, appliquez `rotate(angle)`, puis translatez‑le de nouveau avant le dessin.
 
-**Q : Est‑il possible de faire pivoter un rectangle autour de son centre ?**  
-R : Absolument. Translatez le rectangle vers l’origine, appliquez `rotate(angle)`, puis translatez‑le de nouveau avant le dessin.
-
-**Q : Aspose.Page prend‑il en charge l’anti‑aliasing pour des graphiques plus lisses ?**  
-R : Oui—définissez les options de rendu appropriées dans `PsSaveOptions` pour activer l’anti‑aliasing.
+### Aspose.Page prend‑il en charge l’anti‑aliasing pour des graphiques plus lisses ?
+Oui—définissez les options de rendu appropriées dans `PsSaveOptions` pour activer l’anti‑aliasing.
 
 ---
 
@@ -214,11 +208,3 @@ R : Oui—définissez les options de rendu appropriées dans `PsSaveOptions` p
 - [Comment dessiner un rectangle en Java PostScript avec Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Créer un dégradé radial en PostScript avec Aspose.Page pour Java](/page/java/postscript-gradient-addition/)
 - [Manipulation de pages PostScript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

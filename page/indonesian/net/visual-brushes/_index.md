@@ -9,10 +9,6 @@ url: /id/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Kuas Visual
 
 ## Pendahuluan
@@ -86,10 +82,3 @@ Jelajahi dunia dinamis pemrosesan dokumen di .NET dengan Aspose.Page. Pelajari c
 **Terakhir Diperbarui:** 2026-03-29  
 **Diuji Dengan:** Aspose.Page 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

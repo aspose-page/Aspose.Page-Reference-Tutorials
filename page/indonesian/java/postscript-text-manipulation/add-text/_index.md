@@ -10,10 +10,6 @@ url: /id/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Warna Teks Java dengan Aspose.Page – Panduan Manipulasi Teks
 
 ## Pendahuluan
@@ -174,10 +170,3 @@ Selamat! Anda sekarang tahu cara **set text color java**, **change font size jav
 **Terakhir Diperbarui:** 2026-02-20  
 **Diuji Dengan:** Aspose.Page for Java 23.12 (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

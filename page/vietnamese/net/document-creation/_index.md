@@ -41,10 +41,6 @@ url: /vi/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa tệp XPS và Tạo tài liệu XPS với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -138,9 +134,3 @@ A: Thư viện xử lý các tệp lớn một cách hiệu quả; đối với 
 - [Tạo tài liệu XPS với Aspose.Page cho .NET](/page/net/document-creation/create-xps-document/)
 - [Thêm văn bản vào tài liệu XPS với Aspose.Page cho .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Cách hợp nhất tài liệu XPS với Aspose.Page cho .NET](/page/net/document-merging/merge-xps-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

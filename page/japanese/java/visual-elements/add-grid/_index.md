@@ -8,10 +8,6 @@ url: /ja/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでVisual Brushを使用してグリッドを追加する方法
 
 ## はじめに
@@ -136,13 +132,6 @@ doc.save(dataDir + "AddGrid_out.xps");
 
 ### Aspose.Page の一時ライセンスはどのように取得できますか？
 テスト目的で [一時ライセンス](https://purchase.aspose.com/temporary-license/) を取得してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

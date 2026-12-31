@@ -40,10 +40,6 @@ url: /zh/java/postscript-transparency/show-pseudo-transparency/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript 伪透明与 Aspose.Page
 
 ## 介绍
@@ -188,11 +184,3 @@ A: 请访问 **[Aspose.Page Forum](https://forum.aspose.com/c/page/39)**。
 - [使用 Aspose.Page for Java 在 PostScript 中创建径向渐变](/page/java/postscript-gradient-addition/)
 - [使用 Aspose.Page for Java 在 PostScript 中创建纹理图案](/page/java/postscript-texture-patterns/)
 - [使用 Aspose.Page Java API 将 PostScript 转换为 PDF 的方法](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Добавление изображения XPS – Руководство по манипуляции изображениями
 
 ## Введение
@@ -104,13 +100,6 @@ A: Конечно. Вызывайте `addImage` последовательно 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-03-16  
+**Тестировано с:** Aspose.Page for Java 24.12 (latest)  
+**Автор:** Aspose  

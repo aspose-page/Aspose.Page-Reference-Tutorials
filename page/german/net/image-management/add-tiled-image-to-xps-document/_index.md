@@ -11,10 +11,6 @@ url: /de/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose.Page verwendet, um ein gekacheltes Bild zu einem XPS-Dokument hinzuzufügen
 
 ## Einleitung
@@ -132,10 +128,3 @@ Sie wissen jetzt **wie man Aspose** verwendet, um einem XPS‑Dokument ein gekac
 **Zuletzt aktualisiert:** 2026-03-03  
 **Getestet mit:** Aspose.Page for .NET (neueste Version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

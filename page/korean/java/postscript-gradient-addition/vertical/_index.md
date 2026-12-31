@@ -88,10 +88,6 @@ url: /ko/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postscript 그라디언트 Java 생성 – 수직 그라디언트
 
 ## 소개
@@ -234,8 +230,6 @@ A: Aspose.Page for Java를 구매하려면 [Aspose.Page purchase page](https://p
 **Q: Aspose.Page 토론을 위한 포럼이 있나요?**  
 A: 예, 커뮤니티 포럼에 참여할 수 있습니다 [Aspose.Page community forum](https://forum.aspose.com/c/page/39).
 
-## 추가 자주 묻는 질문
-
 **Q: 다른 그라디언트 방향(수평, 대각선)을 만들 수 있나요?**  
 A: 물론 가능합니다. `LinearGradientPaint`의 시작점과 끝점을 조정하고 `AffineTransform`에서 회전 각도를 변경하면 됩니다.
 
@@ -254,11 +248,3 @@ A: 런타임에 사각형 크기를 계산하고 해당 값을 `Rectangle2D`와 
 - [Aspose.Page for Java를 사용한 PostScript 방사형 그라디언트 만들기](/page/java/postscript-gradient-addition/)
 - [Aspose.Page Java API를 사용하여 PostScript를 PDF로 변환하는 방법](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page 투명도 튜토리얼 – Java PostScript에 투명도 추가](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

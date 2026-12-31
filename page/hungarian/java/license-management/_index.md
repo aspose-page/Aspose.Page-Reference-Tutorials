@@ -67,10 +67,6 @@ url: /hu/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Java licenc beállítása az aspose.page XPS konverzióhoz
 
 ## Licenc beállítása – bevezetés
@@ -164,10 +160,10 @@ Miután a licenc aktív, az Aspose automatikusan továbbítja a használati adat
 
 A **licenc beállításának** az **Aspose.Page Java** esetén, majd az **XPS PDF‑re konvertálásának** elsajátításával egy erőteljes, rugalmas és költséghatékony módot nyit meg a dokumentumfeldolgozás Java‑ban. Kövesse a fenti lépéseket, figyelje a használatot, és készen áll majd alkalmazásai skálázására anélkül, hogy a licencelési korlátok miatt aggódna.
 
-Készen áll a kezdésre? {{< relref "set-metered-license/_index.md" >}} és legyen tanúja a változásnak Java fejlesztési útján. Boldog kódolást!
+Készen áll a kezdésre? set-metered-license/ és legyen tanúja a változásnak Java fejlesztési útján. Boldog kódolást!
 
 ## Licenckezelési oktatóanyagok
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 Fedezze fel az Aspose.Page és a Java zökkenőmentes integrációját. Állítson be mérő licenceket könnyedén, és bővítse dokumentumfeldolgozási képességeit.
 
 ## Gyakran ismételt kérdések
@@ -187,26 +183,12 @@ A: Teljesen. A `License` osztály úgy van tervezve, hogy több szálon egyidej�
 **Q: Hogyan tekinthetem meg a használati statisztikáimat?**  
 A: Jelentkezzen be Aspose fiókjába, navigáljon a **Licensing** szekcióhoz, és tekintse meg a **Metered Usage** műszerfalat.
 
-**Last Updated:** 2026-12-08  
+**Utoljára frissítve:** 2026-12-08  
 **Tesztelt verzió:** Aspose.Page for Java 24.12  
 **Szerző:** Aspose  
-
-
-
-
-
-
-
 
 ## Kapcsolódó oktatóanyagok
 
 - [Aspose Page konverzió – Hogyan konvertáljunk XPS‑t PDF‑re Java‑ban](/page/java/xps-conversion/to-pdf/)
 - [Mérő licenc beállítása](/page/java/license-management/set-metered-license/)
 - [Hogyan tömörítsünk PDF-et XPS‑ről PDF‑re konvertáláskor Java‑ban](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

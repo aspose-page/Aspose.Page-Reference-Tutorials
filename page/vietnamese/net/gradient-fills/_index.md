@@ -9,19 +9,6 @@ url: /vi/net/gradient-fills/
 weight: 27
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đổ Gradient
 
 ## Giới thiệu
@@ -86,13 +73,6 @@ Học cách thêm các gradient dọc hấp dẫn vào tài liệu PostScript (P
 ### [Thêm Gradient dọc vào XPS với Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Tìm hiểu cách cải thiện tài liệu XPS với gradient dọc bằng Aspose.Page for .NET. Thực hiện theo hướng dẫn từng bước của chúng tôi để tích hợp liền mạch.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Câu hỏi thường gặp
 
 **Q: Tôi có thể sử dụng các kỹ thuật gradient này trong ứng dụng thương mại không?**  
@@ -112,8 +92,8 @@ A: Tài liệu API chính thức của Aspose.Page for .NET có sẵn trên tran
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-23  
+**Kiểm tra với:** Aspose.Page for .NET latest release  
+**Tác giả:** Aspose  
 
 ---

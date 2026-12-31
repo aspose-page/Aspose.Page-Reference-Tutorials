@@ -48,10 +48,6 @@ url: /el/net/document-creation/create-xps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page create xps – Δημιουργία εγγράφου XPS με το Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -192,11 +188,3 @@ A: Ναι, μπορείτε να εξερευνήσετε το πλήρες σύ
 - [Προσθήκη Κειμένου σε Έγγραφο XPS με το Aspose.Page για .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Προσθήκη Εικόνας σε Έγγραφο XPS με το Aspose.Page για .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Προσθήκη Ορθογωνίου σε Έγγραφο XPS με το Aspose.Page για .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

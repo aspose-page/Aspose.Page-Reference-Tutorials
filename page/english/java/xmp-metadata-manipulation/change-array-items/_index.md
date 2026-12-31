@@ -58,10 +58,6 @@ schemas:
       not alter how the EPS renders.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp tutorial: Change Array Items in XMP using Java
 
 ## Introduction
@@ -169,8 +165,6 @@ You’ve now mastered the **aspose.page xmp tutorial** for Java and can confiden
 **Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -185,8 +179,3 @@ try {
 - [Add Array Items in XMP Metadata using Java](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp tutorial – Change Named Value in XMP using Java](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [How to Read XMP Metadata using Java – Aspose.Page Guide](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

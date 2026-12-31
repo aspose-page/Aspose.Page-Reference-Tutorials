@@ -10,10 +10,6 @@ url: /ru/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить сетку в Java с помощью Visual Brush
 
 ## Введение
@@ -78,13 +74,6 @@ weight: 41
 ## Визуальные элементы – учебники по Java
 ### [Add Grid using Visual Brush in Java](./add-grid/)
 Улучшите визуальное оформление Java‑документов с помощью Aspose.Page! Узнайте, как шаг за шагом добавить сетку с помощью Visual Brush. Повышайте привлекательность вашего приложения без усилий.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Часто задаваемые вопросы
 

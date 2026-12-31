@@ -30,10 +30,6 @@ schemas:
       thumbnail entry and write it to a file.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Metadata from XMP using Java
 
 ## How to read XMP using Aspose.Page (Java)?
@@ -143,15 +139,14 @@ You can get a temporary license [here](https://purchase.aspose.com/temporary-lic
 ### Are there additional resources for Aspose.Page for Java?
 Explore the complete [documentation](https://reference.aspose.com/page/java/) and download the library [here](https://releases.aspose.com/page/java/).
 
-## Additional FAQ
-**Q: Does this approach work with PDF files that contain XMP?**  
-A: Yes, Aspose.Page can read XMP from PDF, EPS, and several image formats.
+### Does this approach work with PDF files that contain XMP?
+Yes, Aspose.Page can read XMP from PDF, EPS, and several image formats.
 
-**Q: Can I modify XMP metadata after reading it?**  
-A: Absolutely. The `XmpMetadata` object is mutable; you can add, update, or remove keys and then save the document.
+### Can I modify XMP metadata after reading it?
+Absolutely. The `XmpMetadata` object is mutable; you can add, update, or remove keys and then save the document.
 
-**Q: Is there a way to extract all thumbnail images, not just dimensions?**  
-A: You can retrieve the binary data from the `xmpGImg:data` property of each thumbnail entry and write it to a file.
+### Is there a way to extract all thumbnail images, not just dimensions?
+You can retrieve the binary data from the `xmpGImg:data` property of each thumbnail entry and write it to a file.
 
 ## Conclusion
 You've now mastered **how to read XMP** metadata using Java and Aspose.Page. By following these steps you can extract creator tools, timestamps, thumbnails, format information, and document IDs—giving you full insight into the embedded metadata of your EPS files. Feel free to experiment with additional XMP namespaces to pull even richer data for your applications.
@@ -167,9 +162,3 @@ You've now mastered **how to read XMP** metadata using Java and Aspose.Page. By 
 - [Aspose Page Java Tutorial – Add XMP Metadata to EPS Files](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page xmp tutorial – Add Namespace in XMP using Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [aspose page xmp tutorial – Change Named Value in XMP using Java](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

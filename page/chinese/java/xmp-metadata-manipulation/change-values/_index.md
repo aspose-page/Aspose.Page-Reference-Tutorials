@@ -33,10 +33,6 @@ url: /zh/java/xmp-metadata-manipulation/change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 更改 XMP 中的值
 
 ## 介绍
@@ -175,11 +171,3 @@ try {
 - [Aspose Page Java 教程 – 向 EPS 文件添加 XMP 元数据](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [如何使用 Java 读取 XMP 元数据 – Aspose.Page 指南](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp java - 使用 Java 更改 XMP 中的数组项](/page/java/xmp-metadata-manipulation/change-array-items/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

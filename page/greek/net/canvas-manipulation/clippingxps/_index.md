@@ -32,10 +32,6 @@ url: /el/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Κόψετε XPS με Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -261,16 +257,14 @@ rect.StrokeThickness = 2;
 ### Ε5: Υπάρχει δωρεάν δοκιμή διαθέσιμη για το Aspose.Page για .NET;
 Α5: Ναι, μπορείτε να εξερευνήσετε τη δωρεάν δοκιμή [εδώ](https://releases.aspose.com/).
 
-## Πρόσθετες Συχνές Ερωτήσεις
+### Ε6: Μπορώ να συνδυάσω πολλαπλές γεωμετρίες αποκοπής σε έναν μόνο καμβά;
+Α6: Ναι, μπορείτε να εκχωρήσετε ένα σύνθετο `PathGeometry` που περιέχει πολλαπλές υπο‑διαδρομές στην ιδιότητα `Clip`, επιτρέποντας στρωματοποιημένη μάσκα.
 
-**Q: Μπορώ να συνδυάσω πολλαπλές γεωμετρίες αποκοπής σε έναν μόνο καμβά;**  
-A: Ναι, μπορείτε να εκχωρήσετε ένα σύνθετο `PathGeometry` που περιέχει πολλαπλές υπο‑διαδρομές στην ιδιότητα `Clip`, επιτρέποντας στρωματοποιημένη μάσκα.
+### Ε7: Επηρεάζει η αποκοπή τη μετατροπή σε PDF;
+Α7: Όταν μετατρέπετε αργότερα το XPS σε PDF χρησιμοποιώντας το Aspose.PDF, η γεωμετρία αποκοπής διατηρείται, έτσι το οπτικό αποτέλεσμα παραμένει ίδιο.
 
-**Q: Επηρεάζει η αποκοπή τη μετατροπή σε PDF;**  
-A: Όταν μετατρέπετε αργότερα το XPS σε PDF χρησιμοποιώντας το Aspose.PDF, η γεωμετρία αποκοπής διατηρείται, έτσι το οπτικό αποτέλεσμα παραμένει ίδιο.
-
-**Q: Είναι δυνατόν να ανιματοποιηθεί η αποκοπή σε XPS;**  
-A: Το XPS δεν υποστηρίζει animation· ωστόσο, μπορείτε να δημιουργήσετε μια σειρά από σελίδες XPS με διαφορετικά σχήματα αποκοπής για να προσομοιώσετε κίνηση.
+### Ε8: Είναι δυνατόν να ανιματοποιηθεί η αποκοπή σε XPS;
+Α8: Το XPS δεν υποστηρίζει animation· ωστόσο, μπορείτε να δημιουργήσετε μια σειρά από σελίδες XPS με διαφορετικά σχήματα αποκοπής για να προσομοιώσετε κίνηση.
 
 ---
 
@@ -287,10 +281,3 @@ doc.Save(dataDir + "output2.xps");
 - [Πώς να Μετασχηματίσετε XPS με Aspose.Page για .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Προσθήκη Ορθογωνίου σε Έγγραφο XPS με Aspose.Page για .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Μετατροπή XPS σε PDF με Aspose.Page για .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

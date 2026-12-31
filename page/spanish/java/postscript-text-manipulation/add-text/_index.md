@@ -11,10 +11,6 @@ url: /es/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer color de texto Java con Aspose.Page – Guía de manipulación de texto
 
 ## Introducción
@@ -175,10 +171,3 @@ A: Sí, puedes personalizar el ancho y color del trazo usando la clase `Stroke` 
 **Última actualización:** 2026-02-20  
 **Probado con:** Aspose.Page for Java 23.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

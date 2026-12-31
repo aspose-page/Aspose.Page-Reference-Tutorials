@@ -9,10 +9,6 @@ url: /vi/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Thêm Hình Ảnh XPS – Hướng Dẫn Xử Lý Hình Ảnh
 
 ## Giới Thiệu
@@ -100,13 +96,6 @@ A: Áp dụng ma trận biến đổi qua đối tượng `Graphics` trước kh
 **Q: Tôi có thể kết hợp nhiều hình ảnh trên một trang không?**  
 A: Chắc chắn. Gọi `addImage` nhiều lần với các hình chữ nhật hoặc cài đặt biến đổi khác nhau.
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-03-16  
+**Kiểm tra với:** Aspose.Page for Java 24.12 (latest)  
+**Tác giả:** Aspose  

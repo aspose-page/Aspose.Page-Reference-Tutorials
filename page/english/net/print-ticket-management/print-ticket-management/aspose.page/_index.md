@@ -8,10 +8,6 @@ url: /net/print-ticket-management/print-ticket-management/aspose.page/
 date: 2026-03-21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Existing Print Ticket with Aspose.Page for .NET
 
 ## Introduction
@@ -151,16 +147,17 @@ A4: Yes, you can get a free trial **[download from Aspose releases page](https:/
 
 A5: Visit the Aspose temporary license page **[to obtain a temporary license](https://purchase.aspose.com/temporary-license/)**.
 
-## Additional FAQs
+### Q6: Can I edit a page‑level ticket instead of a job‑level ticket?
 
-**Q: Can I edit a page‑level ticket instead of a job‑level ticket?**  
-A: Absolutely. Use `xDocs.Pages[i].PagePrintTicket` to access and modify page‑specific tickets.
+A6: Absolutely. Use `xDocs.Pages[i].PagePrintTicket` to access and modify page‑specific tickets.
 
-**Q: Does the library support custom print ticket schemas?**  
-A: Yes, you can add custom XML elements to the ticket using the `AddCustom` method.
+### Q7: Does the library support custom print ticket schemas?
 
-**Q: What happens if I set an unsupported page size?**  
-A: Aspose.Page will throw an `ArgumentException`. Catch the exception and fallback to a default size.
+A7: Yes, you can add custom XML elements to the ticket using the `AddCustom` method.
+
+### Q8: What happens if I set an unsupported page size?
+
+A8: Aspose.Page will throw an `ArgumentException`. Catch the exception and fallback to a default size.
 
 ## Conclusion
 
@@ -171,10 +168,3 @@ You've now learned how to **set page size ticket** and edit existing print ticke
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.Page 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

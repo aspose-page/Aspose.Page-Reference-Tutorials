@@ -67,10 +67,6 @@ url: /es/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer licencia de Aspose.Page Java para la conversión de aspose.page xps
 
 ## Cómo establecer la licencia – introducción
@@ -165,10 +161,10 @@ Una vez que la licencia está activa, Aspose transmite automáticamente los dato
 
 Al dominar **cómo establecer una licencia para Aspose.Page Java** y luego **convertir XPS a PDF**, desbloquea una forma poderosa, flexible y rentable de manejar el procesamiento de documentos en Java. Siga los pasos anteriores, vigile su uso y estará listo para escalar sus aplicaciones sin preocuparse por restricciones de licencia.
 
-¿Listo para comenzar? {{< relref "set-metered-license/_index.md" >}} y sea testigo de la transformación en su trayectoria de desarrollo Java. ¡Feliz codificación!
+¿Listo para comenzar? set-metered-license/ y sea testigo de la transformación en su trayectoria de desarrollo Java. ¡Feliz codificación!
 
 ## Tutoriales de gestión de licencias
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 Explore la integración sin fisuras de Aspose.Page con Java. Configure licencias por consumo sin esfuerzo y mejore sus capacidades de procesamiento de documentos.
 
 ## Preguntas frecuentes
@@ -190,26 +186,12 @@ A: Inicie sesión en su cuenta de Aspose, navegue a la sección **Licensing** y 
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Última actualización:** 2026-12-08  
+**Probado con:** Aspose.Page for Java 24.12  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 
 - [Conversión de Aspose Page – Cómo convertir XPS a PDF en Java](/page/java/xps-conversion/to-pdf/)
 - [Establecer licencia por consumo](/page/java/license-management/set-metered-license/)
 - [Cómo comprimir PDF al convertir XPS a PDF en Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

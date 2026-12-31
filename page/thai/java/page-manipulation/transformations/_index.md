@@ -50,10 +50,6 @@ url: /th/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการปรับขนาดสี่เหลี่ยมโดยใช้ Aspose.Page for Java
 
 ## บทนำ
@@ -185,39 +181,29 @@ Aspose.Page มุ่งเน้นการจัดการหน้าส�
 ### ฉันจะหาแหล่งสนับสนุนจากชุมชนหรือถามคำถามเกี่ยวกับ Aspose.Page for Java ได้ที่ไหน?
 เยี่ยมชม [Aspose.Page for Java forum](https://forum.aspose.com/c/page/39) เพื่อเข้าร่วมการสนทนาชุมชน, ตัวอย่างโค้ด, และเคล็ดลับการแก้ปัญหา
 
-## คำถามที่พบบ่อย
+### ความแตกต่างระหว่าง `translate` กับ `scale` คืออะไร?
+`translate` ย้ายจุดกำเนิดของระบบพิกัด, ส่วน `scale` เปลี่ยนขนาดของวัตถุที่วาดตามแกน X และ/หรือ Y
 
-**Q: ความแตกต่างระหว่าง `translate` กับ `scale` คืออะไร?**  
-A: `translate` ย้ายจุดกำเนิดของระบบพิกัด, ส่วน `scale` เปลี่ยนขนาดของวัตถุที่วาดตามแกน X และ/หรือ Y
+### ฉันสามารถรวมการแปลงหลายอย่างในสถานะกราฟิกเดียวได้หรือไม่?
+ได้—โดยเรียก `translate`, `scale`, `rotate`, หรือ `shear` ตามลำดับก่อนการวาด, คุณจะสร้างการแปลงเชิง affine ร่วมกัน
 
-**Q: ฉันสามารถรวมการแปลงหลายอย่างในสถานะกราฟิกเดียวได้หรือไม่?**  
-A: ได้—โดยเรียก `translate`, `scale`, `rotate`, หรือ `shear` ตามลำดับก่อนการวาด, คุณจะสร้างการแปลงเชิง affine ร่วมกัน
+### ฉันจะรีเซ็ตการแปลงหลังวาดรูปร่างอย่างไร?
+ใช้ `writeGraphicsRestore()` เพื่อกลับสู่สถานะกราฟิกที่บันทึกไว้ก่อนหน้า
 
-**Q: ฉันจะรีเซ็ตการแปลงหลังวาดรูปร่างอย่างไร?**  
-A: ใช้ `writeGraphicsRestore()` เพื่อกลับสู่สถานะกราฟิกที่บันทึกไว้ก่อนหน้า
+### สามารถหมุนสี่เหลี่ยมรอบศูนย์กลางได้หรือไม่?
+แน่นอน. ย้ายสี่เหลี่ยมไปที่จุดกำเนิด, ใช้ `rotate(angle)`, แล้วย้ายกลับก่อนวาด
 
-**Q: สามารถหมุนสี่เหลี่ยมรอบศูนย์กลางได้หรือไม่?**  
-A: แน่นอน. ย้ายสี่เหลี่ยมไปที่จุดกำเนิด, ใช้ `rotate(angle)`, แล้วย้ายกลับก่อนวาด
-
-**Q: Aspose.Page รองรับการทำ anti‑aliasing เพื่อกราฟิกที่เรียบเนียนหรือไม่?**  
-A: รองรับ—ตั้งค่าตัวเลือกการเรนเดอร์ที่เหมาะสมใน `PsSaveOptions` เพื่อเปิดใช้งาน anti‑aliasing
+### Aspose.Page รองรับการทำ anti‑aliasing เพื่อกราฟิกที่เรียบเนียนหรือไม่?
+รองรับ—ตั้งค่าตัวเลือกการเรนเดอร์ที่เหมาะสมใน `PsSaveOptions` เพื่อเปิดใช้งาน anti‑aliasing
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-20  
+**ทดสอบด้วย:** Aspose.Page for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [How to Draw Rectangle in Java PostScript with Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Create Radial Gradient in PostScript with Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Postscript Page Manipulation](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

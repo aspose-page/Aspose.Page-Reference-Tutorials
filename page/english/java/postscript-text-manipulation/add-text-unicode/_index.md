@@ -51,10 +51,6 @@ schemas:
       TrueType or OpenType font you load.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Unicode Text in Java PostScript with Aspose.Page
 
 ## Introduction
@@ -155,15 +151,8 @@ You’ve now mastered **how to add Unicode** text to a Java PostScript (XPS) doc
 **Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Add Text in PostScript with Aspose.Page for Java](/page/java/postscript-text-manipulation/)
 - [Set Text Color Java with Aspose.Page – Text Manipulation Guide](/page/java/postscript-text-manipulation/add-text/)
 - [Add Pages PostScript Java – A Seamless Guide with Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

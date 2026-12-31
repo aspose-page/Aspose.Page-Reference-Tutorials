@@ -37,10 +37,6 @@ url: /pl/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument XPS – Edycja między dokumentami
 
 ## Wprowadzenie
@@ -112,20 +108,12 @@ O: Biblioteka przetwarza strony na żądanie, co pozwala pracować z plikami wi�
 **P: Czy istnieje sposób na przetwarzanie wsadowe wielu dokumentów XPS?**  
 O: Tak — przeiteruj folder, załaduj każdy `Document`, zastosuj żądane zmiany i wywołaj `Save` dla każdego pliku.
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-04  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Dodaj klon glifu i zmień kolor za pomocą Aspose.Page dla .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Dodaj glif wypełniony obrazem i obcy obraz za pomocą Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Modyfikuj dokument XPS za pomocą Aspose.Page dla .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

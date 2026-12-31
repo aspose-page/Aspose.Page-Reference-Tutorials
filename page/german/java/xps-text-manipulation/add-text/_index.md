@@ -14,10 +14,6 @@ url: /de/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie XPS-Text in Java hinzu – Aspose.Page Tutorial
 
 ## Einführung
@@ -117,24 +113,17 @@ Ja, Sie können die kostenlose Testversion [here](https://releases.aspose.com/) 
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Page?
 Erhalten Sie eine temporäre Lizenz [here](https://purchase.aspose.com/temporary-license/).
 
-**F: Kann ich Bilder zusammen mit dem Text einbetten?**  
-**A: Ja – verwenden Sie `XpsImage`‑Objekte neben Glyphen, um reichhaltige Layouts zu erstellen.**
+### Kann ich Bilder zusammen mit dem Text einbetten?
+### Ja – verwenden Sie `XpsImage`‑Objekte neben Glyphen, um reichhaltige Layouts zu erstellen.
 
-**F: Unterstützt Aspose.Page Unicode‑Zeichen?**  
-**A: Es unterstützt Unicode vollständig, sodass Sie Text in jeder Sprache hinzufügen können.**
+### Unterstützt Aspose.Page Unicode‑Zeichen?
+### Es unterstützt Unicode vollständig, sodass Sie Text in jeder Sprache hinzufügen können.
 
-**F: Welche Version von Aspose.Page wurde für die Tests verwendet?**  
-**A: Der Code wurde mit Aspose.Page 23.12 für Java getestet.**
+### Welche Version von Aspose.Page wurde für die Tests verwendet?
+### Der Code wurde mit Aspose.Page 23.12 für Java getestet.
 
 ---
 
 **Zuletzt aktualisiert:** 2026-04-24  
 **Getestet mit:** Aspose.Page 23.12 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

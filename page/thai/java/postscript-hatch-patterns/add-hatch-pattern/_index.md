@@ -47,10 +47,6 @@ url: /th/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มลวดลาย hatch ใน Java PostScript
 
 ## บทนำ
@@ -211,11 +207,3 @@ A: ตรวจสอบว่า output stream ชี้ไปยังได�
 - [สร้างลายเทกซ์เจอร์ใน PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [วิธีเพิ่ม Gradient: Diagonal Gradient ใน Java PostScript ด้วย Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [วิธีแปลง PostScript เป็น PDF ด้วย Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

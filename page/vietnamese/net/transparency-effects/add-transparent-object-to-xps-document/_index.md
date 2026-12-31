@@ -9,10 +9,6 @@ url: /vi/net/transparency-effects/add-transparent-object-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất XPS sang PDF – Thêm Đối Tượng Trong Suốt với Aspose.Page
 
 ## Giới thiệu
@@ -176,11 +172,6 @@ A6: Chắc chắn. Khi bạn xuất XPS sang PDF với Aspose.Page, tất cả c
 
 A7: Có, bạn có thể lặp qua một tập hợp các tệp XPS và gọi `doc.Save(...".pdf")` cho mỗi tệp, tự động hoá quá trình chuyển đổi hàng loạt.
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-03-29  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

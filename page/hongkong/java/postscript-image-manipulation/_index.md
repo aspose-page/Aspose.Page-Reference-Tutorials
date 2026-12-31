@@ -68,17 +68,13 @@ url: /zh-hant/java/postscript-image-manipulation/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 快速在 Java 中將 png 轉換為 postscript 並加入圖像
 
 ## 介紹
 
 Ready to master **convert png to postscript** in your Java applications? In this tutorial we’ll walk you through adding images to PostScript documents with Aspose.Page for Java. You’ll see why this capability matters, how to set up the library, and the exact steps to embed graphics without hassle. By the end, you’ll be confident to enrich PDFs, reports, or any printable content with visual elements.
 
-## 常見問題快速解答
+## 快速解答
 - **主要的程式庫是什麼？** Aspose.Page for Java  
 - **本指南的關鍵字是什麼？** *convert png to postscript*  
 - **如何開始？** 從官方產品頁面下載程式庫，並將其加入專案的 classpath。  
@@ -180,11 +176,3 @@ A: 最終的 PostScript 檔案大小取決於圖像解析度與壓縮方式；�
 - [使用 Aspose.Page Java API 將 PS 轉換為 PNG](/page/java/postscript-conversion/to-image/)
 - [使用 Aspose.Page Java API 將 PostScript 轉換為 PDF](/page/java/postscript-conversion/to-pdf/)
 - [使用 Aspose.Page 在 Java PostScript 中加入 Unicode 文字](/page/java/postscript-text-manipulation/add-text-unicode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

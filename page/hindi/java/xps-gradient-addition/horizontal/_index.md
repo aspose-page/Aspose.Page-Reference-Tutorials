@@ -10,10 +10,6 @@ url: /hi/java/xps-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रेडिएंट कैसे जोड़ें – जावा XPS में क्षैतिज ग्रेडिएंट
 
 ## Introduction
@@ -136,13 +132,6 @@ A: हाँ, आप [Aspose.Page फ़ोरम](https://forum.aspose.com/c/pa
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-13  
+**परीक्षण किया गया:** Aspose.Page for Java 24.11  
+**लेखक:** Aspose  

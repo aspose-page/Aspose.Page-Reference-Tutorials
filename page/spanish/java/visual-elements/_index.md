@@ -10,10 +10,6 @@ url: /es/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar una cuadrícula en Java con Visual Brush
 
 ## Introducción
@@ -78,13 +74,6 @@ Finalmente, guarda el documento en el formato deseado (p. ej., PDF). La cuadr�
 ## Elementos visuales - Tutoriales de Java
 ### [Agregar cuadrícula usando Visual Brush en Java](./add-grid/)
 Mejora los visuales de documentos Java con Aspose.Page. Aprende a agregar cuadrículas usando Visual Brush paso a paso. Eleva el atractivo de tu aplicación sin esfuerzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Preguntas frecuentes
 

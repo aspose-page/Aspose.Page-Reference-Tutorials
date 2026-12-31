@@ -9,10 +9,6 @@ url: /hi/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पोस्टस्क्रिप्ट (PS) में छद्म‑पारदर्शिता के लिए C# में रैखिक ग्रेडिएंट ब्रश
 
 ## परिचय
@@ -166,10 +162,3 @@ A: Aspose.Page के लिए अस्थायी लाइसेंस प�
 **अंतिम अपडेट:** 2026-03-29  
 **परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

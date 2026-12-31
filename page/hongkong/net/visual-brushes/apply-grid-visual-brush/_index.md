@@ -12,10 +12,6 @@ url: /zh-hant/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Grid Visual Brush (.NET) 新增透明矩形
 
 ## 介紹
@@ -174,10 +170,3 @@ A：請於 [here](https://reference.aspose.com/page/net/) 瀏覽完整文件。
 **最後更新：** 2026-04-03  
 **測試版本：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

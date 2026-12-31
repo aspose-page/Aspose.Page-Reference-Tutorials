@@ -9,10 +9,6 @@ url: /th/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรายการอาเรย์ในเมตาดาต้า XMP ด้วย Java
 
 ## บทนำ
@@ -130,10 +126,3 @@ try {
 **อัปเดตล่าสุด:** 2026-03-05  
 **ทดสอบกับ:** Aspose.Page for Java (รุ่นล่าสุด 2026)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /fr/java/postscript-transparency/add-transparent-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la couleur d'arrière-plan Java : ajouter une image transparente à PS
 
 ## Introduction
@@ -140,10 +136,3 @@ R : Reportez‑vous à la documentation complète [documentation](https://refe
 **Dernière mise à jour :** 2026-03-05  
 **Testé avec :** Aspose.Page for Java 24.11 (latest)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

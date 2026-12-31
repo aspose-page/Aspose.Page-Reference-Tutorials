@@ -38,10 +38,6 @@ url: /zh-hant/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS 教程 – 漸層添加
 
 ## 簡介
@@ -116,20 +112,12 @@ A: 漸層採向量方式，僅增加極少的檔案大小且渲染快速。對�
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for Java (latest version)  
-**Author:** Aspose
+**最後更新：** 2026-06-04  
+**測試環境：** Aspose.Page for Java (latest version)  
+**作者：** Aspose
 
 ## 相關教學
 
 - [如何在 Java XPS 文件中加入圖片 – Aspose.Page 簡易指南](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS 文字加入 - Aspose.Page 教學](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - 新增頁面至 XPS 教學](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

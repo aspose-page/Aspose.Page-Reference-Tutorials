@@ -48,10 +48,6 @@ url: /zh/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 初始化 Aspose.Page 文档并在 .NET 中添加命名空间
 
 ## 介绍
@@ -229,15 +225,8 @@ A: 可在 [临时 Aspose.Page 许可证](https://purchase.aspose.com/temporary-l
 **已测试版本：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Page for .NET 向 EPS 文档添加元数据](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [使用 Aspose.Page for .NET 添加简单属性](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [使用 Aspose.Page for .NET 从 EPS 文档提取元数据](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

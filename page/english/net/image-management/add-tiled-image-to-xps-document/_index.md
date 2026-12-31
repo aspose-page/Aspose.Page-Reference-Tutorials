@@ -8,10 +8,6 @@ url: /net/image-management/add-tiled-image-to-xps-document/
 date: 2026-03-03
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose.Page to Add Tiled Image to XPS Document
 
 ## Introduction
@@ -123,10 +119,3 @@ You now know **how to use Aspose** to add a tiled image to an XPS document, cont
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Page for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

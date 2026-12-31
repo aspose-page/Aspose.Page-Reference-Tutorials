@@ -9,10 +9,6 @@ url: /pl/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać siatkę przy użyciu Visual Brush w Javie
 
 ## Wprowadzenie
@@ -136,13 +132,6 @@ Tak, możesz uzyskać dostęp do [darmowej wersji próbnej](https://releases.asp
 
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Page?
 Uzyskaj [tymczasową licencję](https://purchase.aspose.com/temporary-license/) do celów testowych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

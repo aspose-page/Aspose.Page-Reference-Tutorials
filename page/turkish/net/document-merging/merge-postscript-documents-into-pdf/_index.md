@@ -76,10 +76,6 @@ url: /tr/net/document-merging/merge-postscript-documents-into-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript'ten PDF Oluştur – Aspose.Page for .NET ile Belgeleri Birleştir
 
 ## Giriş
@@ -225,10 +221,3 @@ C: Geçici bir lisans edinin [temporary license purchase](https://purchase.aspos
 - [Aspose.Page for .NET Kullanarak PostScript'i PDF'e Dönüştürme](/page/net/)
 - [Aspose.Page for .NET ile PostScript Belgesine Sayfa Ekleme](/page/net/page-manipulation/)
 - [Aspose.Page for .NET ile XPS'i PDF'e Dönüştürme](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

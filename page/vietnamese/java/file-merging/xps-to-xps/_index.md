@@ -52,10 +52,6 @@ url: /vi/java/file-merging/xps-to-xps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách hợp nhất các tệp XPS trong Java bằng thư viện Aspose.Page
 
 Trong hướng dẫn này, bạn sẽ học **cách hợp nhất XPS** bằng cách sử dụng API Aspose.Page cho Java. Cho dù bạn cần gộp nhiều báo cáo, bài thuyết trình hoặc tài liệu lưu trữ thành một gói XPS duy nhất, các bước dưới đây sẽ hướng dẫn bạn thực hiện một triển khai sạch sẽ, sẵn sàng cho sản xuất và hoạt động trên bất kỳ nền tảng nào.
@@ -173,10 +169,3 @@ Bây giờ bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho s�
 - [Aspose.Page Java - Thêm trang vào XPS Hướng dẫn](/page/java/xps-page-manipulation/add-page/)
 - [Hướng dẫn chuyển đổi XPS của Aspose Page](/page/java/xps-conversion/)
 - [chuyển đổi xps sang pdf – Hợp nhất tệp trong Java](/page/java/file-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /ja/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for Javaで矩形を拡大縮小する方法
 
 ## はじめに
@@ -185,22 +181,20 @@ Aspose.Page は主に PostScript および XPS 形式のページ操作に焦点
 ### Aspose.Page for Java に関するコミュニティサポートや質問はどこでできますか？
 コミュニティでの議論、コードスニペット、トラブルシューティングのヒントについては、[Aspose.Page for Java forum](https://forum.aspose.com/c/page/39) をご利用ください。
 
-## よくある質問
+### `translate` と `scale` の違いは何ですか？
+`translate` は座標系の原点を移動させ、`scale` は X 軸および/または Y 軸に沿って描画オブジェクトのサイズを変更します。
 
-**Q: `translate` と `scale` の違いは何ですか？**  
-A: `translate` は座標系の原点を移動させ、`scale` は X 軸および/または Y 軸に沿って描画オブジェクトのサイズを変更します。
+### 複数の変換を単一のグラフィックス状態で組み合わせることはできますか？
+はい、描画前に `translate`、`scale`、`rotate`、`shear` を順に呼び出すことで、結合されたアフィン変換を作成できます。
 
-**Q: 複数の変換を単一のグラフィックス状態で組み合わせることはできますか？**  
-A: はい、描画前に `translate`、`scale`、`rotate`、`shear` を順に呼び出すことで、結合されたアフィン変換を作成できます。
+### 形状を描画した後に変換をリセットするには？
+`writeGraphicsRestore()` を使用して、以前に保存したグラフィックス状態に戻します。
 
-**Q: 形状を描画した後に変換をリセットするには？**  
-A: `writeGraphicsRestore()` を使用して、以前に保存したグラフィックス状態に戻します。
+### 矩形を中心周りに回転させることは可能ですか？
+もちろんです。矩形を原点に平行移動し、`rotate(angle)` を適用し、描画前に元の位置に戻します。
 
-**Q: 矩形を中心周りに回転させることは可能ですか？**  
-A: もちろんです。矩形を原点に平行移動し、`rotate(angle)` を適用し、描画前に元の位置に戻します。
-
-**Q: Aspose.Page は滑らかなグラフィックのためのアンチエイリアスをサポートしていますか？**  
-A: はい、`PsSaveOptions` で適切なレンダリングオプションを設定してアンチエイリアスを有効にします。
+### Aspose.Page は滑らかなグラフィックのためのアンチエイリアスをサポートしていますか？
+はい、`PsSaveOptions` で適切なレンダリングオプションを設定してアンチエイリアスを有効にします。
 
 ---
 
@@ -213,11 +207,3 @@ A: はい、`PsSaveOptions` で適切なレンダリングオプションを設�
 - [Aspose.Page を使用した Java PostScript で矩形を描画する方法](/page/java/postscript-shapes/add-rectangle/)
 - [Aspose.Page for Java で PostScript に放射状グラデーションを作成する](/page/java/postscript-gradient-addition/)
 - [Postscript ページ操作](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

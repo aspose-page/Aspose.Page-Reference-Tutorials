@@ -72,10 +72,6 @@ url: /ko/java/page-manipulation/clipping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 PostScript 파일 만들기 – Java 페이지 조작에서 클리핑
 
 ## 소개
@@ -183,13 +179,6 @@ A: 네, [무료 체험 페이지](https://releases.aspose.com/)에서 Aspose.Pag
 **테스트 환경:** Aspose.Page for Java 24.11  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -237,11 +226,3 @@ document.save();
 - [Aspose.Page를 사용하여 Java에서 A4 PostScript 만들기](/page/java/document-creation/postscript/)
 - [Java 페이지 클리핑 튜토리얼 – Aspose.Page](/page/java/page-manipulation/)
 - [Aspose.Page Java API를 사용해 PostScript를 PDF로 변환하는 방법](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

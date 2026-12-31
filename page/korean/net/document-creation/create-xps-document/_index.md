@@ -46,10 +46,6 @@ url: /ko/net/document-creation/create-xps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page create xps – Aspose.Page for .NET을 사용하여 XPS 문서 만들기
 
 ## 소개
@@ -187,11 +183,3 @@ A: 예, 전체 기능을 체험하려면 [free trial](https://releases.aspose.co
 - [Aspose.Page for .NET을 사용한 XPS 문서에 텍스트 추가](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Aspose.Page for .NET을 사용한 XPS 문서에 이미지 추가](/page/net/image-management/add-image-to-xps-document/)
 - [Aspose.Page for .NET을 사용한 XPS 문서에 사각형 추가](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

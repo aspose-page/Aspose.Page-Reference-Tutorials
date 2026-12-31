@@ -10,10 +10,6 @@ url: /pl/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie elementów tablicy w metadanych XMP przy użyciu Javy
 
 ## Wprowadzenie
@@ -131,10 +127,3 @@ Tak, tymczasową licencję można uzyskać [tutaj](https://purchase.aspose.com/t
 **Ostatnia aktualizacja:** 2026-03-05  
 **Testowano z:** Aspose.Page for Java (najnowsze wydanie 2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/image-management/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 EPS 변환 – Aspose.Page .NET를 사용한 이미지 관리
 
 ## 소개
@@ -84,13 +80,6 @@ A: `EpsSaveOptions`의 `ColorProfile` 속성을 사용해 ICC 프로파일을 �
 A: “Convert Image to EPS Format” 튜토리얼이 문서 생성 단계를 건너뛰는 직접 변환 워크플로우를 보여줍니다.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 이미지 관리 튜토리얼
 ### [Aspose.Page를 사용한 PostScript(PS) 문서에 이미지 추가](./add-image-to-postscript-ps-document/)

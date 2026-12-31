@@ -9,10 +9,6 @@ url: /ko/net/gradient-fills/add-vertical-gradient-to-postscript-ps/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# Linear Gradient Brush – Aspose.Page를 사용하여 PostScript (PS) 파일에 수직 그라디언트 추가
 
 ## Introduction
@@ -177,13 +173,6 @@ A: Certainly! Head to the [Aspose.Page forum](https://forum.aspose.com/c/page/39
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-02-25  
+**테스트 환경:** Aspose.Page 24.11 for .NET  
+**작성자:** Aspose  

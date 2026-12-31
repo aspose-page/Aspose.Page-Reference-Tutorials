@@ -9,10 +9,6 @@ url: /ko/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page를 사용하여 XPS 문서에 타일 이미지 추가하는 방법
 
 ## 소개
@@ -124,10 +120,3 @@ A: 예. 불투명도를 낮추고 반투명 이미지를 선택하면 타일 브
 **마지막 업데이트:** 2026-03-03  
 **테스트 환경:** Aspose.Page for .NET (최신 릴리스)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

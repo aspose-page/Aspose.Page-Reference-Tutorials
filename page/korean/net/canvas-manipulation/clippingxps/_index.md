@@ -31,10 +31,6 @@ url: /ko/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용한 XPS 클리핑 방법
 
 ## 소개
@@ -267,16 +263,17 @@ A4: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/
 
 A5: 네, 무료 체험판은 [here](https://releases.aspose.com/)에서 확인할 수 있습니다.
 
-## 추가 자주 묻는 질문
+### Q6: 단일 캔버스에 여러 클립 기하학을 결합할 수 있나요?
 
-**Q: 단일 캔버스에 여러 클립 기하학을 결합할 수 있나요?**  
-A: 예, 여러 서브‑패스를 포함하는 복합 `PathGeometry`를 `Clip` 속성에 할당하여 레이어링 마스킹을 할 수 있습니다.
+A6: 예, 여러 서브‑패스를 포함하는 복합 `PathGeometry`를 `Clip` 속성에 할당하여 레이어링 마스킹을 할 수 있습니다.
 
-**Q: 클리핑이 PDF 변환에 영향을 줍니까?**  
-A: 나중에 Aspose.PDF를 사용해 XPS를 PDF로 변환하면 클립 기하학이 보존되어 시각적 결과가 동일하게 유지됩니다.
+### Q7: 클리핑이 PDF 변환에 영향을 줍니까?
 
-**Q: XPS에서 클리핑을 애니메이션화할 수 있나요?**  
-A: XPS 자체는 애니메이션을 지원하지 않지만, 다양한 클립 형태의 XPS 페이지를 연속으로 생성하여 움직임을 시뮬레이션할 수 있습니다.
+A7: 나중에 Aspose.PDF를 사용해 XPS를 PDF로 변환하면 클립 기하학이 보존되어 시각적 결과가 동일하게 유지됩니다.
+
+### Q8: XPS에서 클리핑을 애니메이션화할 수 있나요?
+
+A8: XPS 자체는 애니메이션을 지원하지 않지만, 다양한 클립 형태의 XPS 페이지를 연속으로 생성하여 움직임을 시뮬레이션할 수 있습니다.
 
 **마지막 업데이트:** 2026-06-25  
 **테스트 환경:** Aspose.Page 24.11 for .NET  
@@ -291,10 +288,3 @@ doc.Save(dataDir + "output2.xps");
 - [Aspose.Page for .NET을 사용한 XPS 변환 방법](/page/net/canvas-manipulation/transformationsxps/)
 - [Aspose.Page for .NET을 사용해 XPS 문서에 사각형 추가](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Aspose.Page for .NET을 사용해 XPS를 PDF로 변환](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

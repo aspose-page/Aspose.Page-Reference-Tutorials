@@ -79,10 +79,6 @@ url: /tr/net/eps-metadata-management/modify-eps-metadata-change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET ile eps değerlerini değiştir – öğretici
 
 ## Giriş
@@ -251,9 +247,9 @@ C: Kesinlikle! Lisans seçenekleri için Aspose.Page satın alma sayfasını [
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-13  
+**Test Edilen Versiyon:** Aspose.Page 24.10 for .NET  
+**Yazar:** Aspose
 
 ```csharp
 finally
@@ -267,11 +263,3 @@ finally
 - [Aspose.Page for .NET ile EPS Belgesine Meta Veri Ekle](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET ile EPS Belgesinden Meta Veri Çıkar](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Aspose.Page for .NET ile Adlandırılmış Değeri Değiştir](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

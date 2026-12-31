@@ -9,10 +9,6 @@ url: /ko/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET에서 임베디드 리소스를 사용하여 라이선스 설정하는 방법
 
 ## Introduction
@@ -132,32 +128,28 @@ A4: Obtain a temporary license [here](https://purchase.aspose.com/temporary-lice
 
 A5: You can purchase Aspose.Page [here](https://purchase.aspose.com/buy).
 
-## Frequently Asked Questions
+### Q6: Can I embed the license in a class library and still use it from a console app?
 
-**Q: Can I embed the license in a class library and still use it from a console app?**  
-A: Yes. As long as the library containing the embedded license is referenced, the console application will locate the resource automatically.
+A6: Yes. As long as the library containing the embedded license is referenced, the console application will locate the resource automatically.
 
-**Q: Do I need to call `SetLicense` on every thread?**  
-A: No. The license is applied process‑wide after the first successful call.
+### Q7: Do I need to call `SetLicense` on every thread?
 
-**Q: What happens if the embedded license is corrupted?**  
-A: Aspose.Page will throw a `LicenseException`. Replace the corrupted resource with a fresh license file.
+A7: No. The license is applied process‑wide after the first successful call.
 
-**Q: Is it possible to switch between multiple licenses at runtime?**  
-A: You can instantiate separate `License` objects with different license files, but only one license can be active per AppDomain.
+### Q8: What happens if the embedded license is corrupted?
 
-**Q: Does embedding the license increase the assembly size significantly?**  
-A: The license file is typically a few kilobytes, so the impact on assembly size is negligible.
+A8: Aspose.Page will throw a `LicenseException`. Replace the corrupted resource with a fresh license file.
+
+### Q9: Is it possible to switch between multiple licenses at runtime?
+
+A9: You can instantiate separate `License` objects with different license files, but only one license can be active per AppDomain.
+
+### Q10: Does embedding the license increase the assembly size significantly?
+
+A10: The license file is typically a few kilobytes, so the impact on assembly size is negligible.
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-02-23  
+**테스트 환경:** Aspose.Page 24.12 for .NET  
+**작성자:** Aspose  

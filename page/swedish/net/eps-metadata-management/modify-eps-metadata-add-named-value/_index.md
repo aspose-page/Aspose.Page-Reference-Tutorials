@@ -46,10 +46,6 @@ url: /sv/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa EPS med XMP – lägg till namngivet värde med Aspose.Page
 
 ## Introduktion
@@ -165,11 +161,3 @@ A: En tillfällig licens låter dig utvärdera produkten under en kort period. D
 - [Lägg till metadata i EPS‑dokument med Aspose.Page för .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Ändra namngivet värde med Aspose.Page för .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Extrahera metadata från EPS‑dokument med Aspose.Page för .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -31,10 +31,6 @@ url: /cs/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak oříznout XPS pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -289,10 +285,3 @@ doc.Save(dataDir + "output2.xps");
 - [Jak transformovat XPS pomocí Aspose.Page pro .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Přidat obdélník do XPS dokumentu pomocí Aspose.Page pro .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Převést XPS do PDF pomocí Aspose.Page pro .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

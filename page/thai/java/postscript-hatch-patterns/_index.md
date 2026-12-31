@@ -74,10 +74,6 @@ url: /th/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลวดลาย Hatch - PostScript
 
 ## บทนำ
@@ -157,20 +153,12 @@ Implementing hatch patterns: follow the code examples and explanations to implem
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-23  
+**ทดสอบด้วย:** Aspose.Page for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างไฟล์ PostScript ใน Java – การสร้างเอกสาร Java ด้วย Aspose.Page](/page/java/document-creation/)
 - [วิธีเพิ่มลวดลาย Hatch ใน Java PostScript ด้วย Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [สร้างลวดลายเท็กซ์เจอร์ใน PostScript ด้วย Aspose.Page for Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

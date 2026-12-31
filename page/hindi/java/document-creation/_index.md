@@ -74,10 +74,6 @@ url: /hi/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा दस्तावेज़ निर्माण
 
 ## परिचय
@@ -127,8 +123,8 @@ Aspose.Page for Java एक शुद्ध‑जावा लाइब्रे
 
 अब, आइए इस श्रृंखला में उपलब्ध ट्यूटोरियल्स को करीब से देखें:
 
-- **[जावा में PostScript के साथ दस्तावेज़ बनाएं]({{< relref "postscript/_index.md" >}})**: हमारे ट्यूटोरियल्स की नींव, यह गाइड PostScript दस्तावेज़ बनाने के लिए व्यावहारिक दृष्टिकोण प्रदान करता है। चरण‑दर‑चरण निर्देशों का पालन करें ताकि आप Aspose.Page for Java की बारीकियों को समझ सकें और इसकी लचीलापन देख सकें।  
-- **[जावा में PostScript के साथ दस्तावेज़ बनाएं]({{< relref "postscript/_index.md" >}})**: अतिरिक्त उदाहरण जो उन्नत विषयों को कवर करते हैं जैसे फ़ॉन्ट एम्बेडिंग, वेक्टर ग्राफ़िक्स, और मल्टी‑पेज रिपोर्ट जनरेशन।
+- **[जावा में PostScript के साथ दस्तावेज़ बनाएं](postscript/)**: हमारे ट्यूटोरियल्स की नींव, यह गाइड PostScript दस्तावेज़ बनाने के लिए व्यावहारिक दृष्टिकोण प्रदान करता है। चरण‑दर‑चरण निर्देशों का पालन करें ताकि आप Aspose.Page for Java की बारीकियों को समझ सकें और इसकी लचीलापन देख सकें।
+- **[जावा में PostScript के साथ दस्तावेज़ बनाएं](postscript/)**: अतिरिक्त उदाहरण जो उन्नत विषयों को कवर करते हैं जैसे फ़ॉन्ट एम्बेडिंग, वेक्टर ग्राफ़िक्स, और मल्टी‑पेज रिपोर्ट जनरेशन।
 
 ## सामान्य उपयोग केस
 
@@ -187,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

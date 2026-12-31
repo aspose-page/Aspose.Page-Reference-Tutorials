@@ -59,10 +59,6 @@ url: /hi/net/document-merging/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ मर्जिंग
 
 **Aspose.Page for .NET** एक .NET लाइब्रेरी है जो XPS और PDF फ़ॉर्मेट्स के लिए नेटिव सपोर्ट प्रदान करती है, जिससे उच्च‑गुणवत्ता वाला दस्तावेज़ रूपांतरण और मर्जिंग संभव होता है।  
@@ -166,15 +162,8 @@ A: Aspose मूल्यांकन के लिए एक फ्री ट�
 **परीक्षित संस्करण:** Aspose.Page 24.12 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ों को PDF में मर्ज करें](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ बनाएं](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ संशोधित करें](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

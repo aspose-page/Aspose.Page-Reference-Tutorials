@@ -9,10 +9,6 @@ url: /tr/java/xps-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPS'de Gradient Ekleme – Yatay Gradient
 
 ## Giriş
@@ -136,10 +132,3 @@ C: Evet, toplulukla iletişime geçmek ve yardım almak için [Aspose.Page forum
 **Son Güncelleme:** 2026-03-13  
 **Test Edilen Versiyon:** Aspose.Page for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

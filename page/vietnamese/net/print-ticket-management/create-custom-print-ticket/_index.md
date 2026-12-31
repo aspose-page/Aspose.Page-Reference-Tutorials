@@ -9,10 +9,6 @@ url: /vi/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Ticket: Tạo Custom Print Ticket với Aspose.Page cho .NET
 
 ## Introduction
@@ -127,15 +123,8 @@ A: Khám phá [documentation](https://reference.aspose.com/page/net/) để xem 
 
 Chúng ta đã tìm hiểu **cách thêm ticket** vào tài liệu XPS bằng Aspose.Page cho .NET. Thực hiện các bước này, bạn có thể nhúng các hướng dẫn in phong phú trực tiếp vào tệp, cho phép kiểm soát toàn bộ quy trình in từ trong ứng dụng .NET của mình. Hãy thử nghiệm thêm các cài đặt ticket để phù hợp với môi trường in cụ thể của bạn.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-19  
+**Kiểm tra với:** Aspose.Page for .NET (latest stable version)  
+**Tác giả:** Aspose

@@ -90,10 +90,6 @@ url: /pt/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar gradiente postscript java – gradiente vertical
 
 ## Introdução
@@ -236,7 +232,6 @@ A: Você pode adquirir Aspose.Page for Java na [Aspose.Page purchase page](https
 **Q: Existe um fórum para discussões sobre Aspose.Page?**  
 A: Sim, você pode participar do fórum da comunidade [Aspose.Page community forum](https://forum.aspose.com/c/page/39).
 
-## Perguntas frequentes adicionais
 **Q: Posso criar outras direções de gradiente (horizontal, diagonal)?**  
 A: Absolutamente. Ajuste os pontos inicial e final em `LinearGradientPaint` e modifique o ângulo de rotação no `AffineTransform`.
 
@@ -257,10 +252,3 @@ A: Calcule as dimensões do retângulo em tempo de execução e passe esses valo
 - [Criar gradiente radial em PostScript com Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Como converter PostScript para PDF usando Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Tutorial de transparência Aspose.Page – Adicionar transparência em PostScript Java](/page/java/postscript-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

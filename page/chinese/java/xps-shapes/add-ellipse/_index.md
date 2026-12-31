@@ -12,10 +12,6 @@ url: /zh/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加带有 Aspose.Page 的径向渐变椭圆
 
 ## 介绍
@@ -152,10 +148,3 @@ A: 有，加入 [Aspose.Page 社区论坛](https://forum.aspose.com/c/page/39) �
 **最后更新：** 2026-04-24  
 **测试环境：** Aspose.Page for Java 24.11 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

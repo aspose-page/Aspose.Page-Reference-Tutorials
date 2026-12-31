@@ -75,10 +75,6 @@ url: /hu/java/postscript-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az aspose.page képmanipulációt Java-ban kép hozzáadásához
 
 ## Bevezetés
@@ -212,11 +208,3 @@ document.save();
 - [Hogyan konvertáljunk PostScript-et PDF-re az Aspose.Page Java API használatával](/page/java/postscript-conversion/to-pdf/)
 - [Hogyan adjunk hozzá színátmenetet: átlós színátmenet Java PostScript-ben az Aspose.Page Java használatával](/page/java/postscript-gradient-addition/diagonal/)
 - [Hogyan adjunk hozzá keresztmintát Java PostScript-ben az Aspose.Page használatával](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

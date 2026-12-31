@@ -32,10 +32,6 @@ url: /tr/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile PostScript (PS) Belgesine Dikdörtgen Ekle
 
 ## Giriş
@@ -187,15 +183,8 @@ Sayfayı kapatmak çizimi sonlandırır ve `Save()` PS dosyasını diske yazar.
 **Test Edilen Versiyon:** Aspose.Page 24.12 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Page for .NET ile PostScript Belgesi Oluşturma](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page ile PostScript (PS) Belgesine Resim Ekleme](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Aspose.Page ile PostScript (PS) Belgesine Metin Ekleme](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

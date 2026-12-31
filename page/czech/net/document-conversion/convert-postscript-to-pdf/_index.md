@@ -60,10 +60,6 @@ url: /cs/net/document-conversion/convert-postscript-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PostScriptu do PDF pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -225,19 +221,12 @@ Na závěr, Aspose.Page pro .NET zjednodušuje složitý úkol **postscript to p
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-07-24  
+**Testováno s:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose  
 
 ## Související tutoriály
 
 - [How to Create PostScript Document with Aspose.Page for .NET](/page/net/document-creation/create-postscript-document/)
 - [Create PDF PostScript – Merge PostScript Documents into PDF with Aspose.Page for .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Convert XPS to PDF with Aspose.Page for .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

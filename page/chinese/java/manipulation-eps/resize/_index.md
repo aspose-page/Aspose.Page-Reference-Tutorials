@@ -44,10 +44,6 @@ url: /zh/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page 在 Java 中矢量调整 EPS 文件大小
 
 ## 介绍
@@ -179,10 +175,3 @@ A: 有，请查看文档 **[Aspose.Page Java API reference](https://reference.as
 - [使用 Aspose.Page 调整 EPS 大小 – Java EPS 操作](/page/java/manipulation-eps/)
 - [如何在 Java 中裁剪 EPS 文件 – Aspose.Page 指南](/page/java/manipulation-eps/crop/)
 - [如何使用 Aspose.Page for Java 缩放矩形](/page/java/page-manipulation/transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

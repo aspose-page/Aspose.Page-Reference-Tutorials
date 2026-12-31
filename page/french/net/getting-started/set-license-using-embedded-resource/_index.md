@@ -11,10 +11,6 @@ url: /fr/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir une licence à l'aide d'une ressource intégrée avec Aspose.Page pour .NET
 
 ## Introduction
@@ -114,50 +110,46 @@ Félicitations ! Vous avez réussi à définir une licence à l'aide d'une res
 
 ## FAQ
 
-### Q1 : Puis‑je utiliser Aspose.Page pour .NET sans licence ?
+### Q1: Puis‑je utiliser Aspose.Page pour .NET sans licence ?
 
-R1 : Bien que vous puissiez utiliser Aspose.Page sans licence, il est recommandé d'en obtenir une pour bénéficier de toutes les fonctionnalités et être en conformité.
+R1: Bien que vous puissiez utiliser Aspose.Page sans licence, il est recommandé d'en obtenir une pour bénéficier de toutes les fonctionnalités et être en conformité.
 
-### Q2 : Où puis‑je trouver plus d'exemples et de documentation pour Aspose.Page ?
+### Q2: Où puis‑je trouver plus d'exemples et de documentation pour Aspose.Page ?
 
-R2 : Explorez la documentation complète [ici](https://reference.aspose.com/page/net/).
+R2: Explorez la documentation complète [ici](https://reference.aspose.com/page/net/).
 
-### Q3 : Existe‑t‑il un essai gratuit disponible ?
+### Q3: Existe‑t‑il un essai gratuit disponible ?
 
-R3 : Oui, vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
+R3: Oui, vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
 
-### Q4 : Comment obtenir une licence temporaire ?
+### Q4: Comment obtenir une licence temporaire ?
 
-R4 : Obtenez une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
+R4: Obtenez une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
-### Q5 : Où puis‑je acheter Aspose.Page pour .NET ?
+### Q5: Où puis‑je acheter Aspose.Page pour .NET ?
 
-R5 : Vous pouvez acheter Aspose.Page [ici](https://purchase.aspose.com/buy).
+R5: Vous pouvez acheter Aspose.Page [ici](https://purchase.aspose.com/buy).
 
-## Questions fréquemment posées
+### Q6: Puis‑je intégrer la licence dans une bibliothèque de classes et l'utiliser toujours depuis une application console ?
 
-**Q : Puis‑je intégrer la licence dans une bibliothèque de classes et l'utiliser toujours depuis une application console ?**  
-R : Oui. Tant que la bibliothèque contenant la licence intégrée est référencée, l'application console localisera automatiquement la ressource.
+R6: Oui. Tant que la bibliothèque contenant la licence intégrée est référencée, l'application console localisera automatiquement la ressource.
 
-**Q : Dois‑je appeler `SetLicense` sur chaque thread ?**  
-R : Non. La licence est appliquée à l'ensemble du processus après le premier appel réussi.
+### Q7: Dois‑je appeler `SetLicense` sur chaque thread ?
 
-**Q : Que se passe‑t‑il si la licence intégrée est corrompue ?**  
-R : Aspose.Page lèvera une `LicenseException`. Remplacez la ressource corrompue par un nouveau fichier de licence.
+R7: Non. La licence est appliquée à l'ensemble du processus après le premier appel réussi.
 
-**Q : Est‑il possible de basculer entre plusieurs licences à l'exécution ?**  
-R : Vous pouvez instancier des objets `License` distincts avec différents fichiers de licence, mais une seule licence peut être active par AppDomain.
+### Q8: Que se passe‑t‑il si la licence intégrée est corrompue ?
 
-**Q : L'intégration de la licence augmente‑t‑elle significativement la taille de l'assembly ?**  
-R : Le fichier de licence ne fait généralement que quelques kilo‑octets, donc l'impact sur la taille de l'assembly est négligeable.
+R8: Aspose.Page lèvera une `LicenseException`. Remplacez la ressource corrompue par un nouveau fichier de licence.
+
+### Q9: Est‑il possible de basculer entre plusieurs licences à l'exécution ?
+
+R9: Vous pouvez instancier des objets `License` distincts avec différents fichiers de licence, mais une seule licence peut être active par AppDomain.
+
+### Q10: L'intégration de la licence augmente‑t‑elle significativement la taille de l'assembly ?
+
+R10: Le fichier de licence ne fait généralement que quelques kilo‑octets, donc l'impact sur la taille de l'assembly est négligeable.
 
 **Dernière mise à jour :** 2026-02-23  
 **Testé avec :** Aspose.Page 24.12 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

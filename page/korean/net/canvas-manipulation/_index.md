@@ -42,10 +42,6 @@ url: /ko/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PS 클립 및 XPS 변환 – 캔버스 조작
 
 ## 소개
@@ -143,15 +139,8 @@ A: 대형 PS/XPS 파일의 경우 페이지별로 개별 처리하고 각 페이
 **테스트 환경:** Aspose.Page for .NET 24.11  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Page for .NET으로 XPS 클립하기](/page/net/canvas-manipulation/clippingxps/)
 - [Aspose.Page 변환으로 PostScript 파일 저장 (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Aspose.Page for .NET으로 XPS 변환하기](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -58,10 +58,6 @@ url: /tr/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Şekil Çizme
 
 ## Giriş
@@ -159,11 +155,3 @@ Aspose.Page for .NET ile belge oluşturmayı geliştirin. Bu adım‑adım eğit
 - [Aspose.Page for .NET ile PostScript Belgesi Nasıl Oluşturulur](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page .NET ile PostScript (PS)'ye Diyagonal Degrade Ekle](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Aspose.Page Transformasyonlarıyla (.NET) PostScript Dosyasını Kaydet](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

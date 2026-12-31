@@ -69,10 +69,6 @@ url: /zh-hant/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page EPS metadata 在 .NET 中新增陣列項目
 
 ## 介紹
@@ -203,11 +199,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [使用 Aspose.Page for .NET 變更陣列項目](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [使用 Aspose.Page for .NET 新增簡單屬性](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [使用 Aspose.Page for .NET 新增命名空間](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

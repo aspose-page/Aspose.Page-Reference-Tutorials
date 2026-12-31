@@ -9,10 +9,6 @@ url: /ja/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した EPS 画像のトリミング方法
 
 ## はじめに
@@ -152,10 +148,3 @@ A5: ドキュメントは [here](https://reference.aspose.com/page/net/) を参�
 **最終更新日:** 2026-03-16  
 **テスト環境:** Aspose.Page 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

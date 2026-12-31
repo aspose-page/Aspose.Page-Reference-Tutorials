@@ -10,10 +10,6 @@ url: /el/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ασφαλής Άδεια Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -126,13 +122,6 @@ using (ZipFile zf = ZipFile.Read(zip))
 
 **Ε: Μπορώ να μεταφέρω την άδειά μου σε άλλο υπολογιστή;**  
 Α: Ναι, μπορείτε να μεταφέρετε την άδειά σας σε άλλο υπολογιστή όπως απαιτείται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

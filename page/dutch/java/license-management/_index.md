@@ -66,10 +66,6 @@ url: /nl/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel Aspose.Page Java-licentie in voor aspose.page xps-conversie
 
 ## Hoe licentie instellen – introductie
@@ -164,10 +160,10 @@ Zodra de licentie actief is, stuurt Aspose automatisch gebruiksgegevens naar de 
 
 Door **te leren hoe je een licentie voor Aspose.Page Java instelt** en vervolgens **XPS naar PDF converteert**, ontgrendel je een krachtige, flexibele en kosteneffectieve manier om documentverwerking in Java af te handelen. Volg de bovenstaande stappen, houd je gebruik in de gaten, en je bent klaar om je applicaties op te schalen zonder licentie‑beperkingen.
 
-Klaar om te beginnen? {{< relref "set-metered-license/_index.md" >}} en ervaar de transformatie in je Java‑ontwikkelreis. Veel programmeerplezier!
+Klaar om te beginnen? set-metered-license/ en ervaar de transformatie in je Java‑ontwikkelreis. Veel programmeerplezier!
 
 ## Licentiebeheer‑tutorials
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 Ontdek de naadloze integratie van Aspose.Page met Java. Stel metered licenties moeiteloos in en verbeter je documentverwerkingsmogelijkheden.
 
 ## Veelgestelde vragen
@@ -189,26 +185,12 @@ A: Log in op je Aspose‑account, ga naar de sectie **Licensing** en bekijk het 
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Laatst bijgewerkt:** 2026-12-08  
+**Getest met:** Aspose.Page for Java 24.12  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 
 - [Aspose Page Conversion – How to Convert XPS to PDF in Java](/page/java/xps-conversion/to-pdf/)
 - [Set Metered License](/page/java/license-management/set-metered-license/)
 - [How to Compress PDF when Converting XPS to PDF in Java](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /vi/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu XPS .NET – Thêm hình chữ nhật với Aspose.Page
 
 ## Giới thiệu
@@ -187,11 +183,3 @@ A: Truy cập [diễn đàn Aspose.Page](https://forum.aspose.com/c/page/39) đ�
 - [Tạo tài liệu XPS với Aspose.Page cho .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Vẽ hình dạng](/page/net/drawing-shapes/)
 - [Thêm văn bản vào tài liệu XPS với Aspose.Page cho .NET](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

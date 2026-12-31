@@ -10,10 +10,6 @@ url: /th/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าสีข้อความใน Java ด้วย Aspose.Page – คู่มือการจัดการข้อความ
 
 ## บทนำ
@@ -171,13 +167,6 @@ A: ได้, คุณสามารถปรับความกว้าง
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-02-20  
+**ทดสอบด้วย:** Aspose.Page for Java 23.12 (latest)  
+**ผู้เขียน:** Aspose  

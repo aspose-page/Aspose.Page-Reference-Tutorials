@@ -9,12 +9,6 @@ url: /tr/net/gradient-fills/add-vertical-gradient-to-xps/
 weight: 15
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS'e Dikey Degrade Ekleyin Aspose.Page for .NET ile
 
 ## Giriş
@@ -151,10 +145,3 @@ Artık **XPS belgesi oluşturma**, **lineer degrade uygulama** ve **XPS dosyası
 **Son Güncelleme:** 2026-02-25  
 **Test Edilen Sürüm:** Aspose.Page for .NET 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

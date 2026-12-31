@@ -10,10 +10,6 @@ url: /vi/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiệu Ứng Trong Suốt
 
 ## Giới thiệu
@@ -84,10 +80,3 @@ A: Tham khảo tài liệu Aspose.Page và tài liệu tham chiếu API chính t
 **Cập nhật lần cuối:** 2026-03-24  
 **Kiểm tra với:** Aspose.Page 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

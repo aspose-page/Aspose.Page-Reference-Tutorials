@@ -61,10 +61,6 @@ url: /fr/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document XPS .NET – Ajouter un rectangle avec Aspose.Page
 
 ## Introduction
@@ -187,11 +183,3 @@ R : Visitez le [forum Aspose.Page](https://forum.aspose.com/c/page/39) pour le
 - [Créer un document XPS avec Aspose.Page pour .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Dessiner des formes](/page/net/drawing-shapes/)
 - [Ajouter du texte à un document XPS avec Aspose.Page pour .NET](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

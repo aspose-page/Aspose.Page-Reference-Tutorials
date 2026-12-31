@@ -7,10 +7,6 @@ weight: 20
 url: /nl/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aan de slag
 
 ## Invoering
@@ -44,9 +40,3 @@ Ontgrendel documentmanipulatie in .NET met Aspose.Page. Volg onze gids om licent
 Beveilig uw Aspose.Page voor .NET-licentie moeiteloos met onze stapsgewijze handleiding. Ontgrendel het volledige potentieel voor naadloze paginamanipulatie in uw .NET-applicaties.
 ### [Licentie instellen met behulp van ingebedde bronnen met Aspose.Page voor .NET](./set-license-using-embedded-resource/)
 Leer hoe u een licentie instelt met behulp van ingebedde bronnen met Aspose.Page voor .NET. Garandeer naleving en ontgrendel het volledige potentieel van documentverwerking.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

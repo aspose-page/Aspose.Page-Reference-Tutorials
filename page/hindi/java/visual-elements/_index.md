@@ -10,10 +10,6 @@ url: /hi/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में विज़ुअल ब्रश के साथ ग्रिड कैसे जोड़ें
 
 ## परिचय
@@ -79,13 +75,6 @@ weight: 41
 ### [Add Grid using Visual Brush in Java](./add-grid/)
 Aspose.Page के साथ जावा दस्तावेज़ों की दृश्यता को बढ़ाएँ! Visual Brush का उपयोग करके ग्रिड जोड़ना चरण‑दर‑चरण सीखें। अपने एप्लिकेशन की आकर्षकता को सहजता से ऊँचा उठाएँ।
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 **Q: क्या ग्रिड बन जाने के बाद उसका रंग बदल सकता हूँ?**  
@@ -105,6 +94,6 @@ A: हाँ। ब्रश की अपारदर्शिता या ल
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-05  
+**परीक्षण किया गया:** Aspose.Page for Java 24.11  
+**लेखक:** Aspose

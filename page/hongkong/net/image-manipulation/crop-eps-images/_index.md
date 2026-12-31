@@ -9,12 +9,6 @@ url: /zh-hant/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 裁剪 EPS 圖像
 
 ## 介紹
@@ -154,10 +148,3 @@ A5：請參考文件 [此處](https://reference.aspose.com/page/net/)。
 **最後更新：** 2026-03-16  
 **測試環境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

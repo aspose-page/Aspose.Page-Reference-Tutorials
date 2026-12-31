@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień elementy tablicy za pomocą Aspose.Page dla .NET
 
 ## Wstęp
@@ -105,9 +101,3 @@ Odpowiedź 1: Aspose.Page obsługuje głównie pliki EPS, ale Aspose udostępnia
 ### P5: Gdzie mogę uzyskać wsparcie lub nawiązać kontakt ze społecznością?
 
  A5: Odwiedź[Forum Aspose.Page](https://forum.aspose.com/c/page/39) za wsparcie społeczności i dyskusje.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

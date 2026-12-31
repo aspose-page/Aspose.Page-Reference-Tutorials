@@ -42,10 +42,6 @@ url: /zh/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 创建 PostScript 文档
 
 ## 介绍
@@ -204,15 +200,8 @@ A7: 是的，您可以通过 `PsSaveOptions.ColorProfile` 嵌入 ICC 配置文�
 **测试版本：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [创建 postscript 文档 .net – 使用 Aspose.Page 添加矩形](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [使用 Aspose.Page 向 PostScript (PS) 文档添加图像](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [使用 Aspose.Page for .NET 将 PostScript 转换为 PDF](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

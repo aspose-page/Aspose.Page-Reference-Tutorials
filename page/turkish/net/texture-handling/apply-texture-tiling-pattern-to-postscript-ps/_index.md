@@ -10,10 +10,6 @@ url: /tr/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doku Döşeme ile PostScript .NET Belgesi Oluşturma
 
 ## Doku döşeme ile PostScript belgesi .NET nasıl oluşturulur
@@ -175,10 +171,3 @@ Artık **PostScript belge .NET** oluşturmayı ve doku döşeme deseni uygulamay
 **Son Güncelleme:** 2026-03-26  
 **Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

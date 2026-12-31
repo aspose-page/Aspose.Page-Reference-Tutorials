@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi các mục mảng bằng Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -105,9 +101,3 @@ Câu trả lời 1: Aspose.Page chủ yếu xử lý các tệp EPS, nhưng Aspo
 ### Câu hỏi 5: Tôi có thể nhận hỗ trợ hoặc kết nối với cộng đồng ở đâu?
 
  A5: Tham quan[Diễn đàn Aspose.Page](https://forum.aspose.com/c/page/39) để được cộng đồng hỗ trợ và thảo luận.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

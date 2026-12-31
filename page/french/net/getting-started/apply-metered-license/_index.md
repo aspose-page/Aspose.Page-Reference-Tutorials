@@ -10,10 +10,6 @@ url: /fr/net/getting-started/apply-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir EPS en PNG et appliquer une licence à usage mesuré avec Aspose.Page pour .NET
 
 ## Introduction
@@ -140,37 +136,23 @@ Vous êtes maintenant prêt à exploiter toutes les capacités d'Aspose.Page pou
 **Q : Comment puis‑je récupérer programmétiquement le nombre de pages du fichier EPS ?**  
 **R :** Utilisez `document.PagesCount` après avoir chargé le `PsDocument`.
 
-## FAQ
+**Q: Comment obtenir une licence à usage mesuré pour Aspose.Page pour .NET ?**  
+**R:** Visitez [purchase.aspose.com](https://purchase.aspose.com/buy) pour acquérir une licence valide.
 
-### Q1 : Comment obtenir une licence à usage mesuré pour Aspose.Page pour .NET ?
+**Q: Où puis‑je trouver la documentation d'Aspose.Page pour .NET ?**  
+**R:** Consultez [Aspose.Page .NET](https://reference.aspose.com/page/net/) pour une documentation complète.
 
-R1 : Visitez [purchase.aspose.com](https://purchase.aspose.com/buy) pour acquérir une licence valide.
+**Q: Existe‑t‑il un forum pour les discussions et le support d'Aspose.Page ?**  
+**R:** Oui, visitez le [forum](https://forum.aspose.com/c/page/39) pour interagir avec la communauté et demander de l'aide.
 
-### Q2 : Où puis‑je trouver la documentation d'Aspose.Page pour .NET ?
+**Q: Puis‑je essayer Aspose.Page pour .NET avant d'acheter ?**  
+**R:** Absolument ! Accédez à l'essai gratuit [ici](https://releases.aspose.com/).
 
-R2 : Consultez [Aspose.Page .NET](https://reference.aspose.com/page/net/) pour une documentation complète.
-
-### Q3 : Existe‑t‑il un forum pour les discussions et le support d'Aspose.Page ?
-
-R3 : Oui, visitez le [forum](https://forum.aspose.com/c/page/39) pour interagir avec la communauté et demander de l'aide.
-
-### Q4 : Puis‑je essayer Aspose.Page pour .NET avant d'acheter ?
-
-R4 : Absolument ! Accédez à l'essai gratuit [ici](https://releases.aspose.com/).
-
-### Q5 : Comment obtenir une licence temporaire pour Aspose.Page pour .NET ?
-
-R5 : Visitez [temporary license/](https://purchase.aspose.com/temporary-license/) pour obtenir une licence temporaire.
+**Q: Comment obtenir une licence temporaire pour Aspose.Page pour .NET ?**  
+**R:** Visitez [temporary license/](https://purchase.aspose.com/temporary-license/) pour obtenir une licence temporaire.
 
 ---
 
 **Dernière mise à jour :** 2026-01-28  
 **Testé avec :** Aspose.Page 24.12 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

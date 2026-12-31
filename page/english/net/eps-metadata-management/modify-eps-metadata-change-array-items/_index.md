@@ -7,10 +7,6 @@ weight: 15
 url: /net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Array Items with Aspose.Page for .NET
 
 ## Introduction
@@ -105,10 +101,3 @@ A4: Obtain a temporary license from [this link](https://purchase.aspose.com/temp
 ### Q5: Where can I get support or connect with the community?
 
 A5: Visit the [Aspose.Page Forum](https://forum.aspose.com/c/page/39) for community support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

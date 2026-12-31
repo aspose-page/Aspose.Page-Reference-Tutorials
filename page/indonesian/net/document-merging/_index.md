@@ -60,10 +60,6 @@ url: /id/net/document-merging/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penggabungan Dokumen
 
 **Aspose.Page for .NET** adalah perpustakaan .NET yang menyediakan dukungan native untuk format XPS dan PDF, memungkinkan konversi dokumen dengan fidelitas tinggi dan penggabungan.  
@@ -169,15 +165,8 @@ A: Aspose menawarkan versi percobaan gratis untuk evaluasi dan berbagai model li
 **Diuji Dengan:** Aspose.Page 24.12 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Gabungkan Dokumen XPS ke PDF dengan Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Buat Dokumen XPS dengan Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Modifikasi Dokumen XPS dengan Aspose.Page for .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

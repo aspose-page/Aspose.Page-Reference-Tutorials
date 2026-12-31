@@ -10,10 +10,6 @@ url: /hu/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page szövegmanipuláció
 
 ## Bevezetés
@@ -70,13 +66,6 @@ Fedezze fel az Aspose.Page for .NET erejét lépésről‑lépésre útmutatónk
 
 ### [Szöveg hozzáadása XPS dokumentumhoz az Aspose.Page for .NET segítségével](./add-text-to-xps-document/)
 Fedezze fel a lépésről‑lépésre útmutatót a szöveg XPS dokumentumokhoz való hozzáadásáról az Aspose.Page for .NET használatával. Fejlessze .NET projektjeit könnyedén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -11,14 +11,6 @@ url: /es/java/xps-conversion/to-bmp/
 weight: 10
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir XPS a BMP en Java
 
 ## Introducción
@@ -138,10 +130,3 @@ R: Visita el [Foro de Aspose.Page](https://forum.aspose.com/c/page/39) para obte
 **Última actualización:** 2026-03-08  
 **Probado con:** Aspose.Page for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

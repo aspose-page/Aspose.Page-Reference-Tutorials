@@ -48,10 +48,6 @@ url: /id/net/document-creation/create-xps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page create xps – Buat Dokumen XPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -182,20 +178,12 @@ Anda kini memiliki alur kerja lengkap dan siap produksi untuk dokumen **aspose.p
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-10  
+**Diuji Dengan:** Aspose.Page 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Tambahkan Teks ke Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Tambahkan Gambar ke Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Tambahkan Persegi Panjang ke Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

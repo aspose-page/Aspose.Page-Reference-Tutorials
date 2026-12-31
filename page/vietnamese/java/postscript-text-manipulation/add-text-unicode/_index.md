@@ -52,10 +52,6 @@ url: /vi/java/postscript-text-manipulation/add-text-unicode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Văn Bản Unicode trong Java PostScript với Aspose.Page
 
 ## Giới thiệu
@@ -156,15 +152,8 @@ Bạn đã nắm vững **cách thêm Unicode** vào tài liệu Java PostScript
 **Được kiểm tra với:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Thêm Văn Bản trong PostScript với Aspose.Page cho Java](/page/java/postscript-text-manipulation/)
 - [Đặt Màu Văn Bản Java với Aspose.Page – Hướng Dẫn Thao Tác Văn Bản](/page/java/postscript-text-manipulation/add-text/)
 - [Thêm Trang PostScript Java – Hướng Dẫn Liền Mạch với Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

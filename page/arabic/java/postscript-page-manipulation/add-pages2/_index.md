@@ -50,10 +50,6 @@ url: /ar/java/postscript-page-manipulation/add-pages2/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل Aspose.Page Java – ضبط حجم الصفحة المخصص أثناء إضافة الصفحات في PostScript
 
 ## مقدمة
@@ -185,10 +181,3 @@ document.save();
 - [كيفية ضبط حجم صفحة A4 وإنشاء PostScript في Java باستخدام Aspose.Page](/page/java/document-creation/postscript/)
 - [كيفية تحويل PostScript إلى PDF باستخدام Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [كيفية رسم مستطيل في PostScript Java باستخدام Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

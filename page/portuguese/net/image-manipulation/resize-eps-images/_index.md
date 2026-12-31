@@ -10,10 +10,6 @@ url: /pt/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Redimensionar Imagens EPS com Aspose.Page para .NET
 
 ## Introdução
@@ -191,30 +187,26 @@ A4: Absolutamente! Você pode obter uma avaliação gratuita [aqui](https://rele
 
 A5: Visite o [fórum Aspose.Page](https://forum.aspose.com/c/page/39) para conectar‑se com a comunidade e obter assistência.
 
-## Perguntas Frequentes
+### Q6: Este código funciona com .NET Core 6?
 
-**Q: Este código funciona com .NET Core 6?**  
-A: Sim. A API é compatível com .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.
+A6: Sim. A API é compatível com .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.
 
-**Q: Como posso preservar o perfil de cor original?**  
-A: O método `ResizeEps` não altera os dados de cor; ele apenas modifica a caixa delimitadora.
+### Q7: Como posso preservar o perfil de cor original?
 
-**Q: É possível redimensionar um EPS sem carregar todo o arquivo na memória?**  
-A: Usar um stream como demonstrado mantém o uso de memória baixo; o documento é processado em tempo real.
+A7: O método `ResizeEps` não altera os dados de cor; ele apenas modifica a caixa delimitadora.
 
-**Q: Posso encadear múltiplas operações de redimensionamento?**  
-A: Absolutamente. Chame `ResizeEps` sequencialmente na mesma instância de `PsDocument`.
+### Q8: É possível redimensionar um EPS sem carregar todo o arquivo na memória?
 
-**Q: O que acontece com imagens incorporadas dentro do EPS?**  
-A: Elas são escaladas proporcionalmente ao conteúdo vetorial, preservando a qualidade.
+A8: Usar um stream como demonstrado mantém o uso de memória baixo; o documento é processado em tempo real.
+
+### Q9: Posso encadear múltiplas operações de redimensionamento?
+
+A9: Absolutamente. Chame `ResizeEps` sequencialmente na mesma instância de `PsDocument`.
+
+### Q10: O que acontece com imagens incorporadas dentro do EPS?
+
+A10: Elas são escaladas proporcionalmente ao conteúdo vetorial, preservando a qualidade.
 
 **Última Atualização:** 2026-03-03  
 **Testado Com:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

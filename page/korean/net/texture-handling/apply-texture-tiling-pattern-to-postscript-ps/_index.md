@@ -9,10 +9,6 @@ url: /ko/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스처 타일링을 사용한 PostScript .NET 문서 만들기
 
 ## 텍스처 타일링을 사용하여 PostScript .NET 문서를 만드는 방법
@@ -174,10 +170,3 @@ You now know how to **create PostScript document .NET** and apply a texture tili
 **마지막 업데이트:** 2026-03-26  
 **테스트 환경:** Aspose.Page 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

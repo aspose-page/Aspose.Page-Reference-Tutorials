@@ -9,10 +9,6 @@ url: /sv/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till rutnät med Visual Brush i Java
 
 ## Introduktion
@@ -137,15 +133,8 @@ Ja, du kan komma åt den [gratis provversionen](https://releases.aspose.com/) f�
 ### Hur kan jag skaffa en tillfällig licens för Aspose.Page?
 Skaffa en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för teständamål.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-05  
+**Testad med:** Aspose.Page for Java (latest release)  
+**Författare:** Aspose

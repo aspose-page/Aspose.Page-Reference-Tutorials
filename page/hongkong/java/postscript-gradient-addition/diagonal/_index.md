@@ -50,10 +50,6 @@ url: /zh-hant/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page Java 在 Java PostScript 中添加對角漸層
 
 ## 介紹
@@ -212,11 +208,3 @@ A: 前往社群驅動的[Aspose.Page 論壇](https://forum.aspose.com/c/page/39)
 - [在 PostScript 中使用 Aspose.Page for Java 建立徑向漸層](/page/java/postscript-gradient-addition/)
 - [使用 Linear Gradient Paint 在 Java PostScript 中添加漸層](/page/java/postscript-gradient-addition/horizontal/)
 - [在 Java 中建立 PostScript 漸層 – 添加垂直漸層](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,17 +10,6 @@ url: /tr/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspise.Page için .NET'te Stream Nesnesinden Lisans Yükleme
 
 ## Introduction
@@ -144,13 +133,6 @@ A: Farklı lisans seçeneklerini inceleyip **[buradan](https://purchase.aspose.c
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-02-20  
+**Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
+**Yazar:** Aspose  

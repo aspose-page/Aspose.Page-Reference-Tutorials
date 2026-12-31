@@ -10,10 +10,6 @@ url: /pl/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać pionowy gradient w Java XPS
 
 ## Wprowadzenie
@@ -118,10 +114,3 @@ A: Odwiedź społeczność Aspose.Page [forum](https://forum.aspose.com/c/page/3
 **Ostatnia aktualizacja:** 2025-12-25  
 **Testowano z:** Aspose.Page for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

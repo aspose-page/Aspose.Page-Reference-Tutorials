@@ -11,14 +11,6 @@ url: /tr/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page ile Java’da Metin Rengini Ayarlama – Metin Manipülasyonu Rehberi
 
 ## Introduction
@@ -176,13 +168,6 @@ Congratulations! You now know how to **set text color java**, **change font size
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-02-20  
+**Test Edilen Versiyon:** Aspose.Page for Java 23.12 (latest)  
+**Yazar:** Aspose  

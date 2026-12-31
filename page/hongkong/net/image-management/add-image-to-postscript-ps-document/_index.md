@@ -9,10 +9,6 @@ url: /zh-hant/net/image-management/add-image-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page 為 PostScript (PS) 文件新增圖像
 
 ## 如何為 PostScript (PS) 文件新增圖像
@@ -157,10 +153,3 @@ A5：Aspose.Page for .NET 提供從 PS 文件提取圖像的方法。請參考�
 **最後更新：** 2026-02-28  
 **測試環境：** Aspose.Page for .NET（最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

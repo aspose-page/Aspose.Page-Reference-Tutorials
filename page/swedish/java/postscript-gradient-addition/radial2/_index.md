@@ -44,10 +44,6 @@ url: /sv/java/postscript-gradient-addition/radial2/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar gradient i Java PostScript med radiell fyllning
 
 ## Introduktion
@@ -213,11 +209,3 @@ I den här guiden byggde vi ett komplett **radial gradient‑exempel** för ett 
 - [Skapa PostScript‑gradient i Java – Lägg till vertikal gradient](/page/java/postscript-gradient-addition/vertical/)
 - [Skapa textur‑mönster i PostScript med Aspose.Page för Java](/page/java/postscript-texture-patterns/)
 - [Aspose.Page transparens‑handledning – Lägg till transparens i Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

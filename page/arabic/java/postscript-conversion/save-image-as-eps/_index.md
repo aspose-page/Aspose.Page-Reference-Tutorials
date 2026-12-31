@@ -9,10 +9,6 @@ url: /ar/java/postscript-conversion/save-image-as-eps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الصورة كملف EPS في جافا باستخدام Aspose.Page
 
 ## المقدمة
@@ -117,10 +113,3 @@ PsDocument.saveImageAsEps(dataDir + "input1.jpg", dataDir + "output1.eps", optio
 **آخر تحديث:** 2026-02-10  
 **تم الاختبار مع:** Aspose.Page 24.12 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

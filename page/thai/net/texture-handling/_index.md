@@ -9,10 +9,6 @@ url: /th/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างพื้นหลังแบบต่อกระเบื้อง – การจัดการเทกซ์เจอร์
 
 ## บทนำ
@@ -99,15 +95,8 @@ A: ใช้ภาพ PNG ที่มีช่องอัลฟา; ควา�
 ### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 เพิ่มคุณค่าให้กับเอกสาร PostScript (PS) ของคุณด้วยลวดลายการต่อกระเบื้องของเทกซ์เจอร์โดยใช้ Aspose.Page for .NET. ทำตามคู่มือขั้นตอนเพื่อเพิ่มสัมผัสสร้างสรรค์
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-24  
+**ทดสอบด้วย:** Aspose.Page for .NET (latest release)  
+**ผู้เขียน:** Aspose

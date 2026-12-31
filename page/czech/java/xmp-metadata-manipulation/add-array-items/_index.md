@@ -10,10 +10,6 @@ url: /cs/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání položek pole do XMP metadat pomocí Javy
 
 ## Úvod
@@ -131,10 +127,3 @@ Ano, dočasnou licenci můžete získat [zde](https://purchase.aspose.com/tempor
 **Poslední aktualizace:** 2026-03-05  
 **Testováno s:** Aspose.Page pro Javu (nejnovější verze 2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

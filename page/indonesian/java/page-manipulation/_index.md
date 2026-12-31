@@ -57,10 +57,6 @@ url: /id/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan tutorial pemotongan halaman java menggunakan Aspose.Page
 
 ## Pendahuluan
@@ -162,11 +158,3 @@ A: Aspose.Page for Java mendukung Java 8 dan runtime yang lebih baru, termasuk
 - [Cara Menskalakan Persegi Panjang dengan Aspose.Page untuk Java](/page/java/page-manipulation/transformations/)
 - [Cara Mengonversi PostScript ke PDF Menggunakan Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Tutorial Aspose.Page Java – mengatur ukuran halaman khusus saat Menambahkan Halaman dalam PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

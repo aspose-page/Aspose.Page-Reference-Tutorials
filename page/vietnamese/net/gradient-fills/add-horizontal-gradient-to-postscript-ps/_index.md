@@ -10,10 +10,6 @@ url: /vi/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Hình Chữ Nhật Gradient Tuyến Tính vào PostScript (PS) với Aspose.Page
 
 ## Giới thiệu
@@ -167,10 +163,3 @@ Chúc mừng! Bạn đã thành công thêm một **hình chữ nhật gradient 
 **Cập nhật lần cuối:** 2026-02-25  
 **Đã kiểm tra với:** Aspose.Page 24.10 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

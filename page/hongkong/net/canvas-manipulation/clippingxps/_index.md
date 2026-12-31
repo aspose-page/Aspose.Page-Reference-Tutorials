@@ -30,10 +30,6 @@ url: /zh-hant/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 裁剪 XPS
 
 ## 簡介
@@ -244,42 +240,43 @@ rect.StrokeThickness = 2;
 
 ## 常見問答
 
-### Q1：我可以將 Aspose.Page for .NET 與其他文件格式一起使用嗎？
+### Q1: 我可以將 Aspose.Page for .NET 與其他文件格式一起使用嗎？
 
 A1: Aspose.Page for .NET 主要聚焦於 XPS 文件，但 Aspose 亦提供其他庫以支援各種文件格式。
 
-### Q2：Aspose.Page for .NET 適合初學者使用嗎？
+### Q2: Aspose.Page for .NET 適合初學者使用嗎？
 
 A2: 是的，Aspose.Page for .NET 設計友善，初學者只要閱讀適當文件即可快速掌握其功能。
 
-### Q3：我可以在哪裡找到更多範例與資源？
+### Q3: 我可以在哪裡找到更多範例與資源？
 
 A3: 請造訪 [documentation](https://reference.aspose.com/page/net/) 與 [Aspose.Page forum](https://forum.aspose.com/c/page/39) 取得豐富的資源與範例。
 
-### Q4：我要如何取得 Aspose.Page for .NET 的臨時授權？
+### Q4: 我要如何取得 Aspose.Page for .NET 的臨時授權？
 
 A4: 您可在此處取得臨時授權 [here](https://purchase.aspose.com/temporary-license/)。
 
-### Q5：Aspose.Page for .NET 有提供免費試用嗎？
+### Q5: Aspose.Page for .NET 有提供免費試用嗎？
 
 A5: 有的，您可以在此處探索免費試用版 [here](https://releases.aspose.com/)。
 
-## 其他常見問答
+### Q6: 我可以在同一個畫布上結合多個裁剪幾何嗎？
 
-**Q: 我可以在同一個畫布上結合多個裁剪幾何嗎？**  
-A: 可以，您可以將包含多條子路徑的複雜 `PathGeometry` 指派給 `Clip` 屬性，以實現分層遮罩。
+A6: 可以，您可以將包含多條子路徑的複雜 `PathGeometry` 指派給 `Clip` 屬性，以實現分層遮罩。
 
-**Q: 裁剪會影響 PDF 轉換嗎？**  
-A: 當您之後使用 Aspose.PDF 將 XPS 轉換為 PDF 時，裁剪幾何會被保留，視覺結果保持一致。
+### Q7: 裁剪會影響 PDF 轉換嗎？
 
-**Q: XPS 可以對裁剪進行動畫化嗎？**  
-A: XPS 本身不支援動畫；不過您可以產生一系列具有不同裁剪形狀的 XPS 頁面，以模擬動態效果。
+A7: 當您之後使用 Aspose.PDF 將 XPS 轉換為 PDF 時，裁剪幾何會被保留，視覺結果保持一致。
+
+### Q8: XPS 可以對裁剪進行動畫化嗎？
+
+A8: XPS 本身不支援動畫；不過您可以產生一系列具有不同裁剪形狀的 XPS 頁面，以模擬動態效果。
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-06-25  
+**測試環境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");
@@ -290,10 +287,3 @@ doc.Save(dataDir + "output2.xps");
 - [如何使用 Aspose.Page for .NET 變換 XPS](/page/net/canvas-manipulation/transformationsxps/)
 - [使用 Aspose.Page for .NET 為 XPS 文件新增矩形](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [使用 Aspose.Page for .NET 將 XPS 轉換為 PDF](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

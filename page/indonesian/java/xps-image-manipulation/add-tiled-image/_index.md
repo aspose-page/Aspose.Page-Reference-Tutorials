@@ -60,10 +60,6 @@ url: /id/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Dokumen XPS dengan Gambar Berulang di Java
 
 ## Pendahuluan
@@ -177,15 +173,8 @@ Anda kini memiliki alur kerja lengkap dan siap produksi untuk **how to create XP
 **Diuji Dengan:** Aspose.Page for Java 24.12 (latest)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menambahkan Gambar ke Dokumen XPS Java – Panduan Sederhana dengan Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - Tutorial Menambahkan Halaman ke XPS](/page/java/xps-page-manipulation/add-page/)
 - [Konversi XPS ke PDF di Java menggunakan Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

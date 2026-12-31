@@ -14,10 +14,6 @@ url: /de/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckfarbe festlegen und Rechteck in Java XPS hinzufügen
 
 ## Einleitung
@@ -119,10 +115,3 @@ A: Ja, Sie können eine [free trial](https://releases.aspose.com/) nutzen, um di
 **Autor:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

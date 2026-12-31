@@ -8,10 +8,6 @@ url: /zh-hant/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 漸層填充
 
 ## 介紹
@@ -75,13 +71,6 @@ weight: 27
 學習如何在 .NET 中使用 Aspose.Page 為 PostScript (PS) 文件加入視覺吸引的垂直漸層，透過此逐步指南提升文件創作水平。
 ### [在 Aspose.Page for .NET 中為 XPS 添加垂直漸層](./add-vertical-gradient-to-xps/)
 了解如何使用 Aspose.Page for .NET 為 XPS 文件加入垂直漸層，遵循我們的逐步指南完成無縫整合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常見問題
 

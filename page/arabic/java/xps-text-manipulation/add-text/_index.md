@@ -13,10 +13,6 @@ url: /ar/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة نص XPS في Java – دليل Aspose.Page
 
 ## مقدمة
@@ -116,24 +112,17 @@ doc.save(dataDir + "AddText_out.xps");
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.Page؟
 احصل على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 
-**س: هل يمكنني تضمين صور مع النص؟**  
-ج: نعم – استخدم كائنات `XpsImage` جنبًا إلى جنب مع الحروف لإنشاء تخطيطات غنية.
+### هل يمكنني تضمين صور مع النص؟
+نعم – استخدم كائنات `XpsImage` جنبًا إلى جنب مع الحروف لإنشاء تخطيطات غنية.
 
-**س: هل يدعم Aspose.Page الأحرف Unicode؟**  
-ج: يدعم Unicode بالكامل، مما يتيح لك إضافة نص بأي لغة.
+### هل يدعم Aspose.Page الأحرف Unicode؟
+يدعم Unicode بالكامل، مما يتيح لك إضافة نص بأي لغة.
 
-**س: ما هو إصدار Aspose.Page المستخدم في الاختبار؟**  
-ج: تم اختبار الكود باستخدام Aspose.Page 23.12 for Java.
+### ما هو إصدار Aspose.Page المستخدم في الاختبار؟
+تم اختبار الكود باستخدام Aspose.Page 23.12 for Java.
 
 ---
 
 **آخر تحديث:** 2026-04-24  
 **تم الاختبار مع:** Aspose.Page 23.12 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

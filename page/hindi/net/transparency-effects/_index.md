@@ -9,10 +9,6 @@ url: /hi/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पारदर्शिता प्रभाव
 
 ## परिचय
@@ -81,10 +77,3 @@ A: गहरी परिस्थितियों के लिए Aspose.Pag
 **अंतिम अपडेट:** 2026-03-24  
 **परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

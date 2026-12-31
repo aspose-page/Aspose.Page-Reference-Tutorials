@@ -9,10 +9,6 @@ url: /cs/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa tiskových lístků
 
 ## Úvod
@@ -93,10 +89,3 @@ A: Všechny platformy podporované .NET (Windows, Linux, macOS) mohou používat
 **Poslední aktualizace:** 2026-03-19  
 **Testováno s:** Aspose.Page pro .NET (nejnovější verze)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

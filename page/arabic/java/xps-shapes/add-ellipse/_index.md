@@ -13,10 +13,6 @@ url: /ar/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إهليلج متدرج شعاعي باستخدام Aspose.Page
 
 ## المقدمة
@@ -153,10 +149,3 @@ doc.save(dataDir + "AddEllipse_out.xps");
 **آخر تحديث:** 2026-04-24  
 **تم الاختبار مع:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

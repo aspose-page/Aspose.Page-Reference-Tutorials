@@ -44,10 +44,6 @@ url: /ar/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند PostScript باستخدام Aspose.Page لـ .NET
 
 ## مقدمة
@@ -209,15 +205,8 @@ A7: نعم، يمكنك تضمين ملفات تعريف ICC عبر `PsSaveOptio
 **تم الاختبار مع:** Aspose.Page 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [Create postscript document .net – Add Rectangle with Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Add Image to PostScript (PS) Document with Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Convert PostScript to PDF with Aspose.Page for .NET](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /id/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Tiket Cetak
 
 ## Pendahuluan
@@ -94,10 +90,3 @@ Pelajari cara mengedit tiket cetak dalam dokumen XPS menggunakan Aspose.Page unt
 **Terakhir Diperbarui:** 2026-03-19  
 **Diuji Dengan:** Aspose.Page untuk .NET (rilis terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

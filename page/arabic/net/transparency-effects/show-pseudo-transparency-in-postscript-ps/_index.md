@@ -9,10 +9,6 @@ url: /ar/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فرشاة التدرج الخطي C# للشفافية الزائفة في PostScript (PS)
 
 ## المقدمة
@@ -166,10 +162,3 @@ using (Stream outPsStream = new FileStream(dataDir + "ShowPseudoTransparency_out
 **آخر تحديث:** 2026-03-29  
 **تم الاختبار مع:** Aspose.Page 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

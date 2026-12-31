@@ -8,18 +8,6 @@ url: /zh-hant/java/postscript-gradient-addition/
 weight: 25
 ---
 
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PostScript 中建立徑向漸層 – 漸層添加
 
 ## 介紹
@@ -117,10 +105,3 @@ A: Aspose 提供永久授權與訂閱授權；亦提供免費評估授權供開�
 **最後更新：** 2026-02-10  
 **測試環境：** Aspose.Page for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

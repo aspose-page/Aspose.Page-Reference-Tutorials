@@ -9,10 +9,6 @@ url: /tr/net/text-manipulation/add-text-with-unicode-string-to-postscript-ps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript (PS) Belgesine Unicode Dizesi ile Metin Ekleme Aspose.Page ile
 
 ## Giriş
@@ -133,13 +129,6 @@ Bu öğreticide, **C# ile bir PostScript belgesi oluşturmayı** ve Aspose.Page 
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-03-21  
+**Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
+**Yazar:** Aspose  

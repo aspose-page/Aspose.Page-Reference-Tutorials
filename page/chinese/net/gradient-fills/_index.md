@@ -8,10 +8,6 @@ url: /zh/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渐变填充
 
 ## 介绍
@@ -76,13 +72,6 @@ weight: 27
 ### [Add Vertical Gradient to XPS with Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 了解如何使用 Aspose.Page for .NET 为 XPS 文档添加垂直渐变。遵循我们的分步指南，实现无缝集成。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## 常见问题
 
 **Q: Can I use these gradient techniques in a commercial application?**  
@@ -102,8 +91,8 @@ A: 完整的 Aspose.Page for .NET API 文档可在 Aspose 官方网站上获取�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**最后更新：** 2026-02-23  
+**测试环境：** Aspose.Page for .NET latest release  
+**作者：** Aspose  
 
 ---

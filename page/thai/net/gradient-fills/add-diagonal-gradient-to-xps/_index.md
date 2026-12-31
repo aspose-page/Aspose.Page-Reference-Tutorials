@@ -9,13 +9,6 @@ url: /th/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง XPS แบบไล่สีแนวทแยงด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -136,13 +129,6 @@ A: มี—ใส่ค่าอัลฟาเมื่อสร้างส�
 ## สรุป
 
 Aspose.Page สำหรับ .NET ทำให้กระบวนการเพิ่มไล่สีแนวทแยงในเอกสาร XPS ง่ายขึ้น คู่มือนี้ได้แนะนำคุณตั้งแต่การเตรียมความพร้อมจนถึงการบันทึกไฟล์สุดท้าย อย่าหยุดทดลองกับรูปทรงและพาเลตสีต่าง ๆ เพื่อทำให้รายงาน, โบรชัวร์ หรือใบแจ้งหนี้ XPS ของคุณโดดเด่นจริง ๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

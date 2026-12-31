@@ -10,10 +10,6 @@ url: /es/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar texto en PostScript con Aspose.Page para Java
 
 ## Introducción
@@ -86,10 +82,3 @@ R: Carga las fuentes una sola vez, reutiliza objetos `TextState` y evita crear p
 **Última actualización:** 2025-12-12  
 **Probado con:** Aspose.Page for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

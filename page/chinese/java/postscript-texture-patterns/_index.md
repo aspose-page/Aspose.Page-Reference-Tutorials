@@ -9,11 +9,6 @@ url: /zh/java/postscript-texture-patterns/
 weight: 38
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PostScript 中创建纹理图案
 
 ## 介绍
@@ -113,10 +108,3 @@ A: 官方 Aspose 文档以及随 JAR 附带的示例项目中包含更多使用�
 **最后更新：** 2026-02-20  
 **测试环境：** Aspose.Page for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

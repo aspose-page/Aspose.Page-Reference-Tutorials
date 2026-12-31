@@ -40,10 +40,6 @@ url: /id/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Gradien: Gradien Diagonal di Java XPS
 
 ## Pendahuluan
@@ -157,20 +153,12 @@ A: Hanya sedikit; definisi gradien adalah entri XML ringan dalam paket XPS.
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-25  
+**Diuji Dengan:** Aspose.Page for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Penambahan Gradien XPS Aspose Page](/page/java/xps-gradient-addition/)
 - [Penambahan Teks XPS Java - Tutorial Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Cara Menambahkan Gambar ke Dokumen XPS Java – Panduan Sederhana dengan Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

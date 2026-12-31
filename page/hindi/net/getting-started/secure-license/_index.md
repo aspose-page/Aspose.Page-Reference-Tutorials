@@ -10,10 +10,6 @@ url: /hi/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Secure Aspose.Page License for .NET
 
 ## Introduction
@@ -127,17 +123,10 @@ A: हाँ, टेम्पररी लाइसेंस सीमित अ
 **Q: क्या मैं अपना लाइसेंस किसी अन्य मशीन पर ट्रांसफ़र कर सकता हूँ?**  
 A: हाँ, आप आवश्यकता अनुसार अपना लाइसेंस किसी अन्य मशीन पर ट्रांसफ़र कर सकते हैं।
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-23  
+**परीक्षण किया गया:** Aspose.Page 24.11 for .NET  
+**लेखक:** Aspose  
 
 ---

@@ -10,10 +10,6 @@ url: /vi/java/xmp-metadata-manipulation/
 weight: 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý siêu dữ liệu XMP - Java
 
 Với **Aspose.Page for Java**, bạn có thể lập trình **thêm siêu dữ liệu XMP** vào các tệp EPS, cung cấp cho tài liệu của bạn mô tả phong phú hơn, khả năng tìm kiếm tốt hơn và tuân thủ đầy đủ các tiêu chuẩn ngành. Trong trung tâm này, bạn sẽ tìm thấy các hướng dẫn từng bước cho thấy cách **add xmp metadata java** cho nhiều kịch bản, từ các thuộc tính đơn giản đến các mảng phức tạp.
@@ -81,10 +77,3 @@ Khám phá Aspose.Page for Java - Thay đổi siêu dữ liệu XMP trong các t
 Cải thiện các tài liệu EPS với Aspose.Page for Java. Thay đổi siêu dữ liệu XMP một cách dễ dàng để tạo nội dung tùy chỉnh và chuyên nghiệp.
 ### [Lấy siêu dữ liệu từ XMP bằng Java](./get-metadata/)
 Khai thác sức mạnh của Aspose.Page for Java để dễ dàng trích xuất siêu dữ liệu XMP. Nâng tầm phân tích tài liệu với hướng dẫn từng bước của chúng tôi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

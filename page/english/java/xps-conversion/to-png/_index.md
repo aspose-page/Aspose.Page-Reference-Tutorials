@@ -62,10 +62,6 @@ schemas:
       to embed custom tags.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert XPS to PNG in Java
 
 ## Introduction
@@ -187,11 +183,3 @@ for (int i = 0; i < device.getResult().length; i++) {
 - [Convert XPS to PDF in Java using Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
 - [Convert XSP to TIFF in Java using Aspose.Page Java](/page/java/xps-conversion/to-tiff/)
 - [How to Merge XPS Files in Java with Aspose.Page](/page/java/file-merging/xps-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

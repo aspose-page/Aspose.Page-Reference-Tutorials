@@ -9,10 +9,6 @@ url: /vi/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Lưới trong Java bằng Visual Brush
 
 ## Giới thiệu
@@ -78,13 +74,6 @@ Cuối cùng, lưu tài liệu ở định dạng mong muốn (ví dụ: PDF). L
 ### [Thêm Lưới bằng Visual Brush trong Java](./add-grid/)
 Nâng cao hình ảnh tài liệu Java với Aspose.Page! Học cách thêm lưới bằng Visual Brush từng bước. Nâng tầm ứng dụng của bạn một cách dễ dàng.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Câu hỏi thường gặp
 
 **Q: Tôi có thể thay đổi màu lưới sau khi đã tạo không?**  
@@ -104,6 +93,6 @@ A: Có. Đặt độ trong suốt của brush hoặc độ trong suốt của st
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-05  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose

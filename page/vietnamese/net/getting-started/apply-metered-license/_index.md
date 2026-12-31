@@ -10,10 +10,6 @@ url: /vi/net/getting-started/apply-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi EPS sang PNG và Áp dụng Giấy phép Định mức với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -140,13 +136,6 @@ Bây giờ bạn đã sẵn sàng tận dụng toàn bộ khả năng của Aspo
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-01-28  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

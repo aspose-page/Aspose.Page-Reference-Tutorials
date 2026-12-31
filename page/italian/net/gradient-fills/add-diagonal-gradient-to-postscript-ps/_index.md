@@ -11,10 +11,6 @@ url: /it/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un gradiente: gradiente diagonale a PostScript (PS) con Aspose.Page .NET
 
 ## Introduzione
@@ -195,10 +191,3 @@ A: Interagisci con la community di Aspose.Page sul [forum](https://forum.aspose.
 **Ultimo aggiornamento:** 2026-02-23  
 **Testato con:** Aspose.Page for .NET (latest stable release)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Visual Brush로 그리드 추가하기
 
 ## 소개
@@ -78,13 +74,6 @@ Java로 생성된 문서에 **그리드 추가 방법**을 찾고 있다면, 바
 ### [Java에서 Visual Brush로 그리드 추가하기](./add-grid/)
 Aspose.Page와 함께 Java 문서의 시각 효과를 향상시키세요! Visual Brush를 사용해 그리드를 단계별로 추가하는 방법을 배워, 애플리케이션의 매력을 손쉽게 높일 수 있습니다.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## 자주 묻는 질문
 
 **Q: 그리드를 만든 후 색상을 변경할 수 있나요?**  
@@ -104,6 +93,6 @@ A: 예. 브러시의 불투명도 또는 선의 스트로크 불투명도를 설
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-05  
+**테스트 환경:** Aspose.Page for Java 24.11  
+**작성자:** Aspose

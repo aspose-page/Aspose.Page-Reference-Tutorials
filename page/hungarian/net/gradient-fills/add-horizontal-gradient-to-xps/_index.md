@@ -9,10 +9,6 @@ url: /hu/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS Gradient létrehozása – Vízszintes gradient hozzáadása XPS-hez az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -137,30 +133,25 @@ A4: Igen, ingyenes próbaverziót [itt](https://releases.aspose.com/) kaphatsz.
 
 A5: Ideiglenes licencet a [következő linken](https://purchase.aspose.com/temporary-license/) szerezhetsz be.
 
-## Gyakran Ismételt Kérdések
+### Q6: Használhatom ezt a gradient technikát olyan XPS dokumentumokkal, amelyek már tartalmaznak képeket?
 
-**Q: Használhatom ezt a gradient technikát olyan XPS dokumentumokkal, amelyek már tartalmaznak képeket?**  
-**A:** Természetesen. A gradient egy útvonal rétegre kerül alkalmazásra, így a meglévő képek érintetlenek maradnak.
+A6: Természetesen. A gradient egy útvonal rétegre kerül alkalmazásra, így a meglévő képek érintetlenek maradnak.
 
-**Q: Lehet-e helyette függőleges gradientet létrehozni?**  
-**A:** Igen. A `LinearGradientBrush` kezdő‑ és végpontjainak Y‑koordinátáit módosítva, az X‑et állandóan tartva, függőleges gradientet hozhatsz létre.
+### Q7: Lehet-e helyette függőleges gradientet létrehozni?
 
-**Q: Támogatja-e az Aspose.Page a .NET Core‑t?**  
-**A:** A könyvtár teljes mértékben kompatibilis a .NET Core‑dal, a .NET 5‑tel és az újabb verziókkal.
+A7: Igen. A `LinearGradientBrush` kezdő‑ és végpontjainak Y‑koordinátáit módosítva, az X‑et állandóan tartva, függőleges gradientet hozhatsz létre.
 
-**Q: Hogyan használhatom újra ugyanazt a gradientet több oldalon?**  
-**A:** Hozd létre egyszer az `XpsLinearGradientBrush`‑t, tárold változóban, és minden oldal útvonalához rendeld hozzá.
+### Q8: Támogatja-e az Aspose.Page a .NET Core‑t?
+
+A8: A könyvtár teljes mértékben kompatibilis a .NET Core‑dal, a .NET 5‑tel és az újabb verziókkal.
+
+### Q9: Hogyan használhatom újra ugyanazt a gradientet több oldalon?
+
+A9: Hozd létre egyszer az `XpsLinearGradientBrush`‑t, tárold változóban, és minden oldal útvonalához rendeld hozzá.
 
 ## Összegzés
 
 Az XPS dokumentumok gradientekkel való gazdagítása nemcsak a vizuális vonzerőt növeli, hanem egy vonzóbb felhasználói élményt is nyújt. Az Aspose.Page for .NET segítségével **XPS gradient** kitöltéseket hozhatsz létre gyorsan és megbízhatóan, így jelentéseid, prospektusaid vagy e‑könyveid professzionális megjelenést kapnak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

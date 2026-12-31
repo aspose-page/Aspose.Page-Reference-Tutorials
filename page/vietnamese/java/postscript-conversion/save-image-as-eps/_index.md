@@ -9,12 +9,6 @@ url: /vi/java/postscript-conversion/save-image-as-eps/
 weight: 12
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Hình Ảnh dưới Dạng EPS trong Java với Aspose.Page
 
 ## Giới thiệu
@@ -119,10 +113,3 @@ Hãy tự do khám phá thêm các tính năng của Aspose.Page for Java bằng
 **Cập nhật lần cuối:** 2026-02-10  
 **Kiểm tra với:** Aspose.Page 24.12 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

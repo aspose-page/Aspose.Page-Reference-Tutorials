@@ -47,10 +47,6 @@ url: /sv/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till hatch-mönster i Java PostScript
 
 ## Introduktion
@@ -211,11 +207,3 @@ A: Verifiera att output‑strömmen pekar på en skrivbar katalog och att `docum
 - [Skapa textur‑mönster i PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Hur man lägger till gradient: Diagonal gradient i Java PostScript med Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Hur man konverterar PostScript till PDF med Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

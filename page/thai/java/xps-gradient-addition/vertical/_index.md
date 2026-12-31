@@ -8,10 +8,6 @@ url: /th/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มการไล่สีแนวตั้งใน Java XPS
 
 ## บทนำ
@@ -116,10 +112,3 @@ A: เยี่ยมชมฟอรั่มชุมชน Aspose.Page ที�
 **อัปเดตล่าสุด:** 2025-12-25  
 **ทดสอบด้วย:** Aspose.Page for Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

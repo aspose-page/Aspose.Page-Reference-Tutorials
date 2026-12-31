@@ -14,10 +14,6 @@ url: /fr/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la couleur du rectangle et ajouter un rectangle en Java XPS
 
 ## Introduction
@@ -117,10 +113,3 @@ Enfin, enregistrez le document XPS sur le disque. Le fichier `AddRectangle_out.x
 **Auteur :** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

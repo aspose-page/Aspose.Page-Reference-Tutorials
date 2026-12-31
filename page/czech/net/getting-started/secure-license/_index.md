@@ -10,15 +10,6 @@ url: /cs/net/getting-started/secure-license/
 weight: 13
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpečte licenci Aspose.Page pro .NET
 
 ## Úvod
@@ -131,13 +122,6 @@ A: Ano, dočasná licence je platná po omezenou dobu a často se používá pro
 
 **Q: Mohu převést licenci na jiný počítač?**  
 A: Ano, licenci můžete převést na jiný počítač podle potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

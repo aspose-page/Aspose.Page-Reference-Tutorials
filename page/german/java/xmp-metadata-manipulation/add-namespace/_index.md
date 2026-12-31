@@ -10,11 +10,6 @@ url: /de/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XMP‑Namespace in EPS‑Dateien mit Aspose.Page – Java‑Tutorial hinzufügt
 
 ## Schnelle Antworten
@@ -153,10 +148,3 @@ Ja, Sie können sich in der Community im [Aspose.Page‑Forum](https://forum.asp
 **Zuletzt aktualisiert:** 2026-03-08  
 **Getestet mit:** Aspose.Page für Java 24.10 (neueste)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

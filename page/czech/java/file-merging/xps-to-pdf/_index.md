@@ -10,10 +10,6 @@ url: /cs/java/file-merging/xps-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod XPS na PDF v Javě pomocí Aspose.Page Java
 
 ## Úvod
@@ -146,10 +142,3 @@ Využitím **Aspose.Page Java** můžete snadno **uložit XPS jako PDF** a říd
 **Poslední aktualizace:** 2025-11-29  
 **Testováno s:** Aspose.Page for Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

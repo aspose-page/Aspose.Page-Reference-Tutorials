@@ -37,10 +37,6 @@ url: /cs/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření XPS dokumentu – úprava napříč dokumenty
 
 ## Úvod
@@ -128,11 +124,3 @@ A: Ano — projděte složku, načtěte každý `Document`, aplikujte požadov
 - [Přidání klonu glyfu a změna barvy pomocí Aspose.Page pro .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Přidání glyfu vyplněného obrázkem a cizího obrázku pomocí Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Úprava XPS dokumentu pomocí Aspose.Page pro .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

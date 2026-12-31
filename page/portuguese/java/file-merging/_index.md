@@ -67,13 +67,6 @@ url: /pt/java/file-merging/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # mesclar arquivos pdf java – converter XPS para PDF e mesclagem de arquivos em Java
 
 ## Introdução
@@ -179,16 +172,9 @@ Aspose.Page for Java capacita você a **mesclar arquivos PDF java**, converter X
 
 ## Tutoriais relacionados
 
-- [Como mesclar arquivos XPS em Java – como mesclar xps com Aspose.Page]({{< relref "./xps-to-xps/_index.md" >}})
-- [Tutorial Aspose Page Java - Converter PostScript para PDF]({{< relref "../postscript-conversion/to-pdf/_index.md" >}})
-- [java criar arquivo postscript – Criação de Documentos Java com Aspose.Page]({{< relref "../document-creation/_index.md" >}})
-
-
-
-
-
-
-
+- [Como mesclar arquivos XPS em Java – como mesclar xps com Aspose.Page](./xps-to-xps/)
+- [Tutorial Aspose Page Java - Converter PostScript para PDF](../postscript-conversion/to-pdf/)
+- [java criar arquivo postscript – Criação de Documentos Java com Aspose.Page](../document-creation/)
 
 ```java
 // Load the XPS document
@@ -197,10 +183,3 @@ PageDocument doc = PageDocument.load("input.xps");
 // Save it as PDF
 doc.save("output.pdf", SaveFormat.Pdf);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

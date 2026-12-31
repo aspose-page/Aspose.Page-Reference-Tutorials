@@ -50,10 +50,6 @@ url: /hu/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá áthúzási mintát Java PostScript-ben
 
 ## Bevezetés
@@ -214,11 +210,3 @@ A: Ellenőrizze, hogy a kimeneti adatfolyam egy írható könyvtárra mutat, és
 - [Textúraminta létrehozása PostScript-ben – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Hogyan adjunk hozzá színátmenetet: Átlós színátmenet Java PostScript-ben az Aspose.Page Java használatával](/page/java/postscript-gradient-addition/diagonal/)
 - [Hogyan konvertáljuk a PostScript-et PDF-re az Aspose.Page Java API használatával](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

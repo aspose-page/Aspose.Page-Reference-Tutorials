@@ -11,10 +11,6 @@ url: /el/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Ticket: Create Custom Print Ticket with Aspose.Page for .NET
 
 ## Introduction
@@ -129,17 +125,10 @@ xDocs.Save(dir + "output1.xps");
 
 Καλύψαμε πώς να προσθέσετε υποστήριξη **add ticket** σε ένα έγγραφο XPS χρησιμοποιώντας το Aspose.Page for .NET. Ακολουθώντας αυτά τα βήματα μπορείτε να ενσωματώσετε πλούσιες οδηγίες εκτύπωσης απευθείας στα αρχεία σας, αποκτώντας πλήρη έλεγχο της ροής εκτύπωσης από τις .NET εφαρμογές σας. Μη διστάσετε να πειραματιστείτε με επιπλέον ρυθμίσεις ticket για να ταιριάζουν στο συγκεκριμένο περιβάλλον εκτύπωσής σας.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest stable version)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-19  
+**Δοκιμή με:** Aspose.Page for .NET (latest stable version)  
+**Συγγραφέας:** Aspose  
 
 ---

@@ -50,10 +50,6 @@ url: /id/net/drawing-shapes/add-circle-ellipse-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial asp page postscript – Tambahkan Lingkaran Elips (PS)
 
 ## Pendahuluan
@@ -218,15 +214,8 @@ Selamat! Anda telah berhasil menyelesaikan **asp page postscript tutorial** untu
 **Diuji Dengan:** Aspose.Page 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Aspose.Page .NET – Menggambar Bentuk](/page/net/drawing-shapes/)
 - [Buat dokumen postscript .net – Tambahkan Persegi Panjang dengan Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Cara Membuat Dokumen PostScript dengan Aspose.Page untuk .NET](/page/net/document-creation/create-postscript-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

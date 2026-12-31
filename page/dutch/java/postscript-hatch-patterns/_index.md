@@ -75,10 +75,6 @@ url: /nl/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatchpatronen - PostScript
 
 ## Introductie
@@ -164,11 +160,3 @@ A: Je kunt het document eerst renderen naar PDF of een afbeeldingsformaat; de vi
 - [PostScript‑bestanden genereren in Java – Java Document Creation met Aspose.Page](/page/java/document-creation/)
 - [Hoe Hatch-patroon toe te voegen in Java PostScript met Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Textuurpatroon maken in PostScript met Aspose.Page voor Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

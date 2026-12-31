@@ -47,10 +47,6 @@ url: /id/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat EPS dengan XMP – tambahkan nilai bernama menggunakan Aspose.Page
 
 ## Pendahuluan
@@ -164,11 +160,3 @@ A: Lisensi sementara memungkinkan Anda mengevaluasi produk untuk periode singkat
 - [Tambahkan Metadata ke Dokumen EPS dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Ubah Nilai Bernama dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Ekstrak Metadata dari Dokumen EPS dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

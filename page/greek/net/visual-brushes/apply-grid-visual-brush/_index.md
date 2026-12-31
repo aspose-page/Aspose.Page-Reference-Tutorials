@@ -14,10 +14,6 @@ url: /el/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Διαφανούς Ορθογωνίου με Grid Visual Brush (.NET)
 
 ## Εισαγωγή
@@ -176,10 +172,3 @@ doc.Save(dataDir + "AddGrid_out.xps");
 **Τελευταία Ενημέρωση:** 2026-04-03  
 **Δοκιμή Με:** Aspose.Page 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

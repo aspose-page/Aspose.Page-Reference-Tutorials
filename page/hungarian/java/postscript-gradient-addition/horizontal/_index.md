@@ -48,10 +48,6 @@ url: /hu/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá vízszintes színátmenetet Java PostScript-ben a Linear Gradient Paint használatával
 
 ## Bevezetés
@@ -182,11 +178,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [PostScript színátmenet létrehozása Java-ban – Függőleges színátmenet hozzáadása](/page/java/postscript-gradient-addition/vertical/)
 - [Hogyan adjunk hozzá színátmenetet: átlós színátmenet Java PostScript-ben az Aspose.Page Java használatával](/page/java/postscript-gradient-addition/diagonal/)
 - [PostScript színátmenet létrehozása – Radiális színátmenet Java-ban](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

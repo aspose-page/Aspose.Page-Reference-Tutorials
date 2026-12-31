@@ -9,10 +9,6 @@ url: /ja/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript で矩形を描画する方法（Aspose.Page 使用）
 
 ## はじめに
@@ -138,13 +134,6 @@ A: はい、API には `drawEllipse` や `drawPolygon` など、さまざまな�
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-02-18  
+**テスト環境:** Aspose.Page for Java 24.12 (latest)  
+**作者:** Aspose  

@@ -11,11 +11,6 @@ url: /hu/net/page-manipulation/add-page-to-xps-document/
 weight: 11
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal hozzáadása XPS dokumentumhoz az Aspose.Page for .NET segítségével
 
 ## Introduction
@@ -115,13 +110,6 @@ A5: Látogasd meg a [temporary license page](https://purchase.aspose.com/tempora
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-03-16  
+**Tesztelve:** Aspose.Page for .NET latest release  
+**Szerző:** Aspose  

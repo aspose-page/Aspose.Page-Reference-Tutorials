@@ -51,10 +51,6 @@ url: /ja/net/canvas-manipulation/transformationsps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page を使用した ASP.NET の PostScript ドキュメント作成
 
 ## はじめに
@@ -204,8 +200,6 @@ A: コミュニティの支援は [Aspose.Page forum](https://forum.aspose.com/c
 **テスト済み:** Aspose.Page 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 // The path to the documents directory.
 string dataDir = "Your Document Directory";
@@ -244,8 +238,3 @@ using (Stream outPsStream = new FileStream(dataDir + "Transformations_outPS.ps",
 - [Create postscript document .net – Add Rectangle with Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Add Image to PostScript (PS) Document with Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Add Page to PostScript (PS) Document with Aspose.Page](/page/net/page-manipulation/add-page-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

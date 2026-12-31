@@ -9,10 +9,6 @@ url: /pl/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skośny gradient XPS przy użyciu Aspose.Page dla .NET
 
 ## Introduction
@@ -143,13 +139,6 @@ A: Tak — uwzględnij wartość alfa przy tworzeniu kolorów za pomocą `Create
 ## Conclusion
 
 Aspose.Page dla .NET upraszcza proces wzbogacania dokumentów XPS o skośne gradienty. Ten przewodnik poprowadził Cię od przygotowania wymagań wstępnych po zapisanie finalnego pliku. Kontynuuj eksperymenty z różnymi kształtami i paletami kolorów, aby Twoje raporty, broszury lub faktury w formacie XPS naprawdę się wyróżniały.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

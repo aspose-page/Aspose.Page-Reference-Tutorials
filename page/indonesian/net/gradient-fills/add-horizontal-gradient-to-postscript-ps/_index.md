@@ -10,15 +10,6 @@ url: /id/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Persegi Panjang Gradien Linear ke PostScript (PS) dengan Aspose.Page
 
 ## Pendahuluan
@@ -170,10 +161,3 @@ Selamat! Anda telah berhasil menambahkan **linear gradient rectangle** ke dokume
 **Terakhir Diperbarui:** 2026-02-25  
 **Diuji Dengan:** Aspose.Page 24.10 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

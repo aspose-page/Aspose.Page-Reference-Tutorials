@@ -9,10 +9,6 @@ url: /pt/java/xmp-metadata-manipulation/add-metadata/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Metadados em XMP usando Java
 
 ## Introdução
@@ -160,13 +156,6 @@ R: Absolutamente – você pode usar `xmp.put(key, value)` para atualizar ou adi
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última atualização:** 2026-03-08  
+**Testado com:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  

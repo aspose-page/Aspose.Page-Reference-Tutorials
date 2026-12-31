@@ -74,10 +74,6 @@ url: /pl/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dokumentów Java
 
 ## Wprowadzenie
@@ -127,8 +123,8 @@ Rdzeniem tej serii jest tworzenie dokumentów PostScript. Aspose.Page pozwala do
 
 Teraz przyjrzyjmy się bliżej dostępnym w tej serii samouczkom:
 
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: Fundament naszych samouczków, ten przewodnik oferuje praktyczne podejście do tworzenia dokumentów PostScript. Postępuj zgodnie ze wskazówkami krok po kroku, aby zrozumieć niuanse Aspose.Page for Java i zobaczyć jej elastyczność.  
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: Dodatkowe przykłady obejmujące zaawansowane tematy, takie jak osadzanie czcionek, grafika wektorowa i generowanie wielostronicowych raportów.
+- **[Create Document in Java with PostScript](postscript/)**: Fundament naszych samouczków, ten przewodnik oferuje praktyczne podejście do tworzenia dokumentów PostScript. Postępuj zgodnie ze wskazówkami krok po kroku, aby zrozumieć niuanse Aspose.Page for Java i zobaczyć jej elastyczność.
+- **[Create Document in Java with PostScript](postscript/)**: Dodatkowe przykłady obejmujące zaawansowane tematy, takie jak osadzanie czcionek, grafika wektorowa i generowanie wielostronicowych raportów.
 
 ## Typowe przypadki użycia
 
@@ -169,10 +165,6 @@ A: Sprawdź, czy poziom PostScript drukarki odpowiada funkcjom użytym w Twoim d
 - [Jak dodać strony PostScript w Java – Kompletny przewodnik z Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 - [Jak ustawić licencję dla Aspose.Page Java API – Zarządzanie licencją](/page/java/license-management/)
 
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -191,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /de/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie XPS-Gradient – Horizontalen Gradient zu XPS mit Aspose.Page für .NET hinzufügen
 
 ## Einleitung
@@ -138,30 +134,25 @@ A4: Ja, Sie erhalten eine kostenlose Testversion [hier](https://releases.aspose.
 
 A5: Eine temporäre Lizenz erhalten Sie über [diesen Link](https://purchase.aspose.com/temporary-license/).
 
-## Häufig gestellte Fragen
+### Q6: Kann ich diese Gradiententechnik mit XPS‑Dokumenten verwenden, die bereits Bilder enthalten?
 
-**Q: Kann ich diese Gradiententechnik mit XPS‑Dokumenten verwenden, die bereits Bilder enthalten?**  
-A: Absolut. Der Gradient wird auf einer Pfadebene angewendet, sodass vorhandene Bilder unverändert bleiben.
+A6: Absolut. Der Gradient wird auf einer Pfadebene angewendet, sodass vorhandene Bilder unverändert bleiben.
 
-**Q: Ist es möglich, stattdessen einen vertikalen Gradient zu erstellen?**  
-A: Ja. Ändern Sie die Start‑ und Endpunkte des `LinearGradientBrush`, sodass die Y‑Koordinaten unterschiedlich sind, während X konstant bleibt.
+### Q7: Ist es möglich, stattdessen einen vertikalen Gradient zu erstellen?
 
-**Q: Unterstützt Aspose.Page .NET Core?**  
-A: Die Bibliothek ist vollständig kompatibel mit .NET Core, .NET 5 und neueren Versionen.
+A7: Ja. Ändern Sie die Start‑ und Endpunkte des `LinearGradientBrush`, sodass die Y‑Koordinaten unterschiedlich sind, während X konstant bleibt.
 
-**Q: Wie kann ich denselben Gradient auf mehreren Seiten wiederverwenden?**  
-A: Erstellen Sie den `XpsLinearGradientBrush` einmal, speichern Sie ihn in einer Variable und weisen Sie ihn den Pfaden auf jeder Seite zu.
+### Q8: Unterstützt Aspose.Page .NET Core?
+
+A8: Die Bibliothek ist vollständig kompatibel mit .NET Core, .NET 5 und neueren Versionen.
+
+### Q9: Wie kann ich denselben Gradient auf mehreren Seiten wiederverwenden?
+
+A9: Erstellen Sie den `XpsLinearGradientBrush` einmal, speichern Sie ihn in einer Variable und weisen Sie ihn den Pfaden auf jeder Seite zu.
 
 ## Fazit
 
 Die Aufwertung Ihrer XPS‑Dokumente mit Gradients verbessert nicht nur die optische Attraktivität, sondern sorgt auch für ein ansprechenderes Benutzererlebnis. Mit Aspose.Page für .NET können Sie **XPS gradient**‑Füllungen schnell und zuverlässig erstellen und Ihren Berichten, Broschüren oder E‑Books einen professionellen Schliff verleihen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

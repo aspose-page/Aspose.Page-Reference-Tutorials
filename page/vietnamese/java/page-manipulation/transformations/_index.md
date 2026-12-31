@@ -50,10 +50,6 @@ url: /vi/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thu phóng hình chữ nhật với Aspose.Page cho Java
 
 ## Giới thiệu
@@ -184,22 +180,20 @@ Nhận giấy phép tạm thời qua **temporary license request page**: [tempor
 ### Tôi có thể tìm hỗ trợ cộng đồng hoặc đặt câu hỏi về Aspose.Page cho Java ở đâu?
 Truy cập [diễn đàn Aspose.Page cho Java](https://forum.aspose.com/c/page/39) để thảo luận cộng đồng, đoạn mã mẫu và mẹo khắc phục sự cố.
 
-## Các câu hỏi thường gặp
+### Sự khác biệt giữa `translate` và `scale` là gì?
+`translate` di chuyển gốc của hệ tọa độ, trong khi `scale` thay đổi kích thước của các đối tượng được vẽ theo trục X và/hoặc Y.
 
-**Q: Sự khác biệt giữa `translate` và `scale` là gì?**  
-A: `translate` di chuyển gốc của hệ tọa độ, trong khi `scale` thay đổi kích thước của các đối tượng được vẽ theo trục X và/hoặc Y.
+### Tôi có thể kết hợp nhiều biến đổi trong một trạng thái đồ họa duy nhất không?
+Có — bằng cách gọi `translate`, `scale`, `rotate` hoặc `shear` liên tiếp trước khi vẽ, bạn tạo ra một phép biến đổi affine kết hợp.
 
-**Q: Tôi có thể kết hợp nhiều biến đổi trong một trạng thái đồ họa duy nhất không?**  
-A: Có — bằng cách gọi `translate`, `scale`, `rotate` hoặc `shear` liên tiếp trước khi vẽ, bạn tạo ra một phép biến đổi affine kết hợp.
+### Làm sao để đặt lại các biến đổi sau khi vẽ một hình dạng?
+Sử dụng `writeGraphicsRestore()` để quay lại trạng thái đồ họa đã lưu trước đó.
 
-**Q: Làm sao để đặt lại các biến đổi sau khi vẽ một hình dạng?**  
-A: Sử dụng `writeGraphicsRestore()` để quay lại trạng thái đồ họa đã lưu trước đó.
+### Có thể xoay một hình chữ nhật quanh trung tâm của nó không?
+Hoàn toàn có thể. Dịch chuyển hình chữ nhật tới gốc, áp dụng `rotate(angle)`, sau đó dịch chuyển lại về vị trí ban đầu trước khi vẽ.
 
-**Q: Có thể xoay một hình chữ nhật quanh trung tâm của nó không?**  
-A: Hoàn toàn có thể. Dịch chuyển hình chữ nhật tới gốc, áp dụng `rotate(angle)`, sau đó dịch chuyển lại về vị trí ban đầu trước khi vẽ.
-
-**Q: Aspose.Page có hỗ trợ anti‑aliasing để đồ họa mượt hơn không?**  
-A: Có — đặt các tùy chọn render phù hợp trong `PsSaveOptions` để bật anti‑aliasing.
+### Aspose.Page có hỗ trợ anti‑aliasing để đồ họa mượt hơn không?
+Có — đặt các tùy chọn render phù hợp trong `PsSaveOptions` để bật anti‑aliasing.
 
 **Cập nhật lần cuối:** 2026-10-20  
 **Kiểm tra với:** Aspose.Page cho Java 24.12  
@@ -210,11 +204,3 @@ A: Có — đặt các tùy chọn render phù hợp trong `PsSaveOptions` để
 - [Cách vẽ hình chữ nhật trong Java PostScript với Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Tạo Gradient dạng tròn trong PostScript với Aspose.Page cho Java](/page/java/postscript-gradient-addition/)
 - [Thao tác trang Postscript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

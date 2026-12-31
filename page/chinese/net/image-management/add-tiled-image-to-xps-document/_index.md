@@ -8,10 +8,6 @@ url: /zh/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page 向 XPS 文档添加平铺图像
 
 ## Introduction
@@ -120,13 +116,6 @@ A: 可以。通过降低不透明度并选择半透明图像，平铺画刷即�
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-03-03  
+**测试环境：** Aspose.Page for .NET (latest release)  
+**作者：** Aspose  

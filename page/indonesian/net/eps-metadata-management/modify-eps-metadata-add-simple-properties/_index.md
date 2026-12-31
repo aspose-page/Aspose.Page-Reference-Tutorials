@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Properti Sederhana dengan Aspose.Page untuk .NET
 
 ## Perkenalan
@@ -126,9 +122,3 @@ A3: Aspose.Page untuk .NET mendukung berbagai tipe data untuk properti, termasuk
 ### Q5: Apakah ada uji coba gratis yang tersedia untuk Aspose.Page untuk .NET?
 
  A5: Ya, Anda dapat mengakses uji coba gratis[Di Sini](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

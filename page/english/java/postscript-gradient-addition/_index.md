@@ -8,10 +8,6 @@ url: /java/postscript-gradient-addition/
 date: 2026-02-10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Radial Gradient – Gradient Addition in PostScript
 
 ## Introduction
@@ -65,40 +61,40 @@ page.save("RadialGradient.ps");
 If you also need to **add vertical gradient** to the same document, the API provides a `VerticalGradient` helper that works in parallel with the radial shading. The workflow mirrors the radial steps—just swap the gradient type. This makes it easy to layer a vertical gradient underneath a radial one for a richer visual effect.
 
 ## Diagonal gradients – adding elegance to your documents
-### [Add Diagonal Gradient in Java PostScript]({{< relref "diagonal/_index.md" >}})
+### [Add Diagonal Gradient in Java PostScript](diagonal/)
 
 Diagonal gradients can bring a touch of elegance to your Java PostScript documents. With Aspose.Page for Java, the process is both seamless and visually appealing. Follow our step‑by‑step guide to effortlessly incorporate diagonal gradients into your projects. Elevate your documents to a new level of sophistication.
 
 ## Horizontal gradients – creating visually stunning documents
-### [Add Horizontal Gradient in Java PostScript]({{< relref "horizontal/_index.md" >}})
+### [Add Horizontal Gradient in Java PostScript](horizontal/)
 
 Creating visually stunning documents is now within your reach. Learn how to add horizontal gradients in Java PostScript using Aspose.Page for Java. Our comprehensive guide ensures a smooth process, allowing you to captivate your audience with visually appealing content. Elevate your document design effortlessly.
 
 ## Radial gradients – mastering the art
-### [Mastering Radial Gradients in Java]({{< relref "radial1/_index.md" >}})
-### [Java PostScript Radial Gradient with Aspose.Page]({{< relref "radial2/_index.md" >}})
+### [Mastering Radial Gradients in Java](radial1/)
+### [Java PostScript Radial Gradient with Aspose.Page](radial2/)
 
 Mastering radial gradients in Java PostScript has never been easier. With Aspose.Page for Java, you can elevate your graphics and create stunning visual effects effortlessly. Explore our step‑by‑step guides on radial gradients to bring a new dimension to your Java applications. Unleash the power of Aspose.Page for Java for stunning graphics.
 
 ## Vertical gradients – enhancing documents with vibrant visuals
-### [Add Vertical Gradient in Java PostScript]({{< relref "vertical/_index.md" >}})
+### [Add Vertical Gradient in Java PostScript](vertical/)
 
 Enhance your documents effortlessly with vibrant visuals using vertical gradients in Java PostScript. Aspose.Page for Java provides a user‑friendly guide to help you incorporate vertical gradients seamlessly. Elevate your documents and captivate your audience with visually striking content. 
 
 ## Gradient addition – postScript tutorials
-### [Add Diagonal Gradient in Java PostScript]({{< relref "diagonal/_index.md" >}})
+### [Add Diagonal Gradient in Java PostScript](diagonal/)
 Enhance your Java PostScript documents with diagonal gradients using Aspose.Page for Java. Follow our step‑by‑step guide to add vibrant color transitions effortlessly.
 
-### [Add Horizontal Gradient in Java PostScript]({{< relref "horizontal/_index.md" >}})
+### [Add Horizontal Gradient in Java PostScript](horizontal/)
 Learn how to add a horizontal gradient in Java PostScript with Aspose.Page for Java. Create visually stunning documents effortlessly.
 
-### [Mastering Radial Gradients in Java]({{< relref "radial1/_index.md" >}})
+### [Mastering Radial Gradients in Java](radial1/)
 Learn how to add stunning radial gradients in Java PostScript using Aspose.Page for Java. Elevate your PostScript documents with this step‑by‑step guide.
 
-### [Java PostScript Radial Gradient with Aspose.Page]({{< relref "radial2/_index.md" >}})
+### [Java PostScript Radial Gradient with Aspose.Page](radial2/)
 Explore the step‑by‑step guide to add Radial Gradient in Java PostScript using Aspose.Page for stunning graphics in your Java applications.
 
-### [Add Vertical Gradient in Java PostScript]({{< relref "vertical/_index.md" >}})
+### [Add Vertical Gradient in Java PostScript](vertical/)
 Explore the step‑by‑step guide to adding vertical gradients in Java PostScript with Aspose.Page for Java. Enhance your documents effortlessly with vibrant visuals.
 
 ## Frequently asked questions
@@ -123,10 +119,3 @@ A: Aspose offers perpetual and subscription licenses; a free evaluation license 
 **Last Updated:** 2026-02-10  
 **Tested With:** Aspose.Page for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

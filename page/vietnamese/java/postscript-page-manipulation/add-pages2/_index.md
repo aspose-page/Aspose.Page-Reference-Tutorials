@@ -53,10 +53,6 @@ url: /vi/java/postscript-page-manipulation/add-pages2/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose.Page Java – đặt kích thước trang tùy chỉnh khi Thêm Trang trong PostScript
 
 ## Giới thiệu
@@ -191,11 +187,3 @@ Khám phá **tài liệu Aspose.Page**([Aspose.Page documentation](https://refer
 - [Cách đặt kích thước trang A4 và tạo PostScript trong Java với Aspose.Page](/page/java/document-creation/postscript/)
 - [Cách chuyển đổi PostScript sang PDF bằng Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Cách vẽ hình chữ nhật trong PostScript Java với Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

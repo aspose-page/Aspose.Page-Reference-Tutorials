@@ -66,10 +66,6 @@ url: /ko/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Java 라이선스 설정 (aspose.page XPS 변환)
 
 ## 라이선스 설정 방법 – 소개
@@ -164,10 +160,10 @@ public class LicenseUtil {
 
 **Java용 Aspose.Page 라이선스를 설정하고 XPS를 PDF로 변환**하는 방법을 마스터하면, 강력하고 유연하며 비용 효율적인 문서 처리 방식을 Java에서 활용할 수 있습니다. 위 단계들을 따라 사용량을 주시하고, 라이선스 제약 없이 애플리케이션을 확장하세요.
 
-시작할 준비가 되셨나요? {{< relref "set-metered-license/_index.md" >}} 그리고 Java 개발 여정에서 변화를 체험해 보세요. 즐거운 코딩 되세요!
+시작할 준비가 되셨나요? set-metered-license/ 그리고 Java 개발 여정에서 변화를 체험해 보세요. 즐거운 코딩 되세요!
 
 ## 라이선스 관리 튜토리얼
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 Aspose.Page와 Java의 원활한 통합을 탐색하십시오. 메터드 라이선스를 손쉽게 설정하고 문서 처리 기능을 강화하세요.
 
 ## 자주 묻는 질문
@@ -189,26 +185,12 @@ Aspose.Page와 Java의 원활한 통합을 탐색하십시오. 메터드 라이�
 
 ---
 
-**Last Updated:** 2026-12-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**마지막 업데이트:** 2026-12-08  
+**테스트 환경:** Aspose.Page for Java 24.12  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 
 - [Aspose 페이지 변환 – Java에서 XPS를 PDF로 변환하는 방법](/page/java/xps-conversion/to-pdf/)
 - [사용량 기반 라이선스 설정](/page/java/license-management/set-metered-license/)
 - [Java에서 XPS를 PDF로 변환할 때 PDF 압축하는 방법](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

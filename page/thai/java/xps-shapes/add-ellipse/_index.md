@@ -13,10 +13,6 @@ url: /th/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มวงรีไล่สีรัศมีด้วย Aspose.Page
 
 ## บทนำ
@@ -154,10 +150,3 @@ Congratulations! You have successfully added a radial gradient stroked ellipse w
 **อัปเดตล่าสุด:** 2026-04-24  
 **ทดสอบด้วย:** Aspose.Page for Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

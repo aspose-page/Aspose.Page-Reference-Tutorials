@@ -44,10 +44,6 @@ url: /ja/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPS を XMP で作成 – Aspose.Page を使用して名前付き値を追加
 
 ## はじめに
@@ -161,11 +157,3 @@ A: 一時ライセンスは製品を短期間評価するためのものです�
 - [Aspose.Page for .NET を使用した EPS ドキュメントへのメタデータ追加](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET を使用した名前付き値の変更](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Aspose.Page for .NET を使用した EPS ドキュメントからのメタデータ抽出](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

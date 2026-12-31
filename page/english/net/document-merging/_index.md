@@ -58,10 +58,6 @@ schemas:
       models for production use.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Merging
 
 **Aspose.Page for .NET** is a .NET library that provides native support for XPS and PDF formats, enabling high‑fidelity document conversion and merging.  
@@ -167,15 +163,8 @@ A: Aspose offers a free trial for evaluation and various commercial licensing mo
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Merge XPS Documents into PDF with Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Create XPS Document with Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Modify XPS Document with Aspose.Page for .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

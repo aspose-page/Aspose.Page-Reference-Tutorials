@@ -9,10 +9,6 @@ url: /vi/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cắt Ảnh EPS với Aspose.Page cho .NET
 
 ## Introduction
@@ -75,13 +71,6 @@ A: Yes, you can loop through a directory, load each EPS with Aspose.Page, apply 
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-02-28  
+**Kiểm tra với:** Aspose.Page for .NET 24.11  
+**Tác giả:** Aspose  

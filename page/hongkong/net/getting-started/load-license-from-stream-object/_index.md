@@ -8,10 +8,6 @@ url: /zh-hant/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 從 Stream 物件載入授權
 
 ## 簡介
@@ -138,10 +134,3 @@ A: 請在 **[此處](https://purchase.aspose.com/buy)** 探索不同的授權選
 **最後更新：** 2026-02-20  
 **測試環境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

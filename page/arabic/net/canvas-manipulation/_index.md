@@ -42,10 +42,6 @@ url: /ar/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قص PS وتحويل XPS – معالجة القماش
 
 ## مقدمة
@@ -143,15 +139,8 @@ weight: 21
 **تم الاختبار مع:** Aspose.Page for .NET 24.11  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية قص XPS باستخدام Aspose.Page for .NET](/page/net/canvas-manipulation/clippingxps/)
 - [حفظ ملف PostScript باستخدام Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [كيفية تحويل XPS باستخدام Aspose.Page for .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

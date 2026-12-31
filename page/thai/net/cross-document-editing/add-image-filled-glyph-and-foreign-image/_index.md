@@ -35,10 +35,6 @@ url: /th/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร XPS .NET – เพิ่ม Glyph ที่เติมด้วยภาพและภาพจากแหล่งอื่นด้วย Aspose.Page
 
 ## บทนำ
@@ -172,15 +168,8 @@ A5: Aspose.Page รองรับรูปแบบภาพกว่า 25 ร
 **ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างเอกสาร XPS – Aspose.Page for .NET](/page/net/document-creation/)
 - [เพิ่มภาพไปยังเอกสาร XPS ด้วย Aspose.Page for .NET](/page/net/image-management/add-image-to-xps-document/)
 - [เพิ่ม Glyph Clone และเปลี่ยนสีด้วย Aspose.Page for .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

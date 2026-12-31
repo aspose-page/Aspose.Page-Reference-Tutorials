@@ -8,10 +8,6 @@ url: /zh-hant/java/xmp-metadata-manipulation/add-metadata/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 XMP 中添加元資料
 
 ## 介紹
@@ -162,10 +158,3 @@ A: 當然可以 – 您可使用 `xmp.put(key, value)` 於儲存前更新或新�
 **最後更新：** 2026-03-08  
 **測試環境：** Aspose.Page for Java 24.12（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

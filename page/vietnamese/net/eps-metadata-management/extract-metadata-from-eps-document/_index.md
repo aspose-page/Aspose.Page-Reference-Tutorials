@@ -53,10 +53,6 @@ url: /vi/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất siêu dữ liệu từ tài liệu EPS bằng Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -227,15 +223,8 @@ A: Có, thư viện hoàn toàn tương thích với .NET Core 3.1, .NET 5
 **Kiểm tra với:** Aspose.Page for .NET 24.10  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Thêm siêu dữ liệu vào tài liệu EPS bằng Aspose.Page cho .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Thêm namespace với Aspose.Page cho .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [Thêm thuộc tính đơn giản với Aspose.Page cho .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

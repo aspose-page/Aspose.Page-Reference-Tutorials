@@ -9,22 +9,6 @@ url: /zh-hant/net/image-management/
 weight: 28
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 Image EPS – 使用 Aspose.Page .NET 進行圖像管理
 
 ## 簡介
@@ -96,13 +80,6 @@ A: 使用 `EpsSaveOptions` 的 `ColorProfile` 屬性來嵌入 ICC 描述檔。
 A: 「Convert Image to EPS Format」教學示範了完全跳過文件建立的直接轉換流程。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 圖像管理教學
 ### [將圖像加入 PostScript (PS) 文件（使用 Aspose.Page）](./add-image-to-postscript-ps-document/)

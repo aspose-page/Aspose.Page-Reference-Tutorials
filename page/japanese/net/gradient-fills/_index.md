@@ -8,10 +8,6 @@ url: /ja/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラデーション塗りつぶし
 
 ## はじめに
@@ -75,13 +71,6 @@ Aspose.Page for .NET を利用して XPS ドキュメントに stunning な水�
 Aspose.Page を使用して .NET 環境の PostScript (PS) ドキュメントに視覚的に魅力的な垂直グラデーションを追加する方法をご紹介します。このステップバイステップガイドでドキュメント作成を格上げできます。
 ### [Aspose.Page for .NET で XPS に垂直グラデーションを追加する](./add-vertical-gradient-to-xps/)
 Aspose.Page for .NET を使って XPS ドキュメントに垂直グラデーションを追加し、ビジュアルを向上させる方法を学びます。シームレスな統合のためのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## よくある質問
 

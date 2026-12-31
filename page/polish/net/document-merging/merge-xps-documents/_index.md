@@ -32,10 +32,6 @@ url: /pl/net/document-merging/merge-xps-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak scalić dokumenty XPS przy użyciu Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -131,8 +127,6 @@ Masz teraz kompletny, gotowy do produkcji przewodnik, jak efektywnie **scalić x
 **Testowano z:** Aspose.Page for .NET (latest version)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Page.XPS;
 ```
@@ -164,8 +158,3 @@ document.Merge(filesToMerge, outStream);
 - [Scal dokumenty XPS do PDF przy użyciu Aspose.Page dla .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Utwórz dokument XPS przy użyciu Aspose.Page dla .NET](/page/net/document-creation/create-xps-document/)
 - [Konwertuj XPS do PDF przy użyciu Aspose.Page dla .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -74,10 +74,6 @@ url: /ko/java/postscript-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page 이미지 조작 java를 사용하여 이미지 추가하는 방법
 
 ## 소개
@@ -201,13 +197,6 @@ A: 라이브러리는 **[Aspose.Page purchase page](https://purchase.aspose.com/
 **테스트 대상:** Aspose.Page for Java 23.11  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 document.closePage();
 document.save();
@@ -218,11 +207,3 @@ document.save();
 - [Aspose.Page Java API를 사용하여 PostScript를 PDF로 변환하는 방법](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java를 사용한 Java PostScript에서 대각선 그라디언트 추가 방법](/page/java/postscript-gradient-addition/diagonal/)
 - [Aspose.Page로 Java PostScript에 해치 패턴 추가하는 방법](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

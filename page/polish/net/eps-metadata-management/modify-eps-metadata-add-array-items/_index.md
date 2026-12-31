@@ -71,10 +71,6 @@ url: /pl/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj elementy tablicy do metadanych EPS Aspose.Page w .NET
 
 ## Wprowadzenie
@@ -202,11 +198,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Zmienianie elementów tablicy przy użyciu Aspose.Page dla .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [Dodawanie prostych właściwości przy użyciu Aspose.Page dla .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Dodawanie przestrzeni nazw przy użyciu Aspose.Page dla .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

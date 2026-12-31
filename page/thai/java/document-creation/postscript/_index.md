@@ -125,10 +125,6 @@ url: /th/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ PostScript ใน Java ด้วยขนาด A4
 
 ## บทนำ
@@ -276,10 +272,3 @@ A: แน่นอน—ตั้งค่า `multiPaged` เป็น `true` �
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

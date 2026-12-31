@@ -58,10 +58,6 @@ url: /it/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Disegnare forme
 
 ## Introduzione
@@ -152,20 +148,12 @@ A: Sì, le API PS e XPS includono pennelli gradiente e composizione alfa per eff
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-05  
+**Testato con:** Aspose.Page 23.12 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Come creare documento PostScript con Aspose.Page per .NET](/page/net/document-creation/create-postscript-document/)
 - [Aggiungi gradiente diagonale a PostScript (PS) con Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Salva file PostScript con Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /hi/net/transparency-effects/add-transparent-image-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PostScript document .NET with transparent image (Aspose.Page)
 
 ## Introduction
@@ -174,13 +170,6 @@ A: नहीं। आप `0` (पूरी तरह पारदर्शी) 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षण किया गया:** Aspose.Page 24.12 for .NET  
+**लेखक:** Aspose  

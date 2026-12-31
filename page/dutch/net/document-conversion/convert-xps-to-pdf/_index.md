@@ -83,10 +83,6 @@ url: /nl/net/document-conversion/convert-xps-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS naar PDF converteren met Aspose.Page voor .NET
 
 ## Inleiding
@@ -249,15 +245,8 @@ A: Absoluut – Aspose.Page voor .NET werkt met .NET Core, .NET 5, .NET 6 en lat
 **Getest met:** Aspose.Page 24.11 voor .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Merge XPS Documents into PDF with Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Create XPS Document with Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose Page Conversion: Document Conversion Guide](/page/net/document-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

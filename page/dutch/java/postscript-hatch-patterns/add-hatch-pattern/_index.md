@@ -47,10 +47,6 @@ url: /nl/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een hatch-patroon toe te voegen in Java PostScript
 
 ## Introductie
@@ -211,11 +207,3 @@ A: Controleer of de uitvoerstroom naar een schrijfbare directory wijst en dat `d
 - [Textuurpatroon maken in PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Hoe een verloop toe te voegen: Diagonaal verloop in Java PostScript met Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Hoe PostScript te converteren naar PDF met Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

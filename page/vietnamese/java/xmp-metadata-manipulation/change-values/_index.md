@@ -34,10 +34,6 @@ url: /vi/java/xmp-metadata-manipulation/change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Đổi Giá Trị XMP bằng Java
 
 ## Giới thiệu
@@ -168,21 +164,12 @@ Chúc mừng! Bạn đã thành thạo **cách sửa đổi xmp** trong các tà
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-25  
+**Kiểm tra với:** Aspose.Page for Java (latest release)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Hướng dẫn Aspose Page Java – Thêm siêu dữ liệu XMP vào tệp EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [Cách đọc siêu dữ liệu XMP bằng Java – Hướng dẫn Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp java - Thay đổi các mục mảng trong XMP bằng Java](/page/java/xmp-metadata-manipulation/change-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

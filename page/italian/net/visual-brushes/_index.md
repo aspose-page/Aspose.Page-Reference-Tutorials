@@ -9,10 +9,6 @@ url: /it/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento Visual Brush
 
 ## Introduzione
@@ -86,10 +82,3 @@ Esplora il mondo dinamico dell'elaborazione documenti in .NET con Aspose.Page. I
 **Ultimo aggiornamento:** 2026-03-29  
 **Testato con:** Aspose.Page 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Στοιχείων Πίνακα στο XMP Metadata χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -131,10 +127,3 @@ try {
 **Τελευταία Ενημέρωση:** 2026-03-05  
 **Δοκιμάστηκε Με:** Aspose.Page for Java (τελευταία έκδοση 2026)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

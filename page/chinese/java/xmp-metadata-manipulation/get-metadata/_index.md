@@ -30,10 +30,6 @@ url: /zh/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 获取 XMP 元数据
 
 ## 如何使用 Aspose.Page (Java) 读取 XMP？
@@ -143,15 +139,14 @@ Aspose.Page 能够从 **20+** 种文件格式读取 XMP，并且在处理高达 
 ### 是否有 Aspose.Page for Java 的其他资源？
 请查阅完整的[文档](https://reference.aspose.com/page/java/)，并在[此处](https://releases.aspose.com/page/java/)下载库。
 
-## 附加常见问题
-**Q: 这种方法适用于包含 XMP 的 PDF 文件吗？**  
-A: 是的，Aspose.Page 可以从 PDF、EPS 以及多种图像格式中读取 XMP。
+### 这种方法适用于包含 XMP 的 PDF 文件吗？
+是的，Aspose.Page 可以从 PDF、EPS 以及多种图像格式中读取 XMP。
 
-**Q: 读取后我可以修改 XMP 元数据吗？**  
-A: 当然可以。`XmpMetadata` 对象是可变的；您可以添加、更新或删除键，然后保存文档。
+### 读取后我可以修改 XMP 元数据吗？
+当然可以。`XmpMetadata` 对象是可变的；您可以添加、更新或删除键，然后保存文档。
 
-**Q: 有办法提取所有缩略图图像，而不仅仅是尺寸吗？**  
-A: 您可以从每个缩略图条目的 `xmpGImg:data` 属性中获取二进制数据并写入文件。
+### 有办法提取所有缩略图图像，而不仅仅是尺寸吗？
+您可以从每个缩略图条目的 `xmpGImg:data` 属性中获取二进制数据并写入文件。
 
 ## 结论
 您现在已经掌握了使用 Java 和 Aspose.Page **读取 XMP** 元数据的方法。通过遵循这些步骤，您可以提取创建工具、时间戳、缩略图、格式信息和文档 ID——全面了解 EPS 文件中嵌入的元数据。欢迎尝试使用其他 XMP 命名空间，以获取更丰富的数据用于您的应用程序。
@@ -167,8 +162,3 @@ A: 您可以从每个缩略图条目的 `xmpGImg:data` 属性中获取二进制�
 - [Aspose Page Java 教程 – 向 EPS 文件添加 XMP 元数据](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page XMP 教程 – 使用 Java 在 XMP 中添加命名空间](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [aspose page XMP 教程 – 使用 Java 更改 XMP 中的命名值](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

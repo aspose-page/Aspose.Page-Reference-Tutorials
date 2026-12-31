@@ -10,10 +10,6 @@ url: /ru/net/page-manipulation/add-page-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить страницу в документ XPS с помощью Aspose.Page для .NET
 
 ## Введение
@@ -116,10 +112,3 @@ doc.Save(dataDir + "AddPages_out.xps");
 **Последнее обновление:** 2026-03-16  
 **Тестировано с:** последняя версия Aspose.Page для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

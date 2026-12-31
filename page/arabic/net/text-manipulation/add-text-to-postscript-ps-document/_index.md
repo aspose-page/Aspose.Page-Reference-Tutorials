@@ -9,10 +9,6 @@ url: /ar/net/text-manipulation/add-text-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ملء النص في مستندات PostScript (PS) باستخدام Aspose.Page
 
 ## مقدمة
@@ -159,13 +155,6 @@ document.Save();
 
 **س: أين يمكنني طلب المساعدة بخصوص استفسارات Aspose.Page؟**  
 ج: زر [منتدى Aspose.Page](https://forum.aspose.com/c/page/39) للتواصل مع المجتمع والحصول على مساعدة خبراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

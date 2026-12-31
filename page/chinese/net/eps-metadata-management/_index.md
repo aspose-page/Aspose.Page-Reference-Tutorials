@@ -19,10 +19,6 @@ url: /zh/net/eps-metadata-management/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspas e.page eps 元数据 – EPS 元数据管理
 
 ## 介绍
@@ -97,14 +93,8 @@ weight: 36
 **测试环境:** Aspose.Page 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Page for .NET 向 EPS 文档添加元数据](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [使用 Aspose.Page for .NET 从 EPS 文档提取元数据](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [使用 Aspose.Page for .NET 添加简单属性](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

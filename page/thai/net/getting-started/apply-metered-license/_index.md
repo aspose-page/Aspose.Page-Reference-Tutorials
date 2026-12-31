@@ -8,10 +8,6 @@ url: /th/net/getting-started/apply-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง EPS เป็น PNG และใช้ใบอนุญาตแบบ Metered กับ Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -141,10 +137,3 @@ using (FileStream fos = File.OpenWrite(dataDir + "eps_out.png"))
 **อัปเดตล่าสุด:** 2026-01-28  
 **ทดสอบด้วย:** Aspose.Page 24.12 สำหรับ .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

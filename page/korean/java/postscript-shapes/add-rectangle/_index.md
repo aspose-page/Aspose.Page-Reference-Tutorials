@@ -9,12 +9,6 @@ url: /ko/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript에서 Aspose.Page를 사용한 사각형 그리기
 
 ## Introduction
@@ -140,13 +134,6 @@ In this guide we demonstrated **how to draw rectangle** shapes in a Java PostScr
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-02-18  
+**테스트 환경:** Aspose.Page for Java 24.12 (latest)  
+**작성자:** Aspose  

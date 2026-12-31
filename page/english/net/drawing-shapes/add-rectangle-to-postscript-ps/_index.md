@@ -31,10 +31,6 @@ schemas:
     answer: Typically under 10 minutes for basic shapes.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Rectangle to PostScript (PS) with Aspose.Page for .NET
 
 ## Introduction
@@ -188,15 +184,8 @@ Use Aspose.Page’s `SaveOptions` class to specify the output format as PostScri
 **Tested With:** Aspose.Page 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Create PostScript Document with Aspose.Page for .NET](/page/net/document-creation/create-postscript-document/)
 - [Add Image to PostScript (PS) Document with Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Add Text to PostScript (PS) Document with Aspose.Page](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

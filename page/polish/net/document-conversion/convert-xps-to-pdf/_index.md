@@ -83,10 +83,6 @@ url: /pl/net/document-conversion/convert-xps-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj XPS do PDF za pomocą Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -242,19 +238,12 @@ A: Konwersja zachowuje dane wektorowe; wystarczy unikać rasteryzacji obrazów, 
 **Q: Czy biblioteka obsługuje .NET Core?**  
 A: Oczywiście – Aspose.Page for .NET działa z .NET Core, .NET 5, .NET 6 i nowszymi wersjami.
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-07-24  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 
 - [Scal dokumenty XPS do PDF przy użyciu Aspose.Page dla .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Utwórz dokument XPS przy użyciu Aspose.Page dla .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose Page Conversion: Przewodnik po konwersji dokumentów](/page/net/document-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

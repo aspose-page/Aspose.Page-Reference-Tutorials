@@ -9,10 +9,6 @@ url: /ru/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрезать EPS‑изображения с помощью Aspose.Page для .NET
 
 ## Введение
@@ -78,10 +74,3 @@ A: Да, можно пройтись по каталогу, загрузить �
 **Последнее обновление:** 2026-02-28  
 **Тестировано с:** Aspose.Page for .NET 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

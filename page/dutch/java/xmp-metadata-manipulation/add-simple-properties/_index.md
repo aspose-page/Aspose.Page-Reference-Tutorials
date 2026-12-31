@@ -35,10 +35,6 @@ url: /nl/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP-metadata toevoegen aan EPS-bestanden met Java
 
 ## Inleiding
@@ -180,15 +176,8 @@ psStream.close();
 **Getest met:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe XMP-metadata lezen met Java – Aspose.Page-gids](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp-tutorial – Namespace toevoegen in XMP met Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Array‑items toevoegen in XMP-metadata met Java](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

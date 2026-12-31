@@ -48,10 +48,6 @@ url: /id/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan gradien horizontal di Java PostScript menggunakan Linear Gradient Paint
 
 ## Pendahuluan
@@ -171,20 +167,12 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 **Q:** Apa persyaratan sistem untuk Aspose.Page for Java?  
 **A:** Lihat [Aspose.Page Java documentation](https://reference.aspose.com/page/java/) untuk persyaratan sistem detail.
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-04  
+**Diuji Dengan:** Aspose.Page for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Create PostScript Gradient in Java – Add Vertical Gradient](/page/java/postscript-gradient-addition/vertical/)
 - [How to Add Gradient: Diagonal Gradient in Java PostScript using Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Create PostScript Gradient – Radial Gradient in Java](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

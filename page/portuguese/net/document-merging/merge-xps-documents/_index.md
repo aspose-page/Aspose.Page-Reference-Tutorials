@@ -32,10 +32,6 @@ url: /pt/net/document-merging/merge-xps-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Mesclar Documentos XPS com Aspose.Page para .NET
 
 ## Introdução
@@ -129,8 +125,6 @@ Agora você tem um guia completo e pronto para produção sobre **como mesclar x
 **Testado com:** Aspose.Page for .NET (latest version)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Page.XPS;
 ```
@@ -162,8 +156,3 @@ document.Merge(filesToMerge, outStream);
 - [Mesclar documentos XPS em PDF com Aspose.Page para .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Criar documento XPS com Aspose.Page para .NET](/page/net/document-creation/create-xps-document/)
 - [Converter XPS para PDF com Aspose.Page para .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

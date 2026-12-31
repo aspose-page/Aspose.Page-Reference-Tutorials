@@ -9,10 +9,6 @@ url: /th/net/transparency-effects/add-transparent-object-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก XPS เป็น PDF – เพิ่มวัตถุโปร่งแสงด้วย Aspose.Page
 
 ## บทนำ
@@ -171,8 +167,3 @@ A7: ใช่, คุณสามารถวนลูปผ่านคอล�
 **อัปเดตล่าสุด:** 2026-03-29  
 **ทดสอบด้วย:** Aspose.Page 24.12 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

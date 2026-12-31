@@ -10,10 +10,6 @@ url: /vi/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PostScript .NET với mẫu lát kết cấu
 
 ## Cách tạo tài liệu PostScript .NET với mẫu lát kết cấu
@@ -175,10 +171,3 @@ Bây giờ bạn đã biết cách **tạo tài liệu PostScript .NET** và áp
 **Cập nhật lần cuối:** 2026-03-26  
 **Kiểm tra với:** Aspose.Page 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

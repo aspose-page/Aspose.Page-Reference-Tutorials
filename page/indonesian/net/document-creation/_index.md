@@ -41,10 +41,6 @@ url: /id/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit File XPS dan Buat Dokumen XPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -138,8 +134,3 @@ A: Perpustakaan menangani file besar secara efisien; untuk dokumen yang sangat b
 - [Buat Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/document-creation/create-xps-document/)
 - [Tambahkan Teks ke Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Cara Menggabungkan Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/document-merging/merge-xps-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

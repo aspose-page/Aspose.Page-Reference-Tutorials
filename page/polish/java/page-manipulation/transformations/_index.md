@@ -53,10 +53,6 @@ url: /pl/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skalować prostokąt przy użyciu Aspose.Page dla Javy
 
 ## Wprowadzenie
@@ -187,22 +183,20 @@ Uzyskaj tymczasową licencję poprzez **temporary license request page**: [tempo
 ### Gdzie mogę szukać wsparcia społeczności lub zadawać pytania o Aspose.Page dla Javy?
 Odwiedź [forum Aspose.Page dla Javy](https://forum.aspose.com/c/page/39) w celu dyskusji społeczności, fragmentów kodu i wskazówek rozwiązywania problemów.
 
-## Najczęściej zadawane pytania
+### Jaka jest różnica między `translate` a `scale`?
+`translate` przesuwa początek układu współrzędnych, podczas gdy `scale` zmienia rozmiar rysowanych obiektów wzdłuż osi X i/lub Y.
 
-**Q: Jaka jest różnica między `translate` a `scale`?**  
-A: `translate` przesuwa początek układu współrzędnych, podczas gdy `scale` zmienia rozmiar rysowanych obiektów wzdłuż osi X i/lub Y.
+### Czy mogę połączyć wiele przekształceń w jednym stanie graficznym?
+Tak — wywołując kolejno `translate`, `scale`, `rotate` lub `shear` przed rysowaniem, tworzysz połączone przekształcenie afiniczne.
 
-**Q: Czy mogę połączyć wiele przekształceń w jednym stanie graficznym?**  
-A: Tak — wywołując kolejno `translate`, `scale`, `rotate` lub `shear` przed rysowaniem, tworzysz połączone przekształcenie afiniczne.
+### Jak zresetować przekształcenia po narysowaniu kształtu?
+Użyj `writeGraphicsRestore()` aby przywrócić wcześniej zapisany stan graficzny.
 
-**Q: Jak zresetować przekształcenia po narysowaniu kształtu?**  
-A: Użyj `writeGraphicsRestore()` aby przywrócić wcześniej zapisany stan graficzny.
+### Czy można obrócić prostokąt wokół jego środka?
+Oczywiście. Przesuń prostokąt do początku układu, zastosuj `rotate(angle)`, a następnie przesuń go z powrotem przed rysowaniem.
 
-**Q: Czy można obrócić prostokąt wokół jego środka?**  
-A: Oczywiście. Przesuń prostokąt do początku układu, zastosuj `rotate(angle)`, a następnie przesuń go z powrotem przed rysowaniem.
-
-**Q: Czy Aspose.Page obsługuje anti‑aliasing dla wygładzania grafiki?**  
-A: Tak — ustaw odpowiednie opcje renderowania w `PsSaveOptions`, aby włączyć anti‑aliasing.
+### Czy Aspose.Page obsługuje anti‑aliasing dla wygładzania grafiki?
+Tak — ustaw odpowiednie opcje renderowania w `PsSaveOptions`, aby włączyć anti‑aliasing.
 
 ---
 
@@ -215,11 +209,3 @@ A: Tak — ustaw odpowiednie opcje renderowania w `PsSaveOptions`, aby włączy�
 - [Jak narysować prostokąt w Java PostScript przy użyciu Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Utwórz gradient promienisty w PostScript przy użyciu Aspose.Page dla Javy](/page/java/postscript-gradient-addition/)
 - [Manipulacja stroną PostScript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

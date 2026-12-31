@@ -39,10 +39,6 @@ schemas:
       consider streaming content and using `Document.OptimizeResources()`.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit XPS Files and Create XPS Documents with Aspose.Page for .NET
 
 ## Introduction
@@ -136,9 +132,3 @@ A: The library handles large files efficiently; for extremely large documents, c
 - [Create XPS Document with Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Add Text to XPS Document with Aspose.Page for .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [How to Merge XPS Documents with Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

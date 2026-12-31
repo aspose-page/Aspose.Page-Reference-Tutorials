@@ -71,10 +71,6 @@ url: /el/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγχώνευση εγγράφων XPS με το Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -198,11 +194,3 @@ A: Το Aspose.Page αυτή τη στιγμή δεν υποστηρίζει κ�
 - [Δημιουργία εγγράφου XPS – Aspose.Page για .NET](/page/net/document-creation/create-xps-document/)
 - [Προσθήκη σελίδας σε έγγραφο XPS με Aspose.Page για .NET](/page/net/page-manipulation/add-page-to-xps-document/)
 - [Συγχώνευση εγγράφων XPS σε PDF με Aspose.Page για .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

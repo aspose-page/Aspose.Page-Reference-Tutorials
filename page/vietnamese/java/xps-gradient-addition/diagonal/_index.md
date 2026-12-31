@@ -40,10 +40,6 @@ url: /vi/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Gradient: Gradient Đường Chéo trong Java XPS
 
 ## Giới thiệu
@@ -168,11 +164,3 @@ A: Chỉ ảnh hưởng nhẹ; định nghĩa gradient là các mục XML nhẹ 
 - [Thêm Gradient XPS bằng Aspose Page](/page/java/xps-gradient-addition/)
 - [Thêm Văn bản XPS Java - Hướng dẫn Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Cách Thêm Hình ảnh vào Tài liệu XPS Java – Hướng dẫn đơn giản với Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

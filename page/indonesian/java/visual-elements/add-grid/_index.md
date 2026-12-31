@@ -10,10 +10,6 @@ url: /id/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Grid Menggunakan Visual Brush di Java
 
 ## Introduction
@@ -138,17 +134,10 @@ Ya, Anda dapat mengakses [free trial](https://releases.aspose.com/) untuk menjel
 ### How can I obtain a temporary license for Aspose.Page?
 Dapatkan [temporary license](https://purchase.aspose.com/temporary-license/) untuk keperluan pengujian.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-05  
+**Diuji Dengan:** Aspose.Page for Java (latest release)  
+**Penulis:** Aspose  
 
 ---

@@ -8,12 +8,6 @@ url: /zh/java/xps-gradient-addition/horizontal/
 weight: 11
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java XPS 中添加渐变 – 水平渐变
 
 ## 介绍
@@ -139,10 +133,3 @@ A: 有，您可以访问 [Aspose.Page 论坛](https://forum.aspose.com/c/page/39
 **最后更新：** 2026-03-13  
 **测试环境：** Aspose.Page for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

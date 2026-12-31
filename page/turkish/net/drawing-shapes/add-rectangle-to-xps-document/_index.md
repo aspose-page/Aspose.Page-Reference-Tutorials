@@ -61,10 +61,6 @@ url: /tr/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS Belgesi .NET Oluşturma – Aspose.Page ile Dikdörtgen Ekleme
 
 ## Giriş
@@ -185,11 +181,3 @@ C: Topluluk desteği için [Aspose.Page forumunu](https://forum.aspose.com/c/pag
 - [Aspose.Page for .NET ile XPS Belgesi Oluşturma](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – Şekil Çizme](/page/net/drawing-shapes/)
 - [Aspose.Page for .NET ile XPS Belgesine Metin Ekleme](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

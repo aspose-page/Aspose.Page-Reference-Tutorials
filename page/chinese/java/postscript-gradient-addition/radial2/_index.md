@@ -42,10 +42,6 @@ url: /zh/java/postscript-gradient-addition/radial2/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java PostScript 中使用径向填充创建渐变
 
 ## 介绍
@@ -213,11 +209,3 @@ document.save();
 - [在 Java 中创建 PostScript 渐变 – 添加垂直渐变](/page/java/postscript-gradient-addition/vertical/)
 - [在 PostScript 中使用 Aspose.Page for Java 创建纹理图案](/page/java/postscript-texture-patterns/)
 - [Aspose.Page 透明度教程 – 在 Java PostScript 中添加透明度](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保護 Aspose.Page 授權（適用於 .NET）
 
 ## 簡介
@@ -122,15 +118,8 @@ A: 有，臨時授權僅在有限時間內有效，通常用於短期測試或�
 **Q: 可以將授權轉移至其他機器嗎？**  
 A: 可以，您可依需求將授權轉移至其他機器。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-02-23  
+**測試環境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose

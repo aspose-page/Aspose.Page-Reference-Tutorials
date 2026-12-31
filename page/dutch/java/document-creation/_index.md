@@ -74,10 +74,6 @@ url: /nl/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-documentcreatie
 
 ## Introductie
@@ -127,8 +123,8 @@ De kern van deze serie is het maken van PostScript‑documenten. Aspose.Page laa
 
 Laten we nu een nadere blik werpen op de tutorials die in deze serie beschikbaar zijn:
 
-- **[Document maken in Java met PostScript]({{< relref "postscript/_index.md" >}})**: De hoeksteen van onze tutorials, deze gids biedt een praktische benadering voor het maken van PostScript‑documenten. Volg de stapsgewijze instructies om de nuances van Aspose.Page for Java te begrijpen en zijn flexibiliteit te ervaren.  
-- **[Document maken in Java met PostScript]({{< relref "postscript/_index.md" >}})**: Extra voorbeelden die geavanceerde onderwerpen behandelen, zoals het embedden van lettertypen, vector‑graphics en het genereren van meer‑pagina rapporten.
+- **[Document maken in Java met PostScript](postscript/)**: De hoeksteen van onze tutorials, deze gids biedt een praktische benadering voor het maken van PostScript‑documenten. Volg de stapsgewijze instructies om de nuances van Aspose.Page for Java te begrijpen en zijn flexibiliteit te ervaren.
+- **[Document maken in Java met PostScript](postscript/)**: Extra voorbeelden die geavanceerde onderwerpen behandelen, zoals het embedden van lettertypen, vector‑graphics en het genereren van meer‑pagina rapporten.
 
 ## Veelvoorkomende gebruikssituaties
 
@@ -189,10 +185,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

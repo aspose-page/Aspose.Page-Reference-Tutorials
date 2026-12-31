@@ -61,10 +61,6 @@ schemas:
       Older versions may lack some advanced mask capabilities.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transparency - XPS
 
 ## Introduction
@@ -171,9 +167,3 @@ Discover the power of setting opacity masks in Java XPS with Aspose.Page. Follow
 - [Set Opacity Mask in Java XPS using Aspose.Page](/page/java/xps-transparency/set-opacity-mask/)
 - [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - Add Pages to XPS Tutorial](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

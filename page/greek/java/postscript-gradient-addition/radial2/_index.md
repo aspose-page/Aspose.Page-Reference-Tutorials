@@ -46,10 +46,6 @@ url: /el/java/postscript-gradient-addition/radial2/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε διαβάθμιση σε Java PostScript με ακτινική γέμιση
 
 ## Εισαγωγή
@@ -206,20 +202,12 @@ document.save();
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-09  
+**Δοκιμή με:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 
 - [Δημιουργία διαβάθμισης PostScript σε Java – Προσθήκη κάθετης διαβάθμισης](/page/java/postscript-gradient-addition/vertical/)
 - [Δημιουργία μοτίβου υφής σε PostScript με Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Aspose.Page Διαφάνεια Σεμινάριο – Προσθήκη διαφάνειας σε Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

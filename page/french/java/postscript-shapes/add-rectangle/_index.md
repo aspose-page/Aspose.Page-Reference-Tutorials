@@ -11,11 +11,6 @@ url: /fr/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dessiner un rectangle en Java PostScript avec Aspose.Page
 
 ## Introduction
@@ -144,10 +139,3 @@ Dans ce guide, nous avons démontré comment **how to draw rectangle** des forme
 **Dernière mise à jour :** 2026-02-18  
 **Testé avec :** Aspose.Page for Java 24.12 (latest)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

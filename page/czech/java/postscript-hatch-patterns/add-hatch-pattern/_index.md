@@ -48,10 +48,6 @@ url: /cs/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat šrafovací vzor v Java PostScript
 
 ## Úvod
@@ -203,7 +199,7 @@ A: Ověřte, že výstupní stream ukazuje na zapisovatelný adresář a že `do
 
 ---
 
-**Last Updated:** 2026-08-18  
+**Poslední aktualizace:** 2026-08-18  
 **Testováno s:** Aspose.Page for Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose
 
@@ -212,11 +208,3 @@ A: Ověřte, že výstupní stream ukazuje na zapisovatelný adresář a že `do
 - [Vytvořit texturový vzor v PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Jak přidat gradient: Diagonální gradient v Java PostScript pomocí Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Jak převést PostScript do PDF pomocí Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

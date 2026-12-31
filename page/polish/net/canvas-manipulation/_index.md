@@ -44,10 +44,6 @@ url: /pl/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przyciąć PS i przekształcić XPS – manipulacja płótnem
 
 ## Wprowadzenie
@@ -145,15 +141,8 @@ A: W przypadku dużych plików PS/XPS przetwarzaj strony indywidualnie i zwalnia
 **Testowano z:** Aspose.Page for .NET 24.11  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak przyciąć XPS przy użyciu Aspose.Page for .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Zapisz plik PostScript przy użyciu Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Jak przekształcić XPS przy użyciu Aspose.Page for .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

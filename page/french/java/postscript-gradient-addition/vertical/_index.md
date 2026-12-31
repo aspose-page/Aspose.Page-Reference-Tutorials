@@ -90,10 +90,6 @@ url: /fr/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un dégradé PostScript Java – dégradé vertical
 
 ## Introduction
@@ -236,16 +232,14 @@ R : Vous pouvez acheter Aspose.Page for Java sur la [page d’achat Aspose.Pag
 **Q : Existe‑t‑il un forum de discussion sur Aspose.Page ?**  
 R : Oui, vous pouvez rejoindre le forum communautaire [forum communautaire Aspose.Page](https://forum.aspose.com/c/page/39).
 
-## Questions fréquemment posées supplémentaires
+**Q: Puis‑je créer d’autres directions de dégradé (horizontal, diagonal) ?**  
+R: Absolument. Ajustez les points de départ et d’arrivée dans `LinearGradientPaint` et modifiez l’angle de rotation dans le `AffineTransform`.
 
-**Q : Puis‑je créer d’autres directions de dégradé (horizontal, diagonal) ?**  
-R : Absolument. Ajustez les points de départ et d’arrivée dans `LinearGradientPaint` et modifiez l’angle de rotation dans le `AffineTransform`.
+**Q: Cette méthode fonctionne‑t‑elle également avec la sortie PDF ?**  
+R: La même logique de dégradé peut être appliquée lors de l’enregistrement en PDF en utilisant `PdfSaveOptions` à la place de `PsSaveOptions`.
 
-**Q : Cette méthode fonctionne‑t‑elle également avec la sortie PDF ?**  
-R : La même logique de dégradé peut être appliquée lors de l’enregistrement en PDF en utilisant `PdfSaveOptions` à la place de `PsSaveOptions`.
-
-**Q : Comment changer dynamiquement la taille du dégradé ?**  
-R : Calculez les dimensions du rectangle à l’exécution et transmettez ces valeurs à la fois au constructeur `Rectangle2D` et à celui de `AffineTransform`.
+**Q: Comment changer dynamiquement la taille du dégradé ?**  
+R: Calculez les dimensions du rectangle à l’exécution et transmettez ces valeurs à la fois au constructeur `Rectangle2D` et à celui de `AffineTransform`.
 
 ---
 
@@ -258,11 +252,3 @@ R : Calculez les dimensions du rectangle à l’exécution et transmettez ces 
 - [Créer un dégradé radial en PostScript avec Aspose.Page pour Java](/page/java/postscript-gradient-addition/)
 - [Comment convertir un PostScript en PDF avec l’API Aspose.Page Java](/page/java/postscript-conversion/to-pdf/)
 - [Tutoriel sur la transparence Aspose.Page – Ajouter de la transparence en PostScript Java](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

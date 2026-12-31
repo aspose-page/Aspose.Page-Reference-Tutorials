@@ -59,10 +59,6 @@ url: /th/net/document-merging/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรวมเอกสาร
 
 **Aspose.Page for .NET** เป็นไลบรารี .NET ที่ให้การสนับสนุนแบบเนทีฟสำหรับรูปแบบ XPS และ PDF ทำให้สามารถแปลงและรวมเอกสารด้วยความแม่นยำสูง  
@@ -168,15 +164,8 @@ A: Aspose มีการทดลองใช้งานฟรีสำหร�
 **ทดสอบด้วย:** Aspose.Page 24.12 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [รวมเอกสาร XPS เป็น PDF ด้วย Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [สร้างเอกสาร XPS ด้วย Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [แก้ไขเอกสาร XPS ด้วย Aspose.Page for .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

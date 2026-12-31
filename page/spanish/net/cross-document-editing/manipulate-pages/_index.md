@@ -71,10 +71,6 @@ url: /es/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionar documentos XPS con Aspose.Page para .NET
 
 ## Introducción
@@ -198,11 +194,3 @@ A: Actualmente Aspose.Page no soporta archivos XPS encriptados; debe descifrarlo
 - [Crear documento XPS – Aspose.Page para .NET](/page/net/document-creation/create-xps-document/)
 - [Agregar página a documento XPS con Aspose.Page para .NET](/page/net/page-manipulation/add-page-to-xps-document/)
 - [Fusionar documentos XPS en PDF con Aspose.Page para .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

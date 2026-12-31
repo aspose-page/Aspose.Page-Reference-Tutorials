@@ -41,10 +41,6 @@ url: /cs/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit soubory XPS a vytvářet dokumenty XPS pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -138,8 +134,3 @@ A: Knihovna efektivně zpracovává velké soubory; pro extrémně velké dokume
 - [Vytvořit dokument XPS pomocí Aspose.Page pro .NET](/page/net/document-creation/create-xps-document/)
 - [Přidat text do XPS dokumentu pomocí Aspose.Page pro .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Jak sloučit XPS dokumenty pomocí Aspose.Page pro .NET](/page/net/document-merging/merge-xps-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /ar/java/xps-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp asp – إضافة صورة إلى مستندات XPS في Java باستخدام Aspose.Page
 
 إضافة الصور إلى ملفات XPS هي حاجة شائعة لمطوري Java الذين يرغبون في إثراء التقارير والفواتير أو أي مستند بصري. في هذا الدرس ستتعلم **كيفية إضافة صورة** إلى مستند XPS باستخدام مكتبة Aspose.Page for Java القوية، وسترى لماذا تجعل طريقة **asp asp** العملية موثوقة وسريعة. سنستعرض كل خطوة، نشرح لماذا كل سطر مهم، ونقدم لك نصائح عملية لتجنب المشكلات الشائعة.
@@ -115,10 +111,3 @@ doc.save(dataDir + "AddImage_out.xps");
 **آخر تحديث:** 2026-03-16  
 **تم الاختبار مع:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ja/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript にクリッピングパスを追加する方法（Aspose.Page for .NET）
 
 ## はじめに
@@ -264,12 +260,3 @@ A: コミュニティサポートやディスカッションは [Aspose.Page フ
 - [Aspose.Page for .NET で PostScript ドキュメントを作成する方法](/page/net/document-creation/create-postscript-document/)
 - [Aspose.Page 変換で PostScript ファイルを保存 (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Aspose.Page で .NET の PostScript ドキュメントに矩形を追加する](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

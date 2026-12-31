@@ -9,11 +9,6 @@ url: /sv/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anger licens med inbäddad resurs med Aspose.Page för .NET
 
 ## Introduktion
@@ -133,32 +128,28 @@ A4: Skaffa en tillfällig licens [here](https://purchase.aspose.com/temporary-li
 
 A5: Du kan köpa Aspose.Page [here](https://purchase.aspose.com/buy).
 
-## Vanliga frågor
+### Q6: Kan jag bädda in licensen i ett klassbibliotek och ändå använda den från en konsolapp?
 
-**Q: Kan jag bädda in licensen i ett klassbibliotek och ändå använda den från en konsolapp?**  
-A: Ja. Så länge biblioteket som innehåller den inbäddade licensen refereras, kommer konsolapplikationen att hitta resursen automatiskt.
+A6: Ja. Så länge biblioteket som innehåller den inbäddade licensen refereras, kommer konsolapplikationen att hitta resursen automatiskt.
 
-**Q: Måste jag anropa `SetLicense` på varje tråd?**  
-A: Nej. Licensen tillämpas för hela processen efter det första lyckade anropet.
+### Q7: Måste jag anropa `SetLicense` på varje tråd?
 
-**Q: Vad händer om den inbäddade licensen är korrupt?**  
-A: Aspose.Page kommer att kasta ett `LicenseException`. Ersätt den korrupta resursen med en ny licensfil.
+A7: Nej. Licensen tillämpas för hela processen efter det första lyckade anropet.
 
-**Q: Är det möjligt att växla mellan flera licenser vid körning?**  
-A: Du kan skapa separata `License`-objekt med olika licensfiler, men endast en licens kan vara aktiv per AppDomain.
+### Q8: Vad händer om den inbäddade licensen är korrupt?
 
-**Q: Ökar inbäddning av licensen assembly‑storleken avsevärt?**  
-A: Licensfilen är vanligtvis några kilobyte, så påverkan på assembly‑storleken är försumbar.
+A8: Aspose.Page kommer att kasta ett `LicenseException`. Ersätt den korrupta resursen med en ny licensfil.
+
+### Q9: Är det möjligt att växla mellan flera licenser vid körning?
+
+A9: Du kan skapa separata `License`-objekt med olika licensfiler, men endast en licens kan vara aktiv per AppDomain.
+
+### Q10: Ökar inbäddning av licensen assembly‑storleken avsevärt?
+
+A10: Licensfilen är vanligtvis några kilobyte, så påverkan på assembly‑storleken är försumbar.
 
 ---
 
 **Senast uppdaterad:** 2026-02-23  
 **Testad med:** Aspose.Page 24.12 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

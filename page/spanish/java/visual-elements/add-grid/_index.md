@@ -9,10 +9,6 @@ url: /es/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar una cuadrícula usando Visual Brush en Java
 
 ## Introducción
@@ -137,15 +133,8 @@ Sí, puedes acceder a la [prueba gratuita](https://releases.aspose.com/) para ex
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Page?
 Obtén una [licencia temporal](https://purchase.aspose.com/temporary-license/) para propósitos de prueba.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Última actualización:** 2026-03-05  
+**Probado con:** Aspose.Page for Java (latest release)  
+**Autor:** Aspose

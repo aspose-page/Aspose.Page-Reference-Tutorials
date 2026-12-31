@@ -69,10 +69,6 @@ url: /th/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -196,11 +192,3 @@ A: ปัจจุบัน Aspose.Page ไม่รองรับไฟล์ 
 - [สร้างเอกสาร XPS – Aspose.Page สำหรับ .NET](/page/net/document-creation/create-xps-document/)
 - [เพิ่มหน้าในเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/page-manipulation/add-page-to-xps-document/)
 - [รวมเอกสาร XPS เป็น PDF ด้วย Aspose.Page สำหรับ .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

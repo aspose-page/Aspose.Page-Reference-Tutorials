@@ -10,10 +10,6 @@ url: /hu/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose.Page-et csempézett kép hozzáadásához XPS dokumentumhoz
 
 ## Introduction
@@ -120,13 +116,6 @@ A: Igen. Az átlátszatlanság csökkentésével és egy félig átlátszó kép
 
 Most már tudod, **hogyan használjuk az Aspose**-t csempézett kép hozzáadásához egy XPS dokumentumhoz, az átlátszatlanság szabályozásához, és az eredmény mentéséhez további felhasználásra. Ez a technika ideális háttérmintákhoz, vízjelekhez vagy bármilyen helyzethez, ahol egy ismétlődő grafika vizuális érdeklődést ad anélkül, hogy megnövelné a fájlméretet. Nyugodtan kísérletezz különböző alakzatokkal, képekkel és csempézési módokkal, hogy a projekt igényeinek megfeleljen.
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-03-03  
+**Tesztelve:** Aspose.Page for .NET (latest release)  
+**Szerző:** Aspose  

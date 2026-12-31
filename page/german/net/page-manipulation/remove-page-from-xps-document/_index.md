@@ -10,10 +10,6 @@ url: /de/net/page-manipulation/remove-page-from-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seite aus XPS-Dokument mit Aspose.Page für .NET entfernen
 
 ## Einführung
@@ -135,10 +131,3 @@ Sie haben nun gelernt, wie Sie **XPS‑Seiten entfernen** und **Seite am Index l
 **Zuletzt aktualisiert:** 2026-03-19  
 **Getestet mit:** Aspose.Page 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

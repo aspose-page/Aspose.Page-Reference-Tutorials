@@ -78,10 +78,6 @@ url: /pt/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como preencher elipse e definir a cor de pintura em Java PostScript
 
 ## Introdução
@@ -212,20 +208,12 @@ Aspose.Page for Java torna simples **definir a cor de pintura**, **preencher eli
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-10-31  
+**Testado com:** Aspose.Page for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Como desenhar retângulo em Java PostScript com Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Como adicionar texto Unicode em Java PostScript com Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Criar gradiente radial em PostScript com Aspose.Page for Java](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

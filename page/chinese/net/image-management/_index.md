@@ -9,14 +9,6 @@ url: /zh/net/image-management/
 weight: 28
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 转换图像 EPS – 使用 Aspose.Page .NET 进行图像管理
 
 ## 介绍
@@ -92,13 +84,6 @@ A: “Convert Image to EPS Format” 教程展示了跳过文档创建的直接�
 
 ---
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## 图像管理教程
 ### [Add Image to PostScript (PS) Document with Aspose.Page](./add-image-to-postscript-ps-document/)
 了解如何使用 Aspose.Page for .NET 向 PostScript 文档添加图像，以实现无缝体验。
@@ -114,8 +99,8 @@ A: “Convert Image to EPS Format” 教程展示了跳过文档创建的直接�
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-02-25  
+**测试环境：** Aspose.Page 24.12 for .NET  
+**作者：** Aspose  
 
 ---

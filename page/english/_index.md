@@ -48,10 +48,6 @@ url: /
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – how to merge documents with .NET & Java
 
 In this guide you’ll discover **how to merge documents with Aspose.Page** on both .NET and Java platforms. Whether you need to combine PDFs, PostScript, XPS, or EPS files into a single report, the library gives you fine‑grained control over page order, resource deduplication, and graphic fidelity—all while staying memory‑efficient.
@@ -80,9 +76,8 @@ Load your source files, optionally apply graphics or text modifications, and the
 
 **Direct answer:** To merge documents in .NET, instantiate `DocumentMerger`, add each source `Document` via `AddDocument`, optionally reorder pages, then call `Merge(outputPath)`. The API streams pages, so even a 300‑page PDF merges in under a second on a typical server.
 
-{{% alert color="primary" %}}
-Explore the wealth of possibilities with our Aspose.Page for .NET tutorials. Whether you're a novice or an experienced user, our comprehensive guides empower you to unlock the full potential of this robust tool. From foundational steps like getting started and canvas manipulation to advanced techniques in cross‑document editing and image management, our tutorials cover it all. Dive into the world of document creation, manipulation, and enhancement with ease. Elevate your skills and streamline your document processing workflow with Aspose.Page for .NET, making every step efficient and effective.
-{{% /alert %}}
+> [!NOTE]
+> Explore the wealth of possibilities with our Aspose.Page for .NET tutorials. Whether you're a novice or an experienced user, our comprehensive guides empower you to unlock the full potential of this robust tool. From foundational steps like getting started and canvas manipulation to advanced techniques in cross‑document editing and image management, our tutorials cover it all. Dive into the world of document creation, manipulation, and enhancement with ease. Elevate your skills and streamline your document processing workflow with Aspose.Page for .NET, making every step efficient and effective.
 
 These are links to some useful resources:
 
@@ -110,9 +105,8 @@ In Java, you instantiate a `DocumentMerger` object, feed it the source files, an
 
 **Direct answer:** To merge documents in Java, create a `DocumentMerger`, add each `Document` with `addDocument()`, optionally set page order, and invoke `merge(outputFile)`. The library streams pages, so merging a 250‑page PDF completes in under 1 second on standard hardware.
 
-{{% alert color="primary" %}}
-Unlock the limitless possibilities of Java document manipulation with Aspose.Page tutorials. Whether you're a seasoned developer or just starting, our comprehensive guides empower you to master intricate techniques, from basic page manipulation to advanced conversions. Dive into the world of Aspose.Page for Java and effortlessly enhance your document processing skills. Craft visually stunning documents with ease, exploring everything from customizing page elements to seamless format conversions. Elevate your Java programming experience with our user‑friendly tutorials, designed to make complex tasks simple. Discover the art of efficient document creation and manipulation – your journey starts here with Aspose.Page for Java.
-{{% /alert %}}
+> [!NOTE]
+> Unlock the limitless possibilities of Java document manipulation with Aspose.Page tutorials. Whether you're a seasoned developer or just starting, our comprehensive guides empower you to master intricate techniques, from basic page manipulation to advanced conversions. Dive into the world of Aspose.Page for Java and effortlessly enhance your document processing skills. Craft visually stunning documents with ease, exploring everything from customizing page elements to seamless format conversions. Elevate your Java programming experience with our user‑friendly tutorials, designed to make complex tasks simple. Discover the art of efficient document creation and manipulation – your journey starts here with Aspose.Page for Java.
 
 These are links to some useful resources:
 
@@ -181,12 +175,6 @@ A: Merging 100 PDFs (average 12 pages each) completes in under 8 seconds o
 **Tested With:** Aspose.Page 24.11 for .NET & Java  
 **Author:** Aspose
 
-
-
-
-
-
-
 ```csharp
 using Aspose.Page;
 using Aspose.Page.Drawing;
@@ -201,10 +189,3 @@ merger.AddDocument(doc1);
 merger.AddDocument(doc2);
 merger.Save("merged.pdf");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

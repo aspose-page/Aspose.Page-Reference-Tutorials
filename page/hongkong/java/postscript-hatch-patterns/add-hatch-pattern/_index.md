@@ -45,10 +45,6 @@ url: /zh-hant/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java PostScript 中加入交叉圖案
 
 ## 介紹
@@ -209,11 +205,3 @@ A: 確認輸出串流指向可寫入的目錄，且在所有繪圖操作完成�
 - [在 PostScript 中建立紋理圖案 – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [如何在 Java PostScript 中使用 Aspose.Page Java 添加漸層：對角線漸層](/page/java/postscript-gradient-addition/diagonal/)
 - [如何使用 Aspose.Page Java API 將 PostScript 轉換為 PDF](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

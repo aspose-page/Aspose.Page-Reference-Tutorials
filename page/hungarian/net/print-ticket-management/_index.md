@@ -10,10 +10,6 @@ url: /hu/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyomtatási jegy kezelése
 
 ## Bevezetés
@@ -96,10 +92,3 @@ A: Minden .NET által támogatott platform (Windows, Linux, macOS) használhatja
 **Utoljára frissítve:** 2026-03-19  
 **Tesztelve:** Aspose.Page for .NET (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

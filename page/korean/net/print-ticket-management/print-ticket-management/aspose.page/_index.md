@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/print-ticket-management/print-ticket-management/aspose.page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Page를 사용하여 기존 인쇄 티켓 편집
 
 ## 소개
@@ -123,9 +119,3 @@ A2: 예, .NET용 Aspose.Page는 .NET Core와 호환되므로 개발 환경에 �
 ### Q5: Aspose.Page for .NET의 임시 라이선스를 어떻게 얻을 수 있나요?
 
  A5: 방문[이 링크](https://purchase.aspose.com/temporary-license/) 임시면허를 취득하기 위해
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /el/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Διαβάθμιση: Διαγώνια Διαβάθμιση σε PostScript (PS) με Aspose.Page .NET
 
 ## Εισαγωγή
@@ -195,10 +191,3 @@ using (Stream outPsStream = new FileStream(dataDir + "DiagonaGradient_outPS.ps",
 **Τελευταία ενημέρωση:** 2026-02-23  
 **Δοκιμάστηκε με:** Aspose.Page for .NET (τελευταία σταθερή έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

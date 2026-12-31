@@ -54,10 +54,6 @@ url: /el/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη διαγώνιας διαβάθμισης σε Java PostScript χρησιμοποιώντας το Aspose.Page Java
 
 ## Εισαγωγή
@@ -214,11 +210,3 @@ A: Επισκεφθείτε το κοινότητα‑διαχειριζόμεν
 - [Δημιουργία ακτινικής διαβάθμισης σε PostScript με Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Πώς να προσθέσετε διαβάθμιση σε Java PostScript με Linear Gradient Paint](/page/java/postscript-gradient-addition/horizontal/)
 - [Δημιουργία διαβάθμισης PostScript σε Java – Προσθήκη κάθετης διαβάθμισης](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

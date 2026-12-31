@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bắt đầu
 
 ## Giới thiệu
@@ -44,9 +40,3 @@ Mở khóa thao tác tài liệu trong .NET bằng Aspose.Page. Hãy làm theo h
 Bảo vệ giấy phép Aspose.Page for .NET của bạn một cách dễ dàng với hướng dẫn từng bước của chúng tôi. Mở khóa toàn bộ tiềm năng thao tác trang liền mạch trong các ứng dụng .NET của bạn.
 ### [Đặt giấy phép sử dụng tài nguyên nhúng với Aspose.Page cho .NET](./set-license-using-embedded-resource/)
 Tìm hiểu cách đặt giấy phép bằng cách sử dụng tài nguyên được nhúng với Aspose.Page cho .NET. Đảm bảo tuân thủ và khai thác toàn bộ tiềm năng của việc xử lý tài liệu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

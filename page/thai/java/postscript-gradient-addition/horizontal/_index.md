@@ -48,10 +48,6 @@ url: /th/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มการไล่สีแนวนอนใน Java PostScript โดยใช้ Linear Gradient Paint
 
 ## บทนำ
@@ -183,11 +179,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [สร้างการไล่สี PostScript ใน Java – เพิ่มการไล่สีแนวตั้ง](/page/java/postscript-gradient-addition/vertical/)
 - [วิธีเพิ่มการไล่สี: การไล่สีแนวทแยงใน Java PostScript โดยใช้ Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [สร้างการไล่สี PostScript – การไล่สีรัศมีใน Java](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

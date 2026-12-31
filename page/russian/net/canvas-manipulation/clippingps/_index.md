@@ -68,10 +68,6 @@ url: /ru/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить путь обрезки в PostScript с помощью Aspose.Page для .NET
 
 ## Введение
@@ -265,12 +261,3 @@ A: Посетите [форумы Aspose.Page](https://forum.aspose.com/c/page/3
 - [Как создать документ PostScript с помощью Aspose.Page для .NET](/page/net/document-creation/create-postscript-document/)
 - [Сохранить файл PostScript с помощью трансформаций Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Создать документ PostScript .NET – добавить прямоугольник с Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

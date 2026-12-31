@@ -9,10 +9,6 @@ url: /tr/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baskı Bileti Yönetimi
 
 ## Giriş
@@ -95,10 +91,3 @@ C: .NET'in desteklediği tüm platformlar (Windows, Linux, macOS) Aspose.Page il
 **Son Güncelleme:** 2026-03-19  
 **Test Edildi:** Aspose.Page for .NET (en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

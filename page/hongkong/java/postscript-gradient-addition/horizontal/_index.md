@@ -46,10 +46,6 @@ url: /zh-hant/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java PostScript 中使用 Linear Gradient Paint 添加水平漸層
 
 ## 介紹
@@ -180,11 +176,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [在 Java 中建立 PostScript 漸層 – 添加垂直漸層](/page/java/postscript-gradient-addition/vertical/)
 - [如何在 Java PostScript 中使用 Aspose.Page Java 添加漸層：對角線漸層](/page/java/postscript-gradient-addition/diagonal/)
 - [建立 PostScript 漸層 – 徑向漸層（Java）](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /th/net/document-creation/create-xps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page create xps – สร้างเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -190,11 +186,3 @@ A: Yes, you can explore the full feature set by downloading the [free trial](htt
 - [เพิ่มข้อความลงในเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [เพิ่มรูปภาพลงในเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/image-management/add-image-to-xps-document/)
 - [เพิ่มสี่เหลี่ยมลงในเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

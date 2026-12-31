@@ -53,10 +53,6 @@ url: /de/net/canvas-manipulation/transformationsps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein PostScript-Dokument ASP.NET mit Aspose.Page
 
 ## Einleitung
@@ -201,11 +197,9 @@ A: Besuchen Sie das [Aspose.Page‑Forum](https://forum.aspose.com/c/page/39) f�
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-07-19  
+**Getestet mit:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // The path to the documents directory.
@@ -245,8 +239,3 @@ using (Stream outPsStream = new FileStream(dataDir + "Transformations_outPS.ps",
 - [PostScript-Dokument .net erstellen – Rechteck hinzufügen mit Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Bild zu PostScript (PS)-Dokument mit Aspose.Page hinzufügen](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Seite zu PostScript (PS)-Dokument mit Aspose.Page hinzufügen](/page/net/page-manipulation/add-page-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

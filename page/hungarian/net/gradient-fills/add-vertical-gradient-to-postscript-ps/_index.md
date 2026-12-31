@@ -11,10 +11,6 @@ url: /hu/net/gradient-fills/add-vertical-gradient-to-postscript-ps/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# Linear Gradient Brush – Függőleges színátmenet hozzáadása a PostScript (PS) fájlhoz az Aspose.Page segítségével
 
 ## Introduction
@@ -179,13 +175,6 @@ A: Certainly! Head to the [Aspose.Page forum](https://forum.aspose.com/c/page/39
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-02-25  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose  

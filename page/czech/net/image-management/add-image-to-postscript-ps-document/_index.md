@@ -10,10 +10,6 @@ url: /cs/net/image-management/add-image-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat obrázek do dokumentu PostScript (PS) pomocí Aspose.Page
 
 ## Jak přidat obrázek do dokumentu PostScript (PS)
@@ -158,10 +154,3 @@ A5: Aspose.Page pro .NET poskytuje metody pro extrakci obrázků z PS dokumentů
 **Poslední aktualizace:** 2026-02-28  
 **Testováno s:** Aspose.Page pro .NET (nejnovější vydání)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

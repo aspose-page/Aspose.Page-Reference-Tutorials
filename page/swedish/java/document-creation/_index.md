@@ -72,10 +72,6 @@ url: /sv/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-dokumentskapande
 
 ## Introduktion
@@ -125,8 +121,8 @@ Kärnan i denna serie är skapandet av PostScript‑dokument. Aspose.Page låter
 
 Låt oss nu ta en närmare titt på de handledningar som finns i denna serie:
 
-- **[Skapa dokument i Java med PostScript]({{< relref "postscript/_index.md" >}})**: Grundstenen i våra handledningar, den här guiden ger en praktisk metod för att skapa PostScript‑dokument. Följ steg‑för‑steg‑instruktionerna för att förstå nyanserna i Aspose.Page för Java och bevittna dess flexibilitet.  
-- **[Skapa dokument i Java med PostScript]({{< relref "postscript/_index.md" >}})**: Ytterligare exempel som täcker avancerade ämnen som teckensnitts‑inbäddning, vektorgrafik och generering av flersidiga rapporter.
+- **[Skapa dokument i Java med PostScript](postscript/)**: Grundstenen i våra handledningar, den här guiden ger en praktisk metod för att skapa PostScript‑dokument. Följ steg‑för‑steg‑instruktionerna för att förstå nyanserna i Aspose.Page för Java och bevittna dess flexibilitet.
+- **[Skapa dokument i Java med PostScript](postscript/)**: Ytterligare exempel som täcker avancerade ämnen som teckensnitts‑inbäddning, vektorgrafik och generering av flersidiga rapporter.
 
 ## Vanliga användningsfall
 
@@ -159,23 +155,15 @@ A: Verifiera att skrivarens PostScript‑nivå matchar de funktioner som använd
 
 ---
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-19  
+**Testad med:** Aspose.Page for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Hur man konverterar PostScript till PDF med Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Hur man lägger till PostScript‑sidor i Java – En sömlös guide med Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 - [Hur man ställer in licens för Aspose.Page Java API – Licenshantering](/page/java/license-management/)
-
-
-
-
-
-
-
-
 
 ```java
 import com.aspose.page.*;
@@ -195,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

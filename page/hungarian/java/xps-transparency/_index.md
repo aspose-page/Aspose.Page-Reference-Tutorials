@@ -63,10 +63,6 @@ url: /hu/java/xps-transparency/
 weight: 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átláthatóság - XPS
 
 ## Bevezetés
@@ -162,18 +158,12 @@ Fedezze fel az átlátszósági maszkok beállításának erejét Java XPS-ben a
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-30  
+**Tesztelve:** Aspose.Page for Java (latest 2026 release)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 
 - [Átlátszósági maszk beállítása Java XPS-ben az Aspose.Page használatával](/page/java/xps-transparency/set-opacity-mask/)
 - [Hogyan adjunk hozzá képet Java XPS dokumentumokhoz – Egyszerű útmutató az Aspose.Page segítségével](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java – Oldalak hozzáadása XPS oktatóanyag](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

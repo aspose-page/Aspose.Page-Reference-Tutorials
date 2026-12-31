@@ -10,10 +10,6 @@ url: /pl/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument PostScript .NET z wzorem tekstury
 
 ## Jak utworzyć dokument PostScript .NET z wzorem tekstury
@@ -175,10 +171,3 @@ Teraz wiesz, jak **utworzyć dokument PostScript .NET** i zastosować w nim wzó
 **Ostatnia aktualizacja:** 2026-03-26  
 **Testowane z:** Aspose.Page 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

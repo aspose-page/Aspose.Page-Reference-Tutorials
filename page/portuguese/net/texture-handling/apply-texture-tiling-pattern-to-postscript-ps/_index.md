@@ -10,10 +10,6 @@ url: /pt/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento PostScript .NET com padrão de textura em mosaico
 
 ## Como criar documento PostScript .NET com padrão de textura em mosaico
@@ -175,10 +171,3 @@ Agora você sabe como **criar documento PostScript .NET** e aplicar um padrão d
 **Última atualização:** 2026-03-26  
 **Testado com:** Aspose.Page 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

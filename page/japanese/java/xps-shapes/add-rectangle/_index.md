@@ -12,10 +12,6 @@ url: /ja/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPSで矩形の色を設定し、矩形を追加する
 
 ## はじめに
@@ -115,10 +111,3 @@ A: Yes, you can explore a [free trial](https://releases.aspose.com/) to evaluate
 **最終更新日:** 2026-04-24  
 **テスト環境:** Aspose.Page for Java 24.12  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

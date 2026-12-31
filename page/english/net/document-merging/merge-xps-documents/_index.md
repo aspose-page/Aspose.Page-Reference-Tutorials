@@ -31,10 +31,6 @@ schemas:
     answer: Yes – Aspose.Page can process password‑protected documents
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Merge XPS Documents with Aspose.Page for .NET
 
 ## Introduction
@@ -130,8 +126,6 @@ You now have a complete, production‑ready guide on **how to merge xps** docume
 **Tested With:** Aspose.Page for .NET (latest version)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Page.XPS;
 ```
@@ -163,8 +157,3 @@ document.Merge(filesToMerge, outStream);
 - [Merge XPS Documents into PDF with Aspose.Page for .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Create XPS Document with Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Convert XPS to PDF with Aspose.Page for .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

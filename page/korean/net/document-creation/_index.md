@@ -40,10 +40,6 @@ url: /ko/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS 파일 편집 및 Aspose.Page for .NET으로 XPS 문서 만들기
 
 ## 소개
@@ -137,8 +133,3 @@ A: 라이브러리는 대용량 파일을 효율적으로 처리합니다. 매�
 - [Aspose.Page for .NET으로 XPS 문서 만들기](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET으로 XPS 문서에 텍스트 추가](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Aspose.Page for .NET으로 XPS 문서 병합하는 방법](/page/net/document-merging/merge-xps-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

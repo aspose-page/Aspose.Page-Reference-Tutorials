@@ -49,10 +49,6 @@ url: /java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Java vector resize EPS files with Aspose.Page
 
 ## Introduction
@@ -184,11 +180,3 @@ A: Yes, check the documentation **[Aspose.Page Java API reference](https://refer
 - [Resize EPS using Aspose.Page – Java EPS Manipulation](/page/java/manipulation-eps/)
 - [How to Crop EPS Files in Java – Aspose.Page Guide](/page/java/manipulation-eps/crop/)
 - [How to Scale Rectangle with Aspose.Page for Java](/page/java/page-manipulation/transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

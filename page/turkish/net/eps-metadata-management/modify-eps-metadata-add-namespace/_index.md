@@ -50,10 +50,6 @@ url: /tr/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page belgesini başlat ve .NET'te ad alanı ekle
 
 ## Giriş
@@ -231,15 +227,8 @@ C: Test amaçlı olarak [geçici Aspose.Page lisansı](https://purchase.aspose.c
 **Test edildi:** Aspose.Page 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Page for .NET ile EPS Belgesine Metadata Ekle](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET ile Basit Özellikler Ekle](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Aspose.Page for .NET ile EPS Belgesinden Metadata Çıkar](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

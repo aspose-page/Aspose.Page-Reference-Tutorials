@@ -90,10 +90,6 @@ url: /tr/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript gradyan java oluşturma – dikey gradyan
 
 ## Giriş
@@ -237,8 +233,6 @@ A: Aspose.Page for Java'yi [Aspose.Page satın alma sayfası](https://purchase.a
 **Q: Aspose.Page tartışmaları için bir forum var mı?**  
 A: Evet, topluluk forumuna [Aspose.Page topluluk forumu](https://forum.aspose.com/c/page/39) adresinden katılabilirsiniz.
 
-## Ek sıkça sorulan sorular
-
 **Q: Başka gradyan yönleri (yatay, diyagonal) oluşturabilir miyim?**  
 A: Kesinlikle. `LinearGradientPaint` içindeki başlangıç ve bitiş noktalarını ayarlayın ve `AffineTransform` içindeki döndürme açısını değiştirin.
 
@@ -259,11 +253,3 @@ A: Çalışma zamanında dikdörtgen boyutlarını hesaplayın ve bu değerleri 
 - [Aspose.Page for Java ile PostScript'te Radial Gradyan Oluşturma](/page/java/postscript-gradient-addition/)
 - [Aspose.Page Java API kullanarak PostScript'i PDF'ye nasıl dönüştürülür](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Şeffaflık Öğreticisi – Java PostScript'te Şeffaflık Ekleme](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

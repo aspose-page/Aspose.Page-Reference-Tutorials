@@ -80,10 +80,6 @@ url: /th/java/license-management/set-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้การแปลง Aspose.Page eps png ใน Java
 
 ## บทนำ
@@ -257,10 +253,3 @@ try {
 - [วิธีตั้งค่าลิขสิทธิ์สำหรับ Aspose.Page Java API – การจัดการลิขสิทธิ์](/page/java/license-management/)
 - [แปลง PS เป็น PNG ด้วย Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
 - [ปรับขนาด EPS ด้วย Aspose.Page – การจัดการ EPS ใน Java](/page/java/manipulation-eps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

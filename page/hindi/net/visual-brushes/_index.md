@@ -9,10 +9,6 @@ url: /hi/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विज़ुअल ब्रश दस्तावेज़ बनाएं
 
 ## परिचय
@@ -86,10 +82,3 @@ Aspose.Page for .NET केवल एक उपकरण नहीं है; �
 **अंतिम अपडेट:** 2026-03-29  
 **परीक्षित संस्करण:** Aspose.Page 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

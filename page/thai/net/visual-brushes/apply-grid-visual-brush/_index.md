@@ -13,10 +13,6 @@ url: /th/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มสี่เหลี่ยมโปร่งใสโดยใช้ Grid Visual Brush (.NET)
 
 ## บทนำ
@@ -166,13 +162,6 @@ doc.Save(dataDir + "AddGrid_out.xps");
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-04-03  
+**ทดสอบด้วย:** Aspose.Page 24.12 for .NET  
+**ผู้เขียน:** Aspose  

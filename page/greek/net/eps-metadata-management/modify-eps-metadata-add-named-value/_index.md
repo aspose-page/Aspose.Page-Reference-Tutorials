@@ -47,10 +47,6 @@ url: /el/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία EPS με XMP – προσθήκη ονομαστικής τιμής χρησιμοποιώντας το Aspose.Page
 
 ## Εισαγωγή
@@ -164,11 +160,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Προσθήκη μεταδεδομένων σε έγγραφο EPS με Aspose.Page για .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Αλλαγή ονομαστικής τιμής με Aspose.Page για .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [Εξαγωγή μεταδεδομένων από έγγραφο EPS με Aspose.Page για .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

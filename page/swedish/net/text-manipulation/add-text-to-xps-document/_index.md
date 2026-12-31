@@ -9,10 +9,6 @@ url: /sv/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa XPS-dokument .NET och lägg till text med Aspose.Page
 
 ## Snabba svar
@@ -122,25 +118,16 @@ A4: Besök [Aspose.Page-forumet](https://forum.aspose.com/c/page/39) för att ko
 
 A5: Självklart! Du kan få en gratis provversion [här](https://releases.aspose.com/).
 
-**Ytterligare frågor & svar**
-
-**Q: Kan jag lägga till flera textblock på samma sida?**  
+### Q6: Kan jag lägga till flera textblock på samma sida?
 A: Ja, anropa helt enkelt `doc.AddGlyphs` flera gånger med olika koordinater.
 
-**Q: Tillåter Aspose.Page textrotation?**  
+### Q7: Tillåter Aspose.Page textrotation?
 A: Du kan applicera en transformationsmatris på `XpsGlyphs`‑objektet för att rotera eller skeva texten.
 
 ---
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-21  
+**Testad med:** Aspose.Page 24.11 for .NET  
+**Författare:** Aspose  
 
 ---

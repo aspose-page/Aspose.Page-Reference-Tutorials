@@ -10,10 +10,6 @@ url: /th/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรักษาใบอนุญาต Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -126,13 +122,6 @@ A: ใช่ ใบอนุญาตชั่วคราวมีอายุ�
 
 **Q: Can I transfer my license to another machine?**  
 A: ใช่ คุณสามารถโอนใบอนุญาตไปยังเครื่องอื่นตามต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

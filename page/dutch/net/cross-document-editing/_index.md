@@ -37,10 +37,6 @@ url: /nl/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS-document maken – Cross-Document Editing
 
 ## Introductie
@@ -123,11 +119,3 @@ A: Ja—loop door een map, laad elk `Document`, pas de gewenste bewerkingen toe 
 - [Glyph‑kloon toevoegen en kleur wijzigen met Aspose.Page voor .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Afbeeldinggevulde Glyph & buitenlandse afbeelding met Aspose.Page .NET](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [XPS-document wijzigen met Aspose.Page voor .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

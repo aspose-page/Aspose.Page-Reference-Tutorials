@@ -52,10 +52,6 @@ url: /cs/net/canvas-manipulation/transformationsps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PostScript dokumentu ASP.NET pomocí Aspose.Page
 
 ## Úvod
@@ -191,8 +187,6 @@ A: Navštivte [forum Aspose.Page](https://forum.aspose.com/c/page/39) pro komuni
 **Testováno s:** Aspose.Page 24.11 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 // The path to the documents directory.
 string dataDir = "Your Document Directory";
@@ -231,8 +225,3 @@ using (Stream outPsStream = new FileStream(dataDir + "Transformations_outPS.ps",
 - [Vytvořit PostScript dokument .net – Přidat obdélník pomocí Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Přidat obrázek do PostScript (PS) dokumentu pomocí Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Přidat stránku do PostScript (PS) dokumentu pomocí Aspose.Page](/page/net/page-manipulation/add-page-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

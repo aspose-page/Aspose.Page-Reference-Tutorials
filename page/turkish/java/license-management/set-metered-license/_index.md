@@ -82,10 +82,6 @@ url: /tr/java/license-management/set-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page eps png dönüşümünü Java'da nasıl kullanılır
 
 ## Giriş
@@ -257,10 +253,3 @@ C: Evet, `document.save(...)` çağırmadan önce `ImageSaveOptions`'ı (ör. `o
 - [Aspose.Page Java API için Lisans Ayarlama – Lisans Yönetimi](/page/java/license-management/)
 - [Aspose.Page Java API ile PS'yi PNG'ye Dönüştürme](/page/java/postscript-conversion/to-image/)
 - [Aspose.Page ile EPS Yeniden Boyutlandırma – Java EPS Manipülasyonu](/page/java/manipulation-eps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

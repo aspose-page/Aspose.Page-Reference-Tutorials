@@ -9,10 +9,6 @@ url: /el/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Φορτώσετε Άδεια από Αρχείο με το Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -131,10 +127,3 @@ Console.WriteLine("License set successfully.");
 **Συγγραφέας:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

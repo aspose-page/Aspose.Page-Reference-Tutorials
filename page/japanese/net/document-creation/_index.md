@@ -40,10 +40,6 @@ url: /ja/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した XPS ファイルの編集と XPS ドキュメントの作成
 
 ## はじめに
@@ -141,9 +137,3 @@ A: ライブラリは大容量ファイルを効率的に処理します。極�
 - [Aspose.Page for .NET で XPS ドキュメントを作成](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET で XPS ドキュメントにテキストを追加](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Aspose.Page for .NET で XPS ドキュメントを結合する方法](/page/net/document-merging/merge-xps-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

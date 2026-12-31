@@ -44,10 +44,6 @@ url: /ko/net/document-conversion/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page를 사용하여 PostScript를 PDF로 변환 – 가이드
 
 ## 소개
@@ -127,15 +123,8 @@ A: Aspose.Page will render supported elements and skip unknown ones, logging war
 **테스트 환경:** Aspose.Page 24.11 for .NET  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Page for .NET으로 PostScript 문서 만들기](/page/net/document-creation/create-postscript-document/)
 - [PDF PostScript 만들기 – Aspose.Page for .NET으로 PostScript 문서를 PDF로 병합](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Aspose.Page for .NET으로 XPS를 PDF로 변환](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

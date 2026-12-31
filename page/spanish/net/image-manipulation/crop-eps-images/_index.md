@@ -10,10 +10,6 @@ url: /es/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo recortar imágenes EPS con Aspose.Page para .NET
 
 ## Introducción
@@ -153,10 +149,3 @@ R5: Consulta la documentación [aquí](https://reference.aspose.com/page/net/).
 **Última actualización:** 2026-03-16  
 **Probado con:** Aspose.Page 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

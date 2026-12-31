@@ -12,10 +12,6 @@ keywords:
   - aspose.page java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Opacity Mask in Java XPS using Aspose.Page Java
 
 ## Introduction
@@ -134,10 +130,3 @@ A: Refer to the **[purchase page](https://purchase.aspose.com/buy)** for informa
 **Last Updated:** 2026-04-30  
 **Tested With:** Aspose.Page Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,11 +10,6 @@ url: /tr/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page ile PostScript (PS) Belgesine Lineer Gradyan Dikdörtgen Ekleme
 
 ## Giriş
@@ -165,13 +160,6 @@ Tebrikler! Bir PostScript belgesine **lineer gradyan dikdörtgen** başarıyla e
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-02-25  
+**Test Edilen Versiyon:** Aspose.Page 24.10 for .NET  
+**Yazar:** Aspose  

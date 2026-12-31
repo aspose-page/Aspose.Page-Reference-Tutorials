@@ -9,10 +9,6 @@ url: /ar/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قص صور EPS باستخدام Aspose.Page لـ .NET
 
 ## المقدمة
@@ -78,10 +74,3 @@ Aspose.Page for .NET يضمن الدقة في كل بُعد. سواء كنت ت�
 **آخر تحديث:** 2026-02-28  
 **تم الاختبار مع:** Aspose.Page for .NET 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

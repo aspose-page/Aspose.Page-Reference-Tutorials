@@ -14,10 +14,6 @@ url: /hi/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में XPS टेक्स्ट कैसे जोड़ें – Aspose.Page ट्यूटोरियल
 
 ## परिचय
@@ -115,24 +111,17 @@ doc.save(dataDir + "AddText_out.xps");
 ### मैं Aspose.Page के लिए अस्थायी लाइसेंस कैसे प्राप्त करूँ?
 अस्थायी लाइसेंस यहाँ प्राप्त करें [here](https://purchase.aspose.com/temporary-license/).
 
-**Q: क्या मैं टेक्स्ट के साथ इमेजेज़ एम्बेड कर सकता हूँ?**  
-A: हाँ – `XpsImage` ऑब्जेक्ट्स को glyphs के साथ उपयोग करके रिच लेआउट बना सकते हैं।
+### क्या मैं टेक्स्ट के साथ इमेजेज़ एम्बेड कर सकता हूँ?
+हाँ – `XpsImage` ऑब्जेक्ट्स को glyphs के साथ उपयोग करके रिच लेआउट बना सकते हैं।
 
-**Q: क्या Aspose.Page Unicode कैरेक्टर्स को सपोर्ट करता है?**  
-A: यह पूरी तरह से Unicode को सपोर्ट करता है, जिससे आप किसी भी भाषा में टेक्स्ट जोड़ सकते हैं।
+### क्या Aspose.Page Unicode कैरेक्टर्स को सपोर्ट करता है?
+यह पूरी तरह से Unicode को सपोर्ट करता है, जिससे आप किसी भी भाषा में टेक्स्ट जोड़ सकते हैं।
 
-**Q: परीक्षण के लिए कौन सा Aspose.Page संस्करण उपयोग किया गया था?**  
-A: कोड को Aspose.Page 23.12 for Java के साथ परीक्षण किया गया था।
+### परीक्षण के लिए कौन सा Aspose.Page संस्करण उपयोग किया गया था?
+कोड को Aspose.Page 23.12 for Java के साथ परीक्षण किया गया था।
 
 ---
 
 **अंतिम अपडेट:** 2026-04-24  
 **परीक्षण किया गया:** Aspose.Page 23.12 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

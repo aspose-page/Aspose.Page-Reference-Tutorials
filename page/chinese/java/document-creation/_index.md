@@ -72,10 +72,6 @@ url: /zh/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 文档创建
 
 ## 介绍
@@ -125,8 +121,8 @@ Aspose.Page for Java 是一个纯 Java 库，简化了基于矢量的文档格�
 
 现在，让我们仔细看看本系列提供的教程：
 
-- **[在 Java 中使用 PostScript 创建文档]({{< relref "postscript/_index.md" >}})**: 本教程的基石，提供动手实践的方式来创建 PostScript 文档。按照逐步指令了解 Aspose.Page for Java 的细微差别，并见证其灵活性。  
-- **[在 Java 中使用 PostScript 创建文档]({{< relref "postscript/_index.md" >}})**: 附加示例，涵盖字体嵌入、矢量图形和多页报告生成等高级主题。
+- **[在 Java 中使用 PostScript 创建文档](postscript/)**: 本教程的基石，提供动手实践的方式来创建 PostScript 文档。按照逐步指令了解 Aspose.Page for Java 的细微差别，并见证其灵活性。
+- **[在 Java 中使用 PostScript 创建文档](postscript/)**: 附加示例，涵盖字体嵌入、矢量图形和多页报告生成等高级主题。
 
 ## 常见使用场景
 
@@ -187,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

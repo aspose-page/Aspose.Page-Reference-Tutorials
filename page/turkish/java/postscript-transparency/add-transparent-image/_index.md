@@ -10,10 +10,6 @@ url: /tr/java/postscript-transparency/add-transparent-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arka Plan Rengini Ayarla Java: Şeffaf Görüntüyü PS'ye Ekle
 
 ## Giriş
@@ -136,13 +132,6 @@ A: Aspose.Page for Java hakkında ayrıntılı bilgi için kapsamlı [belgelere]
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-03-05  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.11 (latest)  
+**Yazar:** Aspose  

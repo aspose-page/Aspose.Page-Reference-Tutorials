@@ -8,15 +8,6 @@ url: /zh/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java PostScript 中使用 Aspose.Page 绘制矩形
 
 ## 介绍
@@ -145,10 +136,3 @@ document.save();
 **最后更新：** 2026-02-18  
 **测试环境：** Aspose.Page for Java 24.12（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

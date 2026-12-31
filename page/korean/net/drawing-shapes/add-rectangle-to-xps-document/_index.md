@@ -60,10 +60,6 @@ url: /ko/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page를 사용하여 XPS 문서 .NET 만들기 – 사각형 추가
 
 ## 소개
@@ -186,11 +182,3 @@ A: 커뮤니티 지원은 [Aspose.Page 포럼](https://forum.aspose.com/c/page/3
 - [Aspose.Page for .NET으로 XPS 문서 만들기](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – 도형 그리기](/page/net/drawing-shapes/)
 - [Aspose.Page for .NET으로 XPS 문서에 텍스트 추가](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

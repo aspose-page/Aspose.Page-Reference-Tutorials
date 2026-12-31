@@ -72,10 +72,6 @@ url: /vi/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Java
 
 ## Giới thiệu
@@ -125,8 +121,8 @@ Cốt lõi của loạt hướng dẫn này là việc tạo tài liệu PostScr
 
 Bây giờ, hãy xem kỹ hơn các hướng dẫn có sẵn trong loạt này:
 
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: Trụ cột của các hướng dẫn của chúng tôi, hướng dẫn này cung cấp cách tiếp cận thực tế để tạo tài liệu PostScript. Hãy làm theo các hướng dẫn từng bước để hiểu các chi tiết tinh tế của Aspose.Page cho Java và chứng kiến tính linh hoạt của nó.  
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: Các ví dụ bổ sung bao gồm các chủ đề nâng cao như nhúng phông chữ, đồ họa vector và tạo báo cáo đa trang.
+- **[Create Document in Java with PostScript](postscript/)**: Trụ cột của các hướng dẫn của chúng tôi, hướng dẫn này cung cấp cách tiếp cận thực tế để tạo tài liệu PostScript. Hãy làm theo các hướng dẫn từng bước để hiểu các chi tiết tinh tế của Aspose.Page cho Java và chứng kiến tính linh hoạt của nó.
+- **[Create Document in Java with PostScript](postscript/)**: Các ví dụ bổ sung bao gồm các chủ đề nâng cao như nhúng phông chữ, đồ họa vector và tạo báo cáo đa trang.
 
 ## Các trường hợp sử dụng phổ biến
 
@@ -167,14 +163,6 @@ A: Xác minh mức PostScript của máy in phù hợp với các tính năng đ
 - [Cách thêm các trang PostScript trong Java – Hướng dẫn liền mạch với Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 - [Cách thiết lập giấy phép cho Aspose.Page Java API – Quản lý giấy phép](/page/java/license-management/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -193,10 +181,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

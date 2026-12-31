@@ -42,10 +42,6 @@ url: /ja/java/postscript-gradient-addition/radial2/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScriptで放射状塗りつぶしのグラデーションを作成する方法
 
 ## はじめに
@@ -211,10 +207,3 @@ A: [Aspose.Page forum](https://forum.aspose.com/c/page/39) で議論に参加し
 - [Java で PostScript グラデーションを作成 – 垂直グラデーションを追加](/page/java/postscript-gradient-addition/vertical/)
 - [Aspose.Page for Java を使用して PostScript にテクスチャパターンを作成](/page/java/postscript-texture-patterns/)
 - [Aspose.Page 透過チュートリアル – Java PostScript に透過を追加](/page/java/postscript-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

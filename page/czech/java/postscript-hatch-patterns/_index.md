@@ -76,10 +76,6 @@ url: /cs/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vzorové šrafy - postscript
 
 ## Úvod
@@ -158,20 +154,12 @@ A: Dokument můžete nejprve vykreslit do PDF nebo obrazového formátu; vizuál
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-23  
+**Testováno s:** Aspose.Page for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Generovat PostScript soubory v Java – Vytváření Java dokumentů s Aspose.Page](/page/java/document-creation/)
 - [Jak přidat šrafovací vzor v Java PostScript s Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Vytvořit texturový vzor v PostScript s Aspose.Page pro Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

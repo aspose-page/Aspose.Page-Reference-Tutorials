@@ -34,10 +34,6 @@ url: /es/java/xmp-metadata-manipulation/change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar valores en XMP usando Java
 
 ## Introducción
@@ -168,20 +164,12 @@ Absolutamente—simplemente llama a `xmp.get("dc:creator")` (o la clave correspo
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Última actualización:** 2026-05-25  
+**Probado con:** Aspose.Page for Java (latest release)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Tutorial Aspose Page Java – Añadir metadatos XMP a archivos EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [Cómo leer metadatos XMP usando Java – Guía Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp java - Cambiar elementos de matriz en XMP usando Java](/page/java/xmp-metadata-manipulation/change-array-items/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -71,10 +71,6 @@ url: /hi/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET के साथ XPS दस्तावेज़ मिलाएँ
 
 ## परिचय
@@ -196,11 +192,3 @@ A: Aspose.Page वर्तमान में एन्क्रिप्टे
 - [XPS दस्तावेज़ बनाएं – Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ में पृष्ठ जोड़ें](/page/net/page-manipulation/add-page-to-xps-document/)
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ों को PDF में मर्ज करें](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /de/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formen - XPS
 
 ## Einführung
@@ -95,13 +91,6 @@ Erfahren Sie, wie Sie Rechtecke in Java XPS mit Aspose.Page hinzufügen. Folgen 
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-04-24  
+**Getestet mit:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  

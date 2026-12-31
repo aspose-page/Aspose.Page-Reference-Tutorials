@@ -37,10 +37,6 @@ url: /tr/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS Belgesi Oluştur – Belge Arası Düzenleme
 
 ## Giriş
@@ -114,20 +110,12 @@ C: Evet—bir klasörde döngü oluşturun, her `Document`'i yükleyin, istenen 
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-04  
+**Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
 - [Aspose.Page for .NET ile Glif Klonu Ekle ve Renk Değiştir](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Aspose.Page .NET ile Görüntü Dolu Glif & Yabancı Görüntü Ekle](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [Aspose.Page for .NET ile XPS Belgesini Değiştir](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

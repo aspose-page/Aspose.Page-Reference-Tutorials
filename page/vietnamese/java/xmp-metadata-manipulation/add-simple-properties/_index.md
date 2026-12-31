@@ -34,10 +34,6 @@ url: /vi/java/xmp-metadata-manipulation/add-simple-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm siêu dữ liệu XMP vào tệp EPS bằng Java
 
 ## Giới thiệu
@@ -177,15 +173,8 @@ A: Bạn có thể mua sản phẩm **[tại đây](https://purchase.aspose.com/
 **Kiểm tra với:** Aspose.Page for Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách đọc siêu dữ liệu XMP bằng Java – Hướng dẫn Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp tutorial – Thêm Namespace trong XMP bằng Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Thêm mục mảng trong siêu dữ liệu XMP bằng Java](/page/java/xmp-metadata-manipulation/add-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

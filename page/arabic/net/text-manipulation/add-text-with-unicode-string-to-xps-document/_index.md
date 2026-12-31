@@ -10,10 +10,6 @@ url: /ar/net/text-manipulation/add-text-with-unicode-string-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة نص يونيكود إلى مستند XPS باستخدام Aspose.Page
 
 ## المقدمة
@@ -116,10 +112,3 @@ doc.Save(dataDir + "AddTextRTL_out.xps");
 **آخر تحديث:** 2026-03-21  
 **تم الاختبار مع:** Aspose.Page 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,15 +10,6 @@ url: /sv/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till XMP‑namnutrymme i EPS‑filer med Aspose.Page – Java‑handledning
 
 Om du behöver ändra eller berika metadata för EPS‑filer, visar den här **how to add xmp**‑handledningen exakt hur du lägger till ett XMP‑namnutrymme med Java och Aspose.Page. I slutet av guiden har du ett återanvändbart mönster för att injicera anpassad metadata i vilket EPS‑dokument som helst.
@@ -29,8 +20,6 @@ Om du behöver ändra eller berika metadata för EPS‑filer, visar den här **h
 - **Behöver jag en licens för testning?** En gratis provversion fungerar för utveckling; en kommersiell licens krävs för produktion.  
 - **Hur många kodändringar behövs?** Endast fem korta kodsnuttar—en för varje steg.  
 - **Kan jag återanvända detta mönster för andra namnutrymmen?** Ja, ändra bara prefixet och URI:n i anropet `registerNamespaceURI`.
-
-
 
 ## Vad är ett XMP‑namnutrymme?
 
@@ -161,10 +150,3 @@ Ja, du kan engagera dig med communityn på [Aspose.Page forum](https://forum.asp
 **Senast uppdaterad:** 2026-03-08  
 **Testat med:** Aspose.Page for Java 24.10 (latest)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

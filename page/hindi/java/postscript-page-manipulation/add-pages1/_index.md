@@ -44,10 +44,6 @@ url: /hi/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page गाइड के साथ पोस्टस्क्रिप्ट पेज जावा कैसे जोड़ें
 
 इस ट्यूटोरियल में आप Aspose.Page for Java API का उपयोग करके **how to add postscript page java** सीखेंगे। चाहे आपको इनवॉइस, टिकट, या जटिल मल्टी‑पेज रिपोर्ट बनानी हों, नीचे दिए गए चरण आपको पेज निर्माण, कस्टम डाइमेंशन, और ओरिएंटेशन हैंडलिंग पर पूर्ण नियंत्रण देते हैं।
@@ -137,6 +133,7 @@ document.save();
 - **Batch processing of large documents** – पेज साइज प्रत्येक पेज के अनुसार बदल सकता है, जिससे मेमोरी उपयोग कम रहता है।
 
 ## अक्सर पूछे जाने वाले प्रश्न
+
 **Q: क्या Aspose.Page विभिन्न ऑपरेटिंग सिस्टम्स के साथ संगत है?**  
 A: हाँ। यह Windows, Linux, और macOS पर बिना किसी संशोधन के चलता है।
 
@@ -151,8 +148,8 @@ A: कोई कठोर सीमा नहीं; आप पेज जोड�
 
 **Q: परीक्षण के लिए अस्थायी लाइसेंस कैसे प्राप्त करूँ?**  
 A: Aspose पोर्टल से ट्रायल लाइसेंस प्राप्त करें [obtain a temporary license](https://purchase.aspose.com/temporary-license/)।
-
 **अतिरिक्त प्रश्नोत्तर**
+
 **Q: पेज का ओरिएंटेशन कैसे बदलूँ?**  
 A: लैंडस्केप के लिए `openPage(width, height)` को चौड़ाई > ऊँचाई के साथ कॉल करें, या पोर्ट्रेट के लिए मानों को स्वैप करें।
 
@@ -176,11 +173,3 @@ Aspose.Page for Java **add postscript page java** को सरल बनात�
 - [Postscript Page Manipulation](/page/java/postscript-page-manipulation/)
 - [How to set A4 page size and create PostScript in Java with Aspose.Page](/page/java/document-creation/postscript/)
 - [How to Draw Rectangle in Java PostScript with Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /el/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κυκλική διαβάθμιση σε Java PostScript με Aspose.Page
 
 ## Εισαγωγή
@@ -228,20 +224,12 @@ A: Εγγραφείτε στο φόρουμ της κοινότητας Aspose.P
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java latest (as of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-09  
+**Δοκιμή με:** Aspose.Page for Java latest (as of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Γέμισμα Σχήματος με Διαβάθμιση: Παράδειγμα Κυκλικής Java PostScript](/page/java/postscript-gradient-addition/radial2/)
 - [Δημιουργία Διαβάθμισης PostScript σε Java – Προσθήκη Κατακόρυφης Διαβάθμισης](/page/java/postscript-gradient-addition/vertical/)
 - [Μάθημα Διαφάνειας Aspose.Page – Προσθήκη Διαφάνειας σε Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

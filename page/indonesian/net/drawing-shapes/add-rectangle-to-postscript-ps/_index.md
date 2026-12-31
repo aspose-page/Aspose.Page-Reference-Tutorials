@@ -33,10 +33,6 @@ url: /id/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambah Persegi Panjang ke PostScript (PS) dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -190,15 +186,8 @@ Gunakan kelas `SaveOptions` dari Aspose.Page untuk menentukan format output seba
 **Diuji Dengan:** Aspose.Page 24.12 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Dokumen PostScript dengan Aspose.Page untuk .NET](/page/net/document-creation/create-postscript-document/)
 - [Tambahkan Gambar ke Dokumen PostScript (PS) dengan Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Tambahkan Teks ke Dokumen PostScript (PS) dengan Aspose.Page](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

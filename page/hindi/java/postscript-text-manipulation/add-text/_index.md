@@ -10,10 +10,6 @@ url: /hi/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Text Color Java with Aspose.Page – Text Manipulation Guide
 
 ## Introduction
@@ -171,12 +167,6 @@ A: हाँ, आप `Stroke` क्लास और `Color` क्लास क
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-02-20  
+**परीक्षण किया गया:** Aspose.Page for Java 23.12 (latest)  
+**लेखक:** Aspose  

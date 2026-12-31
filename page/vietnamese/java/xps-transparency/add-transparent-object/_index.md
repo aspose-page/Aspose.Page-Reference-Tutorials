@@ -39,10 +39,6 @@ url: /vi/java/xps-transparency/add-transparent-object/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo đối tượng XPS trong suốt trong Java với Aspose.Page
 
 ## Giới thiệu
@@ -177,15 +173,8 @@ A: Visit the [Aspose.Page Java Forum](https://forum.aspose.com/c/page/39) for co
 **Kiểm tra với:** Aspose.Page for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Cách thêm độ trong suốt trong tài liệu XPS Java](/page/java/xps-transparency/)
 - [Đặt mặt nạ độ mờ trong XPS Java bằng Aspose.Page Java](/page/java/xps-transparency/set-opacity-mask/)
 - [Chuyển đổi XPS sang PDF trong Java bằng Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

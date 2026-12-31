@@ -40,10 +40,6 @@ url: /es/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Aspose Page XPS – Adición de Degradado
 
 ## Introducción
@@ -127,10 +123,3 @@ R: Los degradados son basados en vectores, por lo que añaden un tamaño de arch
 - [Cómo agregar una imagen a documentos Java XPS – Guía simple con Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Adición de texto Java XPS - Tutorial Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - Agregar páginas al tutorial XPS](/page/java/xps-page-manipulation/add-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

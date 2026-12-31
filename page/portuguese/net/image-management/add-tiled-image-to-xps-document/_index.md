@@ -10,10 +10,6 @@ url: /pt/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar Aspose.Page para Adicionar Imagem em Mosaico a um Documento XPS
 
 ## Introdução
@@ -122,13 +118,6 @@ Agora você sabe **como usar Aspose** para adicionar uma imagem em mosaico a um 
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última atualização:** 2026-03-03  
+**Testado com:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose  

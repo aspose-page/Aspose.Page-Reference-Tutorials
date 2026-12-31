@@ -11,10 +11,6 @@ url: /hu/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsük be a licencet Stream objektumból az Aspose.Page-hez .NET-ben
 
 ## Bevezetés
@@ -139,10 +135,3 @@ A: Tekintsd meg a különböző licencopciókat és frissíts **[itt](https://pu
 **Legutóbb frissítve:** 2026-02-20  
 **Tesztelve:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

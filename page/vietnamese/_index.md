@@ -38,10 +38,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – Cách hợp nhất tài liệu với .NET & Java
 
 Chào mừng đến với **Aspose.Page Tutorials Listing**, trung tâm một cửa của bạn để làm chủ **cách hợp nhất tài liệu với Aspose.Page** trên các nền tảng .NET và Java. Dù bạn đang xây dựng một báo cáo đơn giản hay một danh mục đa trang phức tạp, những hướng dẫn bước‑bước này sẽ chỉ cho bạn cách kết hợp các tệp PDF, PostScript, XPS và EPS, thêm gradient hoặc hình ảnh, và tinh chỉnh văn bản — tất cả trong khi vẫn giữ toàn quyền kiểm soát quy trình render.
@@ -69,9 +65,8 @@ Aspose.Page cho phép bạn hợp nhất tài liệu trong bộ nhớ trong th�
 Tải các tệp nguồn của bạn, tùy chọn áp dụng các chỉnh sửa đồ họa hoặc văn bản, sau đó gọi API `DocumentMerger` để tạo ra một tài liệu đầu ra duy nhất — tất cả trong vài dòng mã C#.  
 `DocumentMerger` là một lớp dùng để hợp nhất nhiều tài liệu Aspose.Page thành một tệp đầu ra duy nhất. Aspose.Page cho .NET làm cho thao tác hợp nhất trở nên đơn giản, tự động xử lý việc sắp xếp lại trang, loại bỏ trùng lặp tài nguyên và bảo tồn định dạng.
 
-{{% alert color="primary" %}}
-Khám phá vô vàn khả năng với các hướng dẫn Aspose.Page cho .NET của chúng tôi. Dù bạn là người mới bắt đầu hay đã có kinh nghiệm, các hướng dẫn toàn diện của chúng tôi giúp bạn khai thác tối đa tiềm năng của công cụ mạnh mẽ này. Từ các bước nền tảng như bắt đầu và thao tác canvas đến các kỹ thuật nâng cao trong chỉnh sửa đa tài liệu và quản lý hình ảnh, các hướng dẫn của chúng tôi bao phủ mọi thứ. Hãy đắm mình vào thế giới tạo, chỉnh sửa và nâng cao tài liệu một cách dễ dàng. Nâng cao kỹ năng và tối ưu quy trình xử lý tài liệu của bạn với Aspose.Page cho .NET, làm cho mỗi bước trở nên hiệu quả và nhanh chóng.
-{{% /alert %}}
+> [!NOTE]
+> Khám phá vô vàn khả năng với các hướng dẫn Aspose.Page cho .NET của chúng tôi. Dù bạn là người mới bắt đầu hay đã có kinh nghiệm, các hướng dẫn toàn diện của chúng tôi giúp bạn khai thác tối đa tiềm năng của công cụ mạnh mẽ này. Từ các bước nền tảng như bắt đầu và thao tác canvas đến các kỹ thuật nâng cao trong chỉnh sửa đa tài liệu và quản lý hình ảnh, các hướng dẫn của chúng tôi bao phủ mọi thứ. Hãy đắm mình vào thế giới tạo, chỉnh sửa và nâng cao tài liệu một cách dễ dàng. Nâng cao kỹ năng và tối ưu quy trình xử lý tài liệu của bạn với Aspose.Page cho .NET, làm cho mỗi bước trở nên hiệu quả và nhanh chóng.
 
 Đây là một số liên kết tới các tài nguyên hữu ích:
 
@@ -97,9 +92,8 @@ Khám phá vô vàn khả năng với các hướng dẫn Aspose.Page cho .NET c
 Trong Java, bạn khởi tạo một đối tượng `DocumentMerger`, cung cấp các tệp nguồn và gọi `merge()` để nhận được một tệp PDF hoặc XPS đã được kết hợp.  
 `DocumentMerger` là một lớp dùng để hợp nhất nhiều tài liệu Aspose.Page thành một tệp đầu ra duy nhất. API tự động xử lý việc nhúng phông chữ, tài nguyên hình ảnh và metadata cấp trang, tạo ra một đầu ra duy nhất giữ nguyên độ trung thực hình ảnh của mỗi tài liệu nguồn.
 
-{{% alert color="primary" %}}
-Mở khóa vô vàn khả năng của việc thao tác tài liệu Java với các hướng dẫn Aspose.Page. Dù bạn là nhà phát triển dày dặn kinh nghiệm hay mới bắt đầu, các hướng dẫn toàn diện của chúng tôi giúp bạn làm chủ các kỹ thuật phức tạp, từ thao tác trang cơ bản đến chuyển đổi nâng cao. Hãy khám phá thế giới Aspose.Page cho Java và nâng cao kỹ năng xử lý tài liệu của bạn một cách dễ dàng. Tạo ra các tài liệu đẹp mắt một cách dễ dàng, khám phá mọi thứ từ tùy chỉnh các yếu tố trang đến chuyển đổi định dạng liền mạch. Nâng cao trải nghiệm lập trình Java của bạn với các hướng dẫn thân thiện, được thiết kế để đơn giản hoá các nhiệm vụ phức tạp. Khám phá nghệ thuật tạo và thao tác tài liệu hiệu quả — hành trình của bạn bắt đầu tại đây với Aspose.Page cho Java.
-{{% /alert %}}
+> [!NOTE]
+> Mở khóa vô vàn khả năng của việc thao tác tài liệu Java với các hướng dẫn Aspose.Page. Dù bạn là nhà phát triển dày dặn kinh nghiệm hay mới bắt đầu, các hướng dẫn toàn diện của chúng tôi giúp bạn làm chủ các kỹ thuật phức tạp, từ thao tác trang cơ bản đến chuyển đổi nâng cao. Hãy khám phá thế giới Aspose.Page cho Java và nâng cao kỹ năng xử lý tài liệu của bạn một cách dễ dàng. Tạo ra các tài liệu đẹp mắt một cách dễ dàng, khám phá mọi thứ từ tùy chỉnh các yếu tố trang đến chuyển đổi định dạng liền mạch. Nâng cao trải nghiệm lập trình Java của bạn với các hướng dẫn thân thiện, được thiết kế để đơn giản hoá các nhiệm vụ phức tạp. Khám phá nghệ thuật tạo và thao tác tài liệu hiệu quả — hành trình của bạn bắt đầu tại đây với Aspose.Page cho Java.
 
 Đây là một số liên kết tới các tài nguyên hữu ích:
 
@@ -161,9 +155,3 @@ A: Thư viện được thiết kế để làm việc với các tệp lớn; t
 **Cập nhật lần cuối:** 2026-06-20  
 **Kiểm tra với:** Aspose.Page 24.11 cho .NET & Java  
 **Tác giả:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

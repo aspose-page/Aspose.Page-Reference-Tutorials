@@ -59,10 +59,6 @@ url: /ko/net/document-merging/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 병합
 
 **Aspose.Page for .NET**은 XPS 및 PDF 형식을 네이티브로 지원하는 .NET 라이브러리로, 고품질 문서 변환 및 병합을 가능하게 합니다.
@@ -171,15 +167,8 @@ A: Aspose는 평가용 무료 체험판과 프로덕션 사용을 위한 다양�
 **테스트 대상:** Aspose.Page 24.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Page for .NET을 사용한 XPS 문서 PDF 병합](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Aspose.Page for .NET을 사용한 XPS 문서 생성](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET을 사용한 XPS 문서 수정](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -50,10 +50,6 @@ url: /zh-hant/net/canvas-manipulation/transformationsps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page 建立 PostScript 文件 ASP.NET
 
 ## 介紹
@@ -204,8 +200,6 @@ A: 前往 [Aspose.Page forum](https://forum.aspose.com/c/page/39) 取得社群�
 **測試環境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 // The path to the documents directory.
 string dataDir = "Your Document Directory";
@@ -244,8 +238,3 @@ using (Stream outPsStream = new FileStream(dataDir + "Transformations_outPS.ps",
 - [建立 PostScript 文件 .net – 使用 Aspose.Page 新增矩形](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [使用 Aspose.Page 向 PostScript (PS) 文件新增影像](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [使用 Aspose.Page 向 PostScript (PS) 文件新增頁面](/page/net/page-manipulation/add-page-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

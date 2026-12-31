@@ -68,10 +68,6 @@ url: /vi/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Đường Cắt (Clipping Path) vào PostScript với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -256,21 +252,12 @@ A: Truy cập [Aspose.Page forums](https://forum.aspose.com/c/page/39) để đ�
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-25  
+**Kiểm tra với:** Aspose.Page 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Cách Tạo Tài Liệu PostScript với Aspose.Page cho .NET](/page/net/document-creation/create-postscript-document/)
 - [Lưu tệp PostScript với Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Tạo tài liệu postscript .net – Thêm Hình Chữ Nhật với Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

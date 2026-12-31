@@ -11,10 +11,6 @@ url: /hu/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk téglalapot Java PostScript-ben az Aspose.Page segítségével
 
 ## Bevezetés
@@ -140,13 +136,6 @@ Ebben az útmutatóban bemutattuk, hogyan **how to draw rectangle** alakzatokat 
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-02-18  
+**Tesztelve:** Aspose.Page for Java 24.12 (latest)  
+**Szerző:** Aspose  

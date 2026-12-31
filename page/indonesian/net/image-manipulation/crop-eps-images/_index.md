@@ -10,10 +10,6 @@ url: /id/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memotong Gambar EPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -153,10 +149,3 @@ A5: Lihat dokumentasi [di sini](https://reference.aspose.com/page/net/).
 **Terakhir Diperbarui:** 2026-03-16  
 **Diuji Dengan:** Aspose.Page 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Lisensi dari Objek Stream dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -140,10 +136,3 @@ A: Jelajahi opsi lisensi yang berbeda dan tingkatkan **[di sini](https://purchas
 **Terakhir Diperbarui:** 2026-02-20  
 **Diuji Dengan:** Aspose.Page 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

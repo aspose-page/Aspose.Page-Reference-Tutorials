@@ -8,10 +8,6 @@ url: /th/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มกริดใน Java ด้วย Visual Brush
 
 ## Introduction
@@ -78,13 +74,6 @@ weight: 41
 เพิ่มกริดโดยใช้ Visual Brush ใน Java  
 เพิ่มความสวยงามให้กับเอกสาร Java ด้วย Aspose.Page! เรียนรู้การเพิ่มกริดโดยใช้ Visual Brush ขั้นตอนต่อขั้นตอน ยกระดับความน่าสนใจของแอปพลิเคชันของคุณได้อย่างง่ายดาย
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Frequently Asked Questions
 
 **Q: ฉันสามารถเปลี่ยนสีของกริดหลังจากสร้างแล้วได้หรือไม่?**  
@@ -104,6 +93,6 @@ A: รองรับ. ตั้งค่าความทึบของ brush
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-05  
+**ทดสอบด้วย:** Aspose.Page for Java 24.11  
+**ผู้เขียน:** Aspose

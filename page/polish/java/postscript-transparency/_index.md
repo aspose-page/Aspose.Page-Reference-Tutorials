@@ -49,10 +49,6 @@ url: /pl/java/postscript-transparency/
 weight: 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek przezroczystości Aspose.Page: dodawanie przezroczystości w Java PostScript
 
 W tym samouczku dowiesz się, jak **tworzyć pseudo‑przezroczystość w Javie** przy użyciu Aspose.Page. Zobaczysz dwa praktyczne podejścia: osadzanie obrazów PNG z prawdziwym kanałem alfa oraz symulowanie nieprzezroczystości, gdy kanał alfa nie jest dostępny. Po zakończeniu będziesz w stanie tworzyć żywe pliki PostScript i PDF, które wyglądają profesjonalnie i dopracowanie.
@@ -135,11 +131,3 @@ A: Odwiedź dokumentację Aspose.Page for Java oraz oficjalne repozytorium przyk
 - [Utwórz gradient radialny w PostScript przy użyciu Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Utwórz wzór tekstury w PostScript przy użyciu Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Konwertuj PS do PNG przy użyciu Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

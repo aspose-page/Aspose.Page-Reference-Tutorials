@@ -10,10 +10,6 @@ url: /pl/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw wiele masek przezroczystości w dokumencie XPS przy użyciu Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -128,12 +124,10 @@ A4: Tak, możesz warstwowo nakładać wiele masek przezroczystości, aby stworzy
 
 A5: Aspose.Page koncentruje się głównie na dokumentach XPS, ale Aspose oferuje szereg produktów do obsługi różnych formatów.
 
-**Dodatkowe pytania**
-
-**Q: Jak połączyć dwie różne maski na tym samym kształcie?**  
+### Q6: Jak połączyć dwie różne maski na tym samym kształcie?
 A: Utwórz dwa obiekty `XpsImageBrush` (lub pędzla gradientowego), przypisz jeden do `OpacityMask`, a następnie otocz kształt w `XpsCanvas` i zastosuj drugą maskę do samego płótna.
 
-**Q: Czy API obsługuje animowane zmiany przezroczystości?**  
+### Q7: Czy API obsługuje animowane zmiany przezroczystości?
 A: Chociaż XPS sam w sobie nie obsługuje animacji, możesz wygenerować serię stron XPS z różną przezroczystością maski, aby zasymulować animację.
 
 ---
@@ -141,10 +135,3 @@ A: Chociaż XPS sam w sobie nie obsługuje animacji, możesz wygenerować serię
 **Ostatnia aktualizacja:** 2026-03-26  
 **Testowano z:** Aspose.Page for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

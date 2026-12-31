@@ -9,10 +9,6 @@ url: /ar/net/image-management/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صورة EPS – إدارة الصور باستخدام Aspose.Page .NET
 
 ## المقدمة
@@ -82,13 +78,6 @@ weight: 28
 
 **س: ماذا لو أردت تحويل JPEG إلى EPS دون إضافته أولاً إلى مستند؟**  
 ج: دليل “Convert Image to EPS Format” يوضح سير عمل تحويل مباشر يتخطى إنشاء المستند تمامًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## دروس إدارة الصور
 ### [Add Image to PostScript (PS) Document with Aspose.Page](./add-image-to-postscript-ps-document/)

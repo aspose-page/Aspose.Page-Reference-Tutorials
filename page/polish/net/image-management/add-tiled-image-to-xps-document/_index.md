@@ -10,10 +10,6 @@ url: /pl/net/image-management/add-tiled-image-to-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose.Page do dodania obrazka kafelkowego do dokumentu XPS
 
 ## Wprowadzenie
@@ -131,10 +127,3 @@ Teraz wiesz **jak używać Aspose**, aby dodać obraz kafelkowy do dokumentu XPS
 **Ostatnia aktualizacja:** 2026-03-03  
 **Testowano z:** Aspose.Page for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

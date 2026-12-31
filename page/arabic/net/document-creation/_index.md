@@ -41,10 +41,6 @@ url: /ar/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل ملفات XPS وإنشاء مستندات XPS باستخدام Aspose.Page لـ .NET
 
 ## مقدمة
@@ -138,9 +134,3 @@ Aspose.Page يدعم **أكثر من 30 تنسيق إخراج** (بما في ذ�
 - [إنشاء مستند XPS باستخدام Aspose.Page لـ .NET](/page/net/document-creation/create-xps-document/)
 - [إضافة نص إلى مستند XPS باستخدام Aspose.Page لـ .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [كيفية دمج مستندات XPS باستخدام Aspose.Page لـ .NET](/page/net/document-merging/merge-xps-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

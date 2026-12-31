@@ -46,10 +46,6 @@ url: /fr/net/document-conversion/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PostScript en PDF avec Aspose.Page – Guide
 
 ## Introduction
@@ -106,22 +102,24 @@ Convertissez facilement le XPS en PDF sous .NET avec Aspose.Page. Téléchargez 
 
 ## Questions fréquemment posées
 
-**Q : Comment convertir PostScript en PDF de façon programmatique ?**  
+**Comment convertir PostScript en PDF de façon programmatique ?**  
 `PostScriptDocument` est une classe qui charge un fichier PostScript et permet la conversion vers d’autres formats.  
-**R :** Utilisez la classe `PostScriptDocument` d’Aspose.Page, chargez le fichier .ps et appelez la méthode `Save` avec le format PDF.
 
-**Q : Existe‑t‑il une limite de taille pour les fichiers XPS que je peux convertir ?**  
-**R :** Il n’y a pas de limite stricte, mais les documents XPS très volumineux peuvent nécessiter une allocation mémoire accrue ou une conversion en streaming.
+**Utilisez la classe `PostScriptDocument` d’Aspose.Page, chargez le fichier .ps et appelez la méthode `Save` avec le format PDF.**
 
-**Q : Puis‑je personnaliser les métadonnées PDF pendant la conversion ?**  
+**Existe‑t‑il une limite de taille pour les fichiers XPS que je peux convertir ?**  
+Il n’y a pas de limite stricte, mais les documents XPS très volumineux peuvent nécessiter une allocation mémoire accrue ou une conversion en streaming.
+
+**Puis‑je personnaliser les métadonnées PDF pendant la conversion ?**  
 `PdfDocument` est une classe représentant un fichier PDF, permettant l’accès à ses métadonnées et à son contenu.  
-**R :** Oui – après la conversion, vous pouvez modifier la propriété `Info` de l’objet `PdfDocument` pour définir le titre, l’auteur et d’autres métadonnées.
 
-**Q : Ai‑je besoin d’une licence séparée pour chaque type de conversion ?**  
-**R :** Non – une seule licence Aspose.Page couvre tous les formats pris en charge, y compris PostScript et XPS.
+**Oui – après la conversion, vous pouvez modifier la propriété `Info` de l’objet `PdfDocument` pour définir le titre, l’auteur et d’autres métadonnées.**
 
-**Q : Que se passe‑t‑il si le fichier source contient des graphiques non pris en charge ?**  
-**R :** Aspose.Page rendra les éléments pris en charge et ignorera ceux inconnus, en consignant des avertissements que vous pourrez examiner.
+**Ai‑je besoin d’une licence séparée pour chaque type de conversion ?**  
+Non – une seule licence Aspose.Page couvre tous les formats pris en charge, y compris PostScript et XPS.
+
+**Que se passe‑t‑il si le fichier source contient des graphiques non pris en charge ?**  
+Aspose.Page rendra les éléments pris en charge et ignorera ceux inconnus, en consignant des avertissements que vous pourrez examiner.
 
 ---
 
@@ -129,15 +127,8 @@ Convertissez facilement le XPS en PDF sous .NET avec Aspose.Page. Téléchargez 
 **Testé avec :** Aspose.Page 24.11 for .NET  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer un document PostScript avec Aspose.Page pour .NET](/page/net/document-creation/create-postscript-document/)
 - [Créer PDF PostScript – Fusionner des documents PostScript en PDF avec Aspose.Page pour .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Convertir XPS en PDF avec Aspose.Page pour .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -79,10 +79,6 @@ schemas:
     answer: 'Purchase directly from the Aspose store: [Aspose.Page Buy](https://purchase.aspose.com/buy).'
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Transform XPS with Aspose.Page for .NET
 
 ## Introduction
@@ -298,10 +294,3 @@ A: Purchase directly from the Aspose store: [Aspose.Page Buy](https://purchase.a
 [Create XPS Document with Aspose.Page for .NET](page/net/document-creation/create-xps-document)
 [How to Clip XPS with Aspose.Page for .NET](page/net/canvas-manipulation/clippingxps)
 [Convert XPS to PDF with Aspose.Page for .NET](page/net/document-conversion/convert-xps-to-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

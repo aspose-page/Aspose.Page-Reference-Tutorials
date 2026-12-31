@@ -40,10 +40,6 @@ url: /de/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Farbverlauf hinzufügt: Diagonalverlauf in Java XPS
 
 ## Einführung
@@ -168,11 +164,3 @@ A: Nur marginal; Farbverlaufsdefinitionen sind leichte XML‑Einträge im XPS‑
 - [Aspose Page XPS Farbverlauf hinzufügen](/page/java/xps-gradient-addition/)
 - [Java XPS Text hinzufügen – Aspose.Page Tutorial](/page/java/xps-text-manipulation/add-text/)
 - [Wie man ein Bild zu Java XPS-Dokumenten hinzufügt – Eine einfache Anleitung mit Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

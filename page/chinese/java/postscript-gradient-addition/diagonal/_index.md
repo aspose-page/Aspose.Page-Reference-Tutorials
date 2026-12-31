@@ -50,10 +50,6 @@ url: /zh/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PostScript 中使用 Aspose.Page Java 添加对角渐变
 
 ## 介绍
@@ -212,11 +208,3 @@ document.save();
 - [使用 Aspose.Page for Java 在 PostScript 中创建径向渐变](/page/java/postscript-gradient-addition/)
 - [如何使用 Linear Gradient Paint 在 Java PostScript 中添加渐变](/page/java/postscript-gradient-addition/horizontal/)
 - [在 Java 中创建 PostScript 渐变 – 添加垂直渐变](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

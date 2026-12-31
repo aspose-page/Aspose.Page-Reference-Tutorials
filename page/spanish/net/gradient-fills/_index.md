@@ -10,10 +10,6 @@ url: /es/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rellenos de Degradado
 
 ## Introducción
@@ -77,13 +73,6 @@ Aprende cómo añadir degradados horizontales impresionantes a tus documentos XP
 Aprende cómo añadir degradados verticales visualmente atractivos a documentos PostScript (PS) en .NET usando Aspose.Page. Eleva la creación de tus documentos con esta guía paso a paso.  
 ### [Add Vertical Gradient to XPS with Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Aprende cómo mejorar los documentos XPS con degradados verticales usando Aspose.Page for .NET. Sigue nuestra guía paso a paso para una integración fluida.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Preguntas frecuentes
 

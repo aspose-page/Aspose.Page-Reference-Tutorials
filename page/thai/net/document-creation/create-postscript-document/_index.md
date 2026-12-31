@@ -42,10 +42,6 @@ url: /th/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร PostScript ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -207,15 +203,8 @@ A7: ใช่, คุณสามารถฝังโปรไฟล์ ICC ผ
 **ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างเอกสาร postscript .net – เพิ่มสี่เหลี่ยมด้วย Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [เพิ่มรูปภาพลงในเอกสาร PostScript (PS) ด้วย Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [แปลง PostScript เป็น PDF ด้วย Aspose.Page สำหรับ .NET](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

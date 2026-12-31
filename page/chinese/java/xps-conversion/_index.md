@@ -9,15 +9,6 @@ url: /zh/java/xps-conversion/
 weight: 22
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS 转换
 
 ## Introduction
@@ -104,13 +95,6 @@ A: API 会一次流式处理单页，保持内存占用低，即使是多兆字�
 **Q: Is there a way to convert multiple XPS files in a batch?**  
 A: 当然。将转换逻辑包装在循环中，或使用 Java 的并行流进行并发处理。
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-03-08  
+**测试环境：** Aspose.Page for Java 24.12  
+**作者：** Aspose  

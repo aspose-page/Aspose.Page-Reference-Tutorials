@@ -58,10 +58,6 @@ schemas:
     answer: Roughly 10–15 minutes for a basic tiled‑image scenario.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create XPS Document with a Tiled Image in Java
 
 ## Introduction
@@ -177,17 +173,8 @@ You now have a complete, production‑ready workflow for **how to create XPS** d
 **Tested With:** Aspose.Page for Java 24.12 (latest)  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](java/xps-image-manipulation/add-image)
 - [Aspose.Page Java - Add Pages to XPS Tutorial](java/xps-page-manipulation/add-page)
 - [Convert XPS to PDF in Java using Aspose.Page Java](java/file-merging/xps-to-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /el/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS Tutorial – Προσθήκη Διαβάθμισης
 
 ## Εισαγωγή
@@ -127,11 +123,3 @@ A: Οι διαβάθμιση είναι διανυσματικές, επομέν
 - [Πώς να Προσθέσετε Εικόνα σε Έγγραφα Java XPS – Ένας Απλός Οδηγός με Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Java XPS Προσθήκη Κειμένου - Εκπαιδευτικό Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - Προσθήκη Σελίδων σε XPS Εκπαιδευτικό](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

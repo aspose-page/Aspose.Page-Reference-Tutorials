@@ -10,10 +10,6 @@ url: /fr/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Ajouter une image XPS – Tutoriel de manipulation d'images
 
 ## Introduction
@@ -110,10 +106,3 @@ R : Absolument. Appelez `addImage` à plusieurs reprises avec différents rectan
 **Dernière mise à jour :** 2026-03-16  
 **Testé avec :** Aspose.Page for Java 24.12 (latest)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

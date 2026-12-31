@@ -9,10 +9,6 @@ url: /cs/java/postscript-transparency/add-transparent-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit barvu pozadí v Java: Přidat průhledný obrázek do PS
 
 ## Úvod
@@ -138,10 +134,3 @@ A: Podívejte se na komplexní [dokumentaci](https://reference.aspose.com/page/j
 **Poslední aktualizace:** 2026-03-05  
 **Testováno s:** Aspose.Page for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

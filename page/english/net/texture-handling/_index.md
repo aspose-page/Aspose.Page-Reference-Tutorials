@@ -8,10 +8,6 @@ url: /net/texture-handling/
 date: 2026-03-24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create tiled background – Texture Handling
 
 ## Introduction
@@ -71,7 +67,7 @@ using (Document doc = new Document())
 
 ## Unleashing Creativity: Apply Texture Tiling Patterns to PostScript (PS)
 
-### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page]({{< relref "apply-texture-tiling-pattern-to-postscript-ps/_index.md" >}})
+### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](apply-texture-tiling-pattern-to-postscript-ps/)
 
 #### Introduction
 Welcome to a journey where ordinary PostScript documents transform into visually stunning works of art! Aspose.Page for .NET empowers developers to enhance their PS files by applying texture tiling patterns, adding a touch of sophistication and uniqueness.
@@ -116,15 +112,8 @@ A: Use PNG images with an alpha channel; the transparency is preserved when the 
 In conclusion, our Texture Handling Tutorials, focusing on the application of texture tiling patterns to PostScript documents using Aspose.Page for .NET, provide developers with the tools and knowledge to **create tiled background** designs that captivate readers. Whether you're a seasoned developer or just starting, this guide equips you with a solid foundation to generate texture tiling and add texture pattern to any PS file.
 
 ## Texture handling tutorials
-### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page]({{< relref "apply-texture-tiling-pattern-to-postscript-ps/_index.md" >}})
+### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](apply-texture-tiling-pattern-to-postscript-ps/)
 Enhance your PostScript (PS) documents with texture tiling patterns using Aspose.Page for .NET. Follow our step‑by‑step guide for a creative touch.
-
-
-
-
-
-
-
 
 ---
 
@@ -133,10 +122,3 @@ Enhance your PostScript (PS) documents with texture tiling patterns using Aspose
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /ar/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تدرج قطري في Java PostScript باستخدام Aspose.Page Java
 
 ## مقدمة
@@ -213,11 +209,3 @@ document.save();
 - [إنشاء تدرج شعاعي في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [كيفية إضافة تدرج في Java PostScript باستخدام Linear Gradient Paint](/page/java/postscript-gradient-addition/horizontal/)
 - [إنشاء تدرج PostScript في Java – إضافة تدرج عمودي](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

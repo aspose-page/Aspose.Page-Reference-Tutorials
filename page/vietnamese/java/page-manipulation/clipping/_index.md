@@ -72,10 +72,6 @@ url: /vi/java/page-manipulation/clipping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp PostScript Java – cắt trong thao tác trang Java
 
 ## Giới thiệu
@@ -179,16 +175,9 @@ Bằng cách nắm vững **tạo tệp postscript java**, **cách cắt hình d
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Cập nhật lần cuối:** 2026-08-29  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose  
 
 ```java
 import java.awt.BasicStroke;
@@ -237,11 +226,3 @@ document.save();
 - [How to create postscript a4 java with Aspose.Page](/page/java/document-creation/postscript/)
 - [Java Page Clipping Tutorial – Aspose.Page](/page/java/page-manipulation/)
 - [How to Convert PostScript to PDF Using Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

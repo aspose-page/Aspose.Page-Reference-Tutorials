@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/print-ticket-management/print-ticket-management/aspose.page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile Mevcut Baskı Biletini Düzenle
 
 ## giriiş
@@ -123,9 +119,3 @@ C2: Evet, Aspose.Page for .NET, .NET Core ile uyumludur ve geliştirme ortamın�
 ### S5: Aspose.Page for .NET için nasıl geçici lisans alabilirim?
 
  A5: Ziyaret edin[bu bağlantı](https://purchase.aspose.com/temporary-license/) geçici lisans almak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /pt/java/xps-gradient-addition/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page XPS Tutorial – Adição de Gradiente
 
 ## Introdução
@@ -118,7 +114,7 @@ A: Os gradientes são baseados em vetores, portanto adicionam tamanho mínimo ao
 
 ---
 
-**Last Updated:** 2026-06-04  
+**Última atualização:** 2026-06-04  
 **Testado com:** Aspose.Page for Java (última versão)  
 **Autor:** Aspose
 
@@ -127,11 +123,3 @@ A: Os gradientes são baseados em vetores, portanto adicionam tamanho mínimo ao
 - [Como Adicionar Imagem a Documentos Java XPS – Um Guia Simples com Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Adição de Texto Java XPS - Tutorial Aspose.Page](/page/java/xps-text-manipulation/add-text/)
 - [Aspose.Page Java - Tutorial de Adição de Páginas ao XPS](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

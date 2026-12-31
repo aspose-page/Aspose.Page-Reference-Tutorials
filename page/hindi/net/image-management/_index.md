@@ -10,10 +10,6 @@ url: /hi/net/image-management/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज EPS रूपांतरण – Aspose.Page .NET के साथ इमेज प्रबंधन
 
 ## परिचय
@@ -83,13 +79,6 @@ A: `EpsSaveOptions` पर `ColorProfile` प्रॉपर्टी का उ
 
 **Q: यदि मैं इमेज को दस्तावेज़ में जोड़ें बिना सीधे JPEG को EPS में बदलना चाहता हूँ तो?**  
 A: “Convert Image to EPS Format” ट्यूटोरियल एक सीधा रूपांतरण वर्कफ़्लो दिखाता है जो दस्तावेज़ निर्माण को पूरी तरह छोड़ देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## इमेज मैनेजमेंट ट्यूटोरियल्स
 ### [Add Image to PostScript (PS) Document with Aspose.Page](./add-image-to-postscript-ps-document/)

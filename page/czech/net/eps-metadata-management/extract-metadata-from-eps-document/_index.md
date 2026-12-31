@@ -54,10 +54,6 @@ url: /cs/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat metadata z EPS dokumentu pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -228,15 +224,8 @@ A: Ano, knihovna je plně kompatibilní s .NET Core 3.1, .NET 5, .NET 6 
 **Testováno s:** Aspose.Page pro .NET 24.10  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Přidat metadata do EPS dokumentu pomocí Aspose.Page pro .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Přidat jmenný prostor pomocí Aspose.Page pro .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [Přidat jednoduché vlastnosti pomocí Aspose.Page pro .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

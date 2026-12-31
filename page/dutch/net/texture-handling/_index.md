@@ -10,10 +10,6 @@ url: /nl/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Achtergrond met tegels maken – Texture Handling
 
 ## Introductie
@@ -99,13 +95,6 @@ Samengevat bieden onze Texture Handling‑tutorials, gericht op het toepassen va
 ## Texture Handling Tutorials
 ### [Texture Tiling‑patroon toepassen op PostScript (PS) met Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Verbeter je PostScript (PS) documenten met texture tiling‑patronen met Aspose.Page for .NET. Volg onze stap‑voor‑stap gids voor een creatieve touch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

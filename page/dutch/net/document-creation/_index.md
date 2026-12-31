@@ -41,10 +41,6 @@ url: /nl/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bewerk XPS-bestanden en maak XPS-documenten met Aspose.Page voor .NET
 
 ## Inleiding
@@ -136,8 +132,3 @@ A: De bibliotheek verwerkt grote bestanden efficiënt; voor extreem grote docume
 - [Maak XPS-document met Aspose.Page voor .NET](/page/net/document-creation/create-xps-document/)
 - [Tekst toevoegen aan XPS-document met Aspose.Page voor .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Hoe XPS-documenten samenvoegen met Aspose.Page voor .NET](/page/net/document-merging/merge-xps-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

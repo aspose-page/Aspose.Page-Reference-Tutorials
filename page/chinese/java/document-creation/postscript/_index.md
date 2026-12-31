@@ -123,10 +123,6 @@ url: /zh/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中创建 A4 大小的 PostScript 文件
 
 ## 介绍
@@ -261,9 +257,9 @@ A: 完全可以——在步骤 6 中将 `multiPaged` 设置为 `true`，并对
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-11-19  
+**测试环境：** Aspose.Page for Java 24.11  
+**作者：** Aspose  
 
 ## 相关教程
 
@@ -275,10 +271,3 @@ A: 完全可以——在步骤 6 中将 `multiPaged` 设置为 `true`，并对
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

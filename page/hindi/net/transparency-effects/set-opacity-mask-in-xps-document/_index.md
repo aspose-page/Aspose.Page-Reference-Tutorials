@@ -9,10 +9,6 @@ url: /hi/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS दस्तावेज़ में Aspose.Page for .NET के साथ कई अपारदर्शिता मास्क सेट करें
 
 ## परिचय
@@ -122,23 +118,14 @@ doc.Save(dataDir + "OpacityMask_out.xps");
 ### Q5: क्या Aspose.Page अन्य दस्तावेज़ फ़ॉर्मेट्स के साथ संगत है?
 **A5:** Aspose.Page मुख्यतः XPS दस्तावेज़ों पर केंद्रित है, लेकिन Aspose विभिन्न फ़ॉर्मेट्स को संभालने के लिए कई उत्पाद प्रदान करता है।
 
-**अतिरिक्त प्रश्न**
-
-**Q: मैं एक ही आकार पर दो अलग-अलग मास्क कैसे संयोजित करूँ?**  
+### Q6: मैं एक ही आकार पर दो अलग-अलग मास्क कैसे संयोजित करूँ?
 **A:** दो `XpsImageBrush` (या ग्रेडिएंट ब्रश) ऑब्जेक्ट बनाएं, एक को `OpacityMask` में असाइन करें, फिर आकार को `XpsCanvas` में रैप करें और दूसरे मास्क को सीधे कैनवास पर लागू करें।
 
-**Q: क्या API एनीमेटेड अपारदर्शिता परिवर्तन का समर्थन करता है?**  
+### Q7: क्या API एनीमेटेड अपारदर्शिता परिवर्तन का समर्थन करता है?
 **A:** जबकि XPS स्वयं एनीमेशन का समर्थन नहीं करता, आप विभिन्न मास्क अपारदर्शिता वाले XPS पेजों की श्रृंखला उत्पन्न करके एनीमेशन का अनुकरण कर सकते हैं।
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षण किया गया:** Aspose.Page for .NET 24.11  
+**लेखक:** Aspose  

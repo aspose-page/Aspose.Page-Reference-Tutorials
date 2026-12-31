@@ -52,10 +52,6 @@ url: /tr/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for Java ile dikdörtgeni ölçeklendirme
 
 ## Giriş
@@ -186,22 +182,20 @@ Evet, **Aspose ücretsiz deneme indirme** sayfası üzerinden ücretsiz bir dene
 ### Aspose.Page for Java hakkında topluluk desteği veya soru sorabileceğim yer neresi?
 Topluluk tartışmaları, kod parçacıkları ve sorun giderme ipuçları için [Aspose.Page for Java forumu](https://forum.aspose.com/c/page/39) adresini ziyaret edin.
 
-## Sıkça sorulan sorular
+### `translate` ve `scale` arasındaki fark nedir?
+`translate` koordinat sisteminin orijini taşırken, `scale` X ve/veya Y ekseninde çizilen nesnelerin boyutunu değiştirir.
 
-**S: `translate` ve `scale` arasındaki fark nedir?**  
-C: `translate` koordinat sisteminin orijini taşırken, `scale` X ve/veya Y ekseninde çizilen nesnelerin boyutunu değiştirir.
+### Tek bir grafik durumunda birden fazla dönüşümü birleştirebilir miyim?
+Evet—çizmeden önce `translate`, `scale`, `rotate` veya `shear` metodlarını sırasıyla çağırarak birleşik bir afin dönüşüm oluşturabilirsiniz.
 
-**S: Tek bir grafik durumunda birden fazla dönüşümü birleştirebilir miyim?**  
-C: Evet—çizmeden önce `translate`, `scale`, `rotate` veya `shear` metodlarını sırasıyla çağırarak birleşik bir afin dönüşüm oluşturabilirsiniz.
+### Bir şekli çizmeyi takiben dönüşümleri nasıl sıfırlarım?
+Önceden kaydedilmiş grafik durumuna geri dönmek için `writeGraphicsRestore()` kullanın.
 
-**S: Bir şekli çizmeyi takiben dönüşümleri nasıl sıfırlarım?**  
-C: Önceden kaydedilmiş grafik durumuna geri dönmek için `writeGraphicsRestore()` kullanın.
+### Bir dikdörtgeni merkezine göre döndürebilir miyim?
+Kesinlikle. Dikdörtgeni orijine taşıyın, `rotate(angle)` uygulayın, ardından tekrar orijinal konumuna geri taşıyarak çizin.
 
-**S: Bir dikdörtgeni merkezine göre döndürebilir miyim?**  
-C: Kesinlikle. Dikdörtgeni orijine taşıyın, `rotate(angle)` uygulayın, ardından tekrar orijinal konumuna geri taşıyarak çizin.
-
-**S: Aspose.Page daha pürüzsüz grafikler için anti‑aliasing destekliyor mu?**  
-C: Evet—anti‑aliasing'i etkinleştirmek için `PsSaveOptions` içinde uygun render seçeneklerini ayarlayın.
+### Aspose.Page daha pürüzsüz grafikler için anti‑aliasing destekliyor mu?
+Evet—anti‑aliasing'i etkinleştirmek için `PsSaveOptions` içinde uygun render seçeneklerini ayarlayın.
 
 ---
 
@@ -214,11 +208,3 @@ C: Evet—anti‑aliasing'i etkinleştirmek için `PsSaveOptions` içinde uygun 
 - [Java PostScript'te Aspose.Page ile Dikdörtgen Çizme](/page/java/postscript-shapes/add-rectangle/)
 - [Aspose.Page for Java ile PostScript'te Radyal Gradyan Oluşturma](/page/java/postscript-gradient-addition/)
 - [Postscript Sayfa Manipülasyonu](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

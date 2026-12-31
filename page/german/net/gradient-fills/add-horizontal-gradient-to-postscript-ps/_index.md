@@ -10,10 +10,6 @@ url: /de/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ein lineares Farbverlaufsrechteck zu PostScript (PS) mit Aspose.Page hinzufügen
 
 ## Einführung
@@ -164,13 +160,6 @@ Herzlichen Glückwunsch! Sie haben erfolgreich ein **lineares Farbverlaufsrechte
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-02-25  
+**Getestet mit:** Aspose.Page 24.10 for .NET  
+**Autor:** Aspose  

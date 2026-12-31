@@ -37,10 +37,6 @@ schemas:
       for community help and explore the full API reference **[Aspose.Page Java API reference](https://reference.aspose.com/page/java/)**.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Transparent XPS Object in Java with Aspose.Page
 
 ## Introduction
@@ -177,15 +173,8 @@ A: Visit the [Aspose.Page Java Forum](https://forum.aspose.com/c/page/39) for co
 **Tested With:** Aspose.Page for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
-- [Add Transparency in Java XPS Documents]({{< relref "../_index.md" >}})
-- [Set Opacity Mask in Java XPS using Aspose.Page Java]({{< relref "../set-opacity-mask/_index.md" >}})
-- [Convert XPS to PDF in Java using Aspose.Page Java]({{< relref "../../file-merging/xps-to-pdf/_index.md" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+- [Add Transparency in Java XPS Documents](../)
+- [Set Opacity Mask in Java XPS using Aspose.Page Java](../set-opacity-mask/)
+- [Convert XPS to PDF in Java using Aspose.Page Java](../../file-merging/xps-to-pdf/)

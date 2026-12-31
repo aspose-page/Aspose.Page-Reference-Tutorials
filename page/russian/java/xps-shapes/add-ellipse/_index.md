@@ -14,10 +14,6 @@ url: /ru/java/xps-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить эллипс с радиальным градиентом с помощью Aspose.Page
 
 ## Введение
@@ -155,10 +151,3 @@ doc.save(dataDir + "AddEllipse_out.xps");
 **Последнее обновление:** 2026-04-24  
 **Тестировано с:** Aspose.Page for Java 24.11 (latest at time of writing)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

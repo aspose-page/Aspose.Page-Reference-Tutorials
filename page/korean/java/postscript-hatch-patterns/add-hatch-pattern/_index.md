@@ -47,10 +47,6 @@ url: /ko/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript에서 해치 패턴 추가 방법
 
 ## 소개
@@ -227,11 +223,3 @@ A: `output stream`이 쓰기 가능한 디렉터리를 가리키는지와 모든
 - [PostScript에서 텍스처 패턴 만들기 – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [그라디언트 추가 방법: Aspose.Page Java를 사용한 Java PostScript 대각선 그라디언트](/page/java/postscript-gradient-addition/diagonal/)
 - [Aspose.Page Java API를 사용한 PostScript를 PDF로 변환하는 방법](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

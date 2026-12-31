@@ -70,10 +70,6 @@ url: /ru/java/postscript-image-manipulation/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать png в postscript – быстро добавить изображения в Java
 
 ## Введение
@@ -173,20 +169,12 @@ A: Размер получаемого файла PostScript зависит от
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-14  
+**Тестировано с:** Aspose.Page for Java 24.12 (latest)  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Конвертировать PS в PNG с помощью Aspose.Page Java API](/page/java/postscript-conversion/to-image/)
 - [Как конвертировать PostScript в PDF с помощью Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Как добавить Unicode‑текст в Java PostScript с Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

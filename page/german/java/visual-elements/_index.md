@@ -10,10 +10,6 @@ url: /de/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Raster in Java mit Visual Brush hinzufügt
 
 ## Einführung
@@ -78,13 +74,6 @@ Speichern Sie das Dokument schließlich in dem gewünschten Format (z. B. PDF)
 ## Visuelle Elemente – Java‑Tutorials
 ### [Raster mit Visual Brush in Java hinzufügen](./add-grid/)
 Verbessern Sie die Visualisierung von Java‑Dokumenten mit Aspose.Page! Lernen Sie Schritt‑für‑Schritt, wie Sie Raster mithilfe von Visual Brush hinzufügen. Steigern Sie die Attraktivität Ihrer Anwendung mühelos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Häufig gestellte Fragen
 

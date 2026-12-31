@@ -9,10 +9,6 @@ url: /zh-hant/net/page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增頁面 postscript .net – 頁面操作
 
 ## 簡介
@@ -55,13 +51,6 @@ Aspose.Page for .NET 是在 .NET 專案中輕鬆操作 PostScript 文件的終�
 
 ### [使用 Aspose.Page for .NET 從 XPS 文件中移除頁面](./remove-page-from-xps-document/)
 探索使用 Aspose.Page for .NET 從 XPS 文件中移除頁面的完整教學。學習一步一步的流程、前置條件與常見問答，實現無縫的文件操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常見問題
 

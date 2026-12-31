@@ -34,10 +34,6 @@ schemas:
       into the second.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create XPS Document .NET – Add Image Filled Glyph & Foreign Image with Aspose.Page
 
 ## Introduction
@@ -188,15 +184,8 @@ A5: Aspose.Page supports 25+ image formats, processes files up to 500 MB witho
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create XPS Document – Aspose.Page for .NET](/page/net/document-creation/)
 - [Add Image to XPS Document with Aspose.Page for .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Add Glyph Clone and Change Color with Aspose.Page for .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

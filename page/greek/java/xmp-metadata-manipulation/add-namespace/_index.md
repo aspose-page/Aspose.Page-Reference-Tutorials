@@ -11,10 +11,6 @@ url: /el/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε χώρο ονομάτων XMP σε αρχεία EPS χρησιμοποιώντας το Aspose.Page – Εγχειρίδιο Java
 
 Αν χρειάζεστε να τροποποιήσετε ή να εμπλουτίσετε τα μεταδεδομένα των αρχείων EPS, αυτό το **how to add xmp** tutorial σας δείχνει ακριβώς πώς να προσθέσετε έναν χώρο ονομάτων XMP χρησιμοποιώντας Java και Aspose.Page. Στο τέλος του οδηγού θα έχετε ένα επαναχρησιμοποιήσιμο πρότυπο για την εισαγωγή προσαρμοσμένων μεταδεδομένων σε οποιοδήποτε έγγραφο EPS.
@@ -155,10 +151,3 @@ psStream.close();
 **Τελευταία ενημέρωση:** 2026-03-08  
 **Δοκιμάστηκε με:** Aspose.Page for Java 24.10 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

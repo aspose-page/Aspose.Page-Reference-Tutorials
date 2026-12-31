@@ -9,10 +9,6 @@ url: /nl/net/text-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Text Manipulation
 
 ## Introduction
@@ -69,18 +65,11 @@ Ontdek de kracht van Aspose.Page voor .NET met onze stap‑voor‑stap gids over
 ### [Tekst toevoegen aan XPS‑document met Aspose.Page voor .NET](./add-text-to-xps-document/)
 Verken een stap‑voor‑stap gids over het toevoegen van tekst aan XPS‑documenten met Aspose.Page voor .NET. Verbeter je .NET‑projecten moeiteloos.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-19  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose  
 
 ---
 

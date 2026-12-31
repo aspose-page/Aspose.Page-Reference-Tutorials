@@ -46,10 +46,6 @@ url: /it/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere postscript page java con la guida Aspose.Page
 
 In questo tutorial imparerai **come aggiungere postscript page java** utilizzando l'API Aspose.Page per Java. Che tu debba generare fatture, ticket o report complessi a più pagine, i passaggi seguenti ti offrono il pieno controllo sulla creazione delle pagine, dimensioni personalizzate e gestione dell'orientamento.
@@ -170,20 +166,12 @@ Aspose.Page per Java rende **add postscript page java** semplice. Puoi creare pa
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-31  
+**Testato con:** Aspose.Page 24.11 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Manipolazione della pagina Postscript](/page/java/postscript-page-manipulation/)
 - [Come impostare la dimensione della pagina A4 e creare PostScript in Java con Aspose.Page](/page/java/document-creation/postscript/)
 - [Come disegnare un rettangolo in Java PostScript con Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

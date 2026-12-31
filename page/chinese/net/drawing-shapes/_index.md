@@ -57,10 +57,6 @@ url: /zh/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – 绘制形状
 
 ## 介绍
@@ -160,11 +156,3 @@ A: 支持，PS 与 XPS API 都提供渐变画刷和 Alpha 合成，实现丰富�
 - [如何使用 Aspose.Page for .NET 创建 PostScript 文档](/page/net/document-creation/create-postscript-document/)
 - [使用 Aspose.Page .NET 向 PostScript (PS) 添加对角渐变](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [使用 Aspose.Page 转换保存 PostScript 文件 (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

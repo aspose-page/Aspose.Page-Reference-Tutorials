@@ -14,10 +14,6 @@ url: /id/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Warna Persegi Panjang dan Tambahkan Persegi Panjang di Java XPS
 
 ## Pendahuluan
@@ -119,10 +115,3 @@ A: Ya, Anda dapat menjelajahi [free trial](https://releases.aspose.com/) untuk m
 **Penulis:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ru/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Кисть линейного градиента C# для псевдо‑прозрачности в PostScript (PS)
 
 ## Введение
@@ -166,10 +162,3 @@ using (Stream outPsStream = new FileStream(dataDir + "ShowPseudoTransparency_out
 **Последнее обновление:** 2026-03-29  
 **Тестировано с:** Aspose.Page 24.11 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 XPS 漸層 – 使用 Aspose.Page for .NET 為 XPS 添加水平漸層
 
 ## 介紹
@@ -115,50 +111,45 @@ doc.Save(dataDir + "AddHorizontalGradient_outXPS.xps");
 
 ## 常見問答
 
-### Q1：在哪裡可以找到 Aspose.Page for .NET 的文件說明？
+### Q1: 在哪裡可以找到 Aspose.Page for .NET 的文件說明？
 
-A1：您可以在 [此處](https://reference.aspose.com/page/net/) 找到文件說明。
+A1: 您可以在 [此處](https://reference.aspose.com/page/net/) 找到文件說明。
 
-### Q2：如何下載 Aspose.Page for .NET？
+### Q2: 如何下載 Aspose.Page for .NET？
 
-A2：您可從 [Aspose.Page for .NET 下載頁面](https://releases.aspose.com/page/net/) 下載函式庫。
+A2: 您可從 [Aspose.Page for .NET 下載頁面](https://releases.aspose.com/page/net/) 下載函式庫。
 
-### Q3：在哪裡可以購買 Aspose.Page for .NET？
+### Q3: 在哪裡可以購買 Aspose.Page for .NET？
 
-A3：您可在 [購買頁面](https://purchase.aspose.com/buy) 購買。
+A3: 您可在 [購買頁面](https://purchase.aspose.com/buy) 購買。
 
-### Q4：是否提供免費試用？
+### Q4: 是否提供免費試用？
 
-A4：是的，您可從 [此處](https://releases.aspose.com/) 取得免費試用。
+A4: 是的，您可從 [此處](https://releases.aspose.com/) 取得免費試用。
 
-### Q5：如何取得 Aspose.Page for .NET 的臨時授權？
+### Q5: 如何取得 Aspose.Page for .NET 的臨時授權？
 
-A5：您可透過 [此連結](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
+A5: 您可透過 [此連結](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
 
-## 常見問題
+### Q6: 我可以在已包含圖像的 XPS 文件中使用此漸層技術嗎？
 
-**Q：我可以在已包含圖像的 XPS 文件中使用此漸層技術嗎？**  
-A：當然可以。漸層是套用在路徑圖層上，現有的圖像不會受到影響。
+A6: 當然可以。漸層是套用在路徑圖層上，現有的圖像不會受到影響。
 
-**Q：是否可以改為建立垂直漸層？**  
-A：可以。只要將 `LinearGradientBrush` 的起始與結束點的 Y 座標設為不同，X 座標保持不變即可。
+### Q7: 是否可以改為建立垂直漸層？
 
-**Q：Aspose.Page 是否支援 .NET Core？**  
-A：此函式庫完全相容於 .NET Core、.NET 5 以及更高版本。
+A7: 可以。只要將 `LinearGradientBrush` 的起始與結束點的 Y 座標設為不同，X 座標保持不變即可。
 
-**Q：如何在多個頁面重複使用相同的漸層？**  
-A：先建立一次 `XpsLinearGradientBrush`，將其存入變數，然後在每個頁面的路徑上使用該變數即可。
+### Q8: Aspose.Page 是否支援 .NET Core？
+
+A8: 此函式庫完全相容於 .NET Core、.NET 5 以及更高版本。
+
+### Q9: 如何在多個頁面重複使用相同的漸層？
+
+A9: 先建立一次 `XpsLinearGradientBrush`，將其存入變數，然後在每個頁面的路徑上使用該變數即可。
 
 ## 結論
 
 為 XPS 文件加入漸層不僅提升視覺吸引力，亦能提供更具互動性的使用者體驗。使用 Aspose.Page for .NET，您可以快速且可靠地 **建立 XPS 漸層** 填充，為報告、手冊或電子書增添專業光澤。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

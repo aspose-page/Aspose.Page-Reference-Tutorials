@@ -8,10 +8,6 @@ url: /zh-hant/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用嵌入式資源於 Aspise.Page for .NET 設定授權
 
 ## 介紹
@@ -110,52 +106,48 @@ Console.WriteLine("License set successfully.");
 
 ## 常見問答
 
-### Q1：我可以在沒有授權的情況下使用 Aspose.Page for .NET 嗎？
+### Q1: 我可以在沒有授權的情況下使用 Aspose.Page for .NET 嗎？
 
-A1：雖然可以在未取得授權的情況下使用 Aspose.Page，但建議取得授權以獲得完整功能並符合規範。
+A1: 雖然可以在未取得授權的情況下使用 Aspose.Page，但建議取得授權以獲得完整功能並符合規範。
 
-### Q2：在哪裡可以找到更多 Aspose.Page 的範例與文件？
+### Q2: 在哪裡可以找到更多 Aspose.Page 的範例與文件？
 
-A2：請前往 [here](https://reference.aspose.com/page/net/) 瀏覽完整文件。
+A2: 請前往 [here](https://reference.aspose.com/page/net/) 瀏覽完整文件。
 
-### Q3：是否提供免費試用？
+### Q3: 是否提供免費試用？
 
-A3：是的，您可在 [here](https://releases.aspose.com/) 取得免費試用。
+A3: 是的，您可在 [here](https://releases.aspose.com/) 取得免費試用。
 
-### Q4：如何取得臨時授權？
+### Q4: 如何取得臨時授權？
 
-A4：請於 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
+A4: 請於 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
 
-### Q5：在哪裡可以購買 Aspose.Page for .NET？
+### Q5: 在哪裡可以購買 Aspose.Page for .NET？
 
-A5：您可於 [here](https://purchase.aspose.com/buy) 購買 Aspose.Page。
+A5: 您可於 [here](https://purchase.aspose.com/buy) 購買 Aspose.Page。
 
-## 常見問題
+### Q6: 我可以將授權嵌入至類別庫，並在主控台應用程式中使用嗎？
 
-**Q: 我可以將授權嵌入至類別庫，並在主控台應用程式中使用嗎？**  
-A: 可以。只要參考了包含嵌入式授權的類別庫，主控台應用程式會自動找到該資源。
+A6: 可以。只要參考了包含嵌入式授權的類別庫，主控台應用程式會自動找到該資源。
 
-**Q: 我需要在每個執行緒上都呼叫 `SetLicense` 嗎？**  
-A: 不需要。授權在首次成功呼叫後會套用至整個程序。
+### Q7: 我需要在每個執行緒上都呼叫 `SetLicense` 嗎？
 
-**Q: 若嵌入式授權檔案損毀會發生什麼情況？**  
-A: Aspose.Page 會拋出 `LicenseException`。請以全新的授權檔案取代損毀的資源。
+A7: 不需要。授權在首次成功呼叫後會套用至整個程序。
 
-**Q: 是否可以在執行時切換多個授權？**  
-A: 您可以使用不同授權檔案建立多個 `License` 物件，但每個 AppDomain 只能同時啟用一個授權。
+### Q8: 若嵌入式授權檔案損毀會發生什麼情況？
 
-**Q: 嵌入授權會顯著增加組件大小嗎？**  
-A: 授權檔案通常只有幾 KB，對組件大小的影響可以忽略不計。
+A8: Aspose.Page 會拋出 `LicenseException`。請以全新的授權檔案取代損毀的資源。
+
+### Q9: 是否可以在執行時切換多個授權？
+
+A9: 您可以使用不同授權檔案建立多個 `License` 物件，但每個 AppDomain 只能同時啟用一個授權。
+
+### Q10: 嵌入授權會顯著增加組件大小嗎？
+
+A10: 授權檔案通常只有幾 KB，對組件大小的影響可以忽略不計。
 
 ---
 
 **最後更新：** 2026-02-23  
 **測試環境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

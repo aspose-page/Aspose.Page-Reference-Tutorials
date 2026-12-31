@@ -11,10 +11,6 @@ url: /pt/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Ticket: Criar Ticket de Impressão Personalizado com Aspose.Page para .NET
 
 ## Introdução
@@ -128,13 +124,6 @@ R: Explore a [documentação](https://reference.aspose.com/page/net/) para proje
 ## Conclusão
 
 Cobremos o **como adicionar ticket** a um documento XPS usando o Aspose.Page para .NET. Seguindo estas etapas, você pode incorporar instruções de impressão avançadas diretamente em seus arquivos, proporcionando controle total sobre o fluxo de impressão a partir de suas aplicações .NET. Sinta‑se à vontade para experimentar configurações adicionais de ticket para adequar ao seu ambiente de impressão específico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

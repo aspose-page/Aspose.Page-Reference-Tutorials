@@ -58,10 +58,6 @@ url: /pt/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer um tutorial de recorte de página java usando Aspose.Page
 
 ## Introdução
@@ -152,20 +148,12 @@ R: Uma licença comercial é necessária para implantações em produção; um t
 **P: Quais versões do Java são suportadas?**  
 R: Aspose.Page para Java suporta Java 8 e versões mais recentes, incluindo Java 11, Java 17 e as últimas versões LTS.
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Page 24.12 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-12-25  
+**Testado com:** Aspose.Page 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Como dimensionar retângulo com Aspose.Page para Java](/page/java/page-manipulation/transformations/)
 - [Como converter PostScript para PDF usando Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Tutorial Aspose.Page Java – definir tamanho de página personalizado ao adicionar páginas em PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ url: /tr/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile postscript sayfası ekleme rehberi Aspose.Page ile
 
 Bu öğreticide Aspose.Page for Java API'sini kullanarak **Java ile postscript sayfası ekleme** yöntemini öğreneceksiniz. Faturalar, biletler veya karmaşık çok sayfalı raporlar oluşturmanız gerekse, aşağıdaki adımlar sayfa oluşturma, özel boyutlar ve yönlendirme yönetimi üzerinde tam kontrol sağlar.
@@ -138,6 +134,7 @@ Yönlendirmeyi değiştirmek için `openPage` çağırırken genişlik ve yükse
 - **Büyük belgelerin toplu işlenmesi** – sayfa boyutu sayfaya göre değişebilir, bellek kullanımı düşük tutulur.
 
 ## Sıkça Sorulan Sorular
+
 **S: Aspose.Page farklı işletim sistemleriyle uyumlu mu?**  
 C: Evet. Windows, Linux ve macOS'ta değişiklik yapmadan çalışır.
 
@@ -152,8 +149,8 @@ C: Katı bir limit yok; JVM belleği tükenene kadar sayfa ekleyebilirsiniz, bu 
 
 **S: Test için geçici bir lisans nasıl alabilirim?**  
 C: Aspose portalından deneme lisansı edinin [obtain a temporary license](https://purchase.aspose.com/temporary-license/).
-
 **Ekstra S&S**
+
 **S: Bir sayfanın yönünü nasıl değiştiririm?**  
 C: Yatay için genişliği yüksekliğinden büyük olarak `openPage(width, height)` çağırın, dikey için değerleri değiştirin.
 
@@ -177,11 +174,3 @@ Aspose.Page for Java, **add postscript page java** işlemini basitleştirir. Say
 - [Postscript Sayfa Manipülasyonu](/page/java/postscript-page-manipulation/)
 - [Java'da A4 sayfa boyutu ayarlama ve Aspose.Page ile PostScript oluşturma](/page/java/document-creation/postscript/)
 - [Java PostScript'te Aspose.Page ile Dikdörtgen Çizme](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

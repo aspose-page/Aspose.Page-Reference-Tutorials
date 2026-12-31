@@ -10,10 +10,6 @@ url: /ru/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить вертикальный градиент в Java XPS
 
 ## Введение
@@ -120,10 +116,3 @@ doc.save(dataDir + "VerticalGradient.xps");
 **Последнее обновление:** 2025-12-25  
 **Тестировано с:** Aspose.Page for Java 24.12 (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

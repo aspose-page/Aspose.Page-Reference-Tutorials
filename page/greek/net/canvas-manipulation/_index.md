@@ -44,10 +44,6 @@ url: /el/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Κόψετε PS και να Μετασχηματίσετε XPS – Διαχείριση Καμβά
 
 ## Εισαγωγή
@@ -143,15 +139,8 @@ A: Για μεγάλα αρχεία PS/XPS, επεξεργαστείτε τις 
 **Δοκιμή Με:** Aspose.Page for .NET 24.11  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Κόψετε XPS με Aspose.Page for .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Αποθήκευση αρχείου PostScript με Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Πώς να Μετασχηματίσετε XPS με Aspose.Page for .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

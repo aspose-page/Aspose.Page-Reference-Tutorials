@@ -9,10 +9,6 @@ url: /vi/net/text-manipulation/add-text-with-unicode-string-to-postscript-ps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Văn Bản với Chuỗi Unicode vào PostScript (PS) bằng Aspose.Page
 
 ## Giới thiệu
@@ -136,10 +132,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **tạo tài liệ
 **Cập nhật lần cuối:** 2026-03-21  
 **Kiểm tra với:** Aspose.Page 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

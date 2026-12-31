@@ -47,10 +47,6 @@ url: /cs/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak v Javě vektorově změnit velikost EPS souborů pomocí Aspose.Page
 
 ## Úvod
@@ -173,7 +169,7 @@ A: Ano, podívejte se do dokumentace **[Aspose.Page Java API reference](https://
 
 ---
 
-**Last Updated:** 2026-08-29  
+**Poslední aktualizace:** 2026-08-29  
 **Testováno s:** Aspose.Page for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose
 
@@ -182,10 +178,3 @@ A: Ano, podívejte se do dokumentace **[Aspose.Page Java API reference](https://
 - [Změna velikosti EPS pomocí Aspose.Page – Java EPS Manipulace](/page/java/manipulation-eps/)
 - [Jak oříznout EPS soubory v Javě – Průvodce Aspose.Page](/page/java/manipulation-eps/crop/)
 - [Jak škálovat obdélník s Aspose.Page pro Java](/page/java/page-manipulation/transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/text-manipulation/add-text-with-unicode-string-to-postscript-ps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page를 사용하여 PostScript(PS)에 유니코드 문자열로 텍스트 추가
 
 ## Introduction
@@ -134,13 +130,6 @@ A: 예, Aspose.Page에서는 폰트, 크기, 색상 및 기타 속성을 자유�
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-03-21  
+**테스트 환경:** Aspose.Page 24.11 for .NET  
+**작성자:** Aspose  

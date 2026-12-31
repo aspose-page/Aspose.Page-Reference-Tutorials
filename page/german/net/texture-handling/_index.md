@@ -10,10 +10,6 @@ url: /de/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kachelhintergrund erstellen – Texturverwaltung
 
 ## Einführung
@@ -100,17 +96,10 @@ Zusammenfassend bieten unsere Textur‑Verwaltungs‑Tutorials, die sich auf die
 ### [Texturkachelmuster auf PostScript (PS) mit Aspose.Page anwenden](./apply-texture-tiling-pattern-to-postscript-ps/)
 Verbessern Sie Ihre PostScript‑(PS)‑Dokumente mit Texturkachelmustern mithilfe von Aspose.Page für .NET. Folgen Sie unserer Schritt‑für‑Schritt‑Anleitung für eine kreative Note.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-24  
+**Getestet mit:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose  
 
 ---

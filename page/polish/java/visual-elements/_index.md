@@ -10,10 +10,6 @@ url: /pl/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać siatkę w Javie przy użyciu Visual Brush
 
 ## Wprowadzenie
@@ -79,13 +75,6 @@ Na koniec zapisz dokument w wybranym formacie (np. PDF). Siatka pojawi się jako
 ### [Add Grid using Visual Brush in Java](./add-grid/)
 Ulepsz wizualizację dokumentów Java dzięki Aspose.Page! Naucz się dodawać siatki przy użyciu Visual Brush krok po kroku. Podnieś atrakcyjność swojej aplikacji bez wysiłku.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Najczęściej zadawane pytania
 
 **Q: Czy mogę zmienić kolor siatki po jej utworzeniu?**  
@@ -105,6 +94,6 @@ A: Tak. Ustaw przezroczystość pędzla lub przezroczystość kreski, aby uzyska
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-05  
+**Testowano z:** Aspose.Page for Java 24.11  
+**Autor:** Aspose

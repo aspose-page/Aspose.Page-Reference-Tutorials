@@ -9,10 +9,6 @@ url: /tr/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şeffaflık Efektleri
 
 ## Giriş
@@ -83,10 +79,3 @@ A: Daha derin senaryolar için Aspose.Page dokümantasyonuna ve resmi API refera
 **Son Güncelleme:** 2026-03-24  
 **Test Edilen:** Aspose.Page 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

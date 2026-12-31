@@ -127,10 +127,6 @@ url: /cs/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit soubor PostScript v Javě s velikostí A4
 
 ## Úvod
@@ -265,9 +261,9 @@ Postupem podle těchto kroků nyní umíte **vytvořit soubor PostScript v Javě
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-11-19  
+**Testováno s:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 
@@ -279,10 +275,3 @@ Postupem podle těchto kroků nyní umíte **vytvořit soubor PostScript v Javě
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

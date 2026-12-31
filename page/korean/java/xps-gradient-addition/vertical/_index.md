@@ -9,10 +9,6 @@ url: /ko/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPS에 수직 그라디언트 추가 방법
 
 ## 소개
@@ -114,13 +110,6 @@ A: Aspose.Page 커뮤니티 [forum](https://forum.aspose.com/c/page/39)을 방�
 
 ---
 
-**Last Updated:** 2025-12-25  
-**Tested With:** Aspose.Page for Java 24.12 (작성 시 최신 버전)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2025-12-25  
+**테스트 환경:** Aspose.Page for Java 24.12 (작성 시 최신 버전)  
+**작성자:** Aspose  

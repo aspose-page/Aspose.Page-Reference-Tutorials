@@ -81,10 +81,6 @@ url: /hu/java/xmp-metadata-manipulation/add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Névérték hozzáadása az XMP metaadatokhoz Java-val
 
 ## Bevezetés
@@ -224,10 +220,3 @@ Ebben az útmutatóban bemutattuk, hogyan teszi lehetővé az **Aspose.Page for 
 - [Hogyan adjon hozzá XMP névteret EPS fájlokhoz Aspose.Page‑vel – Java bemutató](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [XMP metaadatok hozzáadása EPS fájlokhoz Java‑val](/page/java/xmp-metadata-manipulation/add-simple-properties/)
 - [XMP olvasása Aspose.Page‑del – Java útmutató](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

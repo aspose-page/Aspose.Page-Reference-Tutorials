@@ -10,10 +10,6 @@ url: /hu/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizuális Ecset Dokumentum Létrehozása
 
 ## Bevezetés
@@ -84,13 +80,6 @@ Fedezze fel a .NET‑es dokumentumfeldolgozás dinamikus világát az Aspose.Pag
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-03-29  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose  

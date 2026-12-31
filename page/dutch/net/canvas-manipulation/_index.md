@@ -44,10 +44,6 @@ url: /nl/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PS knippen en XPS transformeren – Canvas-manipulatie
 
 ## Introductie
@@ -143,15 +139,8 @@ A: Voor grote PS/XPS‑bestanden verwerk je pagina’s afzonderlijk en geef je b
 **Getest met:** Aspose.Page for .NET 24.11  
 **Auteur:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe XPS knippen met Aspose.Page for .NET](/page/net/canvas-manipulation/clippingxps/)
 - [PostScript‑bestand opslaan met Aspose.Page‑transformaties (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Hoe XPS transformeren met Aspose.Page for .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

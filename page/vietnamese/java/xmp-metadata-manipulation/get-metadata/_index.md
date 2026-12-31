@@ -32,10 +32,6 @@ url: /vi/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy siêu dữ liệu từ XMP bằng Java
 
 ## Cách đọc XMP bằng Aspose.Page (Java)?
@@ -169,9 +165,3 @@ Bạn đã nắm vững **cách đọc XMP** siêu dữ liệu bằng Java và A
 - [Hướng dẫn Aspose Page Java – Thêm siêu dữ liệu XMP vào tệp EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [hướng dẫn aspose.page xmp – Thêm Namespace trong XMP bằng Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [hướng dẫn aspose page xmp – Thay đổi giá trị có tên trong XMP bằng Java](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -50,17 +50,13 @@ url: /zh/java/xps-page-manipulation/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 页面操作 - XPS
 
 ## 介绍
 
 如果您需要 **add XPS pages Java** 开发者喜爱的功能，您来对地方了。在本教程中，我们将展示 Aspose.Page for Java 如何让您创建新页面、在任意位置插入并保存结果——只需几行代码。您还将了解为何该库优于通用 XML 解析器，以及如何将其集成到 Web、桌面或微服务架构中。
 
-## 常见问题快速解答
+## 快速答案
 - **java xps 页面操作可以做什么？** 它允许您以编程方式在 XPS 文档中添加、删除或重新排序页面。  
 - **我需要许可证才能试用吗？** 免费试用许可证可用；生产环境需要商业许可证。  
 - **支持哪个 Java 版本？** 完全支持 Java 8 及更高版本。  
@@ -151,11 +147,3 @@ Aspose.Page for Java 通过单一的 Maven 构件 (`com.aspose:aspose-page`) 集
 - [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [How to Merge XPS Files in Java with Aspose.Page](/page/java/file-merging/xps-to-xps/)
 - [Convert XPS to PDF in Java using Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

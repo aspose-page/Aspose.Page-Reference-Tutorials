@@ -123,10 +123,6 @@ url: /ja/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでA4サイズのPostScriptファイルを作成する方法
 
 ## はじめに
@@ -275,10 +271,3 @@ A: もちろんです – 手順 6 で `multiPaged` を `true` に設定し、
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

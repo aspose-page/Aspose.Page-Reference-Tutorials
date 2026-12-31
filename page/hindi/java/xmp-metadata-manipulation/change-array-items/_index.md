@@ -60,10 +60,6 @@ url: /hi/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp ट्यूटोरियल: XMP में एरे आइटम्स को Java का उपयोग करके बदलें
 
 ## परिचय
@@ -170,8 +166,6 @@ A: नहीं। XMP मेटाडेटा ग्राफ़िक सा�
 **परीक्षण किया गया:** Aspose.Page for Java 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -186,8 +180,3 @@ try {
 - [Java का उपयोग करके XMP मेटाडेटा में एरे आइटम्स जोड़ें](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp ट्यूटोरियल – Java का उपयोग करके XMP में नामित मान बदलें](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [Java का उपयोग करके XMP मेटाडेटा कैसे पढ़ें – Aspose.Page गाइड](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,11 +9,6 @@ url: /cs/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte diagonální gradient XPS pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -134,13 +129,6 @@ A: Ano – zahrňte alfa hodnotu při vytváření barev pomocí `CreateColor`.
 ## Závěr
 
 Aspose.Page pro .NET zjednodušuje proces vylepšování XPS dokumentů pomocí diagonálních gradientů. Tento průvodce vás provede všemi kroky od nastavení předpokladů až po uložení finálního souboru. Pokračujte v experimentování s různými tvary a barevnými paletami, aby vaše XPS zprávy, brožury nebo faktury skutečně vynikly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

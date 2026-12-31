@@ -8,10 +8,6 @@ url: /zh-hant/net/page-manipulation/remove-page-from-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 從 XPS 文件中移除頁面
 
 ## 簡介
@@ -135,10 +131,3 @@ A6：`RemovePageAt` 方法會自動保留原始中繼資料。如需修改，請
 **最後更新：** 2026-03-19  
 **測試環境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

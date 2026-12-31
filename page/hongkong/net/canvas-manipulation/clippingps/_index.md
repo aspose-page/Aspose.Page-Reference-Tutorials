@@ -67,10 +67,6 @@ url: /zh-hant/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 為 PostScript 添加裁剪路徑
 
 ## 介紹
@@ -258,21 +254,12 @@ A：您可以在此取得臨時授權 [此處](https://purchase.aspose.com/tempo
 
 A：請前往 [Aspose.Page 論壇](https://forum.aspose.com/c/page/39) 取得社群支援與討論。
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-06-25  
+**測試環境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 
 - [如何使用 Aspose.Page for .NET 建立 PostScript 文件](/page/net/document-creation/create-postscript-document/)
 - [使用 Aspose.Page 轉換儲存 PostScript 檔案 (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [在 .NET 中建立 PostScript 文件 – 使用 Aspose.Page 添加矩形](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /nl/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een licentie laden vanuit een bestand met Aspose.Page voor .NET
 
 ## Introductie
@@ -131,10 +127,3 @@ Je beheerst nu **het laden van licentiebestanden** voor Aspose.Page in C#. Door 
 **Auteur:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

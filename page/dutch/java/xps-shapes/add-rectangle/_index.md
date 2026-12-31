@@ -14,10 +14,6 @@ url: /nl/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel rechthoekkleur in en voeg een rechthoek toe in Java XPS
 
 ## Inleiding
@@ -114,15 +110,8 @@ A: Ja, je kunt een [gratis proefversie](https://releases.aspose.com/) verkennen 
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-04-24  
+**Getest met:** Aspose.Page for Java 24.12  
+**Auteur:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

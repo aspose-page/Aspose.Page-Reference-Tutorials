@@ -35,10 +35,6 @@ url: /hu/java/xmp-metadata-manipulation/change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP értékek módosítása Java-val
 
 ## Bevezetés
@@ -177,11 +173,3 @@ Gratulálunk! Megtanulta, **hogyan módosítsa az xmp** értékeket EPS dokument
 - [Aspose Page Java oktatóanyag – XMP metaadatok hozzáadása EPS fájlokhoz](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [Hogyan olvassuk el az XMP metaadatokat Java-val – Aspose.Page útmutató](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp java – Tömb elemek módosítása XMP-ben Java-val](/page/java/xmp-metadata-manipulation/change-array-items/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

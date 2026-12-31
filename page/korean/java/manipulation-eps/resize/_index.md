@@ -45,10 +45,6 @@ url: /ko/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page를 사용한 Java 벡터 EPS 파일 크기 조정 방법
 
 ## 소개
@@ -180,11 +176,3 @@ A: 예, 문서 **[Aspose.Page Java API reference](https://reference.aspose.com/p
 - [Aspose.Page를 사용한 EPS 크기 조정 – Java EPS Manipulation](/page/java/manipulation-eps/)
 - [Java에서 EPS 파일 자르기 – Aspose.Page 가이드](/page/java/manipulation-eps/crop/)
 - [Aspose.Page for Java로 사각형 스케일링](/page/java/page-manipulation/transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

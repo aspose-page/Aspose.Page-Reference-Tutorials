@@ -39,7 +39,6 @@ schemas:
       the values you need. Below are the most common fields.
   - name: Save EPS File with New XMP Metadata
     text: csharp // ExStart:11 document.Save("output_with_metadata.eps"); // ExEnd:11
-      CODE_BLOCK_PLACEHOLDER_20_END
   type: HowTo
 - questions:
   - answer: Yes, wrap the code in a `foreach (var file in Directory.GetFiles(folder,
@@ -69,10 +68,6 @@ title: Aspose.Page के साथ EPS दस्तावेज़ में �
 url: /hi/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose.Page for .NET के साथ EPS दस्तावेज़ में मेटाडेटा कैसे जोड़ें
 
@@ -133,7 +128,6 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 ```
-```
 
 PsDocument एक EPS दस्तावेज़ का प्रतिनिधित्व करता है और इसकी सामग्री तथा मेटाडेटा तक पहुँच प्रदान करता है।
 
@@ -145,7 +139,6 @@ System.IO.FileStream psStream = new System.IO.FileStream(dataDir + "add_input.ep
 PsDocument document = new PsDocument(psStream);
 // ExEnd:3
 ```
-```
 
 ### चरण 2: XMP मेटाडेटा प्राप्त करें
 
@@ -156,7 +149,6 @@ PsDocument document = new PsDocument(psStream);
 // ExStart:4
 XmpMetadata xmp = document.GetXmpMetadata();
 // ExEnd:4
-```
 ```
 
 ### चरण 3: मेटाडेटा मानों की जाँच और सेट करें
@@ -172,7 +164,6 @@ if (xmp.Contains("xmp:CreatorTool"))
     Console.WriteLine("CreatorTool: " + xmp["xmp:CreatorTool"].ToStringValue());
 // ExEnd:5
 ```
-```
 
 #### CreateDate मान प्राप्त करें
 
@@ -182,7 +173,6 @@ if (xmp.Contains("xmp:CreatorTool"))
 if (xmp.Contains("xmp:CreateDate"))
     Console.WriteLine("CreateDate: " + xmp["xmp:CreateDate"].ToStringValue());
 // ExEnd:6
-```
 ```
 
 #### Format मान प्राप्त करें
@@ -194,7 +184,6 @@ if (xmp.Contains("dc:format"))
     Console.WriteLine("Format: " + xmp["dc:format"].ToStringValue());
 // ExEnd:7
 ```
-```
 
 #### Title मान प्राप्त करें
 
@@ -204,7 +193,6 @@ if (xmp.Contains("dc:format"))
 if (xmp.Contains("dc:title"))
     Console.WriteLine("Title: " + xmp["dc:title"].ToArray()[0].ToStringValue());
 // ExEnd:8
-```
 ```
 
 #### Creator मान प्राप्त करें
@@ -216,7 +204,6 @@ if (xmp.Contains("dc:creator"))
     Console.WriteLine("Creator: " + xmp["dc:creator"].ToArray()[0].ToStringValue());
 // ExEnd:9
 ```
-```
 
 #### MetadataDate मान प्राप्त करें
 
@@ -226,7 +213,6 @@ if (xmp.Contains("dc:creator"))
 if (xmp.Contains("xmp:MetadataDate"))
     Console.WriteLine("MetadataDate: " + xmp["xmp:MetadataDate"].ToStringValue());
 // ExEnd:10
-```
 ```
 
 ### चरण 4: नई XMP मेटाडेटा के साथ EPS फ़ाइल सहेजें
@@ -238,11 +224,13 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
     document.Save(outPsStream);
 }
 // ExEnd:11
+```
+
 ```csharp
 // ExStart:11
 document.Save("output_with_metadata.eps");
 // ExEnd:11
-CODE_BLOCK_PLACEHOLDER_20_END
+```
 
 ## सामान्य समस्याएँ और समाधान
 
@@ -284,10 +272,3 @@ A: वर्कफ़्लो को `try/catch` ब्लॉक में र�
 - [Aspose.Page for .NET के साथ EPS दस्तावेज़ से मेटाडेटा निकालें](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [Aspose.Page for .NET के साथ सरल प्रॉपर्टीज़ जोड़ें](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Aspose.Page for .NET के साथ नेमस्पेस जोड़ें](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

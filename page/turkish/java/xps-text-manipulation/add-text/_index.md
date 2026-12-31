@@ -14,10 +14,6 @@ url: /tr/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da XPS Metni Nasıl Eklenir – Aspose.Page Öğreticisi
 
 ## Giriş
@@ -117,24 +113,17 @@ Evet, ücretsiz denemeye [burada](https://releases.aspose.com/) ulaşabilirsiniz
 ### Aspose.Page için geçici lisans nasıl alınır?
 Geçici lisansı [burada](https://purchase.aspose.com/temporary-license/) edinebilirsiniz.
 
-**S: Metinle birlikte resim gömebilir miyim?**  
-C: Evet – `XpsImage` nesnelerini gliflerle birlikte kullanarak zengin düzenler oluşturabilirsiniz.
+### Metinle birlikte resim gömebilir miyim?
+Evet – `XpsImage` nesnelerini gliflerle birlikte kullanarak zengin düzenler oluşturabilirsiniz.
 
-**S: Aspose.Page Unicode karakterleri destekliyor mu?**  
-C: Tamamen Unicode destekler, istediğiniz dilde metin eklemenize olanak tanır.
+### Aspose.Page Unicode karakterleri destekliyor mu?
+Tamamen Unicode destekler, istediğiniz dilde metin eklemenize olanak tanır.
 
-**S: Test için hangi Aspose.Page sürümü kullanıldı?**  
-C: Kod, Aspose.Page 23.12 for Java ile test edilmiştir.
+### Test için hangi Aspose.Page sürümü kullanıldı?
+Kod, Aspose.Page 23.12 for Java ile test edilmiştir.
 
 ---
 
 **Son Güncelleme:** 2026-04-24  
 **Test Edilen Versiyon:** Aspose.Page 23.12 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

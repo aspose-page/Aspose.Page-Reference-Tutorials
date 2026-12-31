@@ -8,16 +8,6 @@ url: /zh-hant/java/xps-conversion/to-bmp/
 weight: 10
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 XPS 轉換為 BMP
 
 ## 介紹
@@ -136,13 +126,6 @@ A：前往 [Aspose.Page Forum](https://forum.aspose.com/c/page/39) 取得社群�
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Page for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-03-08  
+**測試環境：** Aspose.Page for Java 24.12  
+**作者：** Aspose  

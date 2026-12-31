@@ -9,10 +9,6 @@ url: /nl/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een raster toe te voegen met Visual Brush in Java
 
 ## Inleiding
@@ -136,13 +132,6 @@ Ja, je kunt de [gratis proefversie](https://releases.aspose.com/) gebruiken om d
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Page verkrijgen?
 Verkrijg een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor testdoeleinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

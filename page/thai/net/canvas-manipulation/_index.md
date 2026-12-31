@@ -42,10 +42,6 @@ url: /th/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตัดคลิป PS และแปลง XPS – การจัดการ Canvas
 
 ## บทนำ
@@ -141,15 +137,8 @@ A: สำหรับไฟล์ PS/XPS ขนาดใหญ่ ให้ป�
 **ทดสอบด้วย:** Aspose.Page for .NET 24.11  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีคลิป XPS ด้วย Aspose.Page for .NET](/page/net/canvas-manipulation/clippingxps/)
 - [บันทึกไฟล์ PostScript ด้วย Aspose.Page Transformations (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [วิธีแปลง XPS ด้วย Aspose.Page for .NET](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

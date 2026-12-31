@@ -10,10 +10,6 @@ url: /hi/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टाइल्ड बैकग्राउंड बनाएं – टेक्सचर हैंडलिंग
 
 ## परिचय
@@ -100,17 +96,10 @@ Aspose.Page एक भरोसेमंद और फीचर‑समृद�
 ### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Aspose.Page for .NET का उपयोग करके अपने PostScript (PS) दस्तावेज़ों को टेक्सचर टाइलिंग पैटर्न से समृद्ध बनाएं। रचनात्मक स्पर्श के लिए हमारा चरण‑दर‑चरण गाइड फॉलो करें।
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-24  
+**परीक्षण किया गया:** Aspose.Page for .NET (latest release)  
+**लेखक:** Aspose  
 
 ---

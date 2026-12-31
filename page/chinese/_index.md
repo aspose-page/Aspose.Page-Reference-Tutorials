@@ -48,10 +48,6 @@ url: /zh/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – 如何使用 .NET 与 Java 合并文档
 
 在本指南中，您将了解 **如何使用 Aspose.Page 合并文档**，适用于 .NET 和 Java 平台。无论您是需要将 PDF、PostScript、XPS 或 EPS 文件合并为单个报告，库都为您提供对页面顺序、资源去重和图形保真度的细粒度控制——且保持内存高效。
@@ -80,9 +76,8 @@ Aspose.Page 能在 200 毫秒以内合并常规的 10 页 PDF，并支持 **50
 
 **直接答案：** 在 .NET 中合并文档，实例化 `DocumentMerger`，通过 `AddDocument` 添加每个源 `Document`，可选地重新排序页面，然后调用 `Merge(outputPath)`。API 会流式处理页面，即使是 300 页的 PDF 也能在典型服务器上一秒钟内完成合并。  
 
-{{% alert color="primary" %}}
-探索我们为 .NET 提供的 Aspose.Page 教程的丰富可能性。无论您是新手还是有经验的用户，我们的综合指南都能帮助您释放此强大工具的全部潜力。从入门和画布操作等基础步骤到跨文档编辑和图像管理的高级技术，我们的教程涵盖全部内容。轻松进入文档创建、操作和增强的世界。提升技能，简化文档处理工作流，使用 Aspose.Page for .NET，使每一步都高效且有效。
-{{% /alert %}}
+> [!NOTE]
+> 探索我们为 .NET 提供的 Aspose.Page 教程的丰富可能性。无论您是新手还是有经验的用户，我们的综合指南都能帮助您释放此强大工具的全部潜力。从入门和画布操作等基础步骤到跨文档编辑和图像管理的高级技术，我们的教程涵盖全部内容。轻松进入文档创建、操作和增强的世界。提升技能，简化文档处理工作流，使用 Aspose.Page for .NET，使每一步都高效且有效。
 
 以下是一些有用资源的链接：
 
@@ -110,9 +105,8 @@ Aspose.Page 能在 200 毫秒以内合并常规的 10 页 PDF，并支持 **50
 
 **直接答案：** 在 Java 中合并文档，创建 `DocumentMerger`，使用 `addDocument()` 添加每个 `Document`，可选设置页面顺序，然后调用 `merge(outputFile)`。库会流式处理页面，合并 250 页的 PDF 在标准硬件上可在 1 秒内完成。  
 
-{{% alert color="primary" %}}
-通过 Aspose.Page 教程，释放 Java 文档操作的无限可能性。无论您是经验丰富的开发者还是刚入门，我们的综合指南都能帮助您掌握复杂技术，从基础页面操作到高级转换。深入 Aspose.Page for Java 的世界，轻松提升文档处理技能。轻松创建视觉惊艳的文档，涵盖从自定义页面元素到无缝格式转换的所有内容。通过我们友好的教程提升您的 Java 编程体验，使复杂任务变得简单。发现高效文档创建与操作的艺术——您的旅程从 Aspose.Page for Java 开始。
-{{% /alert %}}
+> [!NOTE]
+> 通过 Aspose.Page 教程，释放 Java 文档操作的无限可能性。无论您是经验丰富的开发者还是刚入门，我们的综合指南都能帮助您掌握复杂技术，从基础页面操作到高级转换。深入 Aspose.Page for Java 的世界，轻松提升文档处理技能。轻松创建视觉惊艳的文档，涵盖从自定义页面元素到无缝格式转换的所有内容。通过我们友好的教程提升您的 Java 编程体验，使复杂任务变得简单。发现高效文档创建与操作的艺术——您的旅程从 Aspose.Page for Java 开始。
 
 以下是一些有用资源的链接：
 
@@ -195,10 +189,3 @@ merger.AddDocument(doc1);
 merger.AddDocument(doc2);
 merger.Save("merged.pdf");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

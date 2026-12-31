@@ -58,10 +58,6 @@ url: /es/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Dibujar formas
 
 ## Introducción
@@ -161,11 +157,3 @@ A: Sí, ambas APIs PS y XPS incluyen pinceles de degradado y composición alfa p
 - [Cómo crear documento PostScript con Aspose.Page para .NET](/page/net/document-creation/create-postscript-document/)
 - [Agregar degradado diagonal a PostScript (PS) con Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Guardar archivo PostScript con transformaciones Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

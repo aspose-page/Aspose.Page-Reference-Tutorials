@@ -46,10 +46,6 @@ url: /th/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการปรับขนาดเวกเตอร์ EPS ด้วย Java และ Aspose.Page
 
 ## แนะนำ
@@ -179,11 +175,3 @@ A: Yes, check the documentation **[อ้างอิง API Aspose.Page Java](h
 - [ปรับขนาด EPS ด้วย Aspose.Page – การจัดการ EPS ด้วย Java](/page/java/manipulation-eps/)
 - [วิธีการครอบไฟล์ EPS ใน Java – คู่มือ Aspose.Page](/page/java/manipulation-eps/crop/)
 - [วิธีการย่อ/ขยายสี่เหลี่ยมด้วย Aspose.Page for Java](/page/java/page-manipulation/transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

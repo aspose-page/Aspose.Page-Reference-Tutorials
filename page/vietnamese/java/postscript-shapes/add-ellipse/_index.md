@@ -78,10 +78,6 @@ url: /vi/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách điền ellipse và đặt màu sơn trong Java PostScript
 
 ## Giới thiệu
@@ -212,20 +208,12 @@ Aspose.Page for Java giúp bạn dễ dàng **đặt màu sơn**, **điền elli
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-31  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Cách vẽ hình chữ nhật trong Java PostScript với Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Cách thêm văn bản Unicode trong Java PostScript với Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Tạo gradient bán kính trong PostScript với Aspose.Page cho Java](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

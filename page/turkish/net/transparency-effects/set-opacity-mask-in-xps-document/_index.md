@@ -9,10 +9,6 @@ url: /tr/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS Belgesinde Aspose.Page for .NET ile Birden Çok Opaklık Maskesi Ayarlama
 
 ## Giriş
@@ -122,12 +118,10 @@ A4: Evet, karmaşık şeffaflık efektleri oluşturmak için birden çok opaklı
 ### S5: Aspose.Page diğer belge formatlarıyla uyumlu mu?
 A5: Aspose.Page öncelikle XPS belgelerine odaklanır, ancak Aspose farklı formatları işlemek için çeşitli ürünler sunar.
 
-**Ek Sorular**
-
-**S: Aynı şekle iki farklı maskeyi nasıl birleştiririm?**  
+### Q6: Aynı şekle iki farklı maskeyi nasıl birleştiririm?
 C: İki `XpsImageBrush` (veya degrade fırça) nesnesi oluşturun, birini `OpacityMask`'e atayın, ardından şekli bir `XpsCanvas` içine sarın ve ikinci maskeyi doğrudan canvas'a uygulayın.
 
-**S: API animasyonlu opaklık değişikliklerini destekliyor mu?**  
+### Q7: API animasyonlu opaklık değişikliklerini destekliyor mu?
 C: XPS kendisi animasyonu desteklemez, ancak farklı maske opaklıklarıyla bir dizi XPS sayfası oluşturarak animasyonu taklit edebilirsiniz.
 
 ---
@@ -135,10 +129,3 @@ C: XPS kendisi animasyonu desteklemez, ancak farklı maske opaklıklarıyla bir 
 **Son Güncelleme:** 2026-03-26  
 **Test Edilen Sürüm:** Aspose.Page for .NET 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

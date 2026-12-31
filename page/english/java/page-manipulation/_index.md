@@ -56,10 +56,6 @@ url: /java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to do a java page clipping tutorial using Aspose.Page
 
 ## Introduction
@@ -161,11 +157,3 @@ A: Aspose.Page for Java supports Java 8 and newer runtimes, including Java 1
 - [How to Scale Rectangle with Aspose.Page for Java](/page/java/page-manipulation/transformations/)
 - [How to Convert PostScript to PDF Using Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java Tutorial – set custom page size while Adding Pages in PostScript](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

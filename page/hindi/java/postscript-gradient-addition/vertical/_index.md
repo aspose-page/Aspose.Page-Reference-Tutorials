@@ -90,10 +90,6 @@ url: /hi/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पोस्टस्क्रिप्ट ग्रेडिएंट जावा बनाएं – वर्टिकल ग्रेडिएंट
 
 ## परिचय
@@ -236,8 +232,6 @@ A: आप Aspose.Page for Java खरीद सकते हैं [Aspose.Page 
 **Q: क्या Aspose.Page के लिए कोई फ़ोरम है?**  
 A: हाँ, आप समुदाय फ़ोरम में शामिल हो सकते हैं [Aspose.Page community forum](https://forum.aspose.com/c/page/39)।
 
-## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
-
 **Q: क्या मैं अन्य ग्रेडिएंट दिशाएँ (हॉरिज़ॉन्टल, डायगोनल) बना सकता हूँ?**  
 A: बिल्कुल। `LinearGradientPaint` में प्रारंभ और समाप्ति बिंदुओं को समायोजित करें और `AffineTransform` में रोटेशन एंगल बदलें।
 
@@ -258,11 +252,3 @@ A: रन‑टाइम पर आयत के आयामों की ग�
 - [Create Radial Gradient in PostScript with Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [How to Convert PostScript to PDF Using Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Transparency Tutorial – Add Transparency in Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

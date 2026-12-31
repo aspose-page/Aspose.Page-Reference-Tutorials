@@ -63,10 +63,6 @@ url: /hi/java/xps-transparency/
 weight: 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पारदर्शिता - XPS
 
 ## परिचय
@@ -172,9 +168,3 @@ Aspose.Page के साथ जावा XPS में अपारदर्श
 - [Aspose.Page का उपयोग करके जावा XPS में अपारदर्शिता मास्क सेट करें](/page/java/xps-transparency/set-opacity-mask/)
 - [जावा XPS दस्तावेज़ों में इमेज जोड़ना – Aspose.Page के साथ एक सरल गाइड](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page जावा - XPS में पेज जोड़ें ट्यूटोरियल](/page/java/xps-page-manipulation/add-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -8,11 +8,6 @@ url: /zh/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PostScript (PS) 中使用 Aspose.Page 添加线性渐变矩形
 
 ## 介绍
@@ -171,10 +166,3 @@ using (Stream outPsStream = new FileStream(dataDir + "HorizontalGradient_outPS.p
 **最后更新：** 2026-02-25  
 **测试环境：** Aspose.Page 24.10 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

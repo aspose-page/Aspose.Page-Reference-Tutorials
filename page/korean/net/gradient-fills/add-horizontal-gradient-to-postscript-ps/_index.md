@@ -9,10 +9,6 @@ url: /ko/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript (PS)에 Linear Gradient Rectangle 추가하기 (Aspose.Page 사용)
 
 ## 소개
@@ -163,13 +159,6 @@ using (Stream outPsStream = new FileStream(dataDir + "HorizontalGradient_outPS.p
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-02-25  
+**테스트 환경:** Aspose.Page 24.10 for .NET  
+**작성자:** Aspose  

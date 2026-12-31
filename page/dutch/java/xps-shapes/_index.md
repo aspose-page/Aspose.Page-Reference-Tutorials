@@ -16,10 +16,6 @@ url: /nl/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen - XPS
 
 ## Inleiding
@@ -98,10 +94,3 @@ Leer hoe je rechthoeken kunt toevoegen in Java XPS met Aspose.Page. Volg onze st
 **Laatst bijgewerkt:** 2026-04-24  
 **Getest met:** Aspose.Page for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

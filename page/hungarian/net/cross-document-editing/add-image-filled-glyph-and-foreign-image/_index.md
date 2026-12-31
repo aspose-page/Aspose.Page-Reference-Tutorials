@@ -37,10 +37,6 @@ url: /hu/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS dokumentum létrehozása .NET – Képpel kitöltött glif és külső kép hozzáadása az Aspose.Page segítségével
 
 ## Bevezetés
@@ -189,15 +185,8 @@ A5: Az Aspose.Page több mint 25 képformátumot támogat, 500 MB-ig terjedő 
 **Tesztelve ezzel:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [XPS dokumentum létrehozása – Aspose.Page for .NET](/page/net/document-creation/)
 - [Kép hozzáadása XPS dokumentumhoz az Aspose.Page for .NET segítségével](/page/net/image-management/add-image-to-xps-document/)
 - [Glif klón hozzáadása és szín módosítása az Aspose.Page for .NET segítségével](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

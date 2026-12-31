@@ -9,10 +9,6 @@ url: /id/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Lisensi dari File dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -131,10 +127,3 @@ Anda kini telah menguasai **cara memuat lisensi** untuk Aspose.Page dalam C#. De
 **Penulis:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

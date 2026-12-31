@@ -10,10 +10,6 @@ url: /hu/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk téglalapot Java-ban PostScript-ben az Aspose.Page segítségével
 
 ## Introduction
@@ -152,10 +148,3 @@ Fedezd fel a lépésről‑lépésre útmutatót élénk téglalapok hozzáadás
 **Legutóbb frissítve:** 2026-02-20  
 **Tesztelve:** Aspose.Page 24.11 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /zh/net/eps-metadata-management/modify-eps-metadata-add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page 创建带 XMP 的 EPS – 添加命名值
 
 ## 简介
@@ -161,11 +157,3 @@ A: 临时许可证允许您在短期内评估产品。您可以在 **[temporary 
 - [使用 Aspose.Page for .NET 为 EPS 文档添加元数据](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [使用 Aspose.Page for .NET 更改命名值](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
 - [使用 Aspose.Page for .NET 从 EPS 文档提取元数据](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

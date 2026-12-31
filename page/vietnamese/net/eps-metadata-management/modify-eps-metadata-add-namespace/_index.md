@@ -49,10 +49,6 @@ url: /vi/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khởi tạo tài liệu Aspose.Page và thêm không gian tên trong .NET
 
 ## Giới thiệu
@@ -230,15 +226,8 @@ A: Nhận giấy phép tạm thời trên trang [temporary Aspose.Page license](
 **Được kiểm tra với:** Aspose.Page 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Thêm Siêu dữ liệu vào Tài liệu EPS với Aspose.Page cho .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Thêm Thuộc tính Đơn giản với Aspose.Page cho .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Trích xuất Siêu dữ liệu từ Tài liệu EPS với Aspose.Page cho .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

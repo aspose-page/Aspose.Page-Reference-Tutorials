@@ -14,10 +14,6 @@ url: /el/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Κείμενο XPS σε Java – Εγχειρίδιο Aspose.Page
 
 ## Εισαγωγή
@@ -117,24 +113,17 @@ doc.save(dataDir + "AddText_out.xps");
 ### Πώς μπορώ να αποκτήσω προσωρινή άδεια για το Aspose.Page;
 Αποκτήστε μια προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 
-**Ε: Μπορώ να ενσωματώσω εικόνες μαζί με το κείμενο;**  
+### Μπορώ να ενσωματώσω εικόνες μαζί με το κείμενο;
 **Α:** Ναι – χρησιμοποιήστε αντικείμενα `XpsImage` μαζί με γλύφους για να δημιουργήσετε πλούσιες διατάξεις.
 
-**Ε: Υποστηρίζει το Aspose.Page χαρακτήρες Unicode;**  
+### Υποστηρίζει το Aspose.Page χαρακτήρες Unicode;
 **Α:** Υποστηρίζει πλήρως Unicode, επιτρέποντας την προσθήκη κειμένου σε οποιαδήποτε γλώσσα.
 
-**Ε: Ποια έκδοση του Aspose.Page χρησιμοποιήθηκε για τις δοκιμές;**  
+### Ποια έκδοση του Aspose.Page χρησιμοποιήθηκε για τις δοκιμές;
 **Α:** Ο κώδικας δοκιμάστηκε με Aspose.Page 23.12 για Java.
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page 23.12 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-04-24  
+**Δοκιμή με:** Aspose.Page 23.12 for Java  
+**Συγγραφέας:** Aspose  

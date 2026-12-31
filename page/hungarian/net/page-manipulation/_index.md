@@ -10,13 +10,6 @@ url: /hu/net/page-manipulation/
 weight: 29
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add page postscript .net – Oldalkezelés
 
 ## Bevezetés
@@ -59,13 +52,6 @@ Bővítsd .NET alkalmazásaidat azzal, hogy megtanulod, hogyan lehet oldalak hoz
 
 ### [Oldal eltávolítása XPS dokumentumból az Aspose.Page for .NET segítségével](./remove-page-from-xps-document/)
 Fedezz fel egy átfogó tutorialt az XPS dokumentumokból történő oldalak eltávolításáról az Aspose.Page for .NET használatával. Ismerd meg a lépésről‑lépésre folyamatot, az előfeltételeket és a GYIK‑ot a zökkenőmentes dokumentumkezeléshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Gyakran Ismételt Kérdések
 

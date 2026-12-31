@@ -9,10 +9,6 @@ url: /ar/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند XPS باستخدام .NET وإضافة نص باستخدام Aspose.Page
 
 ## الإجابات السريعة
@@ -122,22 +118,13 @@ doc.Save(dataDir + "AddText_out.xps");
 
 **ج5:** بالطبع! يمكنك الحصول على نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
 
-**أسئلة وإجابات إضافية**
-
-**س: هل يمكنني إضافة عدة كتل نصية في نفس الصفحة؟**  
+### Q6: هل يمكنني إضافة عدة كتل نصية في نفس الصفحة؟
 **ج:** نعم، ما عليك سوى استدعاء `doc.AddGlyphs` عدة مرات مع إحداثيات مختلفة.
 
-**س: هل يسمح Aspose.Page بتدوير النص؟**  
+### Q7: هل يسمح Aspose.Page بتدوير النص؟
 **ج:** يمكنك تطبيق مصفوفة تحويل على كائن `XpsGlyphs` لتدوير أو إمالة النص.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **آخر تحديث:** 2026-03-21  
 **تم الاختبار مع:** Aspose.Page 24.11 لـ .NET  

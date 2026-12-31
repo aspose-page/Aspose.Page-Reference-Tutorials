@@ -44,10 +44,6 @@ url: /el/java/postscript-transparency/show-pseudo-transparency/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript ψευδο-διαφάνεια με Aspose.Page
 
 ## Εισαγωγή
@@ -189,11 +185,3 @@ A: Επισκεφθείτε το **[Aspose.Page Forum](https://forum.aspose.com/
 - [Δημιουργία κυκλικής διαβάθμισης σε PostScript με Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Δημιουργία μοτίβου υφής σε PostScript με Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Πώς να μετατρέψετε το PostScript σε PDF χρησιμοποιώντας το Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

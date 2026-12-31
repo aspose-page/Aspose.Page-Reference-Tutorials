@@ -75,10 +75,6 @@ url: /ja/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScriptで楕円を塗りつぶし、ペイントカラーを設定する方法
 
 ## はじめに
@@ -209,20 +205,12 @@ Aspose.Page for Java を使用すれば、**ペイントカラーの設定**、*
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-10-31  
+**テスト環境:** Aspose.Page for Java 24.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Java PostScriptで矩形を描く方法 (Aspose.Page)](/page/java/postscript-shapes/add-rectangle/)
 - [Java PostScriptでUnicodeテキストを追加する方法 (Aspose.Page)](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Java用Aspose.PageでPostScriptの放射状グラデーションを作成する方法](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

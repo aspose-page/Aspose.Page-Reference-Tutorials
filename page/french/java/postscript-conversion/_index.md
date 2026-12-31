@@ -50,10 +50,6 @@ url: /fr/java/postscript-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion - PostScript
 
 ## Introduction
@@ -68,13 +64,13 @@ Dans ce guide, vous découvrirez **asp page conversion java**, la bibliothèque 
 - **Puis‑je traiter de nombreux fichiers simultanément ?** Oui—parcourez un dossier et appliquez les mêmes appels de conversion à chaque document.
 
 ### Tutoriels utiles
-### [Convertir PostScript en image en Java]({{< relref "to-image/_index.md" >}})
+### [Convertir PostScript en image en Java](to-image/)
 Apprenez à rendre une page PostScript sous forme d'image PNG ou JPEG à l'aide des classes `Document` et `ImageSaveOptions` d'Aspose.Page.
 
-### [Convertir PostScript en PDF en Java]({{< relref "to-pdf/_index.md" >}})
+### [Convertir PostScript en PDF en Java](to-pdf/)
 Instructions étape par étape pour exporter un document PostScript complet vers un PDF tout en conservant les graphiques vectoriels et les polices.
 
-### [Enregistrer une image au format EPS en Java]({{< relref "save-image-as-eps/_index.md" >}})
+### [Enregistrer une image au format EPS en Java](save-image-as-eps/)
 Guide de conversion des images ou pages rendues en fichiers EPS évolutifs pour l’impression haute résolution.
 
 ## Qu'est‑ce que asp page conversion java ?
@@ -133,27 +129,22 @@ R : Passez une instance de `LoadOptions` contenant le mot de passe au construc
 R : Activez la compression dans `PdfSaveOptions` et sous‑échantillonnez les images si une haute résolution n’est pas nécessaire.
 
 ## Conversion - tutoriels postScript
-### [Convertir PostScript en image en Java]({{< relref "to-image/_index.md" >}})
+### [Convertir PostScript en image en Java](to-image/)
 Découvrez un tutoriel complet sur la conversion de PostScript en images en Java avec Aspose.Page. Guide étape par étape, FAQ et prérequis essentiels inclus.
 
-### [Convertir PostScript en PDF en Java]({{< relref "to-pdf/_index.md" >}})
+### [Convertir PostScript en PDF en Java](to-pdf/)
 Convertissez facilement le PostScript en PDF en Java grâce à Aspose.Page. Suivez notre guide pas à pas pour une intégration fluide. Téléchargez Aspose.Page dès maintenant !
 
-### [Enregistrer une image au format EPS en Java]({{< relref "save-image-as-eps/_index.md" >}})
+### [Enregistrer une image au format EPS en Java](save-image-as-eps/)
 Explorez la puissance d'Aspose.Page pour Java afin d’enregistrer des images au format EPS sans effort. Boostez vos capacités graphiques et d’impression avec cette bibliothèque Java polyvalente.
 
 En conclusion, les tutoriels Aspose.Page pour Java sur la conversion PostScript permettent aux développeurs d’élever leurs compétences en traitement de documents à de nouveaux sommets. Plongez dans ces guides et découvrez l’intégration transparente, les FAQ et les prérequis essentiels qui font d’Aspose.Page un véritable changeur de jeu dans le monde de la programmation Java. Améliorez vos capacités dès aujourd’hui !
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-
-
-
-
+**Dernière mise à jour :** 2026-10-20  
+**Testé avec :** Aspose.Page for Java 24.11  
+**Auteur :** Aspose  
 
 ```java
 import com.aspose.page.Document;
@@ -184,11 +175,3 @@ public class ConvertPsToImage {
 - [Comment convertir PostScript en PDF avec l'API Aspose.Page Java](/page/java/postscript-conversion/to-pdf/)
 - [Convertir PS en PNG avec l'API Aspose.Page Java](/page/java/postscript-conversion/to-image/)
 - [Comment définir la taille de page A4 et créer du PostScript en Java avec Aspose.Page](/page/java/document-creation/postscript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

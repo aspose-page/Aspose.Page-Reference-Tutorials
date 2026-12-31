@@ -9,10 +9,6 @@ url: /ar/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند فرشاة بصرية
 
 ## المقدمة
@@ -86,10 +82,3 @@ Aspose.Page لـ .NET ليست مجرد أداة؛ إنها مفتاح لفتح 
 **آخر تحديث:** 2026-03-29  
 **تم الاختبار مع:** Aspose.Page 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

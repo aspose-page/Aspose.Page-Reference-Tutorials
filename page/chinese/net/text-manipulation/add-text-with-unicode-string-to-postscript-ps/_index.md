@@ -8,10 +8,6 @@ url: /zh/net/text-manipulation/add-text-with-unicode-string-to-postscript-ps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page 向 PostScript (PS) 添加 Unicode 字符串文本
 
 ## 介绍
@@ -137,10 +133,3 @@ A: 可以，您可以在 Aspose.Page 中自定义文本的字体、大小、颜�
 **最后更新：** 2026-03-21  
 **测试版本：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

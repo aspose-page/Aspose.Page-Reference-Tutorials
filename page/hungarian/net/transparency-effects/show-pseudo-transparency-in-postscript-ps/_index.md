@@ -9,10 +9,6 @@ url: /hu/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lineáris színátmenet ecset C#-ban a pszeudo-átlátszósághoz PostScript (PS) esetén
 
 ## Bevezetés
@@ -166,10 +162,3 @@ A: Látogassa meg a [ezt a linket](https://purchase.aspose.com/temporary-license
 **Legutóbb frissítve:** 2026-03-29  
 **Tesztelve:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

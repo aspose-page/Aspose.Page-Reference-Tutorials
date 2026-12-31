@@ -9,10 +9,6 @@ url: /ko/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET에서 파일로 라이선스 로드하는 방법
 
 ## 소개
@@ -131,10 +127,3 @@ A5: 커뮤니티 지원을 위해 **[Aspose.Page 포럼](https://forum.aspose.co
 **작성자:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /de/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS-Dokument erstellen – Cross-Document-Bearbeitung
 
 ## Einführung
@@ -114,19 +110,12 @@ A: Ja – durchlaufen Sie einen Ordner, laden Sie jedes `Document`, wenden Sie d
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-04  
+**Getestet mit:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Glyph‑Klon hinzufügen und Farbe ändern mit Aspose.Page für .NET](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [Bildgefülltes Glyph & Fremdbild mit Aspose.Page .NET hinzufügen](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [XPS‑Dokument mit Aspose.Page für .NET ändern](/page/net/document-creation/modify-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

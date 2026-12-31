@@ -47,10 +47,6 @@ url: /hu/net/document-conversion/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript PDF-re konvertálása Aspose.Page – Útmutató
 
 ## Bevezetés
@@ -126,19 +122,12 @@ A: Az Aspose.Page megjeleníti a támogatott elemeket, és kihagyja az ismeretle
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-07-24  
+**Tesztelve:** Aspose.Page 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Hogyan hozzon létre PostScript dokumentumot Aspose.Page for .NET használatával](/page/net/document-creation/create-postscript-document/)
 - [PDF PostScript létrehozása – PostScript dokumentumok egyesítése PDF‑be Aspose.Page for .NET használatával](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [XPS PDF-re konvertálása Aspose.Page for .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

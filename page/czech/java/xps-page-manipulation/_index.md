@@ -51,10 +51,6 @@ url: /cs/java/xps-page-manipulation/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s stránkami - XPS
 
 ## Úvod
@@ -154,11 +150,3 @@ Aspose.Page pro Java se integruje pomocí jediného Maven artefaktu (`com.aspose
 - [Jak přidat obrázek do Java XPS dokumentů – Jednoduchý průvodce s Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Jak sloučit XPS soubory v Javě s Aspose.Page](/page/java/file-merging/xps-to-xps/)
 - [Převést XPS na PDF v Javě pomocí Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

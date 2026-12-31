@@ -77,10 +77,6 @@ url: /hu/net/document-merging/merge-postscript-documents-into-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása PostScriptből – dokumentumok egyesítése az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -226,11 +222,3 @@ A: Szerezzen ideiglenes licencet [temporary license purchase](https://purchase.a
 - [Hogyan konvertáljunk PostScriptet PDF-be az Aspose.Page for .NET használatával](/page/net/)
 - [Hogyan adjunk hozzá oldalt egy PostScript dokumentumhoz az Aspose.Page for .NET használatával](/page/net/page-manipulation/)
 - [XPS konvertálása PDF-be az Aspose.Page for .NET segítségével](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

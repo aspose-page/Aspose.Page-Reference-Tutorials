@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/eps-metadata-management/modify-eps-metadata-change-array-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Változtassa meg a tömbelemeket az Aspose.Page segítségével .NET-hez
 
 ## Bevezetés
@@ -105,9 +101,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan módosíthatja a tömbelemeket az EPS
 ### 5. kérdés: Hol kaphatok támogatást vagy csatlakozhatok a közösséghez?
 
  A5: Látogassa meg a[Aspose.Page fórum](https://forum.aspose.com/c/page/39) közösségi támogatásra és beszélgetésekre.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

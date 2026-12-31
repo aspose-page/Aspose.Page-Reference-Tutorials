@@ -40,10 +40,6 @@ url: /tr/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nasıl Degrade Eklenir: Java XPS'de Diyagonal Degrade
 
 ## Giriş
@@ -157,19 +153,12 @@ C: Kesinlikle. `createPathGeometry` ile herhangi bir geometri tanımlayın ve ar
 **S: Degrade dosya boyutunu önemli ölçüde etkiler mi?**  
 C: Yalnızca çok az; degrade tanımları XPS paketindeki hafif XML girdileri olarak yer alır.
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-25  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 
 - [Aspose Page XPS Gradient Addition](/page/java/xps-gradient-addition/)
 - [Java XPS Text Addition - Aspose.Page Tutorial](/page/java/xps-text-manipulation/add-text/)
 - [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

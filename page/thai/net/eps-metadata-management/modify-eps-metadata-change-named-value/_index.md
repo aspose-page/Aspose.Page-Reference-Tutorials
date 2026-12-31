@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/eps-metadata-management/modify-eps-metadata-change-named-value/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนค่าชื่อด้วย Aspose.Page สำหรับ .NET
 
 ## การแนะนำ
@@ -106,9 +102,3 @@ A1: ใช่ Aspose.Page รองรับรูปแบบเอกสาร
 ### คำถามที่ 5: Aspose.Page สำหรับผู้ใช้ .NET มีตัวเลือกการสนับสนุนใดบ้าง
 
  A5: เยี่ยมชมฟอรั่มชุมชน[ที่นี่](https://forum.aspose.com/c/page/39) สำหรับการสนับสนุนและการอภิปราย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

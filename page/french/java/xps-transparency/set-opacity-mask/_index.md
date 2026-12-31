@@ -13,10 +13,6 @@ url: /fr/java/xps-transparency/set-opacity-mask/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir un masque d'opacité dans Java XPS avec Aspose.Page Java
 
 ## Introduction
@@ -135,10 +131,3 @@ A : Référez‑vous à la **[page d'achat](https://purchase.aspose.com/buy)**
 **Dernière mise à jour :** 2026-04-30  
 **Testé avec :** Aspose.Page Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

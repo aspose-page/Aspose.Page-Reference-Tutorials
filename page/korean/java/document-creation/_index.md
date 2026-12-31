@@ -72,10 +72,6 @@ url: /ko/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 문서 생성
 
 ## 소개
@@ -125,8 +121,8 @@ Aspose.Page for Java는 순수 Java 라이브러리로, 벡터 기반 문서 형
 
 이제 이 시리즈에서 제공되는 튜토리얼을 자세히 살펴보겠습니다:
 
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: 튜토리얼의 핵심으로, PostScript 문서를 만드는 실습 방식을 제공합니다. 단계별 지침을 따라 Aspose.Page for Java의 미묘한 차이를 이해하고 그 유연성을 확인하세요.  
-- **[Create Document in Java with PostScript]({{< relref "postscript/_index.md" >}})**: 폰트 포함, 벡터 그래픽, 다중 페이지 보고서 생성 등 고급 주제를 다루는 추가 예제입니다.
+- **[Create Document in Java with PostScript](postscript/)**: 튜토리얼의 핵심으로, PostScript 문서를 만드는 실습 방식을 제공합니다. 단계별 지침을 따라 Aspose.Page for Java의 미묘한 차이를 이해하고 그 유연성을 확인하세요.
+- **[Create Document in Java with PostScript](postscript/)**: 폰트 포함, 벡터 그래픽, 다중 페이지 보고서 생성 등 고급 주제를 다루는 추가 예제입니다.
 
 ## 일반적인 사용 사례
 
@@ -187,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

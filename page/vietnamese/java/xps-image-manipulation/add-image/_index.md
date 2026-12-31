@@ -10,12 +10,6 @@ url: /vi/java/xps-image-manipulation/add-image/
 weight: 10
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # asp asp – Thêm Hình Ảnh vào Tài Liệu XPS Java với Aspose.Page
 
 Việc thêm hình ảnh vào các tệp XPS là nhu cầu thường gặp của các nhà phát triển Java muốn làm phong phú các báo cáo, hoá đơn, hoặc bất kỳ tài liệu hình ảnh nào. Trong hướng dẫn này, bạn sẽ học **cách thêm hình ảnh** vào tài liệu XPS bằng thư viện mạnh mẽ Aspose.Page for Java, và bạn sẽ thấy tại sao cách tiếp cận **asp asp** làm cho quá trình này đáng tin cậy và nhanh chóng. Chúng tôi sẽ đi qua từng bước, giải thích lý do mỗi dòng mã quan trọng, và cung cấp cho bạn các mẹo thực tế để tránh những lỗi thường gặp.
@@ -118,10 +112,3 @@ Visit the [diễn đàn Aspose.Page](https://forum.aspose.com/c/page/39) to seek
 **Cập nhật lần cuối:** 2026-03-16  
 **Đã kiểm tra với:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

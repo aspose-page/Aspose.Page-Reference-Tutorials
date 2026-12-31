@@ -13,10 +13,6 @@ url: /ko/java/xps-transparency/set-opacity-mask/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPS에서 Aspose.Page Java를 사용하여 불투명도 마스크 설정
 
 ## 소개
@@ -135,10 +131,3 @@ A: 환불 정책에 대한 정보는 **[구매 페이지](https://purchase.aspos
 **마지막 업데이트:** 2026-04-30  
 **테스트 환경:** Aspose.Page Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

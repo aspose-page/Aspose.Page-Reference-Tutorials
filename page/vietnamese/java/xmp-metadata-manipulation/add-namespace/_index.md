@@ -9,17 +9,6 @@ url: /vi/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Không Gian Tên XMP vào Tệp EPS Sử Dụng Aspose.Page – Hướng Dẫn Java
 
 Nếu bạn cần chỉnh sửa hoặc làm phong phú siêu dữ liệu của các tệp EPS, **hướng dẫn cách thêm xmp** này sẽ chỉ cho bạn cách thêm một không gian tên XMP bằng Java và Aspose.Page. Khi kết thúc hướng dẫn, bạn sẽ có một mẫu có thể tái sử dụng để chèn siêu dữ liệu tùy chỉnh vào bất kỳ tài liệu EPS nào.
@@ -160,10 +149,3 @@ Có, bạn có thể tham gia cộng đồng tại [diễn đàn Aspose.Page](ht
 **Cập nhật lần cuối:** 2026-03-08  
 **Được kiểm tra với:** Aspose.Page cho Java 24.10 (mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

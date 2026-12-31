@@ -8,10 +8,6 @@ url: /zh/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建平铺背景 – 纹理处理
 
 ## 介绍
@@ -98,15 +94,8 @@ A: 使用带有 alpha 通道的 PNG 图像；在渲染图案时会保留透明�
 ### [Apply Texture Tiling Pattern to PostScript (PS) with Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 使用 Aspose.Page for .NET，通过纹理平铺模式提升您的 PostScript (PS) 文档。遵循我们的 step‑by‑step 指南，为文档增添创意。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**最后更新：** 2026-03-24  
+**测试环境：** Aspose.Page for .NET (latest release)  
+**作者：** Aspose

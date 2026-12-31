@@ -9,10 +9,6 @@ url: /ko/java/xmp-metadata-manipulation/add-metadata/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 XMP에 메타데이터 추가
 
 ## 소개
@@ -163,10 +159,3 @@ A: 물론입니다 – `xmp.put(key, value)`를 사용해 저장 전에 기존 �
 **마지막 업데이트:** 2026-03-08  
 **테스트 환경:** Aspose.Page for Java 24.12 (최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

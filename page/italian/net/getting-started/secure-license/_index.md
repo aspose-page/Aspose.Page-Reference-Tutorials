@@ -10,10 +10,6 @@ url: /it/net/getting-started/secure-license/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenza Aspose.Page sicura per .NET
 
 ## Introduzione
@@ -123,13 +119,6 @@ R: Sì, una licenza temporanea è valida per un periodo limitato ed è spesso us
 
 **D: Posso trasferire la mia licenza su un altro computer?**  
 R: Sì, puoi trasferire la tua licenza su un altro computer secondo necessità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

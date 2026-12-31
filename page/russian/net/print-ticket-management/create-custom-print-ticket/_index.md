@@ -10,10 +10,6 @@ url: /ru/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить билет: Создание пользовательского печатного билета с Aspose.Page для .NET
 
 ## Введение
@@ -127,13 +123,6 @@ xDocs.Save(dir + "output1.xps");
 ## Заключение
 
 Мы рассмотрели, как добавить поддержку **как добавить билет** в XPS‑документ с помощью Aspose.Page for .NET. Следуя этим шагам, вы можете внедрять подробные инструкции печати непосредственно в файлы, получая полный контроль над процессом печати из ваших .NET‑приложений. Не стесняйтесь экспериментировать с дополнительными настройками билета, чтобы соответствовать вашей конкретной печатной среде.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

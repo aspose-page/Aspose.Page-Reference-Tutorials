@@ -9,10 +9,6 @@ url: /tr/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilet Ekleme: Aspose.Page for .NET ile Özel Yazdırma Bileti Oluşturma
 
 ## Giriş
@@ -126,13 +122,6 @@ C: Başlangıç için örnek projeler ve kod parçacıkları için [belgelere](h
 ## Sonuç
 
 Aspose.Page for .NET kullanarak bir XPS belgesine **bilet ekleme** desteği eklemeyi ele aldık. Bu adımları izleyerek dosyalarınıza zengin yazdırma talimatları gömebilir ve .NET uygulamalarınız içinde yazdırma iş akışını tam kontrol edebilirsiniz. Belirli yazdırma ortamınıza uygun ek bilet ayarlarıyla denemeler yapmaktan çekinmeyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

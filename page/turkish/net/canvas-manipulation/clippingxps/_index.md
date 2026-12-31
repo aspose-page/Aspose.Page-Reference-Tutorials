@@ -32,10 +32,6 @@ url: /tr/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile XPS Kesme
 
 ## Giriş
@@ -261,16 +257,14 @@ A4: Geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license
 ### S5: Aspose.Page for .NET için ücretsiz deneme mevcut mu?
 A5: Evet, ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) inceleyebilirsiniz.
 
-## Ek Sıkça Sorulan Sorular
+### S6: Tek bir tuvalde birden fazla kırpma geometrisini birleştirebilir miyim?
+A6: Evet, `Clip` özelliğine birden fazla alt‑yolu içeren karmaşık bir `PathGeometry` atayarak katmanlı maskeleme yapabilirsiniz.
 
-**S: Tek bir tuvalde birden fazla kırpma geometrisini birleştirebilir miyim?**  
-C: Evet, `Clip` özelliğine birden fazla alt‑yolu içeren karmaşık bir `PathGeometry` atayarak katmanlı maskeleme yapabilirsiniz.
+### S7: Kırpma PDF dönüşümünü etkiler mi?
+A7: XPS'yi daha sonra Aspose.PDF ile PDF'ye dönüştürdüğünüzde, kırpma geometrisi korunur, böylece görsel sonuç aynı kalır.
 
-**S: Kırpma PDF dönüşümünü etkiler mi?**  
-C: XPS'yi daha sonra Aspose.PDF ile PDF'ye dönüştürdüğünüzde, kırpma geometrisi korunur, böylece görsel sonuç aynı kalır.
-
-**S: XPS'de kırpmayı animasyonlu yapmak mümkün mü?**  
-C: XPS kendisi animasyonu desteklemez; ancak farklı kırpma şekilleriyle bir dizi XPS sayfası oluşturarak hareketi taklit edebilirsiniz.
+### S8: XPS'de kırpmayı animasyonlu yapmak mümkün mü?
+A8: XPS kendisi animasyonu desteklemez; ancak farklı kırpma şekilleriyle bir dizi XPS sayfası oluşturarak hareketi taklit edebilirsiniz.
 
 ---
 
@@ -287,10 +281,3 @@ doc.Save(dataDir + "output2.xps");
 - [Aspose.Page for .NET ile XPS Nasıl Dönüştürülür](/page/net/canvas-manipulation/transformationsxps/)
 - [Aspose.Page for .NET ile XPS Belgesine Dikdörtgen Ekleme](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Aspose.Page for .NET ile XPS'yi PDF'ye Dönüştürme](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

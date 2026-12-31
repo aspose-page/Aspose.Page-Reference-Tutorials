@@ -40,10 +40,6 @@ url: /th/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มการไล่สี: การไล่สีแนวทแยงใน Java XPS
 
 ## บทนำ
@@ -168,11 +164,3 @@ doc.save(dataDir + "LinearGradient.xps");
 - [Aspose Page XPS Gradient Addition](/page/java/xps-gradient-addition/)
 - [Java XPS Text Addition - Aspose.Page Tutorial](/page/java/xps-text-manipulation/add-text/)
 - [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

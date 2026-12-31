@@ -10,10 +10,6 @@ url: /fr/net/canvas-manipulation/transformationsps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un fichier PostScript avec les transformations Aspose.Page (.NET)
 
 ## Introduction
@@ -183,10 +179,3 @@ R : Visitez le [forum Aspose.Page](https://forum.aspose.com/c/page/39) pour l�
 **Dernière mise à jour :** 2026-01-12  
 **Testé avec :** Aspose.Page 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /cs/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit barvu obdélníku a přidat obdélník v Java XPS
 
 ## Úvod
@@ -119,10 +115,3 @@ A: Ano, můžete si vyzkoušet [free trial](https://releases.aspose.com/) pro oh
 **Autor:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

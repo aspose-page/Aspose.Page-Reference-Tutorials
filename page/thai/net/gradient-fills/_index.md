@@ -9,10 +9,6 @@ url: /th/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gradient Fills
 
 ## Introduction
@@ -77,13 +73,6 @@ Learn how to add visually appealing vertical gradients to PostScript (PS) docume
 ### [Add Vertical Gradient to XPS with Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Learn how to enhance XPS documents with vertical gradients using Aspose.Page for .NET. Follow our step-by-step guide for seamless integration.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Frequently Asked Questions
 
 **Q: Can I use these gradient techniques in a commercial application?**  
@@ -103,8 +92,8 @@ A: The official Aspose.Page for .NET API docs are available on the Aspose websit
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page for .NET latest release  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-23  
+**ทดสอบด้วย:** Aspose.Page for .NET latest release  
+**ผู้เขียน:** Aspose  
 
 ---

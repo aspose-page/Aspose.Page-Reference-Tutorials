@@ -40,10 +40,6 @@ url: /ko/net/document-merging/merge-xps-documents-into-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS를 PDF로 변환하기 - Aspose.Page for .NET
 
 ## 소개
@@ -182,8 +178,6 @@ A: 예, Aspose.Page for .NET은 PDF 조작을 위한 광범위한 기능을 제�
 **Q: Aspose.Page for .NET은 크로스‑플랫폼 개발을 지원하나요?**  
 A: 예, Aspose.Page for .NET은 Windows, Linux, macOS 환경에서 원활히 동작하도록 설계되었습니다.
 
-## 추가 FAQ
-
 **Q: 변환 중 PDF 이미지 압축을 어떻게 설정하나요?**  
 A: `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg`을 설정하고, 필요에 따라 `JpegQuality`를 조정하여 크기와 품질을 균형 있게 맞출 수 있습니다.
 
@@ -209,14 +203,7 @@ A: Adobe Acrobat과 같이 객체 유형을 검사할 수 있는 뷰어에서 �
 **테스트 환경:** Aspose.Page 23.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Page for .NET으로 XPS 문서 만들기](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET으로 XPS 문서 수정하기](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

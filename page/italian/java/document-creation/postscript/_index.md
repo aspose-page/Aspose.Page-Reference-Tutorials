@@ -127,10 +127,6 @@ url: /it/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un file PostScript in Java con dimensione A4
 
 ## Introduzione
@@ -265,9 +261,9 @@ Seguendo questi passaggi ora sai **come creare un file PostScript in Java** e im
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-11-19  
+**Testato con:** Aspose.Page for Java 24.11  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 
@@ -279,10 +275,3 @@ Seguendo questi passaggi ora sai **come creare un file PostScript in Java** e im
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /nl/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een radiale gradiënt te maken in Java PostScript met Aspose.Page
 
 ## Introductie
@@ -237,10 +233,3 @@ Je weet nu **hoe je een radiale gradiënt** kunt maken in een Java‑PostScript�
 - [Vorm vullen met gradiënt: Java PostScript Radiaal voorbeeld](/page/java/postscript-gradient-addition/radial2/)
 - [PostScript‑gradiënt maken in Java – Voeg verticale gradiënt toe](/page/java/postscript-gradient-addition/vertical/)
 - [Aspose.Page Transparantie‑tutorial – Transparantie toevoegen in Java PostScript](/page/java/postscript-transparency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

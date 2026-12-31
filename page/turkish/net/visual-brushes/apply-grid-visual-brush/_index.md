@@ -13,10 +13,6 @@ url: /tr/net/visual-brushes/apply-grid-visual-brush/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şeffaf Dikdörtgen Ekleme Grid Görsel Fırçası ile (.NET)
 
 ## Giriş
@@ -175,10 +171,3 @@ C: Kapsamlı belgeleri [buradan](https://reference.aspose.com/page/net/) inceley
 **Son Güncelleme:** 2026-04-03  
 **Test Edilen Versiyon:** Aspose.Page 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

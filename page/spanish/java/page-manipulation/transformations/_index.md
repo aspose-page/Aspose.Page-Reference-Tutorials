@@ -50,10 +50,6 @@ url: /es/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo escalar un rectángulo con Aspose.Page para Java
 
 ## Introducción
@@ -184,21 +180,20 @@ Obtenga una licencia temporal a través de la **página de solicitud de licencia
 ### ¿Dónde puedo buscar soporte de la comunidad o hacer preguntas sobre Aspose.Page para Java?
 Visite el [foro de Aspose.Page para Java](https://forum.aspose.com/c/page/39) para discusiones de la comunidad, fragmentos de código y consejos de solución de problemas.
 
-## Preguntas frecuentes
-**Q: What is the difference between `translate` and `scale`?**  
-A: `translate` moves the origin of the coordinate system, while `scale` changes the size of drawn objects along the X and/or Y axes.
+### What is the difference between `translate` and `scale`?
+`translate` moves the origin of the coordinate system, while `scale` changes the size of drawn objects along the X and/or Y axes.
 
-**Q: Can I combine multiple transformations in a single graphics state?**  
-A: Yes—by calling `translate`, `scale`, `rotate`, or `shear` sequentially before drawing, you create a combined affine transformation.
+### Can I combine multiple transformations in a single graphics state?
+Yes—by calling `translate`, `scale`, `rotate`, or `shear` sequentially before drawing, you create a combined affine transformation.
 
-**Q: How do I reset transformations after drawing a shape?**  
-A: Use `writeGraphicsRestore()` to revert to the previously saved graphics state.
+### How do I reset transformations after drawing a shape?
+Use `writeGraphicsRestore()` to revert to the previously saved graphics state.
 
-**Q: Is it possible to rotate a rectangle around its center?**  
-A: Absolutely. Translate the rectangle to the origin, apply `rotate(angle)`, then translate it back before drawing.
+### Is it possible to rotate a rectangle around its center?
+Absolutely. Translate the rectangle to the origin, apply `rotate(angle)`, then translate it back before drawing.
 
-**Q: Does Aspose.Page support anti‑aliasing for smoother graphics?**  
-A: Yes—set the appropriate rendering options in `PsSaveOptions` to enable anti‑aliasing.
+### Does Aspose.Page support anti‑aliasing for smoother graphics?
+Yes—set the appropriate rendering options in `PsSaveOptions` to enable anti‑aliasing.
 
 ---
 
@@ -211,11 +206,3 @@ A: Yes—set the appropriate rendering options in `PsSaveOptions` to enable anti
 - [Cómo dibujar un rectángulo en Java PostScript con Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Crear degradado radial en PostScript con Aspose.Page para Java](/page/java/postscript-gradient-addition/)
 - [Manipulación de página PostScript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

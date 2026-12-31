@@ -69,10 +69,6 @@ url: /th/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรายการอาร์เรย์ด้วยเมตาดาต้า EPS ของ Aspose.Page ใน .NET
 
 ## บทนำ
@@ -198,11 +194,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [เปลี่ยนรายการอาร์เรย์ด้วย Aspose.Page สำหรับ .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [เพิ่มคุณสมบัติง่ายด้วย Aspose.Page สำหรับ .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [เพิ่มเนมสเปซด้วย Aspose.Page สำหรับ .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

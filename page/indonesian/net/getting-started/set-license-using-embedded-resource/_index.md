@@ -10,10 +10,6 @@ url: /id/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Lisensi Menggunakan Embedded Resource dengan Aspise.Page untuk .NET
 
 ## Pendahuluan
@@ -133,32 +129,28 @@ A4: Dapatkan lisensi sementara [here](https://purchase.aspose.com/temporary-lice
 
 A5: Anda dapat membeli Aspose.Page [here](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bisakah saya menyematkan lisensi dalam library kelas dan tetap menggunakannya dari aplikasi console?
 
-**Q: Bisakah saya menyematkan lisensi dalam library kelas dan tetap menggunakannya dari aplikasi console?**  
-A: Ya. Selama library yang berisi lisensi yang disematkan direferensikan, aplikasi console akan menemukan resource secara otomatis.
+A6: Ya. Selama library yang berisi lisensi yang disematkan direferensikan, aplikasi console akan menemukan resource secara otomatis.
 
-**Q: Apakah saya perlu memanggil `SetLicense` pada setiap thread?**  
-A: Tidak. Lisensi diterapkan secara proses‑luas setelah panggilan pertama yang berhasil.
+### Q7: Apakah saya perlu memanggil `SetLicense` pada setiap thread?
 
-**Q: Apa yang terjadi jika lisensi yang disematkan rusak?**  
-A: Aspose.Page akan melempar `LicenseException`. Ganti resource yang rusak dengan file lisensi baru.
+A7: Tidak. Lisensi diterapkan secara proses‑luas setelah panggilan pertama yang berhasil.
 
-**Q: Apakah memungkinkan untuk beralih antara beberapa lisensi saat runtime?**  
-A: Anda dapat menginstansiasi objek `License` terpisah dengan file lisensi yang berbeda, tetapi hanya satu lisensi yang dapat aktif per AppDomain.
+### Q8: Apa yang terjadi jika lisensi yang disematkan rusak?
 
-**Q: Apakah menyematkan lisensi meningkatkan ukuran assembly secara signifikan?**  
-A: File lisensi biasanya hanya beberapa kilobyte, jadi dampaknya terhadap ukuran assembly dapat diabaikan.
+A8: Aspose.Page akan melempar `LicenseException`. Ganti resource yang rusak dengan file lisensi baru.
+
+### Q9: Apakah memungkinkan untuk beralih antara beberapa lisensi saat runtime?
+
+A9: Anda dapat menginstansiasi objek `License` terpisah dengan file lisensi yang berbeda, tetapi hanya satu lisensi yang dapat aktif per AppDomain.
+
+### Q10: Apakah menyematkan lisensi meningkatkan ukuran assembly secara signifikan?
+
+A10: File lisensi biasanya hanya beberapa kilobyte, jadi dampaknya terhadap ukuran assembly dapat diabaikan.
 
 ---
 
 **Terakhir Diperbarui:** 2026-02-23  
 **Diuji Dengan:** Aspose.Page 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

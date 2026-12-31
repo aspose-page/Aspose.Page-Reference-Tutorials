@@ -71,10 +71,6 @@ url: /th/java/manipulation-eps/crop/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตัดไฟล์ EPS ใน Java เพื่อลดขนาดไฟล์ EPS
 
 ## บทนำ
@@ -190,10 +186,3 @@ A: ใบอนุญาตชั่วคราวสามารถขอไ�
 - [วิธีปรับขนาดไฟล์ EPS ใน Java ด้วย Aspose.Page](/page/java/manipulation-eps/resize/)
 - [แปลง EPS เป็น PNG ด้วย Aspose.Page Java (Metered License)](/page/java/license-management/set-metered-license/)
 - [Aspose Page Java Tutorial – เพิ่ม XMP Metadata ให้ไฟล์ EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

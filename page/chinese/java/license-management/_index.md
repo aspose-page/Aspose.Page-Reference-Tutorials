@@ -64,10 +64,6 @@ url: /zh/java/license-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 Aspose.Page Java 许可证以进行 aspose.page XPS 转换
 
 ## 如何设置许可证 – 介绍
@@ -162,10 +158,10 @@ public class LicenseUtil {
 
 通过掌握 **如何为 Aspose.Page Java 设置许可证** 并随后 **将 XPS 转换为 PDF**，您将解锁一种强大、灵活且具成本效益的 Java 文档处理方式。遵循上述步骤，关注使用情况，您即可在无需担心许可证限制的情况下扩展应用程序。
 
-准备好开始了吗？{{< relref "set-metered-license/_index.md" >}} 并见证您 Java 开发之旅的转变。祝编码愉快！
+准备好开始了吗？set-metered-license/ 并见证您 Java 开发之旅的转变。祝编码愉快！
 
 ## 许可证管理教程
-### {{< relref "set-metered-license/_index.md" >}}
+### set-metered-license/
 探索 Aspose.Page 与 Java 的无缝集成。轻松设置计量许可证，提升文档处理能力。
 
 ## 常见问题
@@ -191,22 +187,8 @@ A: 登录您的 Aspose 账户，进入 **Licensing** 部分，查看 **Metered U
 **测试环境：** Aspose.Page for Java 24.12  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
 ## 相关教程
 
 - [Aspose Page 转换 – 如何在 Java 中将 XPS 转换为 PDF](/page/java/xps-conversion/to-pdf/)
 - [设置计量许可证](/page/java/license-management/set-metered-license/)
 - [在 Java 中将 XPS 转换为 PDF 时如何压缩 PDF](/page/java/file-merging/xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,11 +10,6 @@ url: /ru/net/page-manipulation/
 weight: 29
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление страниц postscript .net – Манипуляция страницами
 
 ## Введение
@@ -58,13 +53,6 @@ Aspose.Page for .NET является оптимальным решением д
 ### [Удалить страницу из документа XPS с Aspose.Page for .NET](./remove-page-from-xps-document/)
 Исследуйте всесторонний учебник по удалению страниц из документов XPS с помощью Aspose.Page for .NET. Узнайте пошаговый процесс, предпосылки и часто задаваемые вопросы для бесшовной манипуляции документами.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Часто задаваемые вопросы
 
 **Q: Есть ли ограничение на количество страниц, которые я могу добавить в документ PostScript?**  
@@ -84,6 +72,6 @@ A: Документация Aspose.Page включает готовые к за�
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-03-16  
+**Тестировано с:** Aspose.Page 24.12 for .NET  
+**Автор:** Aspose

@@ -9,10 +9,6 @@ url: /ar/net/page-manipulation/add-page-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صفحة إلى مستند PostScript (PS) باستخدام Aspose.Page
 
 ## مقدمة
@@ -139,10 +135,3 @@ using (Stream outPsStream = new FileStream(dataDir + "document1.ps", FileMode.Cr
 **آخر تحديث:** 2026-03-03  
 **تم الاختبار مع:** Aspose.Page 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

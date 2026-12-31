@@ -31,10 +31,6 @@ url: /pt/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Recortar XPS com Aspose.Page para .NET
 
 ## Introdução
@@ -260,16 +256,14 @@ R4: Você pode obter uma licença temporária [aqui](https://purchase.aspose.com
 ### Q5: Existe uma versão de avaliação gratuita disponível para Aspose.Page para .NET?
 R5: Sim, você pode explorar a versão de avaliação gratuita [aqui](https://releases.aspose.com/).
 
-## Perguntas Frequentes Adicionais
+### Q6: Posso combinar múltiplas geometrias de recorte em uma única tela?
+R6: Sim, você pode atribuir um `PathGeometry` complexo que contém vários sub‑caminhos à propriedade `Clip`, permitindo mascaramento em camadas.
 
-**Q: Posso combinar múltiplas geometrias de recorte em uma única tela?**  
-A: Sim, você pode atribuir um `PathGeometry` complexo que contém vários sub‑caminhos à propriedade `Clip`, permitindo mascaramento em camadas.
+### Q7: O recorte afeta a conversão para PDF?
+R7: Quando você converte o XPS para PDF usando Aspose.PDF, a geometria de recorte é preservada, portanto o resultado visual permanece idêntico.
 
-**Q: O recorte afeta a conversão para PDF?**  
-A: Quando você converte o XPS para PDF usando Aspose.PDF, a geometria de recorte é preservada, portanto o resultado visual permanece idêntico.
-
-**Q: É possível animar o recorte em XPS?**  
-A: O XPS em si não suporta animação; porém, você pode gerar uma série de páginas XPS com diferentes formas de recorte para simular movimento.
+### Q8: É possível animar o recorte em XPS?
+R8: O XPS em si não suporta animação; porém, você pode gerar uma série de páginas XPS com diferentes formas de recorte para simular movimento.
 
 ---
 
@@ -286,10 +280,3 @@ doc.Save(dataDir + "output2.xps");
 - [Como Transformar XPS com Aspose.Page para .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Adicionar Retângulo ao Documento XPS com Aspose.Page para .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Converter XPS para PDF com Aspose.Page para .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

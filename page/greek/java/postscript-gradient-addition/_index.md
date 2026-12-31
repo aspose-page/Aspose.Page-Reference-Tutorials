@@ -10,22 +10,6 @@ url: /el/java/postscript-gradient-addition/
 weight: 25
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Δημιουργήσετε Ακτινική Διαβάθμιση – Προσθήκη Διαβάθμισης σε PostScript
 
 ## Εισαγωγή
@@ -125,10 +109,3 @@ A: Η Aspose προσφέρει διαρκείς και συνδρομητικέ
 **Τελευταία Ενημέρωση:** 2026-02-10  
 **Δοκιμάστηκε Με:** Aspose.Page for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

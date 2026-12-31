@@ -33,10 +33,6 @@ url: /zh-hant/java/xmp-metadata-manipulation/change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 更改 XMP 值
 
 ## 介紹
@@ -167,21 +163,12 @@ A: 當然可以——在儲存且關閉文件前，呼叫 `xmp.get("dc:creator")
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java（最新版本）  
-**Author:** Aspose
+**最後更新：** 2026-05-25  
+**測試環境：** Aspose.Page for Java（最新版本）  
+**作者：** Aspose
 
 ## 相關教學
 
 - [Aspose Page Java 教學 – 為 EPS 檔案新增 XMP 中繼資料](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [如何使用 Java 讀取 XMP 中繼資料 – Aspose.Page 指南](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp java - 使用 Java 變更 XMP 陣列項目](/page/java/xmp-metadata-manipulation/change-array-items/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

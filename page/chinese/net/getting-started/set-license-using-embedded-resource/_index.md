@@ -8,10 +8,6 @@ url: /zh/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用嵌入资源在 Aspise.Page for .NET 中设置许可证
 
 ## 介绍
@@ -130,32 +126,28 @@ A4: 请在 [here](https://purchase.aspose.com/temporary-license/) 获取临时�
 
 A5: 您可以在 [here](https://purchase.aspose.com/buy) 进行购买。
 
-## 常见问答
+### Q6: 可以将许可证嵌入到类库中，并在控制台应用程序中使用吗？
 
-**Q: 可以将许可证嵌入到类库中，并在控制台应用程序中使用吗？**  
-A: 可以。只要引用了包含嵌入许可证的库，控制台应用程序会自动定位该资源。
+A6: 可以。只要引用了包含嵌入许可证的库，控制台应用程序会自动定位该资源。
 
-**Q: 需要在每个线程上都调用 `SetLicense` 吗？**  
-A: 不需要。首次成功调用后，许可证会在整个进程范围内生效。
+### Q7: 需要在每个线程上都调用 `SetLicense` 吗？
 
-**Q: 如果嵌入的许可证损坏会怎样？**  
-A: Aspose.Page 会抛出 `LicenseException`。请用全新的许可证文件替换损坏的资源。
+A7: 不需要。首次成功调用后，许可证会在整个进程范围内生效。
 
-**Q: 是否可以在运行时切换多个许可证？**  
-A: 可以实例化不同的 `License` 对象并加载不同的许可证文件，但每个 AppDomain 同时只能激活一个许可证。
+### Q8: 如果嵌入的许可证损坏会怎样？
 
-**Q: 嵌入许可证会显著增加程序集大小吗？**  
-A: 许可证文件通常只有几千字节，对程序集大小的影响可以忽略不计。
+A8: Aspose.Page 会抛出 `LicenseException`。请用全新的许可证文件替换损坏的资源。
+
+### Q9: 是否可以在运行时切换多个许可证？
+
+A9: 可以实例化不同的 `License` 对象并加载不同的许可证文件，但每个 AppDomain 同时只能激活一个许可证。
+
+### Q10: 嵌入许可证会显著增加程序集大小吗？
+
+A10: 许可证文件通常只有几千字节，对程序集大小的影响可以忽略不计。
 
 ---
 
 **最后更新：** 2026-02-23  
 **测试环境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

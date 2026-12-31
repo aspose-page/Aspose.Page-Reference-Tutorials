@@ -41,10 +41,6 @@ url: /de/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS-Dateien bearbeiten und XPS-Dokumente erstellen mit Aspose.Page für .NET
 
 ## Einleitung
@@ -127,18 +123,12 @@ A: Verwenden Sie dieselbe `Document`‑API, rufen Sie jedoch `Save` mit der Opti
 **Q: Gibt es Größenbeschränkungen für XPS‑ oder PostScript‑Dateien?**  
 A: Die Bibliothek verarbeitet große Dateien effizient; bei extrem großen Dokumenten sollten Sie das Streaming von Inhalten in Betracht ziehen und `Document.OptimizeResources()` verwenden.
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-15  
+**Getestet mit:** Aspose.Page 24.12 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [XPS-Dokument mit Aspose.Page für .NET erstellen](/page/net/document-creation/create-xps-document/)
 - [Text zu XPS-Dokument mit Aspose.Page für .NET hinzufügen](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Wie man XPS-Dokumente mit Aspose.Page für .NET zusammenführt](/page/net/document-merging/merge-xps-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

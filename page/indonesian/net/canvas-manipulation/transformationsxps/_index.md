@@ -81,10 +81,6 @@ url: /id/net/canvas-manipulation/transformationsxps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengubah XPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -300,10 +296,3 @@ A: Beli langsung dari toko Aspose: [Aspose.Page Buy](https://purchase.aspose.com
 - [Buat Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/document-creation/create-xps-document/)
 - [Cara Memotong XPS dengan Aspose.Page untuk .NET](/page/net/canvas-manipulation/clippingxps/)
 - [Konversi XPS ke PDF dengan Aspose.Page untuk .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

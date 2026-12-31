@@ -72,10 +72,6 @@ url: /id/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan Dokumen XPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -197,11 +193,3 @@ J: Aspose.Page saat ini tidak mendukung file XPS terenkripsi; Anda harus mendekr
 - [Buat Dokumen XPS – Aspose.Page untuk .NET](/page/net/document-creation/create-xps-document/)
 - [Tambah Halaman ke Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/page-manipulation/add-page-to-xps-document/)
 - [Gabungkan Dokumen XPS ke PDF dengan Aspose.Page untuk .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

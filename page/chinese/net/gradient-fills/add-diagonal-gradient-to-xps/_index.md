@@ -8,10 +8,6 @@ url: /zh/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 创建对角线渐变 XPS
 
 ## 介绍
@@ -132,13 +128,6 @@ doc.Save(dataDir + "AddDiagonalGradient_outXPS.xps");
 ## 结论
 
 Aspose.Page for .NET 简化了在 XPS 文档中添加对角线渐变的过程。本指南从准备工作到最终保存，完整演示了整个流程。继续尝试不同的形状和配色方案，让您的 XPS 报告、手册或发票真正脱颖而出。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

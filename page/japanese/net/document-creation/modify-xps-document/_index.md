@@ -45,10 +45,6 @@ url: /ja/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET チュートリアル: XPS ドキュメントの変更
 
 ## はじめに
@@ -253,11 +249,3 @@ A: 質問や体験の共有は **[Aspose.Page forum](https://forum.aspose.com/c/
 - [Aspose.Page for .NET を使用した XPS ドキュメントへのテキスト追加](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Aspose.Page for .NET を使用した XPS ドキュメントへの画像追加](/page/net/image-management/add-image-to-xps-document/)
 - [XPS ドキュメントの作成 – Aspose.Page for .NET](/page/net/document-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

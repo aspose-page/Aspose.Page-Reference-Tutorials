@@ -9,10 +9,6 @@ url: /tr/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for Java ile PostScript’te Metin Ekleme
 
 ## Introduction
@@ -80,13 +76,6 @@ A: Uygun betiğe sahip bir Unicode dizesi sağlayarak ve `TextState` içinde met
 **Q: Büyük PostScript dosyaları için hangi performans hususları var?**  
 A: Yazı tiplerini bir kez yükleyin, `TextState` nesnelerini yeniden kullanın ve gereksiz geçici sayfalar oluşturmaktan kaçının.
 
-**Last Updated:** 2025-12-12  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2025-12-12  
+**Test Edilen Versiyon:** Aspose.Page for Java 24.11  
+**Yazar:** Aspose  

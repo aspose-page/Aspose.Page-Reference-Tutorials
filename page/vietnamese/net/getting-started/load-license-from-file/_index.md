@@ -9,10 +9,6 @@ url: /vi/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải giấy phép từ tệp với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -131,10 +127,3 @@ Bạn đã nắm vững **cách tải giấy phép** cho Aspose.Page trong C#. B
 **Tác giả:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

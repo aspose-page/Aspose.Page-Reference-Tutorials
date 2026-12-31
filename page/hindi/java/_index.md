@@ -70,10 +70,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Page का उपयोग करके पोस्टस्क्रिप्ट को PDF में परिवर्तित करें
 
 ## परिचय
@@ -259,10 +255,3 @@ A: Aspose स्थायी लाइसेंस, सब्सक्रिप�
 - [जावा में पोस्टस्क्रिप्ट पेजेज़ कैसे जोड़ें – Aspose.Page के साथ एक सहज गाइड](/page/java/postscript-page-manipulation/add-pages1/)
 
 अतिरिक्त संसाधन: [PostScript Conversion](./postscript-conversion/), [XPS Conversion](./xps-conversion/), [Java Document Creation](./document-creation/), [EPS Manipulation in Java](./manipulation-eps/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

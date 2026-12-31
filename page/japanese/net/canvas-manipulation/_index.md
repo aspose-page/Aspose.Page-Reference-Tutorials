@@ -42,10 +42,6 @@ url: /ja/net/canvas-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PS をクリップし XPS を変換する方法 – キャンバスマニピュレーション
 
 ## はじめに
@@ -143,15 +139,8 @@ A: 大きな PS/XPS ファイルの場合、ページごとに個別に処理し
 **テスト環境:** Aspose.Page for .NET 24.11  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Page for .NET で XPS をクリップする方法](/page/net/canvas-manipulation/clippingxps/)
 - [Aspose.Page 変換で PostScript ファイルを保存する (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Aspose.Page for .NET で XPS を変換する方法](/page/net/canvas-manipulation/transformationsxps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

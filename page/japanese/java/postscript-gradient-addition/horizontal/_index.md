@@ -46,10 +46,6 @@ url: /ja/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScriptでLinear Gradient Paintを使用して水平グラデーションを追加する方法
 
 ## はじめに
@@ -178,11 +174,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [Java で PostScript グラデーションを作成 – 垂直グラデーションを追加](/page/java/postscript-gradient-addition/vertical/)
 - [Aspose.Page Java を使用して Java PostScript に対角グラデーションを追加する方法](/page/java/postscript-gradient-addition/diagonal/)
 - [Java で PostScript グラデーションを作成 – 放射状グラデーション](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

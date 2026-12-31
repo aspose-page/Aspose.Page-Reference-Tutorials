@@ -13,10 +13,6 @@ url: /nl/java/xps-transparency/set-opacity-mask/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel Opaciteitsmasker in Java XPS met Aspose.Page Java
 
 ## Introductie
@@ -134,10 +130,3 @@ A: Raadpleeg de **[aankooppagina](https://purchase.aspose.com/buy)** voor inform
 **Laatst bijgewerkt:** 2026-04-30  
 **Getest met:** Aspose.Page Java 24.11 (latest op het moment van schrijven)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

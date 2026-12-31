@@ -9,10 +9,6 @@ url: /ar/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة تذكرة: إنشاء تذكرة طباعة مخصصة باستخدام Aspose.Page لـ .NET
 
 ## المقدمة
@@ -128,13 +124,6 @@ xDocs.Save(dir + "output1.xps");
 ## الخاتمة
 
 لقد غطينا دعم **how to add ticket** لمستند XPS باستخدام Aspose.Page لـ .NET. باتباع هذه الخطوات يمكنك تضمين تعليمات طباعة غنية مباشرةً في ملفاتك، مما يمنحك تحكمًا كاملًا في سير عمل الطباعة من داخل تطبيقات .NET الخاصة بك. لا تتردد في تجربة إعدادات تذكرة إضافية لتتناسب مع بيئة الطباعة الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -39,10 +39,6 @@ url: /tr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript'i PDF'ye Aspose.Page for .NET ile Nasıl Dönüştürülür
 
 ## Giriş
@@ -223,9 +219,3 @@ C: Gerekli yazı tiplerinin sunucuda yüklü olduğundan emin olun veya kaydetme
 - [Aspose.Page for .NET ile PostScript Belgelerini PDF'ye Birleştirme](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Aspose.Page for .NET ile PostScript (PS) üzerine Dikdörtgen Ekleme](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Aspose.Page ile PostScript (PS) üzerine Yatay Degrade Ekleme](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

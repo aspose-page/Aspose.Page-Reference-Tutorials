@@ -10,10 +10,6 @@ url: /hu/net/transparency-effects/add-transparent-object-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS exportálása PDF-be – Átlátszó objektum hozzáadása az Aspose.Page segítségével
 
 ## Bevezetés
@@ -182,8 +178,3 @@ A7: Igen, egy XPS fájlok gyűjteményén végigiterálhat, és minden egyeshez 
 **Utoljára frissítve:** 2026-03-29  
 **Tesztelt verzió:** Aspose.Page 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

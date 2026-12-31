@@ -41,10 +41,6 @@ url: /pl/net/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edytuj pliki XPS i twórz dokumenty XPS przy użyciu Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -138,9 +134,3 @@ A: Biblioteka radzi sobie efektywnie z dużymi plikami; w przypadku wyjątkowo d
 - [Utwórz dokument XPS przy użyciu Aspose.Page dla .NET](/page/net/document-creation/create-xps-document/)
 - [Dodaj tekst do dokumentu XPS przy użyciu Aspose.Page dla .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Jak scalić dokumenty XPS przy użyciu Aspose.Page dla .NET](/page/net/document-merging/merge-xps-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

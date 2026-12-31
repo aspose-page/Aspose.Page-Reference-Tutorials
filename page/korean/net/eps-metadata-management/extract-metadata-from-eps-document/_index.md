@@ -53,10 +53,6 @@ url: /ko/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET을 사용하여 EPS 문서에서 메타데이터 추출
 
 ## 소개
@@ -227,15 +223,8 @@ A: 예, 라이브러리는 .NET Core 3.1, .NET 5, .NET 6 및 이후 버�
 **테스트 환경:** Aspose.Page for .NET 24.10  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Page for .NET을 사용하여 EPS 문서에 메타데이터 추가](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Aspose.Page for .NET을 사용하여 네임스페이스 추가](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [Aspose.Page for .NET을 사용하여 간단한 속성 추가](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

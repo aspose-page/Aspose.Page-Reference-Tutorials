@@ -8,10 +8,6 @@ url: /java/xps-image-manipulation/add-image/
 date: 2026-03-16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Image to Java XPS Documents Using Aspose.Page for Java
 
 Adding images to XPS files is a frequent need for Java developers who want to enrich reports, invoices, or any visual document. In this tutorial you’ll learn **how to add image** to an XPS document using the powerful Aspose.Page for Java library, and you’ll see why the **Aspose.Page** approach makes the process reliable and fast. We’ll walk through each step, explain why each line matters, and give you practical tips to avoid common pitfalls.
@@ -114,10 +110,3 @@ Visit the [Aspose.Page forum](https://forum.aspose.com/c/page/39) to seek help, 
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

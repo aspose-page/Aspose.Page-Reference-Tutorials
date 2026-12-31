@@ -10,10 +10,6 @@ url: /el/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Κατακόρυφο Διαβάθμιση σε Java XPS
 
 ## Εισαγωγή
@@ -118,10 +114,3 @@ A: Επισκεφθείτε το φόρουμ της κοινότητας Aspose
 **Τελευταία Ενημέρωση:** 2025-12-25  
 **Δοκιμή Με:** Aspose.Page for Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

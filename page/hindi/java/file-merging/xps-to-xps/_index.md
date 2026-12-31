@@ -52,10 +52,6 @@ url: /hi/java/file-merging/xps-to-xps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Page लाइब्रेरी के साथ XPS फ़ाइलों को कैसे मर्ज करें
 
 इस ट्यूटोरियल में आप Aspose.Page for Java API का उपयोग करके **XPS को मर्ज करने का तरीका** सीखेंगे। चाहे आपको कई रिपोर्ट, प्रेजेंटेशन, या संग्रहित दस्तावेज़ों को एक ही XPS पैकेज में बंडल करना हो, नीचे दिए गए चरण आपको किसी भी प्लेटफ़ॉर्म पर काम करने वाले साफ़, प्रोडक्शन‑रेडी इम्प्लीमेंटेशन के माध्यम से मार्गदर्शन करेंगे।
@@ -173,10 +169,3 @@ A: आप इसे [purchase Aspose.Page](https://purchase.aspose.com/buy) प�
 - [Aspose.Page Java - XPS में पेज जोड़ने का ट्यूटोरियल](/page/java/xps-page-manipulation/add-page/)
 - [Aspose Page XPS रूपांतरण गाइड](/page/java/xps-conversion/)
 - [XPS को PDF में बदलें – Java में फ़ाइल मर्जिंग](/page/java/file-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

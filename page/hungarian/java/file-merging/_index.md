@@ -69,13 +69,6 @@ url: /hu/java/file-merging/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # PDF fájlok egyesítése Java-ban – XPS konvertálása PDF-re és fájlok egyesítése Java-ban
 
 ## Bevezetés
@@ -175,22 +168,15 @@ Az Aspose.Page for Java lehetővé teszi a **merge pdf files java**, XPS‑PDF k
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-11-05  
+**Tesztelve:** Aspose.Page for Java 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan egyesítsünk XPS fájlokat Java‑ban – hogyan egyesítsünk xps‑t az Aspose.Page‑el]({{< relref "./xps-to-xps/_index.md" >}})
-- [Aspose Page Java Tutorial - PostScript PDF‑re konvertálása]({{< relref "../postscript-conversion/to-pdf/_index.md" >}})
-- [java create postscript file – Java dokumentumkészítés az Aspose.Page‑el]({{< relref "../document-creation/_index.md" >}})
-
-
-
-
-
-
-
+- [Hogyan egyesítsünk XPS fájlokat Java‑ban – hogyan egyesítsünk xps‑t az Aspose.Page‑el](./xps-to-xps/)
+- [Aspose Page Java Tutorial - PostScript PDF‑re konvertálása](../postscript-conversion/to-pdf/)
+- [java create postscript file – Java dokumentumkészítés az Aspose.Page‑el](../document-creation/)
 
 ```java
 // Load the XPS document
@@ -199,10 +185,3 @@ PageDocument doc = PageDocument.load("input.xps");
 // Save it as PDF
 doc.save("output.pdf", SaveFormat.Pdf);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

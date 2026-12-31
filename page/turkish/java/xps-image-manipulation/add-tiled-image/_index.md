@@ -60,10 +60,6 @@ url: /tr/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Döşeli Görüntülü XPS Belgesi Nasıl Oluşturulur
 
 ## Giriş
@@ -177,15 +173,8 @@ Artık Aspose.Page for Java kullanarak döşeli görüntülerle **XPS belgesi na
 **Test Edilen Versiyon:** Aspose.Page for Java 24.12 (en son)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Java XPS Belgelerine Görüntü Ekleme – Aspose.Page ile Basit Bir Kılavuz](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - XPS'e Sayfa Ekleme Eğitimi](/page/java/xps-page-manipulation/add-page/)
 - [Aspose.Page Java Kullanarak XPS'i PDF'e Dönüştürme](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

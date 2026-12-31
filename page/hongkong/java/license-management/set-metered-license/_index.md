@@ -78,10 +78,6 @@ url: /zh-hant/java/license-management/set-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Page eps png 轉換
 
 ## 介紹
@@ -246,19 +242,12 @@ A：可以，在呼叫 `document.save(...)` 前設定 `ImageSaveOptions`（例�
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested with:** Aspose.Page 24.12 for Java (latest)  
-**Author:** Aspose
+**最後更新：** 2026-12-14  
+**測試環境：** Aspose.Page 24.12 for Java (latest)  
+**作者：** Aspose
 
 ## 相關教學
 
 - [如何為 Aspose.Page Java API 設定授權 – 授權管理](/page/java/license-management/)
 - [使用 Aspose.Page Java API 將 PS 轉換為 PNG](/page/java/postscript-conversion/to-image/)
 - [使用 Aspose.Page 調整 EPS 大小 – Java EPS 操作](/page/java/manipulation-eps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

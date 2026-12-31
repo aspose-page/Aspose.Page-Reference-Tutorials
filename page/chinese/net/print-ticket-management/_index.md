@@ -8,10 +8,6 @@ url: /zh/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 打印票证管理
 
 ## 简介
@@ -96,10 +92,3 @@ A: 所有 .NET 支持的平台（Windows、Linux、macOS）均可使用 Aspose.P
 **最后更新:** 2026-03-19  
 **已测试:** Aspose.Page for .NET (latest release)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

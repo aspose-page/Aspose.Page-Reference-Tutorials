@@ -11,10 +11,6 @@ url: /tr/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile EPS Görüntülerini Nasıl Kırpılır
 
 ## Giriş
@@ -154,10 +150,3 @@ C5: Belgeleri [buradan](https://reference.aspose.com/page/net/) inceleyin.
 **Son Güncelleme:** 2026-03-16  
 **Test Edilen Versiyon:** Aspose.Page 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

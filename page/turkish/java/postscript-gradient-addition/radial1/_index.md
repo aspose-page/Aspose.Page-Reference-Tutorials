@@ -80,10 +80,6 @@ url: /tr/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript'te Aspose.Page ile radyal degrade nasıl oluşturulur
 
 ## Giriş
@@ -237,11 +233,3 @@ Artık Aspose.Page kullanarak bir Java PostScript belgesinde **radyal degrade na
 - [Degrade ile Şekil Doldurma: Java PostScript Radyal Örnek](/page/java/postscript-gradient-addition/radial2/)
 - [Java’da PostScript Degrade Oluşturma – Dikey Degrade Ekle](/page/java/postscript-gradient-addition/vertical/)
 - [Aspose.Page Şeffaflık Öğreticisi – Java PostScript’te Şeffaflık Ekle](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

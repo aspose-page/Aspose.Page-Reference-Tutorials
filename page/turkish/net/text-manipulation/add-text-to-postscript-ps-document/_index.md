@@ -9,10 +9,6 @@ url: /tr/net/text-manipulation/add-text-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript (PS) Belgelerinde Metin Doldurma (Fill Text) Nasıl Yapılır – Aspose.Page
 
 ## Giriş
@@ -159,13 +155,6 @@ C: Tabii—`FillText` veya `OutlineText` çağrılarındaki sayısal X/Y değerl
 
 **S: Aspose.Page‑ile ilgili sorular için nereden destek alabilirim?**  
 C: Topluluk ve uzman yardımı için [Aspose.Page Forum](https://forum.aspose.com/c/page/39) adresini ziyaret edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

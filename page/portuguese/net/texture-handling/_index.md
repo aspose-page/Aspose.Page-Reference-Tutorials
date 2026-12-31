@@ -10,10 +10,6 @@ url: /pt/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar fundo em mosaico – Manipulação de Textura
 
 ## Introdução
@@ -100,15 +96,8 @@ Em conclusão, nossos Tutoriais de Manipulação de Textura, focados na aplicaç
 ### [Aplicar Padrão de Mosaico de Textura ao PostScript (PS) com Aspose.Page](./apply-texture-tiling-pattern-to-postscript-ps/)
 Aprimore seus documentos PostScript (PS) com padrões de mosaico de textura usando Aspose.Page for .NET. Siga nosso guia passo a passo para um toque criativo.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**Última atualização:** 2026-03-24  
+**Testado com:** Aspose.Page for .NET (latest release)  
+**Autor:** Aspose

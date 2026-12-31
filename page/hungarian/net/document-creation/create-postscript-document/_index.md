@@ -45,10 +45,6 @@ url: /hu/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PostScript dokumentumot az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -210,15 +206,8 @@ A7: Igen, szükség esetén ICC profilokat ágyazhat be a `PsSaveOptions.ColorPr
 **Tesztelve a következővel:** Aspose.Page 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [PostScript dokumentum létrehozása .net – Téglalap hozzáadása az Aspose.Page segítségével](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Kép hozzáadása PostScript (PS) dokumentumhoz az Aspose.Page segítségével](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [PostScript konvertálása PDF-re az Aspose.Page for .NET segítségével](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

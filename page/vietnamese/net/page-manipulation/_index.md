@@ -10,10 +10,6 @@ url: /vi/net/page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm trang postscript .net – Thao tác Trang
 
 ## Giới thiệu
@@ -61,13 +57,6 @@ Nâng cao các ứng dụng .NET của bạn bằng cách học cách thêm tran
 
 ### [Xóa trang khỏi tài liệu XPS với Aspose.Page cho .NET](./remove-page-from-xps-document/)
 Khám phá một hướng dẫn toàn diện về việc xóa trang khỏi tài liệu XPS bằng cách sử dụng Aspose.Page cho .NET. Học quy trình từng bước, các điều kiện tiên quyết và câu hỏi thường gặp để thao tác tài liệu một cách liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Câu hỏi thường gặp
 

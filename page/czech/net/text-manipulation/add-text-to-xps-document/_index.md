@@ -9,10 +9,6 @@ url: /cs/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření XPS dokumentu .NET a přidání textu pomocí Aspose.Page
 
 V moderním vývoji .NET je schopnost **create XPS document .NET** souborů programově cennou dovedností, zejména když potřebujete generovat tisknutelné zprávy, faktury nebo vlastní grafiku. Tento tutoriál vás provede používáním Aspose.Page k **aspose.page add text** do XPS dokumentu, což vám poskytne plnou kontrolu nad rozvržením a stylem – vše z vaší .NET aplikace.
@@ -133,13 +129,6 @@ A: Ano, stačí volat `doc.AddGlyphs` vícekrát s různými souřadnicemi.
 A: Můžete použít transformační matici na objekt `XpsGlyphs` pro otáčení nebo sklonování textu.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Poslední aktualizace:** 2026-03-21  
 **Testováno s:** Aspose.Page 24.11 for .NET  

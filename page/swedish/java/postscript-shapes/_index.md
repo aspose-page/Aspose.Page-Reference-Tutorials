@@ -10,10 +10,6 @@ url: /sv/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar rektangel Java i PostScript med Aspose.Page
 
 ## Introduktion
@@ -161,10 +157,3 @@ Utforska steg‑för‑steg‑guiden för att lägga till levande rektanglar i J
 **Senast uppdaterad:** 2026-02-20  
 **Testad med:** Aspose.Page 24.11 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

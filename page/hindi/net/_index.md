@@ -39,10 +39,6 @@ url: /hi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript को PDF में Aspose.Page for .NET के साथ कैसे बदलें
 
 ## परिचय
@@ -225,8 +221,3 @@ A: सुनिश्चित करें कि आवश्यक फ़ॉ�
 - [Aspose.Page for .NET के साथ PostScript दस्तावेज़ों को PDF में मर्ज करें](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Aspose.Page for .NET के साथ PostScript (PS) में आयत जोड़ें](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Aspose.Page के साथ PostScript (PS) में हॉरिज़ॉन्टल ग्रेडिएंट जोड़ें](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

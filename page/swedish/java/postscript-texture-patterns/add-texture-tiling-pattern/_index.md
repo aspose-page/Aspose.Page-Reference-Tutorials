@@ -87,10 +87,6 @@ url: /sv/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder texture paint java för tiling i PostScript
 
 ## Introduktion
@@ -241,10 +237,3 @@ document.save();
 - [Skapa texture‑mönster i PostScript med Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Skapa radial gradient i PostScript med Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Aspose.Page Transparency‑handledning – Lägg till transparens i Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /hu/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java dokumentum létrehozása
 
 ## Bevezetés
@@ -127,8 +123,8 @@ E sorozat középpontjában a PostScript dokumentumok létrehozása áll. Az Asp
 
 Most nézzük meg közelebbről a sorozatban elérhető oktatóanyagokat:
 
-- **[Dokumentum létrehozása Java‑ban PostScript‑kel]({{< relref "postscript/_index.md" >}})**: Az oktatóanyagaink sarokköve, ez az útmutató gyakorlati megközelítést nyújt a PostScript dokumentumok létrehozásához. Kövesd a lépésről‑lépésre útmutatót, hogy megértsd az Aspose.Page for Java finomságait, és megtapasztald rugalmasságát.  
-- **[Dokumentum létrehozása Java‑ban PostScript‑kel]({{< relref "postscript/_index.md" >}})**: További példák, amelyek fejlett témákat fednek le, mint a betűtípus beágyazás, vektoros grafikák és többoldalas jelentésgenerálás.
+- **[Dokumentum létrehozása Java‑ban PostScript‑kel](postscript/)**: Az oktatóanyagaink sarokköve, ez az útmutató gyakorlati megközelítést nyújt a PostScript dokumentumok létrehozásához. Kövesd a lépésről‑lépésre útmutatót, hogy megértsd az Aspose.Page for Java finomságait, és megtapasztald rugalmasságát.
+- **[Dokumentum létrehozása Java‑ban PostScript‑kel](postscript/)**: További példák, amelyek fejlett témákat fednek le, mint a betűtípus beágyazás, vektoros grafikák és többoldalas jelentésgenerálás.
 
 ## Gyakori felhasználási esetek
 
@@ -189,10 +185,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

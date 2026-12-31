@@ -9,10 +9,6 @@ url: /ko/java/postscript-gradient-addition/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript에서 방사형 그라디언트 만들기 – 그라디언트 추가
 
 ## Introduction
@@ -107,10 +103,3 @@ A: Aspose는 영구 라이선스와 구독 라이선스를 제공하며, 개발 
 **마지막 업데이트:** 2026-02-10  
 **테스트 환경:** Aspose.Page for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

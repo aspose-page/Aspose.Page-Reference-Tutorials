@@ -8,10 +8,6 @@ url: /ja/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでVisual Brushを使用してグリッドを追加する方法
 
 ## はじめに
@@ -77,13 +73,6 @@ Javaで生成されたドキュメントに **グリッドを追加する方法*
 ### [Java で Visual Brush を使用してグリッドを追加する](./add-grid/)
 Aspose.Page で Java ドキュメントのビジュアルを強化しましょう！Visual Brush を使ってステップバイステップでグリッドを追加する方法を学び、アプリケーションの魅力を手軽に高めることができます。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## よくある質問
 
 **Q: Can I change the grid color after it’s created?**  
@@ -103,6 +92,6 @@ A: Yes. Set the brush’s opacity or the line’s stroke opacity to achieve semi
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-03-05  
+**テスト環境:** Aspose.Page for Java 24.11  
+**作者:** Aspose

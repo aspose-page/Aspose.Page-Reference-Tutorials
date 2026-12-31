@@ -11,13 +11,6 @@ url: /hu/java/postscript-gradient-addition/
 weight: 25
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre radiális gradientet – Gradient hozzáadása PostScriptben
 
 ## Bevezetés
@@ -117,10 +110,3 @@ V: Az Aspose örökös és előfizetéses licenceket kínál; ingyenes értékel
 **Utoljára frissítve:** 2026-02-10  
 **Tesztelve:** Aspose.Page for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

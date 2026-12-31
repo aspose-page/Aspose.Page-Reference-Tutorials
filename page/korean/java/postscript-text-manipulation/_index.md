@@ -9,10 +9,6 @@ url: /ko/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript에 텍스트 추가하기 (Aspose.Page for Java 사용)
 
 ## 소개
@@ -85,10 +81,3 @@ A: 폰트를 한 번만 로드하고 `TextState` 객체를 재사용하며 불�
 **마지막 업데이트:** 2025-12-12  
 **테스트 환경:** Aspose.Page for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

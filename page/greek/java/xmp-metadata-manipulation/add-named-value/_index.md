@@ -81,10 +81,6 @@ url: /el/java/xmp-metadata-manipulation/add-named-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ονομαστικής τιμής σε μεταδεδομένα XMP χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -215,20 +211,12 @@ A: Απόλυτα, το Aspose.Page for Java έχει σχεδιαστεί γι�
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-19  
+**Δοκιμή με:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 
 - [Πώς να προσθέσετε Namespace XMP σε αρχεία EPS χρησιμοποιώντας Aspose.Page – Java Tutorial](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [Προσθήκη μεταδεδομένων XMP σε αρχεία EPS χρησιμοποιώντας Java](/page/java/xmp-metadata-manipulation/add-simple-properties/)
 - [Ανάγνωση XMP με το Aspose.Page – Java Guide](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

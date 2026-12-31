@@ -79,10 +79,6 @@ url: /el/java/postscript-shapes/add-ellipse/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να γεμίσετε έλλειψη και να ορίσετε χρώμα βαφής σε Java PostScript
 
 ## Εισαγωγή
@@ -213,20 +209,12 @@ A: Χρησιμοποιήστε τη **[σελίδα δωρεάν δοκιμής
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-31  
+**Δοκιμή με:** Aspose.Page for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικές οδηγίες
 
 - [Πώς να σχεδιάσετε ορθογώνιο σε Java PostScript με Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Πώς να προσθέσετε κείμενο Unicode σε Java PostScript με Aspose.Page](/page/java/postscript-text-manipulation/add-text-unicode/)
 - [Δημιουργία ακτινικής διαβάθμισης σε PostScript με Aspose.Page for Java](/page/java/postscript-gradient-addition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

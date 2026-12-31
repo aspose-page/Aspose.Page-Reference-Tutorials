@@ -53,10 +53,6 @@ url: /hu/java/postscript-page-manipulation/add-pages2/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Java oktató – egyedi oldalméret beállítása oldalak hozzáadása közben PostScriptben
 
 ## Bevezetés
@@ -187,11 +183,3 @@ Böngészd a [Aspose.Page dokumentációt](https://reference.aspose.com/page/jav
 - [Hogyan állítsuk be az A4 oldalméretet és hozzunk létre PostScriptet Java‑ban az Aspose.Page használatával](/page/java/document-creation/postscript/)
 - [Hogyan konvertáljunk PostScriptet PDF‑re az Aspose.Page Java API használatával](/page/java/postscript-conversion/to-pdf/)
 - [Hogyan rajzoljunk téglalapot Java PostScriptben az Aspose.Page használatával](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /ar/java/manipulation-eps/crop/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قص ملفات EPS في Java لتقليل حجم ملف EPS
 
 ## مقدمة
@@ -181,20 +177,12 @@ doc.cropEps(outputEpsStream, newBoundingBox);
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-04  
+**تم الاختبار مع:** Aspose.Page for Java 24.11  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [كيفية تغيير حجم ملفات EPS في Java باستخدام Aspose.Page](/page/java/manipulation-eps/resize/)
 - [تحويل EPS إلى PNG باستخدام Aspose.Page Java (ترخيص مقنن)](/page/java/license-management/set-metered-license/)
 - [دروس Aspose Page Java – إضافة بيانات XMP الوصفية إلى ملفات EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

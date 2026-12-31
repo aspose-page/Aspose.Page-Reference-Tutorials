@@ -10,10 +10,6 @@ url: /hu/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá rácsot Java-ban Visual Brush használatával
 
 ## Bevezetés
@@ -79,13 +75,6 @@ Végül mentsd el a dokumentumot a kívánt formátumban (pl. PDF). A rács hát
 ### [Rács hozzáadása Visual Brush használatával Java-ban](./add-grid/)
 Fejleszd a Java dokumentumok megjelenését az Aspose.Page‑el! Tanuld meg lépésről‑lépésre a rácsok hozzáadását Visual Brush segítségével. Emeld alkalmazásod vonzerejét egyszerűen.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Gyakran feltett kérdések
 
 **Q: Meg tudom változtatni a rács színét a létrehozás után?**  
@@ -105,6 +94,6 @@ A: Igen. Állítsd be az ecset átlátszóságát vagy a vonal vonalátlóságá
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-05  
+**Tesztelve:** Aspose.Page for Java 24.11  
+**Szerző:** Aspose

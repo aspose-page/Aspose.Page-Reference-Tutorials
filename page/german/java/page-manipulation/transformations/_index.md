@@ -52,10 +52,6 @@ url: /de/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Rechtecke skaliert mit Aspose.Page für Java
 
 ## Einführung
@@ -186,22 +182,20 @@ Erhalten Sie eine temporäre Lizenz über die **temporary license request page**
 ### Wo kann ich Community‑Support finden oder Fragen zu Aspose.Page für Java stellen?
 Besuchen Sie das [Aspose.Page for Java forum](https://forum.aspose.com/c/page/39) für Community‑Diskussionen, Code‑Snippets und Fehlersuche.
 
-## Häufig gestellte Fragen
+### Was ist der Unterschied zwischen `translate` und `scale`?
+`translate` verschiebt den Ursprung des Koordinatensystems, während `scale` die Größe gezeichneter Objekte entlang der X‑ und/oder Y‑Achsen ändert.
 
-**Q: Was ist der Unterschied zwischen `translate` und `scale`?**  
-A: `translate` verschiebt den Ursprung des Koordinatensystems, während `scale` die Größe gezeichneter Objekte entlang der X‑ und/oder Y‑Achsen ändert.
+### Kann ich mehrere Transformationen in einem einzigen Grafik‑Zustand kombinieren?
+Ja – indem Sie `translate`, `scale`, `rotate` oder `shear` nacheinander vor dem Zeichnen aufrufen, erzeugen Sie eine kombinierte affine Transformation.
 
-**Q: Kann ich mehrere Transformationen in einem einzigen Grafik‑Zustand kombinieren?**  
-A: Ja – indem Sie `translate`, `scale`, `rotate` oder `shear` nacheinander vor dem Zeichnen aufrufen, erzeugen Sie eine kombinierte affine Transformation.
+### Wie setze ich Transformationen nach dem Zeichnen einer Form zurück?
+Verwenden Sie `writeGraphicsRestore()`, um zum zuvor gespeicherten Grafik‑Zustand zurückzukehren.
 
-**Q: Wie setze ich Transformationen nach dem Zeichnen einer Form zurück?**  
-A: Verwenden Sie `writeGraphicsRestore()`, um zum zuvor gespeicherten Grafik‑Zustand zurückzukehren.
+### Ist es möglich, ein Rechteck um seine Mitte zu drehen?
+Absolut. Verschieben Sie das Rechteck zum Ursprung, wenden Sie `rotate(angle)` an und verschieben Sie es anschließend wieder zurück, bevor Sie es zeichnen.
 
-**Q: Ist es möglich, ein Rechteck um seine Mitte zu drehen?**  
-A: Absolut. Verschieben Sie das Rechteck zum Ursprung, wenden Sie `rotate(angle)` an und verschieben Sie es anschließend wieder zurück, bevor Sie es zeichnen.
-
-**Q: Unterstützt Aspose.Page Anti‑Aliasing für glattere Grafiken?**  
-A: Ja – setzen Sie die entsprechenden Rendering‑Optionen in `PsSaveOptions`, um Anti‑Aliasing zu aktivieren.
+### Unterstützt Aspose.Page Anti‑Aliasing für glattere Grafiken?
+Ja – setzen Sie die entsprechenden Rendering‑Optionen in `PsSaveOptions`, um Anti‑Aliasing zu aktivieren.
 
 **Zuletzt aktualisiert:** 2026-10-20  
 **Getestet mit:** Aspose.Page for Java 24.12  
@@ -212,11 +206,3 @@ A: Ja – setzen Sie die entsprechenden Rendering‑Optionen in `PsSaveOptions`,
 - [Wie man Rechtecke in Java PostScript mit Aspose.Page zeichnet](/page/java/postscript-shapes/add-rectangle/)
 - [Radialgradient in PostScript mit Aspose.Page für Java erstellen](/page/java/postscript-gradient-addition/)
 - [PostScript‑Seitenmanipulation](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

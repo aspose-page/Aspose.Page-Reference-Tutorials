@@ -9,10 +9,6 @@ url: /ko/net/gradient-fills/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그라디언트 채우기
 
 ## 소개
@@ -76,13 +72,6 @@ Aspose.Page for .NET을 사용해 XPS 문서에 눈부신 수평 그라디언트
 Aspose.Page을 사용해 .NET에서 PostScript(PS) 문서에 시각적으로 매력적인 수직 그라디언트를 추가하는 방법을 배우고 단계별 가이드로 문서 제작을 향상시키세요.
 ### [Aspose.Page for .NET으로 XPS에 수직 그라디언트 추가](./add-vertical-gradient-to-xps/)
 Aspose.Page for .NET을 사용해 XPS 문서에 수직 그라디언트를 적용하는 방법을 배우고 단계별 가이드를 통해 원활하게 통합하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 자주 묻는 질문
 

@@ -32,10 +32,6 @@ url: /cs/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obdélníku do PostScriptu (PS) pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -187,15 +183,8 @@ Použijte třídu `SaveOptions` z Aspose.Page k určení výstupního formátu j
 **Testováno s:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit dokument PostScript s Aspose.Page pro .NET](/page/net/document-creation/create-postscript-document/)
 - [Přidat obrázek do dokumentu PostScript (PS) s Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Přidat text do dokumentu PostScript (PS) s Aspose.Page](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

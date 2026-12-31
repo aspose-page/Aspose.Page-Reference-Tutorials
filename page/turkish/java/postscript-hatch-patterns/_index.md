@@ -76,10 +76,6 @@ url: /tr/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatch desenleri - postscript
 
 ## Giriş
@@ -167,11 +163,3 @@ C: Belgeyi önce PDF veya bir görüntü formatına render edebilirsiniz; görse
 - [Java’da PostScript Dosyaları Oluşturma – Aspose.Page ile Java Belge Oluşturma](/page/java/document-creation/)
 - [Aspose.Page ile Java PostScript’te Hatch Deseni Ekleme](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Aspose.Page for Java ile PostScript’te Doku Deseni Oluşturma](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

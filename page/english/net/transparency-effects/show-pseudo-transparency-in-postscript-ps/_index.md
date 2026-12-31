@@ -8,10 +8,6 @@ url: /net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 date: 2026-03-29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linear Gradient Brush C# for Pseudo-Transparency in PostScript (PS)
 
 ## Introduction
@@ -165,10 +161,3 @@ A: Visit [this link](https://purchase.aspose.com/temporary-license/) to obtain a
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

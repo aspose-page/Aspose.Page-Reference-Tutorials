@@ -7,10 +7,6 @@ weight: 20
 url: /zh/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 入门
 
 ## 介绍
@@ -44,9 +40,3 @@ url: /zh/net/getting-started/
 通过我们的分步指南轻松保护您的 Aspose.Page for .NET 许可证。释放 .NET 应用程序中无缝页面操作的全部潜力。
 ### [使用 Aspose.Page for .NET 的嵌入式资源设置许可证](./set-license-using-embedded-resource/)
 了解如何通过 Aspose.Page for .NET 使用嵌入式资源设置许可证。确保合规性并释放文档处理的全部潜力。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

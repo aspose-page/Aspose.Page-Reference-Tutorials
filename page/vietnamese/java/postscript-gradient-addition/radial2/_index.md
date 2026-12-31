@@ -46,10 +46,6 @@ url: /vi/java/postscript-gradient-addition/radial2/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo gradient trong Java PostScript với độ phủ dạng tròn
 
 ## Giới thiệu
@@ -206,20 +202,12 @@ Trong hướng dẫn này, chúng tôi đã xây dựng một **ví dụ gradien
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-09  
+**Kiểm tra với:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Tạo Gradient PostScript trong Java – Thêm Gradient Dọc](/page/java/postscript-gradient-addition/vertical/)
 - [Tạo Mẫu Kết Cấu trong PostScript với Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Hướng dẫn Độ Trong Suốt Aspose.Page – Thêm Độ Trong Suốt trong Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

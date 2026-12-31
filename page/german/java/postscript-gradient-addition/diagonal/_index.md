@@ -54,10 +54,6 @@ url: /de/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagonalen Farbverlauf in Java PostScript mit Aspose.Page Java hinzufügen
 
 ## Einführung
@@ -214,11 +210,3 @@ A: Besuchen Sie das von der Community betriebene [Aspose.Page‑Forum](https://f
 - [Radialen Farbverlauf in PostScript mit Aspose.Page für Java](/page/java/postscript-gradient-addition/)
 - [Wie man einen Farbverlauf in Java PostScript mit Linear Gradient Paint hinzufügt](/page/java/postscript-gradient-addition/horizontal/)
 - [PostScript‑Farbverlauf in Java erstellen – Vertikalen Farbverlauf hinzufügen](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

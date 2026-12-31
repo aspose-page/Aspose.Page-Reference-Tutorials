@@ -32,10 +32,6 @@ url: /it/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni metadati da XMP usando Java
 
 ## Come leggere XMP usando Aspose.Page (Java)?
@@ -145,33 +141,26 @@ Puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary
 ### Ci sono risorse aggiuntive per Aspose.Page per Java?
 Esplora la [documentazione](https://reference.aspose.com/page/java/) completa e scarica la libreria [qui](https://releases.aspose.com/page/java/).
 
-## FAQ aggiuntive
-**Q: Questo approccio funziona con file PDF che contengono XMP?**  
-A: Sì, Aspose.Page può leggere XMP da PDF, EPS e diversi formati immagine.
+### Questo approccio funziona con file PDF che contengono XMP?
+Sì, Aspose.Page può leggere XMP da PDF, EPS e diversi formati immagine.
 
-**Q: Posso modificare i metadati XMP dopo averli letti?**  
-A: Assolutamente. L'oggetto `XmpMetadata` è modificabile; puoi aggiungere, aggiornare o rimuovere chiavi e poi salvare il documento.
+### Posso modificare i metadati XMP dopo averli letti?
+Assolutamente. L'oggetto `XmpMetadata` è modificabile; puoi aggiungere, aggiornare o rimuovere chiavi e poi salvare il documento.
 
-**Q: Esiste un modo per estrarre tutte le immagini miniature, non solo le dimensioni?**  
-A: Puoi recuperare i dati binari dalla proprietà `xmpGImg:data` di ogni voce di miniatura e scriverli su un file.
+### Esiste un modo per estrarre tutte le immagini miniature, non solo le dimensioni?
+Puoi recuperare i dati binari dalla proprietà `xmpGImg:data` di ogni voce di miniatura e scriverli su un file.
 
 ## Conclusione
 Ora hai padroneggiato **come leggere i metadati XMP** usando Java e Aspose.Page. Seguendo questi passaggi puoi estrarre gli strumenti del creatore, i timestamp, le miniature, le informazioni sul formato e gli ID del documento — offrendoti una visione completa dei metadati incorporati nei tuoi file EPS. Sentiti libero di sperimentare con namespace XMP aggiuntivi per ottenere dati ancora più ricchi per le tue applicazioni.
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-25  
+**Testato con:** Aspose.Page for Java 24.12 (latest)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Aspose Page Java Tutorial – Aggiungi metadati XMP ai file EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page xmp tutorial – Aggiungi namespace in XMP usando Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [aspose page xmp tutorial – Modifica valore nominato in XMP usando Java](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

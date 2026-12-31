@@ -72,10 +72,6 @@ url: /sv/java/manipulation-eps/crop/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man beskär EPS-filer i Java för att minska EPS-filstorlek
 
 ## Introduktion
@@ -191,11 +187,3 @@ Du vet nu **hur man beskär EPS**‑filer i Java med Aspose.Page för att **mins
 - [How to Resize EPS Files in Java with Aspose.Page](/page/java/manipulation-eps/resize/)
 - [Convert EPS to PNG with Aspose.Page Java (Metered License)](/page/java/license-management/set-metered-license/)
 - [Aspose Page Java Tutorial – Add XMP Metadata to EPS Files](/page/java/xmp-metadata-manipulation/add-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

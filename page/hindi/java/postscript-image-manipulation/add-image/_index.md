@@ -75,10 +75,6 @@ url: /hi/java/postscript-image-manipulation/add-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page इमेज मैनिपुलेशन जावा का उपयोग करके इमेज जोड़ना
 
 ## परिचय
@@ -202,13 +198,6 @@ A: आप लाइब्रेरी **[Aspose.Page purchase page](https://purc
 **परीक्षित संस्करण:** Aspose.Page for Java 23.11  
 **लेखक:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 document.closePage();
 document.save();
@@ -219,11 +208,3 @@ document.save();
 - [Aspose.Page जावा API का उपयोग करके पोस्टस्क्रिप्ट को PDF में कैसे बदलें](/page/java/postscript-conversion/to-pdf/)
 - [ग्रेडिएंट जोड़ना: Aspose.Page जावा का उपयोग करके जावा पोस्टस्क्रिप्ट में डायगोनल ग्रेडिएंट](/page/java/postscript-gradient-addition/diagonal/)
 - [Aspose.Page के साथ जावा पोस्टस्क्रिप्ट में हैच पैटर्न कैसे जोड़ें](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

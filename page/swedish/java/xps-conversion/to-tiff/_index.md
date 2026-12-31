@@ -9,10 +9,6 @@ url: /sv/java/xps-conversion/to-tiff/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera XSP till TIFF i Java med Aspose.Page Java
 
 ## Quick Answers
@@ -120,13 +116,6 @@ Exemplet använder en upplösning på 300 DPI, men du kan justera den baserat 
 
 ---
 
-**Last Updated:** 2025-12-23  
-**Tested With:** Aspose.Page Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2025-12-23  
+**Testad med:** Aspose.Page Java 24.11 (latest at time of writing)  
+**Författare:** Aspose  

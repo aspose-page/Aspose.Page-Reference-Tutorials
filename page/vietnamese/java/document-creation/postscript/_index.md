@@ -127,10 +127,6 @@ url: /vi/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tệp PostScript trong Java với kích thước A4
 
 ## Giới thiệu
@@ -265,9 +261,9 @@ Bằng cách làm theo các bước này, bạn đã biết **cách tạo tệp 
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-11-19  
+**Kiểm tra với:** Aspose.Page for Java 24.11  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
@@ -279,10 +275,3 @@ Bằng cách làm theo các bước này, bạn đã biết **cách tạo tệp 
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/net/getting-started/load-license-from-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل الترخيص من ملف باستخدام Aspose.Page لـ .NET
 
 ## المقدمة
@@ -131,10 +127,3 @@ Console.WriteLine("License set successfully.");
 **المؤلف:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

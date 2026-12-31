@@ -7,10 +7,6 @@ weight: 20
 url: /ru/net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Начиная
 
 ## Введение
@@ -44,9 +40,3 @@ url: /ru/net/getting-started/
 Защитите свою лицензию Aspose.Page для .NET без особых усилий с помощью нашего пошагового руководства. Раскройте весь потенциал беспрепятственного манипулирования страницами в ваших .NET-приложениях.
 ### [Установите лицензию с помощью встроенного ресурса с помощью Aspose.Page для .NET](./set-license-using-embedded-resource/)
 Узнайте, как установить лицензию с помощью встроенных ресурсов с помощью Aspose.Page для .NET. Обеспечьте соблюдение требований и раскройте весь потенциал обработки документов.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -90,10 +90,6 @@ url: /hu/java/postscript-gradient-addition/vertical/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postscript színátmenet létrehozása Java-ban – függőleges színátmenet
 
 ## Bevezetés
@@ -236,8 +232,6 @@ A: Az Aspose.Page for Java megvásárolható a [Aspose.Page purchase page](https
 **Q: Van fórum az Aspose.Page megbeszélésekhez?**  
 A: Igen, csatlakozhat a közösségi fórumhoz a [Aspose.Page community forum](https://forum.aspose.com/c/page/39) oldalon.
 
-## További gyakran feltett kérdések
-
 **Q: Létrehozhatok más irányú színátmeneteket (vízszintes, átlós)?**  
 A: Természetesen. Állítsa be a kezdő és végpontokat a `LinearGradientPaint`‑ban, és módosítsa a forgatási szöget az `AffineTransform`‑ban.
 
@@ -256,11 +250,3 @@ A: Számolja ki a téglalap méreteit futásidőben, és adja át ezeket az ért
 - [Hozzon létre radiális színátmenetet PostScript-ben az Aspose.Page for Java-val](/page/java/postscript-gradient-addition/)
 - [Hogyan konvertáljon PostScript-et PDF-re az Aspose.Page Java API használatával](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page átlátszóság oktatóanyag – Átlátszóság hozzáadása Java PostScript-ben](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

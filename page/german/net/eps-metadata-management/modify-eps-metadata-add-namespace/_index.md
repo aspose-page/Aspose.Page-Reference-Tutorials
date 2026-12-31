@@ -50,10 +50,6 @@ url: /de/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page-Dokument initialisieren und Namespace in .NET hinzufügen
 
 ## Einführung
@@ -231,15 +227,8 @@ A: Erhalten Sie eine temporäre Lizenz auf der Seite [temporary Aspose.Page lice
 **Getestet mit:** Aspose.Page 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Metadaten zu EPS-Dokument hinzufügen mit Aspose.Page für .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Einfache Eigenschaften hinzufügen mit Aspose.Page für .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Metadaten aus EPS-Dokument extrahieren mit Aspose.Page für .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

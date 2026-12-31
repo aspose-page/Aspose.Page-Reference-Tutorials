@@ -31,10 +31,6 @@ url: /th/java/xmp-metadata-manipulation/get-metadata/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับ Metadata จาก XMP ด้วย Java
 
 ## วิธีอ่าน XMP ด้วย Aspose.Page (Java)?
@@ -159,18 +155,12 @@ Aspose.Page สามารถอ่าน XMP จาก **กว่า 20** ร
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-25  
+**ทดสอบด้วย:** Aspose.Page for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [บทแนะนำ Aspose Page Java – เพิ่ม Metadata XMP ให้ไฟล์ EPS](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [บทแนะนำ aspose.page xmp – เพิ่ม Namespace ใน XMP ด้วย Java](/page/java/xmp-metadata-manipulation/add-namespace/)
 - [บทแนะนำ aspose page xmp – เปลี่ยน Named Value ใน XMP ด้วย Java](/page/java/xmp-metadata-manipulation/change-named-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

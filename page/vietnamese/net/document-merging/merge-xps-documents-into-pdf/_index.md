@@ -41,10 +41,6 @@ url: /vi/net/document-merging/merge-xps-documents-into-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi XPS sang PDF với Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -186,8 +182,6 @@ Cuối cùng, lưu tài liệu bằng thiết bị render và các tùy chọn �
 **H: Aspose.Page cho .NET có hỗ trợ phát triển đa nền tảng không?**  
 Đ: Có, Aspose.Page cho .NET được thiết kế để hoạt động liền mạch trên Windows, Linux và macOS.
 
-## Câu hỏi thường gặp bổ sung
-
 **H: Làm sao nén ảnh PDF trong quá trình chuyển đổi?**  
 Đ: Đặt `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` và tùy chọn điều chỉnh `JpegQuality` để cân bằng kích thước và chất lượng.
 
@@ -209,18 +203,11 @@ Bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho môi trường s�
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-06-20  
+**Kiểm tra với:** Aspose.Page 23.12 for .NET  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
 - [Tạo tài liệu XPS với Aspose.Page cho .NET](/page/net/document-creation/create-xps-document/)
 - [Chỉnh sửa tài liệu XPS với Aspose.Page cho .NET](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

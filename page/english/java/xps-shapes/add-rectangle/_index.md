@@ -12,10 +12,6 @@ keywords:
   - change rectangle stroke
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Rectangle Color and Add Rectangle in Java XPS
 
 ## Introduction
@@ -117,10 +113,3 @@ A: Yes, you can explore a [free trial](https://releases.aspose.com/) to evaluate
 **Author:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

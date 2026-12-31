@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/eps-metadata-management/modify-eps-metadata-change-named-value/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi giá trị được đặt tên bằng Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -106,9 +102,3 @@ Câu trả lời 1: Có, Aspose.Page hỗ trợ nhiều định dạng tài li�
 ### Câu hỏi 5: Aspose.Page có những tùy chọn hỗ trợ nào dành cho người dùng .NET?
 
  A5: Truy cập diễn đàn cộng đồng[đây](https://forum.aspose.com/c/page/39) để được hỗ trợ và thảo luận.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

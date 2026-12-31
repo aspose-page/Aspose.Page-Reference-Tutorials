@@ -8,10 +8,6 @@ url: /ja/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS グラデーションの作成 – Aspose.Page for .NET を使用して XPS に水平グラデーションを追加
 
 ## はじめに
@@ -135,30 +131,25 @@ A4: はい、[こちら](https://releases.aspose.com/)から無料トライア�
 
 A5: 一時ライセンスは[このリンク](https://purchase.aspose.com/temporary-license/)から取得できます。
 
-## よくある質問
+### Q6: 既に画像が含まれている XPS ドキュメントでもこのグラデーション手法は使用できますか？
 
-**Q: 既に画像が含まれている XPS ドキュメントでもこのグラデーション手法は使用できますか？**  
-A: もちろんです。グラデーションはパスレイヤーに適用されるため、既存の画像はそのまま残ります。
+A6: もちろんです。グラデーションはパスレイヤーに適用されるため、既存の画像はそのまま残ります。
 
-**Q: 垂直グラデーションを作成することは可能ですか？**  
-A: はい。`LinearGradientBrush` の開始点と終了点の Y 座標を変えて、X 座標は同じにすれば垂直グラデーションになります。
+### Q7: 垂直グラデーションを作成することは可能ですか？
 
-**Q: Aspose.Page は .NET Core をサポートしていますか？**  
-A: ライブラリは .NET Core、.NET 5 以降のバージョンと完全に互換性があります。
+A7: はい。`LinearGradientBrush` の開始点と終了点の Y 座標を変えて、X 座標は同じにすれば垂直グラデーションになります。
 
-**Q: 複数ページで同じグラデーションを再利用するには？**  
-A: `XpsLinearGradientBrush` を一度作成し、変数に保持して各ページのパスに割り当てれば再利用できます。
+### Q8: Aspose.Page は .NET Core をサポートしていますか？
+
+A8: ライブラリは .NET Core、.NET 5 以降のバージョンと完全に互換性があります。
+
+### Q9: 複数ページで同じグラデーションを再利用するには？
+
+A9: `XpsLinearGradientBrush` を一度作成し、変数に保持して各ページのパスに割り当てれば再利用できます。
 
 ## 結論
 
 XPS ドキュメントにグラデーションを加えることで、視覚的な魅力が向上し、ユーザー体験もより引き込まれるものになります。Aspose.Page for .NET を使えば、**XPS グラデーション** 塗りを迅速かつ確実に作成でき、レポートやパンフレット、電子書籍にプロフェッショナルな仕上がりを提供できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

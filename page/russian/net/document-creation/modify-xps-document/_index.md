@@ -47,10 +47,6 @@ url: /ru/net/document-creation/modify-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET Руководство: Изменение XPS-документа
 
 ## Введение
@@ -246,8 +242,8 @@ document.Save(dir + "input1_out.xps");
 
 ---
 
-**Last Updated:** 2026-07-10  
-**Tested With:** Aspose.Page 24.11 for .NET (latest at time of writing)  
+**Последнее обновление:** 2026-07-10  
+**Тестировано с:** Aspose.Page 24.11 for .NET (latest at time of writing)  
 **Автор:** Aspose
 
 ## Связанные руководства
@@ -255,11 +251,3 @@ document.Save(dir + "input1_out.xps");
 - [Добавить текст в XPS‑документ с помощью Aspose.Page для .NET](/page/net/text-manipulation/add-text-to-xps-document/)
 - [Добавить изображение в XPS‑документ с помощью Aspose.Page для .NET](/page/net/image-management/add-image-to-xps-document/)
 - [Создать XPS‑документ – Aspose.Page для .NET](/page/net/document-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

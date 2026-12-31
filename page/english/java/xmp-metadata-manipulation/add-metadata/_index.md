@@ -8,10 +8,6 @@ url: /java/xmp-metadata-manipulation/add-metadata/
 date: 2026-03-08
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Metadata in XMP using Java
 
 ## Introduction
@@ -162,10 +158,3 @@ A: Absolutely – you can use `xmp.put(key, value)` to update or add new entries
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Page for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

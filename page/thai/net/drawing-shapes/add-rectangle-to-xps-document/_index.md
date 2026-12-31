@@ -60,10 +60,6 @@ url: /th/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร XPS .NET – เพิ่มสี่เหลี่ยมผืนผ้าด้วย Aspose.Page
 
 ## บทนำ
@@ -186,11 +182,3 @@ A: เยี่ยมชม [Aspose.Page forum](https://forum.aspose.com/c/page/
 - [สร้างเอกสาร XPS ด้วย Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – วาดรูปทรง](/page/net/drawing-shapes/)
 - [เพิ่มข้อความในเอกสาร XPS ด้วย Aspose.Page for .NET](/page/net/text-manipulation/add-text-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

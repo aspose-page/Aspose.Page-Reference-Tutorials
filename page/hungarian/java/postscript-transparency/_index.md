@@ -49,10 +49,6 @@ url: /hu/java/postscript-transparency/
 weight: 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page átlátszósági oktató: átlátszóság hozzáadása Java PostScript-ben
 
 Ebben az oktatóban megtanulja, hogyan **hozzon létre pseudo‑átlátszóságot Java-ban** az Aspose.Page használatával. Két gyakorlati megközelítést láthat: valódi alfa PNG képek beágyazását és az átlátszóság szimulálását, ha nincs alfa csatorna. A végére képes lesz élénk PostScript és PDF fájlokat előállítani, amelyek kifinomultak és professzionálisak.
@@ -124,20 +120,12 @@ A: A könyvtár kényelmesen kezeli a **10 MB**-ig terjedő képeket; nagyobb 
 **Q: Hol találok további fejlett példákat?**  
 A: Látogassa meg az Aspose.Page for Java dokumentációt és a hivatalos kódpéldák tárolóját a mélyebb felhasználási esetekért.
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-04  
+**Tesztelve:** Aspose.Page for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatók
 
 - [Radiális gradient létrehozása PostScript-ben az Aspose.Page for Java-val](/page/java/postscript-gradient-addition/)
 - [Textúraminta létrehozása PostScript-ben az Aspose.Page for Java-val](/page/java/postscript-texture-patterns/)
 - [PS konvertálása PNG-re az Aspose.Page Java API-val](/page/java/postscript-conversion/to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

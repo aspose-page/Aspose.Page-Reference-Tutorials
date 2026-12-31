@@ -9,10 +9,6 @@ url: /hu/java/postscript-conversion/save-image-as-eps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép mentése EPS formátumba Java-ban az Aspose.Page segítségével
 
 ## Bevezetés
@@ -117,10 +113,3 @@ Nyugodtan fedezd fel az Aspose.Page for Java további funkcióit a hivatalos [do
 **Utolsó frissítés:** 2026-02-10  
 **Tesztelt verzió:** Aspose.Page 24.12 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

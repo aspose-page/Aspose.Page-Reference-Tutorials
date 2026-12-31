@@ -44,10 +44,6 @@ url: /fr/net/document-creation/create-postscript-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document PostScript avec Aspose.Page pour .NET
 
 ## Introduction
@@ -210,15 +206,8 @@ R7 : Oui, vous pouvez incorporer des profils ICC via `PsSaveOptions.ColorProfi
 **Testé avec :** Aspose.Page 24.11 pour .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer un document postscript .net – Ajouter un rectangle avec Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Ajouter une image à un document PostScript (PS) avec Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Convertir PostScript en PDF avec Aspose.Page pour .NET](/page/net/document-conversion/convert-postscript-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

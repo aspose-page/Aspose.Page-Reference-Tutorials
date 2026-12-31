@@ -35,10 +35,6 @@ url: /zh/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 XPS 文档 .NET – 使用 Aspose.Page 添加图像填充字形和外部图像
 
 ## 简介
@@ -185,19 +181,12 @@ doc2.Save(dataDir + "out2.xps");
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-06-30  
+**测试环境：** Aspose.Page 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相关教程
 
 - [创建 XPS 文档 – Aspose.Page for .NET](/page/net/document-creation/)
 - [使用 Aspose.Page for .NET 向 XPS 文档添加图像](/page/net/image-management/add-image-to-xps-document/)
 - [使用 Aspose.Page for .NET 添加字形克隆并更改颜色](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -58,10 +58,6 @@ url: /zh-hant/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page XMP 教程：使用 Java 更改陣列項目
 
 ## 介紹
@@ -169,8 +165,6 @@ A: 不會。XMP 中繼資料與圖形內容分開儲存，不會改變 EPS 的�
 **測試環境：** Aspose.Page for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -185,8 +179,3 @@ try {
 - [使用 Java 在 XMP 中繼資料新增陣列項目](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page XMP 教程 – 使用 Java 更改命名值](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [如何使用 Java 讀取 XMP 中繼資料 – Aspose.Page 指南](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

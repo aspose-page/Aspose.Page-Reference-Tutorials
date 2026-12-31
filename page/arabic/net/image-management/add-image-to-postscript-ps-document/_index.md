@@ -10,10 +10,6 @@ url: /ar/net/image-management/add-image-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة صورة إلى مستند PostScript (PS) باستخدام Aspose.Page
 
 ## كيفية إضافة صورة إلى مستند PostScript (PS)
@@ -158,10 +154,3 @@ document.Save();
 **آخر تحديث:** 2026-02-28  
 **تم الاختبار مع:** Aspose.Page for .NET (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

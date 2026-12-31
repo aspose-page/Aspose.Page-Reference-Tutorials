@@ -52,10 +52,6 @@ url: /th/java/postscript-page-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PostScript เป็น PDF – เพิ่มหน้าโดยใช้ Aspose.Page
 
 ## บทนำ
@@ -148,10 +144,3 @@ A: ใช้ `Document.append()` เพื่อรวมเอกสารต�
 **อัปเดตล่าสุด:** 2026-08-23  
 **ทดสอบด้วย:** Aspose.Page for Java 24.12  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

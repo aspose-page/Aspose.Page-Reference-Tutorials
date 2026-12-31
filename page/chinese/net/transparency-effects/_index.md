@@ -8,10 +8,6 @@ url: /zh/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透明效果
 
 ## 介绍
@@ -82,10 +78,3 @@ A: 请访问 Aspose.Page 文档和官方 API 参考，以获取更深入的案�
 **最后更新：** 2026-03-24  
 **测试环境：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

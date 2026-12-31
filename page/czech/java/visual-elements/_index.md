@@ -10,10 +10,6 @@ url: /cs/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat mřížku v Javě pomocí Visual Brush
 
 ## Úvod
@@ -78,13 +74,6 @@ Nakonec uložte dokument v požadovaném formátu (např. PDF). Mřížka se obj
 ## Vizuální prvky – Java tutoriály
 ### [Přidat mřížku pomocí Visual Brush v Javě](./add-grid/)
 Vylepšete vizuály Java dokumentů pomocí Aspose.Page! Naučte se krok za krokem přidávat mřížky pomocí Visual Brush. Zvýšte atraktivitu své aplikace bez námahy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Často kladené otázky
 

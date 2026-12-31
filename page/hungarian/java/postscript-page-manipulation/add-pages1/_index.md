@@ -47,10 +47,6 @@ url: /hu/java/postscript-page-manipulation/add-pages1/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá PostScript oldalt Java-ban az Aspose.Page útmutatóval
 
 Ebben az útmutatóban megtanulja, hogyan adjon hozzá **postscript oldalt Java-ban** az Aspose.Page for Java API használatával. Akár számlákat, jegyeket vagy összetett többoldalas jelentéseket kell generálnia, az alábbi lépések teljes irányítást adnak az oldal létrehozása, egyedi méretek és tájolás kezelése felett.
@@ -171,20 +167,12 @@ Az Aspose.Page for Java egyszerűvé teszi a **add postscript page java** folyam
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Page 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-31  
+**Tesztelve:** Aspose.Page 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Postscript oldal manipuláció](/page/java/postscript-page-manipulation/)
 - [Hogyan állítsa be az A4 oldal méretét és hozzon létre PostScript-et Java-ban az Aspose.Page használatával](/page/java/document-creation/postscript/)
 - [Hogyan rajzoljon téglalapot Java PostScript-ben az Aspose.Page segítségével](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

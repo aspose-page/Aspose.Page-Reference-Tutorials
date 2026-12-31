@@ -73,10 +73,6 @@ url: /zh-hant/net/document-merging/merge-postscript-documents-into-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PostScript 建立 PDF – 使用 Aspose.Page for .NET 合併文件
 
 ## 介紹
@@ -222,11 +218,3 @@ A: 前往 [temporary license purchase](https://purchase.aspose.com/temporary-lic
 - [如何使用 Aspose.Page for .NET 將 PostScript 轉換為 PDF](/page/net/)
 - [如何使用 Aspose.Page for .NET 為 PostScript 文件新增頁面](/page/net/page-manipulation/)
 - [使用 Aspose.Page for .NET 將 XPS 轉換為 PDF](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

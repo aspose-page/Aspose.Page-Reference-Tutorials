@@ -48,10 +48,6 @@ url: /vi/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm mẫu vạch chéo trong Java PostScript
 
 ## Giới thiệu
@@ -212,11 +208,3 @@ A: Kiểm tra luồng đầu ra trỏ tới thư mục có quyền ghi và chắ
 - [Tạo mẫu kết cấu trong PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Cách thêm Gradient: Gradient chéo trong Java PostScript sử dụng Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Cách chuyển đổi PostScript sang PDF bằng Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

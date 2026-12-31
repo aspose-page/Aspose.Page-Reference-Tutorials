@@ -80,10 +80,6 @@ url: /hi/java/postscript-gradient-addition/radial1/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript में Aspose.Page के साथ रेडियल ग्रेडिएंट कैसे बनाएं
 
 ## परिचय
@@ -238,11 +234,3 @@ document.save();
 - [Fill Shape with Gradient: Java PostScript Radial Example](/page/java/postscript-gradient-addition/radial2/)
 - [Create PostScript Gradient in Java – Add Vertical Gradient](/page/java/postscript-gradient-addition/vertical/)
 - [Aspose.Page Transparency Tutorial – Add Transparency in Java PostScript](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

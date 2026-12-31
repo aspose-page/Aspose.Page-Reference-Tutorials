@@ -68,10 +68,6 @@ url: /zh/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中使用 Aspose.Page EPS 元数据添加数组项
 
 ## 介绍
@@ -202,10 +198,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [使用 Aspose.Page for .NET 更改数组项](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [使用 Aspose.Page for .NET 添加简单属性](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [使用 Aspose.Page for .NET 添加命名空间](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

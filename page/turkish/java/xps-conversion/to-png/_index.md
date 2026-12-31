@@ -64,10 +64,6 @@ url: /tr/java/xps-conversion/to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS'yi Java'da PNG'ye Dönüştürme
 
 ## Giriş
@@ -187,11 +183,3 @@ for (int i = 0; i < device.getResult().length; i++) {
 - [Java'da Aspose.Page Java kullanarak XPS'yi PDF'ye Dönüştür](/page/java/file-merging/xps-to-pdf/)
 - [Java'da Aspose.Page Java kullanarak XSP'yi TIFF'e Dönüştür](/page/java/xps-conversion/to-tiff/)
 - [Aspose.Page ile Java'da XPS Dosyalarını Birleştirme](/page/java/file-merging/xps-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

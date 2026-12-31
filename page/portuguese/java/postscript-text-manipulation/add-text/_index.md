@@ -10,10 +10,6 @@ url: /pt/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Cor do Texto Java com Aspose.Page – Guia de Manipulação de Texto
 
 ## Introdução
@@ -174,10 +170,3 @@ Parabéns! Agora você sabe como **definir cor do texto java**, **alterar tamanh
 **Última atualização:** 2026-02-20  
 **Testado com:** Aspose.Page para Java 23.12 (mais recente)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

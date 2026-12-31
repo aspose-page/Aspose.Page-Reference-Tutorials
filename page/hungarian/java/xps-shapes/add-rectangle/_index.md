@@ -14,10 +14,6 @@ url: /hu/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap szín beállítása és téglalap hozzáadása Java XPS-ben
 
 ## Bevezetés
@@ -119,10 +115,3 @@ A: Igen, egy [ingyenes próbaverziót](https://releases.aspose.com/) is kiprób�
 **Szerző:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

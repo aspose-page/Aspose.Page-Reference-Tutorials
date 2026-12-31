@@ -68,10 +68,6 @@ url: /pl/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać ścieżkę przycinania do PostScript przy użyciu Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -254,21 +250,12 @@ A: Tymczasową licencję możesz pobrać [tutaj](https://purchase.aspose.com/tem
 ### Q5: Gdzie mogę uzyskać wsparcie lub dyskutować o zapytaniach związanych z Aspose.Page?
 A: Odwiedź [fora Aspose.Page](https://forum.aspose.com/c/page/39) w celu uzyskania wsparcia społeczności i dyskusji.
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-25  
+**Testowano z:** Aspose.Page 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Jak utworzyć dokument PostScript przy użyciu Aspose.Page dla .NET](/page/net/document-creation/create-postscript-document/)
 - [Zapisz plik PostScript przy użyciu transformacji Aspose.Page (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [Utwórz dokument postscript .net – Dodaj prostokąt przy użyciu Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -71,10 +71,6 @@ url: /cs/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení XPS dokumentů pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -198,11 +194,3 @@ A: Aspose.Page v současnosti nepodporuje šifrované XPS soubory; před slouče
 - [Vytvořit XPS dokument – Aspose.Page pro .NET](/page/net/document-creation/create-xps-document/)
 - [Přidat stránku do XPS dokumentu pomocí Aspose.Page pro .NET](/page/net/page-manipulation/add-page-to-xps-document/)
 - [Sloučit XPS dokumenty do PDF pomocí Aspose.Page pro .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/texture-handling/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 타일 배경 만들기 – 텍스처 처리
 
 ## 소개
@@ -99,15 +95,8 @@ A: 알파 채널이 있는 PNG 이미지를 사용하면 패턴이 렌더링될 
 ### [PostScript (PS) 에 텍스처 타일링 패턴 적용 (Aspose.Page 사용)](./apply-texture-tiling-pattern-to-postscript-ps/)
 Aspose.Page for .NET을 사용해 PostScript (PS) 문서에 텍스처 타일링 패턴을 적용하세요. 창의적인 터치를 위해 단계별 가이드를 따라 보세요.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-24  
+**테스트 환경:** Aspose.Page for .NET (latest release)  
+**작성자:** Aspose

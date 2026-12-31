@@ -72,10 +72,6 @@ url: /ja/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ハッチパターン - PostScript
 
 ## はじめに
@@ -163,11 +159,3 @@ A: ドキュメントを PDF や画像形式で先にレンダリングすれば
 - [Generate PostScript Files in Java – Java Document Creation with Aspose.Page](/page/java/document-creation/)
 - [How to Add Hatch Pattern in Java PostScript with Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Create Texture Pattern in PostScript with Aspose.Page for Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

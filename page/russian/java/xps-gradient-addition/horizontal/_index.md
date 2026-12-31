@@ -9,11 +9,6 @@ url: /ru/java/xps-gradient-addition/horizontal/
 weight: 11
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить градиент – горизонтальный градиент в Java XPS
 
 ## Introduction
@@ -136,13 +131,6 @@ A: Yes, you can visit the [Aspose.Page forum](https://forum.aspose.com/c/page/39
 
 ---
 
-**Last Updated:** 2026-03-13  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-03-13  
+**Тестировано с:** Aspose.Page for Java 24.11  
+**Автор:** Aspose  

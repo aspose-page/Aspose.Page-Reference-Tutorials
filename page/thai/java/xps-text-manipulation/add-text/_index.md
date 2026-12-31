@@ -13,10 +13,6 @@ url: /th/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มข้อความ XPS ใน Java – Aspose.Page Tutorial
 
 ## บทนำ
@@ -116,24 +112,17 @@ Yes, you can access the free trial [here](https://releases.aspose.com/).
 ### ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.Page ได้อย่างไร?
 Obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
 
-**Q: Can I embed images together with the text?**  
-A: Yes – use `XpsImage` objects alongside glyphs to create rich layouts.
+### Can I embed images together with the text?
+Yes – use `XpsImage` objects alongside glyphs to create rich layouts.
 
-**Q: Does Aspose.Page support Unicode characters?**  
-A: It fully supports Unicode, allowing you to add text in any language.
+### Does Aspose.Page support Unicode characters?
+It fully supports Unicode, allowing you to add text in any language.
 
-**Q: What version of Aspose.Page was used for testing?**  
-A: The code was tested with Aspose.Page 23.12 for Java.
+### What version of Aspose.Page was used for testing?
+The code was tested with Aspose.Page 23.12 for Java.
 
 ---
 
 **อัปเดตล่าสุด:** 2026-04-24  
 **ทดสอบด้วย:** Aspose.Page 23.12 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

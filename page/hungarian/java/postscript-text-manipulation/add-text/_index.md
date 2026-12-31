@@ -13,10 +13,6 @@ url: /hu/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg szín beállítása Java-val az Aspose.Page használatával – Szövegmanipulációs útmutató
 
 ## Bevezetés
@@ -177,10 +173,3 @@ Gratulálunk! Most már tudja, hogyan **set text color java**, **change font siz
 **Utoljára frissítve:** 2026-02-20  
 **Tesztelt verzió:** Aspose.Page for Java 23.12 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

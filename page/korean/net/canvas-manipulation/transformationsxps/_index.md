@@ -80,10 +80,6 @@ url: /ko/net/canvas-manipulation/transformationsxps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS를 Aspose.Page for .NET으로 변환하는 방법
 
 ## 소개
@@ -299,10 +295,3 @@ A: Aspose 스토어에서 직접 구매할 수 있습니다: [Aspose.Page 구매
 - [Aspose.Page for .NET으로 XPS 문서 만들기](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET으로 XPS 클리핑하기](/page/net/canvas-manipulation/clippingxps/)
 - [Aspose.Page for .NET으로 XPS를 PDF로 변환하기](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

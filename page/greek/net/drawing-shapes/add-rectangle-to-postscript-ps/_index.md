@@ -33,10 +33,6 @@ url: /el/net/drawing-shapes/add-rectangle-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Ορθογωνίου στο PostScript (PS) με Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -186,19 +182,12 @@ document.Save();
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-06-30  
+**Δοκιμή με:** Aspose.Page 24.12 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να Δημιουργήσετε Έγγραφο PostScript με το Aspose.Page για .NET](/page/net/document-creation/create-postscript-document/)
 - [Προσθήκη Εικόνας σε Έγγραφο PostScript (PS) με το Aspose.Page](/page/net/image-management/add-image-to-postscript-ps-document/)
 - [Προσθήκη Κειμένου σε Έγγραφο PostScript (PS) με το Aspose.Page](/page/net/text-manipulation/add-text-to-postscript-ps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

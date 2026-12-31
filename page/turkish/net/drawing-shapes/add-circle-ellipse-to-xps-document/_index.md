@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/drawing-shapes/add-circle-ellipse-to-xps-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile XPS Belgesine Circle Ellipse ekleme
 
 ## giriiş
@@ -120,9 +116,3 @@ Cevap1: Aspose.Page for .NET özellikle XPS belge manipülasyonuyla ilgilenir. D
 ### S5: .NET için Aspose.Page'i satın alabilir miyim?
 
  Cevap5: Evet, kütüphaneyi satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

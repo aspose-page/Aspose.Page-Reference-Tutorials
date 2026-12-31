@@ -87,10 +87,6 @@ url: /id/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan texture paint java untuk penataan ubin di PostScript
 
 ## Pendahuluan
@@ -241,10 +237,3 @@ document.save();
 - [Buat Pola Tekstur di PostScript dengan Aspose.Page for Java](/page/java/postscript-texture-patterns/)
 - [Buat Gradien Radial di PostScript dengan Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [Tutorial Transparansi Aspose.Page – Tambahkan Transparansi di PostScript Java](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

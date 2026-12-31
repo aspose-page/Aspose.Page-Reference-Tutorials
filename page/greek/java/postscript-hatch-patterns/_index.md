@@ -76,10 +76,6 @@ url: /el/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μοτίβα διαγράμμισσης - postscript
 
 ## Εισαγωγή
@@ -168,11 +164,3 @@ A: Μπορείτε να αποδώσετε το έγγραφο σε PDF ή μο
 - [Δημιουργία αρχείων PostScript σε Java – Δημιουργία εγγράφων Java με Aspose.Page](/page/java/document-creation/)
 - [Πώς να προσθέσετε μοτίβο διαγράμμισσης σε Java PostScript με Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [Δημιουργία μοτίβου υφής σε PostScript με Aspose.Page for Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

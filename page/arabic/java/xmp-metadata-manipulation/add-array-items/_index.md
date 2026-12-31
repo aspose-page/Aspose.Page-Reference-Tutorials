@@ -9,10 +9,6 @@ url: /ar/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عناصر المصفوفة في بيانات XMP الوصفية باستخدام Java
 
 ## المقدمة
@@ -130,10 +126,3 @@ try {
 **آخر تحديث:** 2026-03-05  
 **تم الاختبار مع:** Aspose.Page for Java (أحدث إصدار 2026)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

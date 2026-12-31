@@ -54,10 +54,6 @@ url: /nl/net/eps-metadata-management/extract-metadata-from-eps-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metadata extraheren uit EPS-document met Aspose.Page voor .NET
 
 ## Inleiding
@@ -228,15 +224,8 @@ A: Ja, de bibliotheek is volledig compatibel met .NET Core 3.1, .NET 5, .N
 **Getest met:** Aspose.Page for .NET 24.10  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Metadata toevoegen aan EPS-document met Aspose.Page voor .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Namespace toevoegen met Aspose.Page voor .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
 - [Eenvoudige eigenschappen toevoegen met Aspose.Page voor .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

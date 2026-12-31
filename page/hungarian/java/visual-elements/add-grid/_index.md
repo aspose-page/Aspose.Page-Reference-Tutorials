@@ -10,10 +10,6 @@ url: /hu/java/visual-elements/add-grid/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá rácsot a Visual Brush használatával Java-ban
 
 ## Introduction
@@ -138,15 +134,8 @@ Igen, elérheted az [ingyenes próbaverziót](https://releases.aspose.com/), hog
 ### How can I obtain a temporary license for Aspose.Page?
 Szerezz egy [ideiglenes licencet](https://purchase.aspose.com/temporary-license/) tesztelési célokra.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest release)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-05  
+**Tesztelve:** Aspose.Page for Java (latest release)  
+**Szerző:** Aspose

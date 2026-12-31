@@ -42,10 +42,6 @@ url: /ko/java/postscript-transparency/show-pseudo-transparency/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PostScript 의사 투명도와 Aspose.Page
 
 ## 소개
@@ -187,11 +183,3 @@ A: **[Aspose.Page Forum](https://forum.aspose.com/c/page/39)** 를 방문하세�
 - [Aspose.Page for Java를 사용한 PostScript에서 방사형 그라디언트 만들기](/page/java/postscript-gradient-addition/)
 - [Aspose.Page for Java를 사용한 PostScript에서 텍스처 패턴 만들기](/page/java/postscript-texture-patterns/)
 - [Aspose.Page Java API를 사용해 PostScript를 PDF로 변환하는 방법](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

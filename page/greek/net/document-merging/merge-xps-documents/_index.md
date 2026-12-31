@@ -32,10 +32,6 @@ url: /el/net/document-merging/merge-xps-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συγχωνεύσετε Έγγραφα XPS με Aspose.Page για .NET
 
 ## Εισαγωγή
@@ -131,8 +127,6 @@ A: Απόλυτα. Η βιβλιοθήκη είναι συμβατή με .NET C
 **Δοκιμάστηκε Με:** Aspose.Page for .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Page.XPS;
 ```
@@ -164,8 +158,3 @@ document.Merge(filesToMerge, outStream);
 - [Συγχώνευση Εγγράφων XPS σε PDF με Aspose.Page για .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Δημιουργία Εγγράφου XPS με Aspose.Page για .NET](/page/net/document-creation/create-xps-document/)
 - [Μετατροπή XPS σε PDF με Aspose.Page για .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

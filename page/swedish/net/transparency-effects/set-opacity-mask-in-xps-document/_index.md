@@ -9,10 +9,6 @@ url: /sv/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in flera opacitetsmasker i XPS-dokument med Aspose.Page för .NET
 
 ## Introduktion
@@ -125,12 +121,10 @@ A4: Ja, du kan lager-på-lager flera opacitetsmasker för att skapa intrikata tr
 
 A5: Aspose.Page fokuserar främst på XPS-dokument, men Aspose erbjuder ett sortiment av produkter för att hantera olika format.
 
-**Ytterligare frågor**
-
-**Q: Hur kombinerar jag två olika masker på samma form?**  
+### Q6: Hur kombinerar jag två olika masker på samma form?
 A: Skapa två `XpsImageBrush` (eller gradientpensel) objekt, tilldela en till `OpacityMask`, och omslut sedan formen i en `XpsCanvas` och applicera den andra masken på canvasen själv.
 
-**Q: Stöder API:et animerade opacitetsändringar?**  
+### Q7: Stöder API:et animerade opacitetsändringar?
 A: Även om XPS i sig inte stödjer animation, kan du generera en serie XPS‑sidor med varierande maskopacitet för att simulera animation.
 
 ---
@@ -138,10 +132,3 @@ A: Även om XPS i sig inte stödjer animation, kan du generera en serie XPS‑si
 **Senast uppdaterad:** 2026-03-26  
 **Testad med:** Aspose.Page for .NET 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

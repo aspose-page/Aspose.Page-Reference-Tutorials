@@ -9,14 +9,6 @@ url: /ar/net/gradient-fills/add-vertical-gradient-to-postscript-ps/
 weight: 14
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فرشاة التدرج الخطي C# – إضافة تدرج عمودي إلى PostScript (PS) باستخدام Aspose.Page
 
 ## المقدمة
@@ -184,10 +176,3 @@ document.Save();
 **آخر تحديث:** 2026-02-25  
 **تم الاختبار مع:** Aspose.Page 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

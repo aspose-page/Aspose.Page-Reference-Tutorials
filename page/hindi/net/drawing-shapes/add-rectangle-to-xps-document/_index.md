@@ -61,10 +61,6 @@ url: /hi/net/drawing-shapes/add-rectangle-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS दस्तावेज़ .NET बनाएं – Aspose.Page के साथ आयत जोड़ें
 
 ## परिचय
@@ -184,10 +180,3 @@ A: समुदाय समर्थन के लिए [Aspose.Page फ़ो
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ बनाएं](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page .NET – शैप्स ड्रॉ करना](/page/net/drawing-shapes/)
 - [Aspose.Page for .NET के साथ XPS दस्तावेज़ में टेक्स्ट जोड़ें](/page/net/text-manipulation/add-text-to-xps-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /vi/java/postscript-page-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PostScript sang PDF – thêm trang với Aspose.Page
 
 ## Giới thiệu
@@ -148,10 +144,3 @@ A: Sử dụng `Document.append()` để kết hợp các tài liệu nguồn, s
 **Cập nhật lần cuối:** 2026-08-23  
 **Kiểm tra với:** Aspose.Page for Java 24.12  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

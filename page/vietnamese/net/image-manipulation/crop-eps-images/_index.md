@@ -10,10 +10,6 @@ url: /vi/net/image-manipulation/crop-eps-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cắt Ảnh EPS bằng Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -153,10 +149,3 @@ A5: Tham khảo tài liệu [tại đây](https://reference.aspose.com/page/net/
 **Cập nhật lần cuối:** 2026-03-16  
 **Đã kiểm tra với:** Aspose.Page 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

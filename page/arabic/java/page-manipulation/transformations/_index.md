@@ -50,10 +50,6 @@ url: /ar/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحجيم المستطيل باستخدام Aspose.Page for Java
 
 ## مقدمة
@@ -184,22 +180,20 @@ document.writeGraphicsRestore();
 ### أين يمكنني الحصول على دعم المجتمع أو طرح أسئلة حول Aspose.Page for Java؟
 قم بزيارة [منتدى Aspose.Page for Java](https://forum.aspose.com/c/page/39) للمناقشات المجتمعية، مقتطفات الشفرة، ونصائح حل المشكلات.
 
-## الأسئلة المتكررة
+### ما الفرق بين `translate` و `scale`؟
+`translate` ينقل أصل نظام الإحداثيات، بينما `scale` يغيّر حجم الكائنات المرسومة على المحور X و/أو Y.
 
-**س: ما الفرق بين `translate` و `scale`؟**  
-ج: `translate` ينقل أصل نظام الإحداثيات، بينما `scale` يغيّر حجم الكائنات المرسومة على المحور X و/أو Y.
+### هل يمكنني دمج عدة تحويلات في حالة رسومات واحدة؟
+نعم—عن طريق استدعاء `translate`، `scale`، `rotate` أو `shear` بالتتابع قبل الرسم، تُنشئ تحويلًا أفينيًا مركبًا.
 
-**س: هل يمكنني دمج عدة تحويلات في حالة رسومات واحدة؟**  
-ج: نعم—عن طريق استدعاء `translate`، `scale`، `rotate` أو `shear` بالتتابع قبل الرسم، تُنشئ تحويلًا أفينيًا مركبًا.
+### كيف يمكنني إعادة تعيين التحويلات بعد رسم شكل؟
+استخدم `writeGraphicsRestore()` للعودة إلى حالة الرسومات المحفوظة مسبقًا.
 
-**س: كيف يمكنني إعادة تعيين التحويلات بعد رسم شكل؟**  
-ج: استخدم `writeGraphicsRestore()` للعودة إلى حالة الرسومات المحفوظة مسبقًا.
+### هل يمكن تدوير مستطيل حول مركزه؟
+بالتأكيد. انقل المستطيل إلى الأصل، طبّق `rotate(angle)`، ثم أعد نقله إلى موقعه الأصلي قبل الرسم.
 
-**س: هل يمكن تدوير مستطيل حول مركزه؟**  
-ج: بالتأكيد. انقل المستطيل إلى الأصل، طبّق `rotate(angle)`، ثم أعد نقله إلى موقعه الأصلي قبل الرسم.
-
-**س: هل تدعم Aspose.Page تقنية anti‑aliasing للحصول على رسومات أكثر سلاسة؟**  
-ج: نعم—قم بتعيين خيارات العرض المناسبة في `PsSaveOptions` لتمكين anti‑aliasing.
+### هل تدعم Aspose.Page تقنية anti‑aliasing للحصول على رسومات أكثر سلاسة؟
+نعم—قم بتعيين خيارات العرض المناسبة في `PsSaveOptions` لتمكين anti‑aliasing.
 
 ---
 
@@ -212,11 +206,3 @@ document.writeGraphicsRestore();
 - [كيفية رسم مستطيل في Java PostScript باستخدام Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [إنشاء تدرج شعاعي في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [معالجة صفحات Postscript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /nl/java/manipulation-eps/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPS verkleinen met Aspose.Page – Java EPS-manipulatie
 
 In moderne Java‑toepassingen is **resize EPS using Aspose.Page** een krachtige techniek voor het verwerken van vectorafbeeldingen on‑the‑fly. Of u nu een rapportage‑engine, een print‑pre‑processing‑pipeline of een aangepaste grafische editor bouwt, het kunnen aanpassen van EPS‑bestanden zonder de JVM te verlaten bespaart tijd en vermindert externe afhankelijkheden. Deze tutorial leidt u door de essentiële stappen—bijsnijden, verkleinen en opslaan—zodat u EPS‑manipulatie vol vertrouwen en efficiënt kunt implementeren.
@@ -97,13 +93,6 @@ A: De `Page`‑klasse implementeert `Closeable`; gebruik een try‑with‑resour
 
 ---
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-02-05  
+**Getest met:** Aspose.Page for Java 24.11  
+**Auteur:** Aspose  

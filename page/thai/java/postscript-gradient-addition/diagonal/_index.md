@@ -50,10 +50,6 @@ url: /th/java/postscript-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มไล่ระดับสีแนวทแยงใน Java PostScript ด้วย Aspose.Page Java
 
 ## บทนำ
@@ -212,11 +208,3 @@ A: เยี่ยมชม [Aspose.Page forum](https://forum.aspose.com/c/page/
 - [สร้าง Radial Gradient ใน PostScript ด้วย Aspose.Page for Java](/page/java/postscript-gradient-addition/)
 - [วิธีเพิ่ม Gradient ใน Java PostScript ด้วย Linear Gradient Paint](/page/java/postscript-gradient-addition/horizontal/)
 - [สร้าง PostScript Gradient ใน Java – เพิ่ม Vertical Gradient](/page/java/postscript-gradient-addition/vertical/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

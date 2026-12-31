@@ -68,10 +68,6 @@ url: /nl/net/canvas-manipulation/clippingps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een knippad toe te voegen aan PostScript met Aspose.Page voor .NET
 
 ## Inleiding
@@ -265,12 +261,3 @@ A: Bezoek de [Aspose.Page forums](https://forum.aspose.com/c/page/39) voor commu
 - [Hoe een PostScript‑document te maken met Aspose.Page voor .NET](/page/net/document-creation/create-postscript-document/)
 - [PostScript‑bestand opslaan met Aspose.Page‑transformaties (.NET)](/page/net/canvas-manipulation/transformationsps/)
 - [PostScript‑document maken .net – Rechthoek toevoegen met Aspose.Page](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

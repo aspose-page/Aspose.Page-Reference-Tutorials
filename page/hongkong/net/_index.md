@@ -38,10 +38,6 @@ url: /zh-hant/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 將 PostScript 轉換為 PDF
 
 ## 簡介
@@ -222,8 +218,3 @@ A: 確認伺服器已安裝所需字型，或在儲存前使用 `FontEmbedding` 
 - [將 PostScript 文件合併為 PDF（使用 Aspose.Page for .NET）](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [在 PostScript (PS) 中加入矩形（使用 Aspose.Page for .NET）](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [在 PostScript (PS) 中加入水平漸層（使用 Aspose.Page）](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

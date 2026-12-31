@@ -10,10 +10,6 @@ url: /sv/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till en linjär gradientrektangel i PostScript (PS) med Aspose.Page
 
 ## Introduction
@@ -164,13 +160,6 @@ Grattis! Du har framgångsrikt lagt till en **linjär gradientrektangel** i ett 
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-02-25  
+**Testad med:** Aspose.Page 24.10 for .NET  
+**Författare:** Aspose  

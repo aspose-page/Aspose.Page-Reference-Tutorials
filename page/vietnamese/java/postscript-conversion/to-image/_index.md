@@ -51,10 +51,6 @@ url: /vi/java/postscript-conversion/to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PS sang PNG với Aspose.Page Java API
 
 ## Giới thiệu
@@ -215,11 +211,3 @@ Bạn giờ đã có một công thức hoàn chỉnh, sẵn sàng cho sản xu�
 - [Cách chuyển đổi PostScript sang PDF bằng Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
 - [Chuyển đổi PostScript sang Hình ảnh, PDF & EPS với Aspose.Page cho Java](/page/java/postscript-conversion/)
 - [Cách thêm các trang PostScript trong Java – Hướng dẫn liền mạch với Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

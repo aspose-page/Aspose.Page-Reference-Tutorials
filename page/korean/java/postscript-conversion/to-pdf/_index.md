@@ -9,20 +9,6 @@ url: /ko/java/postscript-conversion/to-pdf/
 weight: 11
 ---
 
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Page Java 튜토리얼: PostScript를 PDF로 변환
 
 ## 소개
@@ -150,57 +136,51 @@ if (suppressErrors) {
 ## 자주 묻는 질문
 ### Aspose.Page for Java를 사용하여 여러 PostScript 파일을 한 번에 변환할 수 있나요?
 예, PostScript 파일 컬렉션을 순회하면서 각 파일에 변환 로직을 개별적으로 적용할 수 있습니다.  
+
 ### Aspose.Page for Java를 사용하기 위한 특정 시스템 요구 사항이 있나요?
 Aspose.Page for Java는 표준 Java 개발 환경과 호환됩니다. 호환되는 JDK가 설치되어 있는지 확인하십시오.  
+
 ### 변환된 PDF 파일의 외관을 커스터마이즈할 수 있나요?
 물론입니다! 페이지 크기, 이미지 포맷, 추가 폰트 설정 등 다양한 옵션을 통해 PDF 외관을 맞춤 설정할 수 있습니다.  
+
 ### Aspose.Page for Java의 체험판 버전이 있나요?
 예, 무료 체험판을 다운로드하여 기능을 확인할 수 있습니다. [여기](https://releases.aspose.com/)에서 다운로드하세요.  
+
 ### Aspose.Page for Java와 관련된 추가 지원이나 커뮤니티 토론은 어디서 찾을 수 있나요?
 [Aspose.Page 포럼](https://forum.aspose.com/c/page/39)에서 커뮤니티 토론, 지원 및 유용한 인사이트를 확인할 수 있습니다.
 
-## 추가 FAQ (AI‑최적화)
+### Aspose.Page가 Java에서 EPS를 PDF로 변환하는 것을 지원하나요?
+예, PostScript에 사용되는 동일한 API가 EPS 파일에도 적용되어 다목적 java convert eps pdf 솔루션이 됩니다.
 
-**Q: Aspose.Page가 Java에서 EPS를 PDF로 변환하는 것을 지원하나요?**  
-A: 예, PostScript에 사용되는 동일한 API가 EPS 파일에도 적용되어 다목적 java convert eps pdf 솔루션이 됩니다.
+### Aspose.Page 라이브러리는 java pdf conversion library로 간주되나요?
+물론입니다. 벡터 그래픽, 폰트 및 레이아웃을 고충실도로 처리하는 전용 Java PDF 변환 라이브러리입니다.
 
-**Q: Aspose.Page 라이브러리는 java pdf conversion library로 간주되나요?**  
-A: 물론입니다. 벡터 그래픽, 폰트 및 레이아웃을 고충실도로 처리하는 전용 Java PDF 변환 라이브러리입니다.
+### 헤드리스 서버 환경에서 변환을 실행할 수 있나요?
+예, Aspose.Page는 UI가 필요 없으며 헤드리스 서버나 Docker 컨테이너에서도 완벽히 작동합니다.
 
-**Q: 헤드리스 서버 환경에서 변환을 실행할 수 있나요?**  
-A: 예, Aspose.Page는 UI가 필요 없으며 헤드리스 서버나 Docker 컨테이너에서도 완벽히 작동합니다.
+### 프로덕션 사용을 위한 제품 라이선스는 어떻게 적용하나요?
+평가판 사용 후 Aspose에서 라이선스 파일을 받아 `License license = new License(); license.setLicense("Aspose.Page.Java.lic");` 코드를 애플리케이션 시작 시에 설정합니다.
 
-**Q: 프로덕션 사용을 위한 제품 라이선스는 어떻게 적용하나요?**  
-A: 평가판 사용 후 Aspose에서 라이선스 파일을 받아 `License license = new License(); license.setLicense("Aspose.Page.Java.lic");` 코드를 애플리케이션 시작 시에 설정합니다.
+### 공식적으로 지원되는 Java 버전은 무엇인가요?
+Java 8, 11 및 최신 버전을 완전 지원합니다. 최상의 성능을 위해 최신 LTS 릴리스를 사용하는 것을 권장합니다.
 
-**Q: 공식적으로 지원되는 Java 버전은 무엇인가요?**  
-A: Java 8, 11 및 최신 버전을 완전 지원합니다. 최상의 성능을 위해 최신 LTS 릴리스를 사용하는 것을 권장합니다.
+### 메모리 부족 없이 대용량 PostScript 문서를 처리하려면 어떻게 해야 하나요?
+문서를 페이지별로 처리하거나 더 작은 배치로 나누고, 필요에 따라 JVM 힙 크기를 늘립니다.  
 
-## FAQ
-**Q: 메모리 부족 없이 대용량 PostScript 문서를 처리하려면 어떻게 해야 하나요?**  
-A: 문서를 페이지별로 처리하거나 더 작은 배치로 나누고, 필요에 따라 JVM 힙 크기를 늘립니다.  
+### 변환 시 지원되지 않는 연산자에 대한 경고가 발생하면 어떻게 해야 하나요?
+코드에 표시된 `suppressErrors` 플래그를 활성화하여 비핵심 경고를 무시하거나 `options.getExceptions()` 리스트를 검토하여 자세한 정보를 확인합니다.  
 
-**Q: 변환 시 지원되지 않는 연산자에 대한 경고가 발생하면 어떻게 해야 하나요?**  
-A: 코드에 표시된 `suppressErrors` 플래그를 활성화하여 비핵심 경고를 무시하거나 `options.getExceptions()` 리스트를 검토하여 자세한 정보를 확인합니다.  
+### 서버에 설치되지 않은 커스텀 폰트를 임베드할 수 있나요?
+예, `options.setAdditionalFontsFolders(...)`를 사용해 필요한 폰트 파일이 들어 있는 디렉터리를 지정하면 됩니다.  
 
-**Q: 서버에 설치되지 않은 커스텀 폰트를 임베드할 수 있나요?**  
-A: 예, `options.setAdditionalFontsFolders(...)`를 사용해 필요한 폰트 파일이 들어 있는 디렉터리를 지정하면 됩니다.  
+### Docker 컨테이너에서 PostScript를 PDF로 변환할 수 있나요?
+물론입니다. Aspose.Page는 순수 Java 라이브러리이며 네이티브 종속성이 없으므로 Java가 설치된 모든 컨테이너에서 실행할 수 있습니다.  
 
-**Q: Docker 컨테이너에서 PostScript를 PDF로 변환할 수 있나요?**  
-A: 물론입니다. Aspose.Page는 순수 Java 라이브러리이며 네이티브 종속성이 없으므로 Java가 설치된 모든 컨테이너에서 실행할 수 있습니다.  
-
-**Q: Aspose.Page for Java 최신 버전을 어디서 찾을 수 있나요?**  
-A: 최신 릴리스는 앞서 언급한 공식 다운로드 페이지에서 언제든지 확인할 수 있습니다.
+### Aspose.Page for Java 최신 버전을 어디서 찾을 수 있나요?
+최신 릴리스는 앞서 언급한 공식 다운로드 페이지에서 언제든지 확인할 수 있습니다.
 
 ---
 
-**Last Updated:** 2026-02-10  
-**Tested With:** Aspose.Page for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-02-10  
+**테스트 환경:** Aspose.Page for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  

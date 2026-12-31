@@ -125,10 +125,6 @@ url: /sv/java/document-creation/postscript/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar PostScript-fil i Java med A4-storlek
 
 ## Introduktion
@@ -277,10 +273,3 @@ Genom att följa dessa steg vet du nu **hur man skapar PostScript‑fil i Java**
 document.closePage();
 document.save();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

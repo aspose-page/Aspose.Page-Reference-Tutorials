@@ -8,10 +8,6 @@ url: /zh/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 XMP 元数据中添加数组项
 
 ## 介绍
@@ -127,10 +123,3 @@ try {
 **最后更新:** 2026-03-05  
 **测试环境:** Aspose.Page for Java (latest 2026 release)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

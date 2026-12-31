@@ -9,10 +9,6 @@ url: /ar/net/gradient-fills/add-diagonal-gradient-to-xps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء XPS بتدرج قطري باستخدام Aspose.Page لـ .NET
 
 ## مقدمة
@@ -131,13 +127,6 @@ doc.Save(dataDir + "AddDiagonalGradient_outXPS.xps");
 ## الخلاصة
 
 Aspose.Page لـ .NET يبسط عملية تحسين مستندات XPS باستخدام التدرجات القطرية. قدم لك هذا الدليل كل شيء من إعداد المتطلبات المسبقة إلى حفظ الملف النهائي. استمر في تجربة أشكال وألوان مختلفة لجعل تقارير XPS، الكتيبات، أو الفواتير الخاصة بك تبرز حقًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

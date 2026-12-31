@@ -87,10 +87,6 @@ url: /cs/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat texture paint java pro dlaždicování v PostScriptu
 
 ## Úvod
@@ -166,9 +162,9 @@ A: Ano, můžete si stáhnout zkušební verzi **[Aspose trial download](https:/
 **Q: Jak získám dočasnou licenci pro testování?**  
 A: Navštivte **[temporary license request](https://purchase.aspose.com/temporary-license/)** a požádejte o časově omezenou licenci, která odstraní omezení zkušební verze.
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-09-14  
+**Testováno s:** Aspose.Page for Java 24.12 (latest)  
+**Autor:** Aspose  
 
 ```java
 import java.awt.BasicStroke;
@@ -237,10 +233,3 @@ document.save();
 - [Vytvořit texturový vzor v PostScriptu s Aspose.Page pro Java](/page/java/postscript-texture-patterns/)
 - [Vytvořit radiální gradient v PostScriptu s Aspose.Page pro Java](/page/java/postscript-gradient-addition/)
 - [Aspose.Page průvodce průhledností – Přidat průhlednost v Java PostScriptu](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

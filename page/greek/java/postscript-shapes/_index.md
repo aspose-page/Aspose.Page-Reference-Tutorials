@@ -10,10 +10,6 @@ url: /el/java/postscript-shapes/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Σχεδιάσετε Ορθογώνιο Java σε PostScript με το Aspose.Page
 
 ## Εισαγωγή
@@ -143,10 +139,3 @@ A: Μια προσωρινή άδεια αξιολόγησης είναι επα
 **Τελευταία Ενημέρωση:** 2026-02-20  
 **Δοκιμή Με:** Aspose.Page 24.11 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/java/postscript-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать прямоугольник в Java PostScript с помощью Aspose.Page
 
 ## Введение
@@ -141,10 +137,3 @@ A: Да, API предоставляет методы, такие как `drawEll
 **Последнее обновление:** 2026-02-18  
 **Тестировано с:** Aspose.Page for Java 24.12 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

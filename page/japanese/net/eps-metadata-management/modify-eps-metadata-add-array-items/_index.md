@@ -69,10 +69,6 @@ url: /ja/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page EPS メタデータに配列項目を追加する (.NET)
 
 ## はじめに
@@ -207,10 +203,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Aspose.Page for .NET で配列項目を変更する](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [Aspose.Page for .NET でシンプルなプロパティを追加する](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Aspose.Page for .NET で名前空間を追加する](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

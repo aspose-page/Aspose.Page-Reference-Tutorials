@@ -10,10 +10,6 @@ url: /vi/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các mục mảng vào siêu dữ liệu XMP bằng Java
 
 ## Giới thiệu
@@ -131,10 +127,3 @@ Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purc
 **Cập nhật lần cuối:** 2026-03-05  
 **Đã kiểm tra với:** Aspose.Page for Java (bản phát hành 2026 mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

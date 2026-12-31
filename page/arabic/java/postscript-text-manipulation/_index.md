@@ -9,10 +9,6 @@ url: /ar/java/postscript-text-manipulation/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة نص في PostScript باستخدام Aspose.Page للغة Java
 
 ## المقدمة
@@ -85,10 +81,3 @@ weight: 36
 **آخر تحديث:** 2025-12-12  
 **تم الاختبار مع:** Aspose.Page للغة Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

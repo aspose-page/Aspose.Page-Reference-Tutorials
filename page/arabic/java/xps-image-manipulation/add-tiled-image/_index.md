@@ -59,10 +59,6 @@ url: /ar/java/xps-image-manipulation/add-tiled-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند XPS بصورة مكررة في Java
 
 ## مقدمة
@@ -178,15 +174,8 @@ doc.save(dataDir + "AddTiledImage_out.xps");
 **تم الاختبار مع:** Aspose.Page for Java 24.12 (latest)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إضافة صورة إلى مستندات XPS في Java – دليل بسيط مع Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - إضافة صفحات إلى دليل XPS](/page/java/xps-page-manipulation/add-page/)
 - [تحويل XPS إلى PDF في Java باستخدام Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

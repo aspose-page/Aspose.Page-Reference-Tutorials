@@ -39,10 +39,6 @@ url: /cs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page – Jak sloučit dokumenty pomocí .NET a Java
 
 Vítejte v **Aspose.Page Tutorials Listing**, vašem jednorázovém centru pro zvládnutí **jak sloučit dokumenty s Aspose.Page** napříč platformami .NET a Java. Ať už vytváříte jednoduchou zprávu nebo složitý více‑stránkový katalog, tyto krok‑za‑krokem návody vám ukážou, jak kombinovat soubory PDF, PostScript, XPS a EPS, přidávat gradienty nebo obrázky a jemně ladit text — vše při zachování úplné kontroly nad renderovacím kanálem.
@@ -71,9 +67,8 @@ Aspose.Page vám umožňuje sloučit dokumenty v paměti za méně než 200 ms
 Načtěte své zdrojové soubory, volitelně aplikujte grafické nebo textové úpravy a poté zavolejte API `DocumentMerger` k vytvoření jediného výstupního dokumentu — vše během několika řádků C# kódu.  
 `DocumentMerger` je třída, která sloučuje více dokumentů Aspose.Page do jednoho výstupního souboru. Aspose.Page pro .NET usnadňuje operaci sloučení, automaticky řeší přeuspořádání stránek, deduplikaci zdrojů a zachování formátu.
 
-{{% alert color="primary" %}}
-Prozkoumejte bohatství možností s našimi tutoriály Aspose.Page pro .NET. Ať už jste začátečník nebo zkušený uživatel, naše komplexní návody vám umožní odemknout plný potenciál tohoto výkonného nástroje. Od základních kroků, jako je zahájení práce a manipulace s plátnem, po pokročilé techniky v cross‑document úpravách a správě obrázků, naše tutoriály pokrývají vše. Ponořte se do světa tvorby, úpravy a vylepšování dokumentů s lehkostí. Zvyšte své dovednosti a zefektivněte workflow zpracování dokumentů s Aspose.Page pro .NET, což činí každý krok efektivním a účinným.
-{{% /alert %}}
+> [!NOTE]
+> Prozkoumejte bohatství možností s našimi tutoriály Aspose.Page pro .NET. Ať už jste začátečník nebo zkušený uživatel, naše komplexní návody vám umožní odemknout plný potenciál tohoto výkonného nástroje. Od základních kroků, jako je zahájení práce a manipulace s plátnem, po pokročilé techniky v cross‑document úpravách a správě obrázků, naše tutoriály pokrývají vše. Ponořte se do světa tvorby, úpravy a vylepšování dokumentů s lehkostí. Zvyšte své dovednosti a zefektivněte workflow zpracování dokumentů s Aspose.Page pro .NET, což činí každý krok efektivním a účinným.
 
 Zde jsou odkazy na některé užitečné zdroje:
 - [Začínáme](./net/getting-started/)
@@ -98,9 +93,8 @@ Zde jsou odkazy na některé užitečné zdroje:
 V Javě vytvoříte objekt `DocumentMerger`, předáte mu zdrojové soubory a zavoláte `merge()`, abyste získali sloučený PDF nebo XPS soubor.  
 `DocumentMerger` je třída, která sloučuje více dokumentů Aspose.Page do jednoho výstupního souboru. API automaticky řeší vložení fontů, zdroje obrázků a metadata na úrovni stránky, a poskytuje jediný výstup, který zachovává vizuální věrnost každého zdrojového dokumentu.
 
-{{% alert color="primary" %}}
-Odemkněte neomezené možnosti manipulace s dokumenty v Javě pomocí tutoriálů Aspose.Page. Ať už jste zkušený vývojář nebo teprve začínáte, naše komplexní návody vám umožní zvládnout složité techniky, od základní manipulace se stránkami až po pokročilé konverze. Ponořte se do světa Aspose.Page pro Java a snadno zlepšete své dovednosti v zpracování dokumentů. Vytvářejte vizuálně úchvatné dokumenty s lehkostí, prozkoumáváním všeho od přizpůsobení prvků stránky po plynulé konverze formátů. Zvyšte své programovací zkušenosti v Javě s našimi uživatelsky přívětivými tutoriály, navrženými tak, aby složité úkoly byly jednoduché. Objevte umění efektivního vytváření a manipulace s dokumenty — vaše cesta začíná zde s Aspose.Page pro Java.
-{{% /alert %}}
+> [!NOTE]
+> Odemkněte neomezené možnosti manipulace s dokumenty v Javě pomocí tutoriálů Aspose.Page. Ať už jste zkušený vývojář nebo teprve začínáte, naše komplexní návody vám umožní zvládnout složité techniky, od základní manipulace se stránkami až po pokročilé konverze. Ponořte se do světa Aspose.Page pro Java a snadno zlepšete své dovednosti v zpracování dokumentů. Vytvářejte vizuálně úchvatné dokumenty s lehkostí, prozkoumáváním všeho od přizpůsobení prvků stránky po plynulé konverze formátů. Zvyšte své programovací zkušenosti v Javě s našimi uživatelsky přívětivými tutoriály, navrženými tak, aby složité úkoly byly jednoduché. Objevte umění efektivního vytváření a manipulace s dokumenty — vaše cesta začíná zde s Aspose.Page pro Java.
 
 Zde jsou odkazy na některé užitečné zdroje:
 - [Konverze – PostScript](./java/postscript-conversion/)  <!-- secondary keyword -->
@@ -159,9 +153,3 @@ A: Knihovna je navržena pro práci s velkými soubory; však spotřeba paměti 
 **Poslední aktualizace:** 2026-06-20  
 **Testováno s:** Aspose.Page 24.11 pro .NET a Java  
 **Autor:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

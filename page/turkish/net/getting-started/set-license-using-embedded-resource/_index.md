@@ -9,10 +9,6 @@ url: /tr/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET ile Gömülü Kaynak Kullanarak Lisans Nasıl Ayarlanır
 
 ## Giriş
@@ -132,32 +128,28 @@ A4: Geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license
 
 A5: Aspose.Page'i [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
-## Sık Sorulan Sorular
+### Q6: Lisansı bir sınıf kütüphanesine gömebilir ve yine de bir konsol uygulamasından kullanabilir miyim?
 
-**S: Lisansı bir sınıf kütüphanesine gömebilir ve yine de bir konsol uygulamasından kullanabilir miyim?**  
-C: Evet. Gömülü lisansı içeren kütüphane referans alındığı sürece, konsol uygulaması kaynağı otomatik olarak bulur.
+A6: Evet. Gömülü lisansı içeren kütüphane referans alındığı sürece, konsol uygulaması kaynağı otomatik olarak bulur.
 
-**S: `SetLicense` metodunu her iş parçacığında çağırmam gerekir mi?**  
-C: Hayır. Lisans, ilk başarılı çağrıdan sonra süreç çapında uygulanır.
+### Q7: `SetLicense` metodunu her iş parçacığında çağırmam gerekir mi?
 
-**S: Gömülü lisans bozulmuş olursa ne olur?**  
-C: Aspose.Page bir `LicenseException` fırlatır. Bozuk kaynağı yeni bir lisans dosyasıyla değiştirin.
+A7: Hayır. Lisans, ilk başarılı çağrıdan sonra süreç çapında uygulanır.
 
-**S: Çalışma zamanında birden fazla lisans arasında geçiş yapmak mümkün mü?**  
-C: Farklı lisans dosyalarıyla ayrı `License` nesneleri oluşturabilirsiniz, ancak her AppDomain başına yalnızca bir lisans aktif olabilir.
+### Q8: Gömülü lisans bozulmuş olursa ne olur?
 
-**S: Lisansı gömmek derleme boyutunu önemli ölçüde artırır mı?**  
-C: Lisans dosyası genellikle birkaç kilobayttır, bu yüzden derleme boyutuna etkisi ihmal edilebilir.
+A8: Aspose.Page bir `LicenseException` fırlatır. Bozuk kaynağı yeni bir lisans dosyasıyla değiştirin.
+
+### Q9: Çalışma zamanında birden fazla lisans arasında geçiş yapmak mümkün mü?
+
+A9: Farklı lisans dosyalarıyla ayrı `License` nesneleri oluşturabilirsiniz, ancak her AppDomain başına yalnızca bir lisans aktif olabilir.
+
+### Q10: Lisansı gömmek derleme boyutunu önemli ölçüde artırır mı?
+
+A10: Lisans dosyası genellikle birkaç kilobayttır, bu yüzden derleme boyutuna etkisi ihmal edilebilir.
 
 ---
 
 **Son Güncelleme:** 2026-02-23  
 **Test Edilen:** Aspose.Page 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

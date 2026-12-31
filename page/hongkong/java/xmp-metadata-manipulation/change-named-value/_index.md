@@ -55,10 +55,6 @@ url: /zh-hant/java/xmp-metadata-manipulation/change-named-value/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何編輯 XMP – 使用 Java 更改 XMP 中的命名值
 
 ## 快速解答
@@ -196,10 +192,3 @@ A: 前往 [購買頁面](https://purchase.aspose.com/buy) 取得 Aspose.Page for
 - [如何使用 Java 讀取 XMP 中繼資料 – Aspose.Page 指南](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [Aspose Page Java 教程 – 為 EPS 檔案新增 XMP 中繼資料](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [aspose.page modify xmp – 使用 Java 更改 XMP 中的值](/page/java/xmp-metadata-manipulation/change-values/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

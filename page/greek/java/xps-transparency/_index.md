@@ -63,10 +63,6 @@ url: /el/java/xps-transparency/
 weight: 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαφάνεια - XPS
 
 ## Εισαγωγή
@@ -171,8 +167,3 @@ A: Η πιο πρόσφατη σταθερή έκδοση (ως το 2026) υπ�
 - [Ορισμός μάσκας διαφάνειας σε Java XPS χρησιμοποιώντας Aspose.Page](/page/java/xps-transparency/set-opacity-mask/)
 - [Πώς να προσθέσετε εικόνα σε έγγραφα Java XPS – Ένας απλός οδηγός με Aspose.Page](/page/java/xps-image-manipulation/add-image/)
 - [Aspose.Page Java - Προσθήκη σελίδων σε XPS](/page/java/xps-page-manipulation/add-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

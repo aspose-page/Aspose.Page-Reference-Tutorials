@@ -49,10 +49,6 @@ url: /id/net/eps-metadata-management/modify-eps-metadata-add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inisialisasi dokumen Aspose.Page dan tambahkan namespace di .NET
 
 ## Pendahuluan
@@ -230,15 +226,8 @@ J: Dapatkan lisensi sementara di halaman [temporary Aspose.Page license](https:/
 **Diuji dengan:** Aspose.Page 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Tambahkan Metadata ke Dokumen EPS dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [Tambahkan Properti Sederhana dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Ekstrak Metadata dari Dokumen EPS dengan Aspose.Page untuk .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

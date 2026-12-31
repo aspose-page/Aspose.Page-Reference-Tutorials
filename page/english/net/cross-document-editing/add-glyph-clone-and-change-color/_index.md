@@ -13,10 +13,6 @@ weight: 10
 url: /net/cross-document-editing/add-glyph-clone-and-change-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add and Clone Glyphs, Change Color with Aspose.Page for .NET
 
 ## Introduction
@@ -159,14 +155,8 @@ You now know **how to add glyphs**, clone them across documents, and change thei
 **Tested With:** Aspose.Page 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
-- [Create XPS Document with Aspose.Page for .NET]({{< relref "net/document-creation/create-xps-document/_index.md" >}})
-- [Add Image Filled Glyph & Foreign Image with Aspose.Page .NET]({{< relref "net/cross-document-editing/add-image-filled-glyph-and-foreign-image/_index.md" >}})
-- [Add Text to XPS Document with Aspose.Page for .NET]({{< relref "net/text-manipulation/add-text-to-xps-document/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+- [Create XPS Document with Aspose.Page for .NET](../../document-creation/create-xps-document/)
+- [Add Image Filled Glyph & Foreign Image with Aspose.Page .NET](../add-image-filled-glyph-and-foreign-image/)
+- [Add Text to XPS Document with Aspose.Page for .NET](../../text-manipulation/add-text-to-xps-document/)

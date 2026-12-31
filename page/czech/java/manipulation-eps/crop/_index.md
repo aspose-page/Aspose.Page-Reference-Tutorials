@@ -72,10 +72,6 @@ url: /cs/java/manipulation-eps/crop/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak oříznout soubory EPS v Javě a snížit velikost souboru EPS
 
 ## Úvod
@@ -191,11 +187,3 @@ Nyní víte, **jak ořezávat soubory EPS** v Javě pomocí Aspose.Page k **sní
 - [Jak změnit velikost EPS souborů v Javě s Aspose.Page](/page/java/manipulation-eps/resize/)
 - [Převést EPS na PNG pomocí Aspose.Page Java (Měřená licence)](/page/java/license-management/set-metered-license/)
 - [Aspose Page Java tutoriál – Přidat XMP metadata do EPS souborů](/page/java/xmp-metadata-manipulation/add-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

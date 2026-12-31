@@ -10,10 +10,6 @@ url: /pl/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przycinać obrazy EPS przy użyciu Aspose.Page dla .NET
 
 ## Wprowadzenie
@@ -79,10 +75,3 @@ A: Tak, możesz iterować po katalogu, wczytywać każdy EPS przy użyciu Aspose
 **Ostatnia aktualizacja:** 2026-02-28  
 **Testowano z:** Aspose.Page for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /es/java/manipulation-eps/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redimensionar EPS usando Aspose.Page – Manipulación de EPS en Java
 
 En aplicaciones Java modernas, **resize EPS using Aspose.Page** es una técnica poderosa para manejar gráficos vectoriales al instante. Ya sea que estés construyendo un motor de informes, una canalización de pre‑procesamiento de impresión o un editor de gráficos personalizado, poder ajustar archivos EPS sin salir de la JVM ahorra tiempo y reduce dependencias externas. Este tutorial te guía a través de los pasos esenciales—recorte, redimensionamiento y guardado—para que puedas implementar la manipulación de EPS con confianza y eficiencia.
@@ -95,13 +91,6 @@ A: La API lanza una `FileFormatException`. Captura la excepción y valida el arc
 **Q: ¿Necesito cerrar manualmente algún recurso?**  
 A: La clase `Page` implementa `Closeable`; usa un bloque try‑with‑resources o llama a `page.close()` para liberar memoria.
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última actualización:** 2026-02-05  
+**Probado con:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  

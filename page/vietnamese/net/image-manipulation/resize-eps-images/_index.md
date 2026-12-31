@@ -10,10 +10,6 @@ url: /vi/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi kích thước hình ảnh EPS với Aspose.Page cho .NET
 
 ## Introduction
@@ -191,32 +187,28 @@ A4: Chắc chắn! Bạn có thể nhận bản dùng thử miễn phí [here](h
 
 A5: Truy cập [Aspose.Page forum](https://forum.aspose.com/c/page/39) để kết nối với cộng đồng và nhận hỗ trợ.
 
-## Frequently Asked Questions
+### Q6: Mã này có hoạt động với .NET Core 6 không?
 
-**Q: Mã này có hoạt động với .NET Core 6 không?**  
-A: Có. API tương thích với .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, và .NET 6+.
+A6: Có. API tương thích với .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, và .NET 6+.
 
-**Q: Làm sao để giữ nguyên hồ sơ màu gốc?**  
-A: Phương thức `ResizeEps` không thay đổi dữ liệu màu; nó chỉ thay đổi bounding box.
+### Q7: Làm sao để giữ nguyên hồ sơ màu gốc?
 
-**Q: Có thể thay đổi kích thước EPS mà không tải toàn bộ tệp vào bộ nhớ không?**  
-A: Sử dụng stream như trong ví dụ giúp giảm mức sử dụng bộ nhớ; tài liệu được xử lý ngay khi đọc.
+A7: Phương thức `ResizeEps` không thay đổi dữ liệu màu; nó chỉ thay đổi bounding box.
 
-**Q: Tôi có thể chuỗi nhiều thao tác thay đổi kích thước không?**  
-A: Chắc chắn. Gọi `ResizeEps` liên tiếp trên cùng một đối tượng `PsDocument`.
+### Q8: Có thể thay đổi kích thước EPS mà không tải toàn bộ tệp vào bộ nhớ không?
 
-**Q: Điều gì xảy ra với các hình ảnh nhúng bên trong EPS?**  
-A: Chúng được thu phóng tỷ lệ cùng với nội dung vector, giữ nguyên chất lượng.
+A8: Sử dụng stream như trong ví dụ giúp giảm mức sử dụng bộ nhớ; tài liệu được xử lý ngay khi đọc.
+
+### Q9: Tôi có thể chuỗi nhiều thao tác thay đổi kích thước không?
+
+A9: Chắc chắn. Gọi `ResizeEps` liên tiếp trên cùng một đối tượng `PsDocument`.
+
+### Q10: Điều gì xảy ra với các hình ảnh nhúng bên trong EPS?
+
+A10: Chúng được thu phóng tỷ lệ cùng với nội dung vector, giữ nguyên chất lượng.
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-03-03  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

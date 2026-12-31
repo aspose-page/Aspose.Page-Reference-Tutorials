@@ -10,10 +10,6 @@ url: /vi/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải giấy phép từ đối tượng Stream với Aspise.Page cho .NET
 
 ## Giới thiệu
@@ -140,10 +136,3 @@ A: Khám phá các tùy chọn giấy phép khác nhau và nâng cấp **[tại 
 **Cập nhật lần cuối:** 2026-02-20  
 **Kiểm tra với:** Aspose.Page 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

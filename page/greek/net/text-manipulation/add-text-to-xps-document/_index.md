@@ -10,10 +10,6 @@ url: /el/net/text-manipulation/add-text-to-xps-document/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου XPS .NET και προσθήκη κειμένου με Aspose.Page
 
 Στη σύγχρονη ανάπτυξη .NET, η δυνατότητα **δημιουργίας εγγράφου XPS .NET** προγραμματιστικά αποτελεί πολύτιμη δεξιότητα, ειδικά όταν χρειάζεται να δημιουργήσετε εκτυπώσιμες αναφορές, τιμολόγια ή προσαρμοσμένα γραφικά. Αυτό το tutorial σας οδηγεί στη χρήση του Aspose.Page για **aspose.page add text** σε ένα έγγραφο XPS, δίνοντάς σας πλήρη έλεγχο πάνω στη διάταξη και το στυλ—όλα από την .NET εφαρμογή σας.
@@ -125,22 +121,13 @@ A4: Επισκεφθείτε το [Aspose.Page forum](https://forum.aspose.com/c
 
 A5: Φυσικά! Μπορείτε να αποκτήσετε δωρεάν δοκιμή [εδώ](https://releases.aspose.com/).
 
-**Πρόσθετες Ερωτήσεις & Απαντήσεις**
-
-**Ε: Μπορώ να προσθέσω πολλαπλά μπλοκ κειμένου στην ίδια σελίδα;**  
+### Q6: Μπορώ να προσθέσω πολλαπλά μπλοκ κειμένου στην ίδια σελίδα;
 Α: Ναι, απλώς καλέστε το `doc.AddGlyphs` πολλές φορές με διαφορετικές συντεταγμένες.
 
-**Ε: Επιτρέπει το Aspose.Page την περιστροφή κειμένου;**  
+### Q7: Επιτρέπει το Aspose.Page την περιστροφή κειμένου;
 Α: Μπορείτε να εφαρμόσετε έναν πίνακα μετασχηματισμού στο αντικείμενο `XpsGlyphs` για να περιστρέψετε ή να κλίνετε το κείμενο.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 **Τελευταία Ενημέρωση:** 2026-03-21  
 **Δοκιμή Με:** Aspose.Page 24.11 for .NET  

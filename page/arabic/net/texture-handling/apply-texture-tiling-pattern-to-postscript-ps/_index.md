@@ -10,10 +10,6 @@ url: /ar/net/texture-handling/apply-texture-tiling-pattern-to-postscript-ps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PostScript .NET مع نمط تجانب القوام
 
 ## كيفية إنشاء مستند PostScript .NET مع نمط تجانب القوام
@@ -173,10 +169,3 @@ document.Save();
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.Page 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

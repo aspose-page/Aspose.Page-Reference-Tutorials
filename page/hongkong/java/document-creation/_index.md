@@ -72,10 +72,6 @@ url: /zh-hant/java/document-creation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 文件建立
 
 ## 介紹
@@ -125,8 +121,8 @@ Aspose.Page for Java 是純 Java 的函式庫，簡化向量式文件格式的�
 
 現在，讓我們更深入了解本系列提供的教學：
 
-- **[在 Java 中使用 PostScript 建立文件]({{< relref "postscript/_index.md" >}})**: 本教學的基礎，提供實作方式來建立 PostScript 文件。依循步驟說明，了解 Aspose.Page for Java 的細節並見證其彈性。  
-- **[在 Java 中使用 PostScript 建立文件]({{< relref "postscript/_index.md" >}})**: 其他範例涵蓋進階主題，如字型嵌入、向量圖形與多頁報告產生。
+- **[在 Java 中使用 PostScript 建立文件](postscript/)**: 本教學的基礎，提供實作方式來建立 PostScript 文件。依循步驟說明，了解 Aspose.Page for Java 的細節並見證其彈性。
+- **[在 Java 中使用 PostScript 建立文件](postscript/)**: 其他範例涵蓋進階主題，如字型嵌入、向量圖形與多頁報告產生。
 
 ## 常見使用案例
 
@@ -169,14 +165,6 @@ A: 請確認印表機的 PostScript 等級與文件使用的功能相符。Aspos
 - [如何在 Java 中新增 PostScript 頁面 – Aspose.Page 無縫指南](/page/java/postscript-page-manipulation/add-pages1/)  
 - [如何為 Aspose.Page Java API 設定授權 – 授權管理](/page/java/license-management/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.page.*;
 
@@ -195,10 +183,3 @@ public class CreatePostScript {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

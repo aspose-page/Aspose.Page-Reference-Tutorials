@@ -14,10 +14,6 @@ url: /pl/java/xps-shapes/add-rectangle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kolor prostokąta i dodaj prostokąt w Java XPS
 
 ## Wprowadzenie
@@ -117,10 +113,3 @@ A: Tak, możesz skorzystać z [free trial](https://releases.aspose.com/) aby oce
 **Autor:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

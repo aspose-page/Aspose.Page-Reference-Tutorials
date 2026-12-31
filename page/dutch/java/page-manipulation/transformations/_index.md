@@ -52,10 +52,6 @@ url: /nl/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe rechthoek schalen met Aspose.Page voor Java
 
 ## Inleiding
@@ -187,22 +183,20 @@ Verkrijg een tijdelijke licentie via de **temporary license request page**: [tem
 ### Waar kan ik community‑ondersteuning zoeken of vragen stellen over Aspose.Page voor Java?
 Bezoek het [Aspose.Page for Java forum](https://forum.aspose.com/c/page/39) voor community‑discussies, code‑fragmenten en tips voor probleemoplossing.
 
-## Veelgestelde vragen
+### Wat is het verschil tussen `translate` en `scale`?
+`translate` verplaatst de oorsprong van het coördinatensysteem, terwijl `scale` de grootte van getekende objecten langs de X‑ en/of Y‑as verandert.
 
-**Q: Wat is het verschil tussen `translate` en `scale`?**  
-A: `translate` verplaatst de oorsprong van het coördinatensysteem, terwijl `scale` de grootte van getekende objecten langs de X‑ en/of Y‑as verandert.
+### Kan ik meerdere transformaties combineren in één graphics‑status?
+Ja—door `translate`, `scale`, `rotate` of `shear` opeenvolgend aan te roepen vóór het tekenen, creëer je een gecombineerde affine transformatie.
 
-**Q: Kan ik meerdere transformaties combineren in één graphics‑status?**  
-A: Ja—door `translate`, `scale`, `rotate` of `shear` opeenvolgend aan te roepen vóór het tekenen, creëer je een gecombineerde affine transformatie.
+### Hoe reset ik transformaties na het tekenen van een vorm?
+Gebruik `writeGraphicsRestore()` om terug te keren naar de eerder opgeslagen graphics‑status.
 
-**Q: Hoe reset ik transformaties na het tekenen van een vorm?**  
-A: Gebruik `writeGraphicsRestore()` om terug te keren naar de eerder opgeslagen graphics‑status.
+### Is het mogelijk om een rechthoek rond zijn middelpunt te roteren?
+Absoluut. Verplaats de rechthoek naar de oorsprong, pas `rotate(angle)` toe, en verplaats hem vervolgens terug vóór het tekenen.
 
-**Q: Is het mogelijk om een rechthoek rond zijn middelpunt te roteren?**  
-A: Absoluut. Verplaats de rechthoek naar de oorsprong, pas `rotate(angle)` toe, en verplaats hem vervolgens terug vóór het tekenen.
-
-**Q: Ondersteunt Aspose.Page anti‑aliasing voor vloeiendere graphics?**  
-A: Ja—stel de juiste renderopties in `PsSaveOptions` in om anti‑aliasing in te schakelen.
+### Ondersteunt Aspose.Page anti‑aliasing voor vloeiendere graphics?
+Ja—stel de juiste renderopties in `PsSaveOptions` in om anti‑aliasing in te schakelen.
 
 ---
 
@@ -215,11 +209,3 @@ A: Ja—stel de juiste renderopties in `PsSaveOptions` in om anti‑aliasing in 
 - [Hoe rechthoek tekenen in Java PostScript met Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Radiale gradient maken in PostScript met Aspose.Page voor Java](/page/java/postscript-gradient-addition/)
 - [Postscript-paginamanipulatie](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

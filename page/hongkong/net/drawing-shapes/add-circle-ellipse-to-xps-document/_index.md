@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/drawing-shapes/add-circle-ellipse-to-xps-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 將圓橢圓加入 XPS 文檔
 
 ## 介紹
@@ -120,9 +116,3 @@ A1：Aspose.Page for .NET 專門處理 XPS 文件操作。對於其他格式，�
 ### Q5：我可以購買 Aspose.Page for .NET 嗎？
 
  A5：是的，您可以購買圖書館[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

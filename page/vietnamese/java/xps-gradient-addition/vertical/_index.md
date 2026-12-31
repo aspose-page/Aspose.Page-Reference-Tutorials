@@ -10,10 +10,6 @@ url: /vi/java/xps-gradient-addition/vertical/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Độ Dốc Dọc trong Java XPS
 
 ## Giới thiệu
@@ -118,10 +114,3 @@ A: Truy cập cộng đồng Aspose.Page [forum](https://forum.aspose.com/c/page
 **Cập nhật lần cuối:** 2025-12-25  
 **Kiểm tra với:** Aspose.Page for Java 24.12 (mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

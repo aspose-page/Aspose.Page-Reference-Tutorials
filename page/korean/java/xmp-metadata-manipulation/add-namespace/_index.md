@@ -9,10 +9,6 @@ url: /ko/java/xmp-metadata-manipulation/add-namespace/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page를 사용하여 EPS 파일에 XMP 네임스페이스 추가 방법 – Java 튜토리얼
 
 ## 빠른 답변
@@ -151,10 +147,3 @@ Aspose.Page는 주로 Java를 지원하지만 .NET 등 다른 언어용 버전�
 **마지막 업데이트:** 2026-03-08  
 **테스트 환경:** Aspose.Page for Java 24.10 (최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

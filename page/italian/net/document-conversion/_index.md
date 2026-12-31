@@ -46,10 +46,6 @@ url: /it/net/document-conversion/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti PostScript in PDF con Aspose.Page – Guida
 
 ## Introduzione
@@ -125,19 +121,12 @@ A: Aspose.Page renderà gli elementi supportati e ignorerà quelli sconosciuti, 
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Ultimo aggiornamento:** 2026-07-24  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Come creare un documento PostScript con Aspose.Page per .NET](/page/net/document-creation/create-postscript-document/)
 - [Crea PDF PostScript – Unisci documenti PostScript in PDF con Aspose.Page per .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Converti XPS in PDF con Aspose.Page per .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

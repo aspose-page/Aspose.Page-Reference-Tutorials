@@ -10,10 +10,6 @@ url: /id/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Gradient XPS – Menambahkan Gradient Horizontal ke XPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -138,30 +134,25 @@ A4: Ya, Anda dapat memperoleh trial gratis [di sini](https://releases.aspose.com
 
 A5: Anda dapat memperoleh lisensi sementara dari [tautan ini](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bisakah saya menggunakan teknik gradient ini pada dokumen XPS yang sudah berisi gambar?
 
-**T: Bisakah saya menggunakan teknik gradient ini pada dokumen XPS yang sudah berisi gambar?**  
-J: Tentu saja. Gradient diterapkan pada lapisan path, sehingga gambar yang ada tetap tidak terpengaruh.
+A6: Tentu saja. Gradient diterapkan pada lapisan path, sehingga gambar yang ada tetap tidak terpengaruh.
 
-**T: Apakah memungkinkan membuat gradient vertikal sebagai gantinya?**  
-J: Ya. Ubah titik mulai dan akhir `LinearGradientBrush` sehingga memiliki koordinat Y yang berbeda sementara X tetap konstan.
+### Q7: Apakah memungkinkan membuat gradient vertikal sebagai gantinya?
 
-**T: Apakah Aspose.Page mendukung .NET Core?**  
-J: Perpustakaan ini sepenuhnya kompatibel dengan .NET Core, .NET 5, dan versi selanjutnya.
+A7: Ya. Ubah titik mulai dan akhir `LinearGradientBrush` sehingga memiliki koordinat Y yang berbeda sementara X tetap konstan.
 
-**T: Bagaimana cara menggunakan gradient yang sama pada beberapa halaman?**  
-J: Buat `XpsLinearGradientBrush` sekali, simpan dalam variabel, dan tetapkan ke path pada setiap halaman.
+### Q8: Apakah Aspose.Page mendukung .NET Core?
+
+A8: Perpustakaan ini sepenuhnya kompatibel dengan .NET Core, .NET 5, dan versi selanjutnya.
+
+### Q9: Bagaimana cara menggunakan gradient yang sama pada beberapa halaman?
+
+A9: Buat `XpsLinearGradientBrush` sekali, simpan dalam variabel, dan tetapkan ke path pada setiap halaman.
 
 ## Kesimpulan
 
 Meningkatkan dokumen XPS Anda dengan gradient tidak hanya memperbaiki daya tarik visual tetapi juga memberikan pengalaman pengguna yang lebih menarik. Dengan Aspose.Page untuk .NET, Anda dapat **membuat isian gradient XPS** dengan cepat dan andal, memberikan laporan, brosur, atau e‑book Anda sentuhan profesional.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

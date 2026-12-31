@@ -10,10 +10,6 @@ url: /it/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ridimensionare le immagini EPS con Aspose.Page per .NET
 
 ## Introduzione
@@ -191,32 +187,28 @@ A4: Assolutamente! Puoi ottenere una prova gratuita [qui](https://releases.aspos
 
 A5: Visita il [forum Aspose.Page](https://forum.aspose.com/c/page/39) per connetterti con la community e ottenere assistenza.
 
-## Domande frequenti
+### Q6: Questo codice funziona con .NET Core 6?
 
-**Q: Questo codice funziona con .NET Core 6?**  
-A: Sì. L'API è compatibile con .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.
+A6: Sì. L'API è compatibile con .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.
 
-**Q: Come posso preservare il profilo colore originale?**  
-A: Il metodo `ResizeEps` non altera i dati colore; modifica solo il bounding box.
+### Q7: Come posso preservare il profilo colore originale?
 
-**Q: È possibile ridimensionare un EPS senza caricare l'intero file in memoria?**  
-A: Usare uno stream come mostrato mantiene basso l'uso della memoria; il documento viene elaborato al volo.
+A7: Il metodo `ResizeEps` non altera i dati colore; modifica solo il bounding box.
 
-**Q: Posso concatenare più operazioni di ridimensionamento?**  
-A: Assolutamente. Chiama `ResizeEps` in sequenza sulla stessa istanza di `PsDocument`.
+### Q8: È possibile ridimensionare un EPS senza caricare l'intero file in memoria?
 
-**Q: Cosa succede alle immagini incorporate all'interno dell'EPS?**  
-A: Vengono scalate proporzionalmente al contenuto vettoriale, preservando la qualità.
+A8: Usare uno stream come mostrato mantiene basso l'uso della memoria; il documento viene elaborato al volo.
+
+### Q9: Posso concatenare più operazioni di ridimensionamento?
+
+A9: Assolutamente. Chiama `ResizeEps` in sequenza sulla stessa istanza di `PsDocument`.
+
+### Q10: Cosa succede alle immagini incorporate all'interno dell'EPS?
+
+A10: Vengono scalate proporzionalmente al contenuto vettoriale, preservando la qualità.
 
 ---
 
 **Ultimo aggiornamento:** 2026-03-03  
 **Testato con:** Aspose.Page 24.12 for .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

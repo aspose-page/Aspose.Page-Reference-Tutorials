@@ -87,10 +87,6 @@ url: /hu/java/postscript-texture-patterns/add-texture-tiling-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a texture paint java-t csempézéshez PostScript-ben
 
 ## Bevezetés
@@ -239,10 +235,3 @@ document.save();
 - [Textúra minta létrehozása PostScript-ben az Aspose.Page for Java-val](/page/java/postscript-texture-patterns/)
 - [Radiális gradient létrehozása PostScript-ben az Aspose.Page for Java-val](/page/java/postscript-gradient-addition/)
 - [Aspose.Page átlátszóság bemutató – Átlátszóság hozzáadása Java PostScript-ben](/page/java/postscript-transparency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

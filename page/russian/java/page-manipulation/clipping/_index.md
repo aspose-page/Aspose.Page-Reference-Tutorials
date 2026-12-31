@@ -72,10 +72,6 @@ url: /ru/java/page-manipulation/clipping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание файла PostScript в Java – обрезка в манипуляции страницами Java
 
 ## Введение
@@ -176,16 +172,9 @@ weight: 10
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Последнее обновление:** 2026-08-29  
+**Тестировано с:** Aspose.Page for Java 24.11  
+**Автор:** Aspose  
 
 ```java
 import java.awt.BasicStroke;
@@ -234,11 +223,3 @@ document.save();
 - [Как создать PostScript A4 в Java с Aspose.Page](/page/java/document-creation/postscript/)
 - [Руководство по обрезке страниц Java – Aspose.Page](/page/java/page-manipulation/)
 - [Как конвертировать PostScript в PDF с помощью Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

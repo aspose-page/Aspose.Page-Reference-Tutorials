@@ -9,10 +9,6 @@ url: /cs/net/transparency-effects/add-transparent-object-to-xps-document/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export XPS do PDF – Přidání průhledného objektu pomocí Aspose.Page
 
 ## Úvod
@@ -181,8 +177,3 @@ A7: Ano, můžete projít kolekci XPS souborů a pro každý zavolat `doc.Save(.
 **Poslední aktualizace:** 2026-03-29  
 **Testováno s:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

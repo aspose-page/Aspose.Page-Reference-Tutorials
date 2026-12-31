@@ -47,10 +47,6 @@ url: /vi/java/manipulation-eps/resize/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi kích thước vector EPS trong Java bằng Aspose.Page
 
 ## Giới thiệu
@@ -182,10 +178,3 @@ A: Có, xem tài liệu **[Aspose.Page Java API reference](https://reference.asp
 - [Resize EPS bằng Aspose.Page – Java EPS Manipulation](/page/java/manipulation-eps/)
 - [Cách cắt EPS trong Java – Hướng dẫn Aspose.Page](/page/java/manipulation-eps/crop/)
 - [Cách phóng to hình chữ nhật với Aspose.Page cho Java](/page/java/page-manipulation/transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

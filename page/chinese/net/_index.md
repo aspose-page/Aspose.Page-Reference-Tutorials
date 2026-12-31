@@ -38,10 +38,6 @@ url: /zh/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Page for .NET 将 PostScript 转换为 PDF
 
 ## 介绍
@@ -211,17 +207,12 @@ A: 可以，转换会自动保留 XPS 注释和嵌入资源。
 **Q: 转换后字体缺失该如何排查？**  
 A: 确保服务器上已安装所需字体，或在保存前使用 `FontEmbedding` 选项将字体嵌入。
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page for .NET 24.12  
-**Author:** Aspose
+**最后更新：** 2026-06-04  
+**测试环境：** Aspose.Page for .NET 24.12  
+**作者：** Aspose
 
 ## 相关教程
 
 - [使用 Aspose.Page for .NET 将 PostScript 文档合并为 PDF](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [使用 Aspose.Page for .NET 向 PostScript (PS) 添加矩形](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [使用 Aspose.Page 为 PostScript (PS) 添加水平渐变](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

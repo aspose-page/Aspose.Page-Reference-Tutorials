@@ -56,10 +56,6 @@ url: /zh/java/page-manipulation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page 的 Java 页面裁剪教程
 
 ## 介绍
@@ -159,11 +155,3 @@ A: Aspose.Page for Java 支持 Java 8 及更高版本的运行时，包括 Jav
 - [如何使用 Aspose.Page for Java 缩放矩形](/page/java/page-manipulation/transformations/)
 - [如何使用 Aspose.Page Java API 将 PostScript 转换为 PDF](/page/java/postscript-conversion/to-pdf/)
 - [Aspose.Page Java 教程 – 在 PostScript 中添加页面时设置自定义页面大小](/page/java/postscript-page-manipulation/add-pages2/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

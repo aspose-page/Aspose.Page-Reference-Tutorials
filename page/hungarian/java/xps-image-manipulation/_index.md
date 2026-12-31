@@ -10,10 +10,6 @@ url: /hu/java/xps-image-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page Kép hozzáadása XPS – Képműveletek útmutató
 
 ## Bevezetés
@@ -102,13 +98,6 @@ A: Alkalmazz transzformációs mátrixot a `Graphics` objektumon keresztül, mie
 **Q: Kombinálhatok több képet egyetlen oldalon?**  
 A: Természetesen. Hívd meg többször a `addImage`‑t különböző téglalapokkal vagy transzformációs beállításokkal.
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Page for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-03-16  
+**Tesztelve:** Aspose.Page for Java 24.12 (latest)  
+**Szerző:** Aspose  

@@ -38,7 +38,6 @@ schemas:
       the values you need. Below are the most common fields.
   - name: Save EPS File with New XMP Metadata
     text: csharp // ExStart:11 document.Save("output_with_metadata.eps"); // ExEnd:11
-      CODE_BLOCK_PLACEHOLDER_20_END
   type: HowTo
 - questions:
   - answer: Yes, wrap the code in a `foreach (var file in Directory.GetFiles(folder,
@@ -68,10 +67,6 @@ title: วิธีเพิ่ม Metadata ให้กับเอกสาร
 url: /th/net/eps-metadata-management/add-metadata-to-eps-document/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีเพิ่ม Metadata ให้กับเอกสาร EPS ด้วย Aspose.Page สำหรับ .NET
 
@@ -132,7 +127,6 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 ```
-```
 
 PsDocument แสดงถึงเอกสาร EPS และให้การเข้าถึงเนื้อหาและ metadata ของมัน.
 
@@ -144,7 +138,6 @@ System.IO.FileStream psStream = new System.IO.FileStream(dataDir + "add_input.ep
 PsDocument document = new PsDocument(psStream);
 // ExEnd:3
 ```
-```
 
 ### ขั้นตอนที่ 2: ดึง XMP Metadata
 
@@ -155,7 +148,6 @@ PsDocument document = new PsDocument(psStream);
 // ExStart:4
 XmpMetadata xmp = document.GetXmpMetadata();
 // ExEnd:4
-```
 ```
 
 ### ขั้นตอนที่ 3: ตรวจสอบและตั้งค่า Metadata
@@ -171,7 +163,6 @@ if (xmp.Contains("xmp:CreatorTool"))
     Console.WriteLine("CreatorTool: " + xmp["xmp:CreatorTool"].ToStringValue());
 // ExEnd:5
 ```
-```
 
 #### ดึงค่า CreateDate
 
@@ -181,7 +172,6 @@ if (xmp.Contains("xmp:CreatorTool"))
 if (xmp.Contains("xmp:CreateDate"))
     Console.WriteLine("CreateDate: " + xmp["xmp:CreateDate"].ToStringValue());
 // ExEnd:6
-```
 ```
 
 #### ดึงค่า Format
@@ -193,7 +183,6 @@ if (xmp.Contains("dc:format"))
     Console.WriteLine("Format: " + xmp["dc:format"].ToStringValue());
 // ExEnd:7
 ```
-```
 
 #### ดึงค่า Title
 
@@ -203,7 +192,6 @@ if (xmp.Contains("dc:format"))
 if (xmp.Contains("dc:title"))
     Console.WriteLine("Title: " + xmp["dc:title"].ToArray()[0].ToStringValue());
 // ExEnd:8
-```
 ```
 
 #### ดึงค่า Creator
@@ -215,7 +203,6 @@ if (xmp.Contains("dc:creator"))
     Console.WriteLine("Creator: " + xmp["dc:creator"].ToArray()[0].ToStringValue());
 // ExEnd:9
 ```
-```
 
 #### ดึงค่า MetadataDate
 
@@ -225,7 +212,6 @@ if (xmp.Contains("dc:creator"))
 if (xmp.Contains("xmp:MetadataDate"))
     Console.WriteLine("MetadataDate: " + xmp["xmp:MetadataDate"].ToStringValue());
 // ExEnd:10
-```
 ```
 
 ### ขั้นตอนที่ 4: บันทึกไฟล์ EPS พร้อม XMP Metadata ใหม่
@@ -237,11 +223,13 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
     document.Save(outPsStream);
 }
 // ExEnd:11
+```
+
 ```csharp
 // ExStart:11
 document.Save("output_with_metadata.eps");
 // ExEnd:11
-CODE_BLOCK_PLACEHOLDER_20_END
+```
 
 ## ปัญหาทั่วไปและวิธีแก้
 
@@ -283,11 +271,3 @@ A: ห่อเวิร์กโฟลว์ด้วยบล็อก `try/ca
 - [ดึง Metadata จากเอกสาร EPS ด้วย Aspose.Page สำหรับ .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [เพิ่มคุณสมบัติเบื้องต้นด้วย Aspose.Page สำหรับ .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [เพิ่ม Namespace ด้วย Aspose.Page สำหรับ .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

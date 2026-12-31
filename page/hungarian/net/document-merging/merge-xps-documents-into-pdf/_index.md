@@ -41,10 +41,6 @@ url: /hu/net/document-merging/merge-xps-documents-into-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS konvertálása PDF-re az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -186,8 +182,6 @@ A: Igen, az Aspose.Page for .NET kiterjedt funkciókat kínál PDF manipuláció
 **Q: Támogatja az Aspose.Page for .NET a keresztplatformos fejlesztést?**  
 A: Igen, az Aspose.Page for .NET úgy lett tervezve, hogy zökkenőmentesen működjön Windows, Linux és macOS környezetekben.
 
-## Kiegészítő GYIK
-
 **Q: Hogyan tömöríthetem a PDF képeket a konverzió során?**  
 A: Állítsa be a `PdfSaveOptions.ImageCompression = PdfImageCompression.Jpeg` értéket, és opcionálisan módosítsa a `JpegQuality`-t a méret és minőség egyensúlyozásához.
 
@@ -209,18 +203,11 @@ Most már rendelkezik egy teljes, termelésre kész munkafolyamattal az **XPS PD
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Page 23.12 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-06-20  
+**Tesztelve:** Aspose.Page 23.12 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 
 - [XPS dokumentum létrehozása az Aspose.Page for .NET segítségével](/page/net/document-creation/create-xps-document/)
 - [XPS dokumentum módosítása az Aspose.Page for .NET segítségével](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

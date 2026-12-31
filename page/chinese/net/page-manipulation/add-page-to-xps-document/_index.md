@@ -8,11 +8,6 @@ url: /zh/net/page-manipulation/add-page-to-xps-document/
 weight: 11
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 向 XPS 文档添加页面
 
 ## 介绍
@@ -114,10 +109,3 @@ A5：请前往 [temporary license page](https://purchase.aspose.com/temporary-li
 **最后更新：** 2026-03-16  
 **测试环境：** Aspose.Page for .NET 最新发布版  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

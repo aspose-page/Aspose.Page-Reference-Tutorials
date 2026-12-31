@@ -10,10 +10,6 @@ url: /nl/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een licentie laden vanuit een Stream-object met Aspise.Page voor .NET
 
 ## Introductie
@@ -137,12 +133,6 @@ A: Verken verschillende licentie‑opties en upgrade **[hier](https://purchase.a
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-02-20  
+**Getest met:** Aspose.Page 24.11 for .NET  
+**Auteur:** Aspose  

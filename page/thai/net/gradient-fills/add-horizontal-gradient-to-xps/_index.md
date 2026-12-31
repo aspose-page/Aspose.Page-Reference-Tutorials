@@ -9,10 +9,6 @@ url: /th/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง XPS Gradient – เพิ่ม Gradient แนวนอนให้กับ XPS ด้วย Aspose.Page for .NET
 
 ## บทนำ
@@ -136,30 +132,25 @@ A4: มี, คุณสามารถรับรุ่นทดลองฟ�
 
 A5: รับลิขสิทธิ์ชั่วคราวได้จาก [ลิงก์นี้](https://purchase.aspose.com/temporary-license/)
 
-## Frequently Asked Questions
+### Q6: สามารถใช้เทคนิค Gradient นี้กับเอกสาร XPS ที่มีรูปภาพอยู่แล้วได้หรือไม่?
 
-**Q: สามารถใช้เทคนิค Gradient นี้กับเอกสาร XPS ที่มีรูปภาพอยู่แล้วได้หรือไม่?**  
-A: แน่นอน Gradient จะถูกนำไปใช้กับเลเยอร์ Path ดังนั้นรูปภาพที่มีอยู่จะไม่ได้รับผลกระทบ
+A6: แน่นอน Gradient จะถูกนำไปใช้กับเลเยอร์ Path ดังนั้นรูปภาพที่มีอยู่จะไม่ได้รับผลกระทบ
 
-**Q: สามารถสร้าง Gradient แนวตั้งแทนได้หรือไม่?**  
-A: ได้ เปลี่ยนจุดเริ่มต้นและสิ้นสุดของ `LinearGradientBrush` ให้มีค่า Y ต่างกันในขณะที่ค่า X คงที่
+### Q7: สามารถสร้าง Gradient แนวตั้งแทนได้หรือไม่?
 
-**Q: Aspose.Page รองรับ .NET Core หรือไม่?**  
-A: ไลบรารีนี้รองรับ .NET Core, .NET 5 และเวอร์ชันต่อ ๆ ไปอย่างเต็มที่
+A7: ได้ เปลี่ยนจุดเริ่มต้นและสิ้นสุดของ `LinearGradientBrush` ให้มีค่า Y ต่างกันในขณะที่ค่า X คงที่
 
-**Q: จะใช้ Gradient เดียวกันหลายหน้าอย่างไร?**  
-A: สร้าง `XpsLinearGradientBrush` ครั้งเดียว เก็บไว้ในตัวแปร แล้วกำหนดให้กับ Path บนแต่ละหน้า
+### Q8: Aspose.Page รองรับ .NET Core หรือไม่?
+
+A8: ไลบรารีนี้รองรับ .NET Core, .NET 5 และเวอร์ชันต่อ ๆ ไปอย่างเต็มที่
+
+### Q9: จะใช้ Gradient เดียวกันหลายหน้าอย่างไร?
+
+A9: สร้าง `XpsLinearGradientBrush` ครั้งเดียว เก็บไว้ในตัวแปร แล้วกำหนดให้กับ Path บนแต่ละหน้า
 
 ## สรุป
 
 การเพิ่ม Gradient ให้กับเอกสาร XPS ไม่เพียงทำให้ดูสวยงามขึ้นเท่านั้น แต่ยังมอบประสบการณ์ผู้ใช้ที่ดีกว่า ด้วย Aspose.Page for .NET คุณสามารถ **สร้าง XPS Gradient** ได้อย่างรวดเร็วและเชื่อถือได้ ทำให้รายงาน โบรชัวร์ หรือ e‑book ของคุณดูเป็นมืออาชีพยิ่งขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

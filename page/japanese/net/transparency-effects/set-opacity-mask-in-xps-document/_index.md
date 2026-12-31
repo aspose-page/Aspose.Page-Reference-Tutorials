@@ -8,10 +8,6 @@ url: /ja/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS ドキュメントで Aspose.Page for .NET を使用して複数の不透明度マスクを設定する
 
 ## はじめに
@@ -126,23 +122,14 @@ A4: はい、複数の不透明度マスクをレイヤー化して、複雑な�
 
 A5: Aspose.Page は主に XPS ドキュメントに特化していますが、Aspose はさまざまな形式を扱う製品群を提供しています。
 
-**追加の質問**
-
-**Q: 同じ形状に 2 つの異なるマスクを組み合わせるにはどうすればよいですか？**  
+### Q6: 同じ形状に 2 つの異なるマスクを組み合わせるにはどうすればよいですか？
 A: 2 つの `XpsImageBrush`（またはグラデーションブラシ）オブジェクトを作成し、1 つを `OpacityMask` に割り当てた後、形状を `XpsCanvas` でラップし、2 番目のマスクをその Canvas に適用します。
 
-**Q: API はアニメーション化された不透明度の変化をサポートしていますか？**  
+### Q7: API はアニメーション化された不透明度の変化をサポートしていますか？
 A: XPS 自体はアニメーションをサポートしていませんが、マスクの不透明度を変化させた複数の XPS ページを生成することで、アニメーション効果をシミュレートできます。
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-26  
+**テスト環境:** Aspose.Page for .NET 24.11  
+**作者:** Aspose  

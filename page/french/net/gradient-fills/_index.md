@@ -10,13 +10,6 @@ url: /fr/net/gradient-fills/
 weight: 27
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplissages en dégradé
 
 ## Introduction
@@ -81,29 +74,27 @@ Apprenez à ajouter des dégradés verticaux visuellement attrayants aux documen
 ### [Ajouter un dégradé vertical à XPS avec Aspose.Page for .NET](./add-vertical-gradient-to-xps/)
 Apprenez à améliorer les documents XPS avec des dégradés verticaux en utilisant Aspose.Page for .NET. Suivez notre guide étape par étape pour une intégration fluide.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## FAQ
 
-**Q : Puis‑je utiliser ces techniques de dégradé dans une application commerciale ?**  
-**R : Oui. Appliquez simplement une licence Aspose.Page valide pour une utilisation en production.**
+**Puis‑je utiliser ces techniques de dégradé dans une application commerciale ?**
 
-**Q : Les API de dégradé sont‑elles identiques pour PS et XPS ?**  
-**R : Les appels d’API sont identiques ; Aspose.Page abstrait le format sous‑jacent, vous permettant de réutiliser le même code.**
+**Oui. Appliquez simplement une licence Aspose.Page valide pour une utilisation en production.**
 
-**Q : Que faire si j’ai besoin de plus de deux couleurs dans un dégradé ?**  
-**R : Aspose.Page prend en charge les dégradés à plusieurs arrêts ; vous pouvez définir des arrêts de couleur supplémentaires par programmation.**
+**Les API de dégradé sont‑elles identiques pour PS et XPS ?**
 
-**Q : Y a‑t‑il un impact sur les performances lors de l’ajout de nombreux dégradés ?**  
-**R : Les dégradés sont rendus efficacement, mais pour des documents très volumineux, envisagez de regrouper les opérations de dessin.**
+**Les appels d’API sont identiques ; Aspose.Page abstrait le format sous‑jacent, vous permettant de réutiliser le même code.**
 
-**Q : Où puis‑je trouver la référence complète de l’API ?**  
-**R : La documentation officielle de l’API Aspose.Page for .NET est disponible sur le site web d’Aspose.**
+**Que faire si j’ai besoin de plus de deux couleurs dans un dégradé ?**
+
+**Aspose.Page prend en charge les dégradés à plusieurs arrêts ; vous pouvez définir des arrêts de couleur supplémentaires par programmation.**
+
+**Y a‑t‑il un impact sur les performances lors de l’ajout de nombreux dégradés ?**
+
+**Les dégradés sont rendus efficacement, mais pour des documents très volumineux, envisagez de regrouper les opérations de dessin.**
+
+**Où puis‑je trouver la référence complète de l’API ?**
+
+**La documentation officielle de l’API Aspose.Page for .NET est disponible sur le site web d’Aspose.**
 
 ---
 

@@ -9,10 +9,6 @@ url: /es/net/transparency-effects/show-pseudo-transparency-in-postscript-ps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pincel de degradado lineal C# para pseudo‑transparencia en PostScript (PS)
 
 ## Introducción
@@ -166,10 +162,3 @@ A: Visite [este enlace](https://purchase.aspose.com/temporary-license/) para obt
 **Última actualización:** 2026-03-29  
 **Probado con:** Aspose.Page 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

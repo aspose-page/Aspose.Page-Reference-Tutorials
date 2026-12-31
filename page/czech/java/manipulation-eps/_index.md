@@ -10,10 +10,6 @@ url: /cs/java/manipulation-eps/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna velikosti EPS pomocí Aspose.Page – Manipulace s EPS v Javě
 
 V moderních Java aplikacích je **resize EPS using Aspose.Page** výkonná technika pro práci s vektorovou grafikou za běhu. Ať už vytváříte reportingový engine, pipeline pro předzpracování tisku nebo vlastní grafický editor, schopnost upravit EPS soubory přímo v JVM šetří čas a snižuje závislost na externích nástrojích. Tento tutoriál vás provede základními kroky – ořezáváním, změnou velikosti a ukládáním – abyste mohli manipulaci s EPS provádět sebejistě a efektivně.
@@ -95,13 +91,6 @@ A: API vyhodí výjimku `FileFormatException`. Zachyťte výjimku a před zpraco
 **Q: Musím ručně uzavřít nějaké zdroje?**  
 A: Třída `Page` implementuje `Closeable`; použijte blok try‑with‑resources nebo zavolejte `page.close()` k uvolnění paměti.
 
-**Last Updated:** 2026-02-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-02-05  
+**Testováno s:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  

@@ -8,17 +8,13 @@ url: /ja/net/getting-started/apply-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPS を PNG に変換し、Aspose.Page for .NET でメーターライセンスを適用する方法
 
 ## はじめに
 
 Aspose.Page for .NET の **EPS から PNG への変換** とメーターライセンスの適用により、機能を最大限に活用できます。このチュートリアルでは、EPS ファイルの読み込みから PNG 画像として保存するまでの手順をすべて解説し、評価版の透かしなしでドキュメントを効率的に処理できるようにします。
 
-## よくある質問
+## クイック回答
 - **このチュートリアルで扱う内容は？** EPS ファイルを PNG 画像に変換し、Aspose.Page for .NET でメーターライセンスを適用する方法。  
 - **ライセンスは必要ですか？** はい、本番環境で使用するにはメーターライセンスが必要です。  
 - **対応している .NET バージョンは？** .NET Framework 4.5 以降、.NET Core 3.1 以降、.NET 5/6/7。  
@@ -138,13 +134,6 @@ A: `PsDocument` をロードした後、`document.PagesCount` を使用します
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-01-28  
+**テスト環境:** Aspose.Page 24.12 for .NET  
+**作者:** Aspose  

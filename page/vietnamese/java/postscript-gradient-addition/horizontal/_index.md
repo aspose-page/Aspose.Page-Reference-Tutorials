@@ -48,10 +48,6 @@ url: /vi/java/postscript-gradient-addition/horizontal/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm gradient ngang trong Java PostScript bằng Linear Gradient Paint
 
 ## Giới thiệu
@@ -182,11 +178,3 @@ document.outlineText("ABC", font, 200, 400, paint, new BasicStroke(5));
 - [Tạo Gradient PostScript trong Java – Thêm Gradient Dọc](/page/java/postscript-gradient-addition/vertical/)
 - [Cách Thêm Gradient: Gradient Đường chéo trong Java PostScript bằng Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Tạo Gradient PostScript – Gradient Tâm trong Java](/page/java/postscript-gradient-addition/radial1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

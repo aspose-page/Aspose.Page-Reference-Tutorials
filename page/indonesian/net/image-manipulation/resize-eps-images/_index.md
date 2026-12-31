@@ -10,10 +10,6 @@ url: /id/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengubah Ukuran Gambar EPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -191,32 +187,28 @@ A4: Tentu saja! Anda dapat mendapatkan percobaan gratis [here](https://releases.
 
 A5: Kunjungi [Aspose.Page forum](https://forum.aspose.com/c/page/39) untuk terhubung dengan komunitas dan mendapatkan bantuan.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Apakah kode ini bekerja dengan .NET Core 6?
 
-**Q: Apakah kode ini bekerja dengan .NET Core 6?**  
-A: Ya. API kompatibel dengan .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, dan .NET 6+.
+A6: Ya. API kompatibel dengan .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, dan .NET 6+.
 
-**Q: Bagaimana saya dapat mempertahankan profil warna asli?**  
-A: Metode `ResizeEps` tidak mengubah data warna; hanya mengubah bounding box.
+### Q7: Bagaimana saya dapat mempertahankan profil warna asli?
 
-**Q: Apakah memungkinkan mengubah ukuran EPS tanpa memuat seluruh file ke memori?**  
-A: Menggunakan stream seperti yang ditunjukkan menjaga penggunaan memori tetap rendah; dokumen diproses secara langsung.
+A7: Metode `ResizeEps` tidak mengubah data warna; hanya mengubah bounding box.
 
-**Q: Bisakah saya menumpuk beberapa operasi pengubahan ukuran?**  
-A: Tentu saja. Panggil `ResizeEps` secara berurutan pada instance `PsDocument` yang sama.
+### Q8: Apakah memungkinkan mengubah ukuran EPS tanpa memuat seluruh file ke memori?
 
-**Q: Apa yang terjadi pada gambar yang tersemat di dalam EPS?**  
-A: Mereka diskalakan secara proporsional dengan konten vektor, mempertahankan kualitas.
+A8: Menggunakan stream seperti yang ditunjukkan menjaga penggunaan memori tetap rendah; dokumen diproses secara langsung.
+
+### Q9: Bisakah saya menumpuk beberapa operasi pengubahan ukuran?
+
+A9: Tentu saja. Panggil `ResizeEps` secara berurutan pada instance `PsDocument` yang sama.
+
+### Q10: Apa yang terjadi pada gambar yang tersemat di dalam EPS?
+
+A10: Mereka diskalakan secara proporsional dengan konten vektor, mempertahankan kualitas.
 
 ---
 
 **Terakhir Diperbarui:** 2026-03-03  
 **Diuji Dengan:** Aspose.Page 24.12 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

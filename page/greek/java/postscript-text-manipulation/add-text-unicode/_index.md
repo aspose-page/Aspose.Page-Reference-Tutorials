@@ -53,10 +53,6 @@ url: /el/java/postscript-text-manipulation/add-text-unicode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Κείμενο Unicode σε Java PostScript με Aspose.Page
 
 ## Εισαγωγή
@@ -153,19 +149,12 @@ A: Το API υποστηρίζει στυλ Regular, Bold, Italic και BoldIta
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-05-20  
+**Δοκιμή με:** Aspose.Page for Java 23.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να Προσθέσετε Κείμενο σε PostScript με Aspose.Page για Java](/page/java/postscript-text-manipulation/)
 - [Ορισμός Χρώματος Κειμένου Java με Aspose.Page – Οδηγός Διαχείρισης Κειμένου](/page/java/postscript-text-manipulation/add-text/)
 - [Προσθήκη Σελίδων PostScript Java – Ένας Απρόσκοπτος Οδηγός με Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

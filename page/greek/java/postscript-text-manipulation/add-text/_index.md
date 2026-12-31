@@ -11,18 +11,6 @@ url: /el/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Χρώματος Κειμένου Java με Aspose.Page – Οδηγός Διαχείρισης Κειμένου
 
 ## Εισαγωγή
@@ -180,13 +168,6 @@ A: Ναι, μπορείτε να προσαρμόσετε το πλάτος κα
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Page for Java 23.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-02-20  
+**Δοκιμή με:** Aspose.Page for Java 23.12 (latest)  
+**Συγγραφέας:** Aspose  

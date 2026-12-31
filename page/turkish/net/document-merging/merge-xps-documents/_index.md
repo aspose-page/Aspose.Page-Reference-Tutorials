@@ -32,10 +32,6 @@ url: /tr/net/document-merging/merge-xps-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS Belgelerini Aspose.Page for .NET ile Birleştirme
 
 ## Giriş
@@ -131,8 +127,6 @@ Artık Aspose.Page for .NET kullanarak **xps birleştirme** belgelerini verimli 
 **Test Edilen:** Aspose.Page for .NET (latest version)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.Page.XPS;
 ```
@@ -164,8 +158,3 @@ document.Merge(filesToMerge, outStream);
 - [Aspose.Page for .NET ile XPS Belgelerini PDF'ye Birleştirme](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [Aspose.Page for .NET ile XPS Belgesi Oluşturma](/page/net/document-creation/create-xps-document/)
 - [Aspose.Page for .NET ile XPS'yi PDF'ye Dönüştürme](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

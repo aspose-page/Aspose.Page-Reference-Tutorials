@@ -14,10 +14,6 @@ url: /ko/java/xps-shapes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 도형 - XPS
 
 ## 소개
@@ -94,13 +90,6 @@ Aspose.Page를 활용해 Java XPS에 사각형을 추가하는 방법을 배우�
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-04-24  
+**테스트 환경:** Aspose.Page for Java 24.11  
+**작성자:** Aspose  

@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/cross-document-editing/add-glyph-clone-and-change-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajoutez un clone de glyphe et changez la couleur avec Aspose.Page pour .NET
 
 ## Introduction
@@ -135,9 +131,3 @@ A4 : La version d'essai gratuite présente certaines limitations et il est reco
 ### Q5 : Où puis-je trouver une documentation complète pour Aspose.Page pour .NET ?
 
  A5 : Vous pouvez vous référer à la documentation[ici](https://reference.aspose.com/page/net/) pour des informations détaillées et des exemples.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

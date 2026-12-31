@@ -8,10 +8,6 @@ url: /zh-hant/net/transparency-effects/set-opacity-mask-in-xps-document/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 XPS 文件中設定多重不透明遮罩 – 使用 Aspose.Page for .NET
 
 ## 簡介
@@ -126,21 +122,12 @@ A4：可以，您可以層疊多個不透明遮罩，以創造複雜的透明效
 
 A5：Aspose.Page 主要聚焦於 XPS 文件，但 Aspose 亦提供多種產品來處理其他格式。
 
-**其他問題**
-
-**Q：如何在同一形狀上結合兩個不同的遮罩？**  
+### Q6: 如何在同一形狀上結合兩個不同的遮罩？
 A：建立兩個 `XpsImageBrush`（或漸層筆刷）物件，將其中一個指派給 `OpacityMask`，然後將該形狀包在 `XpsCanvas` 中，並將第二個遮罩套用於 Canvas 本身。
 
-**Q：API 是否支援動畫式的不透明度變化？**  
+### Q7: API 是否支援動畫式的不透明度變化？
 A：雖然 XPS 本身不支援動畫，但您可以產生一系列具有不同遮罩透明度的 XPS 頁面，以模擬動畫效果。
 
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.Page for .NET 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

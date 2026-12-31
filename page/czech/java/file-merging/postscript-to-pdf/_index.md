@@ -81,10 +81,6 @@ url: /cs/java/file-merging/postscript-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést PostScript na PDF ze souborů PS v Javě  
 
 ## Úvod  
@@ -223,9 +219,9 @@ V tomto průvodci jsme ukázali kompletní, připravený pro produkci přístup 
 
 ---  
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-11-05  
+**Testováno s:** Aspose.Page for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 
@@ -240,10 +236,3 @@ if (suppressErrors) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

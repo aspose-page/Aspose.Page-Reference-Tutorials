@@ -32,10 +32,6 @@ url: /hu/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vágjunk le XPS-t az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -266,16 +262,17 @@ A4: Ideiglenes licencet kaphat [itt](https://purchase.aspose.com/temporary-licen
 
 A5: Igen, a ingyenes próbaverziót megtalálja [itt](https://releases.aspose.com/).
 
-## További gyakran ismételt kérdések
+### Q6: Kombinálhatok több vágógeometriát egy vásznon?
 
-**Q: Kombinálhatok több vágógeometriát egy vásznon?**  
-A: Igen, hozzárendelhet egy összetett `PathGeometry`-t, amely több alútvonalat tartalmaz a `Clip` tulajdonsághoz, így rétegezett maszkolás valósítható meg.
+A6: Igen, hozzárendelhet egy összetett `PathGeometry`-t, amely több alútvonalat tartalmaz a `Clip` tulajdonsághoz, így rétegezett maszkolás valósítható meg.
 
-**Q: Befolyásolja a vágás a PDF konverziót?**  
-A: Amikor később az XPS-t Aspose.PDF segítségével PDF-re konvertálja, a clip geometria megmarad, így a vizuális eredmény azonos lesz.
+### Q7: Befolyásolja a vágás a PDF konverziót?
 
-**Q: Lehetséges animálni a vágást XPS-ben?**  
-A: Az XPS önmagában nem támogat animációt; azonban sorozatos XPS oldalakat hozhat létre különböző clip alakzatokkal a mozgás szimulálásához.
+A7: Amikor később az XPS-t Aspose.PDF segítségével PDF-re konvertálja, a clip geometria megmarad, így a vizuális eredmény azonos lesz.
+
+### Q8: Lehetséges animálni a vágást XPS-ben?
+
+A8: Az XPS önmagában nem támogat animációt; azonban sorozatos XPS oldalakat hozhat létre különböző clip alakzatokkal a mozgás szimulálásához.
 
 ---
 
@@ -292,10 +289,3 @@ doc.Save(dataDir + "output2.xps");
 - [How to Transform XPS with Aspose.Page for .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Add Rectangle to XPS Document with Aspose.Page for .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Convert XPS to PDF with Aspose.Page for .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

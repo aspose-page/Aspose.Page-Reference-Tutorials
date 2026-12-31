@@ -10,10 +10,6 @@ url: /it/net/transparency-effects/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effetti di Trasparenza
 
 ## Introduzione
@@ -81,13 +77,6 @@ A: Visita la documentazione di Aspose.Page e il riferimento API ufficiale per sc
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ultimo aggiornamento:** 2026-03-24  
+**Testato con:** Aspose.Page 24.11 for .NET  
+**Autore:** Aspose  

@@ -8,10 +8,6 @@ url: /zh-hant/net/getting-started/apply-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 EPS 為 PNG 並套用計量授權 – Aspose.Page for .NET
 
 ## 介紹
@@ -141,10 +137,3 @@ A: 載入 `PsDocument` 後，可使用 `document.PagesCount` 取得頁數。
 **最後更新：** 2026-01-28  
 **測試環境：** Aspose.Page 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

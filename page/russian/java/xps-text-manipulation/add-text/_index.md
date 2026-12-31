@@ -13,10 +13,6 @@ url: /ru/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить текст XPS в Java – Aspose.Page Tutorial
 
 ## Введение
@@ -116,24 +112,17 @@ doc.save(dataDir + "AddText_out.xps");
 ### Как получить временную лицензию для Aspose.Page?
 Получите временную лицензию [here](https://purchase.aspose.com/temporary-license/).
 
-**В: Можно ли встраивать изображения вместе с текстом?**  
-**О: Да — используйте объекты `XpsImage` вместе с глифами для создания сложных макетов.**
+### Можно ли встраивать изображения вместе с текстом?
+### Да — используйте объекты `XpsImage` вместе с глифами для создания сложных макетов.
 
-**В: Поддерживает ли Aspose.Page Unicode‑символы?**  
-**О: Да, полностью поддерживает Unicode, позволяя добавлять текст на любом языке.**
+### Поддерживает ли Aspose.Page Unicode‑символы?
+### Да, полностью поддерживает Unicode, позволяя добавлять текст на любом языке.
 
-**В: Какая версия Aspose.Page использовалась для тестирования?**  
-**О: Код был протестирован с Aspose.Page 23.12 для Java.**
+### Какая версия Aspose.Page использовалась для тестирования?
+### Код был протестирован с Aspose.Page 23.12 для Java.
 
 ---
 
 **Последнее обновление:** 2026-04-24  
 **Тестировано с:** Aspose.Page 23.12 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

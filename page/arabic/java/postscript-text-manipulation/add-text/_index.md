@@ -10,11 +10,6 @@ url: /ar/java/postscript-text-manipulation/add-text/
 weight: 10
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين لون النص في Java باستخدام Aspose.Page – دليل معالجة النص
 
 ## Introduction
@@ -175,10 +170,3 @@ document.save();
 **آخر تحديث:** 2026-02-20  
 **تم الاختبار مع:** Aspose.Page for Java 23.12 (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /pl/java/postscript-hatch-patterns/add-hatch-pattern/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać wzór kreskowy w Java PostScript
 
 ## Wprowadzenie
@@ -205,20 +201,12 @@ A: Sprawdź, czy strumień wyjściowy wskazuje na zapisywalny katalog oraz czy `
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Page for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-18  
+**Testowano z:** Aspose.Page for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Utwórz wzór tekstury w PostScript – Aspose.Page Java](/page/java/postscript-texture-patterns/)
 - [Jak dodać gradient: Gradient diagonalny w Java PostScript przy użyciu Aspose.Page Java](/page/java/postscript-gradient-addition/diagonal/)
 - [Jak przekonwertować PostScript na PDF przy użyciu Aspose.Page Java API](/page/java/postscript-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

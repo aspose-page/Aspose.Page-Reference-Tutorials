@@ -69,10 +69,6 @@ url: /ko/net/eps-metadata-management/modify-eps-metadata-add-array-items/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page EPS 메타데이터에 배열 항목 추가 (.NET)
 
 ## 소개
@@ -178,9 +174,9 @@ A: 최신 릴리스 노트와 다운로드 링크는 공식 [문서](https://ref
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-08  
+**테스트 환경:** Aspose.Page 24.11 for .NET  
+**작성자:** Aspose
 
 ```csharp
 // ExStart:6
@@ -200,11 +196,3 @@ using (System.IO.FileStream outPsStream = new System.IO.FileStream(dataDir + "ad
 - [Change Array Items with Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-array-items/)
 - [Add Simple Properties with Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-simple-properties/)
 - [Add Namespace with Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-add-namespace/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/net/image-management/add-image-to-postscript-ps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá képet a PostScript (PS) dokumentumhoz az Aspose.Page segítségével
 
 ## Hogyan adjon hozzá képet egy PostScript (PS) dokumentumhoz
@@ -158,10 +154,3 @@ Az Aspose.Page for .NET módszereket biztosít a képek PS dokumentumokból val�
 **Utolsó frissítés:** 2026-02-28  
 **Tesztelve a következővel:** Aspose.Page for .NET (latest release)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

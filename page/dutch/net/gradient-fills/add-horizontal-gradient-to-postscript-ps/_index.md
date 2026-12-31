@@ -10,13 +10,6 @@ url: /nl/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/
 weight: 12
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een lineaire gradient rechthoek toe aan PostScript (PS) met Aspose.Page
 
 ## Introductie
@@ -167,13 +160,6 @@ Gefeliciteerd! Je hebt met succes een **lineaire gradient rechthoek** toegevoegd
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page 24.10 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-02-25  
+**Getest met:** Aspose.Page 24.10 for .NET  
+**Auteur:** Aspose  

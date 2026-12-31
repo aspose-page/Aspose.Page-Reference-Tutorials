@@ -9,10 +9,6 @@ url: /sv/net/getting-started/load-license-from-stream-object/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man laddar licens från Stream-objekt med Aspose.Page för .NET
 
 ## Introduktion
@@ -139,10 +135,3 @@ A: Utforska olika licensalternativ och uppgradera **[here](https://purchase.aspo
 **Senast uppdaterad:** 2026-02-20  
 **Testat med:** Aspose.Page 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

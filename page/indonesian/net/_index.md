@@ -39,10 +39,6 @@ url: /id/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi PostScript ke PDF dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -212,17 +208,12 @@ A: Ya, konversi secara otomatis mempertahankan anotasi XPS dan sumber daya yang 
 **Q: Bagaimana cara mengatasi font yang hilang setelah konversi?**  
 A: Pastikan font yang diperlukan terpasang di server atau sematkan mereka menggunakan opsi `FontEmbedding` sebelum menyimpan.
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.Page untuk .NET 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-04  
+**Diuji Dengan:** Aspose.Page untuk .NET 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Menggabungkan Dokumen PostScript menjadi PDF dengan Aspose.Page untuk .NET](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Menambahkan Persegi Panjang ke PostScript (PS) dengan Aspose.Page untuk .NET](/page/net/drawing-shapes/add-rectangle-to-postscript-ps/)
 - [Menambahkan Gradien Horizontal ke PostScript (PS) dengan Aspose.Page](/page/net/gradient-fills/add-horizontal-gradient-to-postscript-ps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

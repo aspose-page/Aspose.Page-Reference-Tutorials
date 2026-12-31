@@ -49,10 +49,6 @@ url: /fr/java/postscript-transparency/
 weight: 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel de transparence Aspose.Page : ajouter de la transparence en Java PostScript
 
 Dans ce tutoriel, vous apprendrez comment **créer une pseudo‑transparence en Java** en utilisant Aspose.Page. Vous verrez deux approches pratiques : intégrer des images PNG à vrai canal alpha et simuler l’opacité lorsqu’aucun canal alpha n’est disponible. À la fin, vous serez capable de produire des fichiers PostScript et PDF éclatants qui ont l’air soignés et professionnels.
@@ -135,10 +131,3 @@ R : Consultez la documentation Aspose.Page for Java et le référentiel offici
 - [Créer un dégradé radial en PostScript avec Aspose.Page pour Java](/page/java/postscript-gradient-addition/)
 - [Créer un motif de texture en PostScript avec Aspose.Page pour Java](/page/java/postscript-texture-patterns/)
 - [Convertir PS en PNG avec l’API Java Aspose.Page](/page/java/postscript-conversion/to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

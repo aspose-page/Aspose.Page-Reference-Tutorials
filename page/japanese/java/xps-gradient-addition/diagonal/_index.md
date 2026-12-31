@@ -39,10 +39,6 @@ url: /ja/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPSでのグラデーションの追加方法：対角線グラデーション
 
 ## はじめに
@@ -167,11 +163,3 @@ A: ほとんど影響はありません。グラデーション定義はXPSパ�
 - [Aspose Page XPS グラデーション追加](/page/java/xps-gradient-addition/)
 - [Java XPS テキスト追加 - Aspose.Page チュートリアル](/page/java/xps-text-manipulation/add-text/)
 - [Java XPS ドキュメントへの画像追加方法 – Aspose.Page のシンプルガイド](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

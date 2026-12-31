@@ -10,10 +10,6 @@ url: /cs/net/print-ticket-management/create-custom-print-ticket/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat ticket: Vytvořit vlastní tiskový ticket pomocí Aspose.Page pro .NET
 
 ## Úvod
@@ -127,13 +123,6 @@ A: Prozkoumejte [dokumentaci](https://reference.aspose.com/page/net/) pro ukázk
 ## Závěr
 
 Probrali jsme **jak přidat ticket** podporu do XPS dokumentu pomocí Aspose.Page pro .NET. Dodržením těchto kroků můžete vložit bohaté tiskové instrukce přímo do svých souborů a získat plnou kontrolu nad tiskovým workflow z vašich .NET aplikací. Nebojte se experimentovat s dalšími nastaveními ticketu, aby odpovídala vašemu konkrétnímu tiskovému prostředí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

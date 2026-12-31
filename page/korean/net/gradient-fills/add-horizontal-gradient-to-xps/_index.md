@@ -9,10 +9,6 @@ url: /ko/net/gradient-fills/add-horizontal-gradient-to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS 그라디언트 만들기 – Aspose.Page for .NET으로 XPS에 수평 그라디언트 추가
 
 ## Introduction
@@ -137,33 +133,28 @@ A4: Yes, you can get a free trial from [here](https://releases.aspose.com/).
 
 A5: You can obtain a temporary license from [this link](https://purchase.aspose.com/temporary-license/).
 
-## Frequently Asked Questions
+### Q6: Can I use this gradient technique with XPS documents that already contain images?
 
-**Q: Can I use this gradient technique with XPS documents that already contain images?**  
-A: Absolutely. The gradient is applied to a path layer, so existing images remain untouched.
+A6: Absolutely. The gradient is applied to a path layer, so existing images remain untouched.
 
-**Q: Is it possible to create a vertical gradient instead?**  
-A: Yes. Change the `LinearGradientBrush` start and end points to have different Y‑coordinates while keeping X constant.
+### Q7: Is it possible to create a vertical gradient instead?
 
-**Q: Does Aspose.Page support .NET Core?**  
-A: The library is fully compatible with .NET Core, .NET 5, and later versions.
+A7: Yes. Change the `LinearGradientBrush` start and end points to have different Y‑coordinates while keeping X constant.
 
-**Q: How can I reuse the same gradient across multiple pages?**  
-A: Create the `XpsLinearGradientBrush` once, store it in a variable, and assign it to paths on each page.
+### Q8: Does Aspose.Page support .NET Core?
+
+A8: The library is fully compatible with .NET Core, .NET 5, and later versions.
+
+### Q9: How can I reuse the same gradient across multiple pages?
+
+A9: Create the `XpsLinearGradientBrush` once, store it in a variable, and assign it to paths on each page.
 
 ## Conclusion
 
 그라디언트를 활용하면 XPS 문서의 시각적 매력이 크게 향상되고 사용자 경험도 더욱 풍부해집니다. Aspose.Page for .NET을 사용하면 **XPS 그라디언트** 채우기를 빠르고 안정적으로 만들 수 있어 보고서, 브로셔, 전자책 등에 전문적인 마무리를 제공할 수 있습니다.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-02-25  
+**테스트 환경:** Aspose.Page for .NET 24.11  
+**작성자:** Aspose

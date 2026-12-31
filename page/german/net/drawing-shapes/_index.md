@@ -59,10 +59,6 @@ url: /de/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Formen zeichnen
 
 ## Einführung
@@ -162,11 +158,3 @@ A: Ja, sowohl die PS‑ als auch die XPS‑APIs enthalten Verlaufspinsel und Alp
 - [Wie man ein PostScript‑Dokument mit Aspose.Page für .NET erstellt](/page/net/document-creation/create-postscript-document/)
 - [Diagonalverlauf zu PostScript (PS) mit Aspose.Page .NET hinzufügen](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [PostScript‑Datei mit Aspose.Page‑Transformationen (.NET) speichern](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

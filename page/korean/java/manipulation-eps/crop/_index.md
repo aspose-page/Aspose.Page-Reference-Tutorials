@@ -71,10 +71,6 @@ url: /ko/java/manipulation-eps/crop/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 EPS 파일을 잘라 EPS 파일 크기 줄이기
 
 ## 소개
@@ -181,20 +177,12 @@ A: 임시 라이선스는 라이선스 포털의 [temporary license request page
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-04  
+**테스트 환경:** Aspose.Page for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.Page를 사용하여 EPS 파일 크기 조정 방법](/page/java/manipulation-eps/resize/)
 - [Aspose.Page Java로 EPS를 PNG로 변환 (Metered License)](/page/java/license-management/set-metered-license/)
 - [Aspose Page Java 튜토리얼 – EPS 파일에 XMP 메타데이터 추가](/page/java/xmp-metadata-manipulation/add-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

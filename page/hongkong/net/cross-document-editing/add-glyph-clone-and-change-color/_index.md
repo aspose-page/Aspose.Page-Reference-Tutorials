@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/cross-document-editing/add-glyph-clone-and-change-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 新增字形複製並更改顏色
 
 ## 介紹
@@ -135,9 +131,3 @@ A4：免費試用版有一些限制，建議使用前查看文件以了解詳細
 ### Q5：在哪裡可以找到 Aspose.Page for .NET 的綜合文件？
 
  A5：可以參考文檔[這裡](https://reference.aspose.com/page/net/)取得詳細資訊和範例。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

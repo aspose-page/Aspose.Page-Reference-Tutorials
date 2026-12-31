@@ -35,10 +35,6 @@ url: /ru/java/xmp-metadata-manipulation/change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение значений XMP с помощью Java
 
 ## Введение
@@ -178,11 +174,3 @@ A: Конечно — просто вызовите `xmp.get("dc:creator")` (и�
 - [Aspose Page Java Tutorial – Добавить XMP‑метаданные в EPS‑файлы](/page/java/xmp-metadata-manipulation/add-metadata/)
 - [Как читать XMP‑метаданные с помощью Java – Руководство Aspose.Page](/page/java/xmp-metadata-manipulation/get-metadata/)
 - [aspose.page xmp java - Изменить элементы массива в XMP с помощью Java](/page/java/xmp-metadata-manipulation/change-array-items/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

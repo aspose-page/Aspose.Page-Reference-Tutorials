@@ -79,10 +79,6 @@ url: /th/net/eps-metadata-management/modify-eps-metadata-change-values/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page เปลี่ยนค่า eps ด้วย .NET – บทแนะนำ
 
 ## บทนำ
@@ -267,10 +263,3 @@ finally
 - [เพิ่มเมตาดาต้าให้กับเอกสาร EPS ด้วย Aspose.Page for .NET](/page/net/eps-metadata-management/add-metadata-to-eps-document/)
 - [ดึงเมตาดาต้าจากเอกสาร EPS ด้วย Aspose.Page for .NET](/page/net/eps-metadata-management/extract-metadata-from-eps-document/)
 - [เปลี่ยนค่า Named Value ด้วย Aspose.Page for .NET](/page/net/eps-metadata-management/modify-eps-metadata-change-named-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

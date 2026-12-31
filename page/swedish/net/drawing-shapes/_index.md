@@ -58,10 +58,6 @@ url: /sv/net/drawing-shapes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page .NET – Rita former
 
 ## Introduktion
@@ -159,11 +155,3 @@ A: Ja, både PS‑ och XPS‑API:erna innehåller gradientpenslar och alfakompos
 - [Hur man skapar PostScript‑dokument med Aspose.Page för .NET](/page/net/document-creation/create-postscript-document/)
 - [Lägg till diagonal gradient i PostScript (PS) med Aspose.Page .NET](/page/net/gradient-fills/add-diagonal-gradient-to-postscript-ps/)
 - [Spara PostScript‑fil med Aspose.Page‑transformeringar (.NET)](/page/net/canvas-manipulation/transformationsps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

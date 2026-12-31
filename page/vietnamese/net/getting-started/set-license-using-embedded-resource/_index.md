@@ -9,10 +9,6 @@ url: /vi/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Giấy Phép Sử Dụng Tài Nguyên Nhúng với Aspise.Page cho .NET
 
 ## Introduction
@@ -146,32 +142,28 @@ Chúc mừng! Bạn đã thiết lập thành công giấy phép bằng cách s�
 
 **A5:** Bạn có thể mua Aspose.Page [here](https://purchase.aspose.com/buy).
 
-## Frequently Asked Questions
+### Q6: Tôi có thể nhúng giấy phép trong một thư viện lớp và vẫn sử dụng nó từ một ứng dụng console không?
 
-**Q: Tôi có thể nhúng giấy phép trong một thư viện lớp và vẫn sử dụng nó từ một ứng dụng console không?**  
-A: Có. Miễn là thư viện chứa giấy phép nhúng được tham chiếu, ứng dụng console sẽ tự động tìm tài nguyên.
+**A6:** Có. Miễn là thư viện chứa giấy phép nhúng được tham chiếu, ứng dụng console sẽ tự động tìm tài nguyên.
 
-**Q: Tôi có cần gọi `SetLicense` trên mỗi luồng không?**  
-A: Không. Giấy phép được áp dụng cho toàn bộ tiến trình sau lần gọi thành công đầu tiên.
+### Q7: Tôi có cần gọi `SetLicense` trên mỗi luồng không?
 
-**Q: Điều gì sẽ xảy ra nếu giấy phép nhúng bị hỏng?**  
-A: Aspose.Page sẽ ném ra một `LicenseException`. Thay thế tài nguyên bị hỏng bằng một tệp giấy phép mới.
+**A7:** Không. Giấy phép được áp dụng cho toàn bộ tiến trình sau lần gọi thành công đầu tiên.
 
-**Q: Có thể chuyển đổi giữa nhiều giấy phép tại thời gian chạy không?**  
-A: Bạn có thể tạo các đối tượng `License` riêng biệt với các tệp giấy phép khác nhau, nhưng chỉ một giấy phép có thể hoạt động trong mỗi AppDomain.
+### Q8: Điều gì sẽ xảy ra nếu giấy phép nhúng bị hỏng?
 
-**Q: Việc nhúng giấy phép có làm tăng kích thước assembly đáng kể không?**  
-A: Tệp giấy phép thường chỉ vài kilobyte, vì vậy ảnh hưởng đến kích thước assembly là không đáng kể.
+**A8:** Aspose.Page sẽ ném ra một `LicenseException`. Thay thế tài nguyên bị hỏng bằng một tệp giấy phép mới.
+
+### Q9: Có thể chuyển đổi giữa nhiều giấy phép tại thời gian chạy không?
+
+**A9:** Bạn có thể tạo các đối tượng `License` riêng biệt với các tệp giấy phép khác nhau, nhưng chỉ một giấy phép có thể hoạt động trong mỗi AppDomain.
+
+### Q10: Việc nhúng giấy phép có làm tăng kích thước assembly đáng kể không?
+
+**A10:** Tệp giấy phép thường chỉ vài kilobyte, vì vậy ảnh hưởng đến kích thước assembly là không đáng kể.
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Page 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-02-23  
+**Kiểm tra với:** Aspose.Page 24.12 for .NET  
+**Tác giả:** Aspose  

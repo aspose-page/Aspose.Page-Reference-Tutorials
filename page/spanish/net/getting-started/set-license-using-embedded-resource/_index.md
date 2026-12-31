@@ -11,10 +11,6 @@ url: /es/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la licencia usando un recurso incrustado con Aspose.Page para .NET
 
 ## Introducción
@@ -134,32 +130,28 @@ Repite estos pasos en tu aplicación para asegurarte de que Aspose.Page esté co
 
 **R5:** Puedes comprar Aspose.Page [aquí](https://purchase.aspose.com/buy).
 
-## Preguntas frecuentes
+### Q6: ¿Puedo incrustar la licencia en una biblioteca de clases y aún usarla desde una aplicación de consola?
 
-**P:** ¿Puedo incrustar la licencia en una biblioteca de clases y aún usarla desde una aplicación de consola?  
-**R:** Sí. Siempre que la biblioteca que contiene la licencia incrustada esté referenciada, la aplicación de consola localizará el recurso automáticamente.
+**R6:** Sí. Siempre que la biblioteca que contiene la licencia incrustada esté referenciada, la aplicación de consola localizará el recurso automáticamente.
 
-**P:** ¿Necesito llamar a `SetLicense` en cada hilo?  
-**R:** No. La licencia se aplica a todo el proceso después de la primera llamada exitosa.
+### Q7: ¿Necesito llamar a `SetLicense` en cada hilo?
 
-**P:** ¿Qué ocurre si la licencia incrustada está corrupta?  
-**R:** Aspose.Page lanzará una `LicenseException`. Reemplaza el recurso corrupto con un nuevo archivo de licencia.
+**R7:** No. La licencia se aplica a todo el proceso después de la primera llamada exitosa.
 
-**P:** ¿Es posible cambiar entre varias licencias en tiempo de ejecución?  
-**R:** Puedes instanciar objetos `License` separados con diferentes archivos de licencia, pero solo una licencia puede estar activa por AppDomain.
+### Q8: ¿Qué ocurre si la licencia incrustada está corrupta?
 
-**P:** ¿Incrustar la licencia aumenta significativamente el tamaño del ensamblado?  
-**R:** El archivo de licencia suele ser de unos pocos kilobytes, por lo que el impacto en el tamaño del ensamblado es insignificante.
+**R8:** Aspose.Page lanzará una `LicenseException`. Reemplaza el recurso corrupto con un nuevo archivo de licencia.
+
+### Q9: ¿Es posible cambiar entre varias licencias en tiempo de ejecución?
+
+**R9:** Puedes instanciar objetos `License` separados con diferentes archivos de licencia, pero solo una licencia puede estar activa por AppDomain.
+
+### Q10: ¿Incrustar la licencia aumenta significativamente el tamaño del ensamblado?
+
+**R10:** El archivo de licencia suele ser de unos pocos kilobytes, por lo que el impacto en el tamaño del ensamblado es insignificante.
 
 ---
 
 **Última actualización:** 2026-02-23  
 **Probado con:** Aspose.Page 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /fr/java/postscript-page-manipulation/add-pages2/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel Aspose.Page Java – définir une taille de page personnalisée lors de l’ajout de pages en PostScript
 
 ## Introduction
@@ -179,9 +175,9 @@ Explorez la [documentation Aspose.Page](https://reference.aspose.com/page/java/)
 **Q :** *Puis‑je chiffrer un fichier PostScript avec un mot de passe ?*  
 **R :** Le PostScript lui‑même ne prend pas en charge le chiffrement, mais vous pouvez encapsuler la sortie dans un PDF et appliquer des paramètres de sécurité si nécessaire.
 
-**Last updated:** 2026-10-25  
-**Tested with:** Aspose.Page for Java 24.10  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-10-25  
+**Testé avec :** Aspose.Page for Java 24.10  
+**Auteur :** Aspose  
 
 ---
 
@@ -190,11 +186,3 @@ Explorez la [documentation Aspose.Page](https://reference.aspose.com/page/java/)
 - [Comment définir la taille de page A4 et créer un PostScript en Java avec Aspose.Page](/page/java/document-creation/postscript/)
 - [Comment convertir un PostScript en PDF en utilisant l’API Java Aspose.Page](/page/java/postscript-conversion/to-pdf/)
 - [Comment dessiner un rectangle en PostScript Java avec Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

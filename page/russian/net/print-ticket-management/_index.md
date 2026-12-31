@@ -9,10 +9,6 @@ url: /ru/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление печатными билетами
 
 ## Введение
@@ -90,13 +86,6 @@ A: Вы можете извлечь XML билета и отобразить е�
 **Q: Какие операционные системы совместимы?**  
 A: Все платформы, поддерживаемые .NET (Windows, Linux, macOS), могут использовать Aspose.Page для управления печатными билетами.
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Page for .NET (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-03-19  
+**Тестировано с:** Aspose.Page for .NET (latest release)  
+**Автор:** Aspose  

@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/print-ticket-management/print-ticket-management/aspose.page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editar ticket de impresión existente con Aspose.Page para .NET
 
 ## Introducción
@@ -123,9 +119,3 @@ R2: Sí, Aspose.Page para .NET es compatible con .NET Core, lo que brinda flexib
 ### P5: ¿Cómo puedo obtener una licencia temporal de Aspose.Page para .NET?
 
  A5: Visita[este enlace](https://purchase.aspose.com/temporary-license/) para obtener una licencia temporal.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /fr/net/print-ticket-management/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des tickets d'impression
 
 ## Introduction
@@ -96,10 +92,3 @@ R : Toutes les plateformes prises en charge par .NET (Windows, Linux, macOS) p
 **Dernière mise à jour :** 2026-03-19  
 **Testé avec :** Aspose.Page pour .NET (dernière version)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

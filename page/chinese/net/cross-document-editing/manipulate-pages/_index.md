@@ -68,10 +68,6 @@ url: /zh/net/cross-document-editing/manipulate-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Page for .NET 合并 XPS 文档
 
 ## 简介
@@ -195,10 +191,3 @@ A: Aspose.Page 目前不支持加密的 XPS 文件；您必须在合并前先解
 - [创建 XPS 文档 – Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
 - [使用 Aspose.Page for .NET 向 XPS 文档添加页面](/page/net/page-manipulation/add-page-to-xps-document/)
 - [使用 Aspose.Page for .NET 将 XPS 文档合并为 PDF](/page/net/document-merging/merge-xps-documents-into-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

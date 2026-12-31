@@ -59,10 +59,6 @@ url: /ja/net/document-conversion/convert-postscript-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Page for .NET を使用した Postscript から PDF への変換
 
 ## はじめに
@@ -227,15 +223,8 @@ A5: 一時ライセンスは [here](https://purchase.aspose.com/temporary-licens
 **テスト環境:** Aspose.Page 24.12 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Page for .NET を使用した PostScript ドキュメントの作成方法](/page/net/document-creation/create-postscript-document/)
 - [PDF PostScript の作成 – Aspose.Page for .NET で PostScript ドキュメントを PDF に結合](/page/net/document-merging/merge-postscript-documents-into-pdf/)
 - [Aspose.Page for .NET で XPS を PDF に変換](/page/net/document-conversion/convert-xps-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

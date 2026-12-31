@@ -36,10 +36,6 @@ url: /zh-hant/net/cross-document-editing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 XPS 文件 – 跨文件編輯
 
 ## 簡介
@@ -122,11 +118,3 @@ A: 有——遍歷資料夾，載入每個 `Document`，套用所需編輯，然
 - [使用 Aspose.Page for .NET 新增字形複本並變更顏色](/page/net/cross-document-editing/add-glyph-clone-and-change-color/)
 - [使用 Aspose.Page .NET 新增影像填充字形與外部影像](/page/net/cross-document-editing/add-image-filled-glyph-and-foreign-image/)
 - [使用 Aspose.Page for .NET 修改 XPS 文件](/page/net/document-creation/modify-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /zh-hant/net/document-creation/create-xps-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page create xps – 使用 Aspose.Page for .NET 建立 XPS 文件
 
 ## 介紹
@@ -190,11 +186,3 @@ A: 有，您可下載 [free trial](https://releases.aspose.com/) 以體驗完整
 - [使用 Aspose.Page for .NET 向 XPS 文件新增文字](/page/net/text-manipulation/add-text-to-xps-document/)
 - [使用 Aspose.Page for .NET 向 XPS 文件新增圖片](/page/net/image-management/add-image-to-xps-document/)
 - [使用 Aspose.Page for .NET 向 XPS 文件新增矩形](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

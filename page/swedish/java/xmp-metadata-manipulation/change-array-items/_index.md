@@ -60,10 +60,6 @@ url: /sv/java/xmp-metadata-manipulation/change-array-items/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.page xmp-handledning: Ändra array‑element i XMP med Java
 
 ## Introduktion
@@ -171,8 +167,6 @@ Du har nu behärskat **aspose.page xmp-handledning** för Java och kan tryggt ä
 **Testat med:** Aspose.Page för Java 24.11 (senaste vid skrivande tidpunkt)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 // Save document with changed XMP metadata
 try {
@@ -187,8 +181,3 @@ try {
 - [Lägg till array‑element i XMP‑metadata med Java](/page/java/xmp-metadata-manipulation/add-array-items/)
 - [aspose page xmp-handledning – Ändra namngivet värde i XMP med Java](/page/java/xmp-metadata-manipulation/change-named-value/)
 - [Hur man läser XMP‑metadata med Java – Aspose.Page‑guide](/page/java/xmp-metadata-manipulation/get-metadata/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /hu/net/image-manipulation/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vágjunk le EPS képeket az Aspose.Page for .NET segítségével
 
 ## Bevezetés
@@ -75,13 +71,6 @@ A: Igen, egy könyvtárban végigiterálhat, betöltheti az egyes EPS‑eket az 
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Page for .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-02-28  
+**Tesztelve:** Aspose.Page for .NET 24.11  
+**Szerző:** Aspose  

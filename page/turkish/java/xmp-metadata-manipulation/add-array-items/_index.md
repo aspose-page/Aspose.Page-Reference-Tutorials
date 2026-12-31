@@ -10,10 +10,6 @@ url: /tr/java/xmp-metadata-manipulation/add-array-items/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Kullanarak XMP Metadata'ye Dizi Öğeleri Ekleme
 
 ## Giriş
@@ -128,13 +124,6 @@ Evet, geçici bir lisans alabilirsiniz [buradan](https://purchase.aspose.com/tem
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java (latest 2026 release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-03-05  
+**Test Edilen Versiyon:** Aspose.Page for Java (latest 2026 release)  
+**Yazar:** Aspose  

@@ -74,10 +74,6 @@ url: /ar/java/postscript-hatch-patterns/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أنماط التظليل - postscript
 
 ## مقدمة
@@ -165,11 +161,3 @@ weight: 27
 - [إنشاء ملفات PostScript في Java – إنشاء مستندات Java باستخدام Aspose.Page](/page/java/document-creation/)
 - [كيفية إضافة نمط تظليل في Java PostScript باستخدام Aspose.Page](/page/java/postscript-hatch-patterns/add-hatch-pattern/)
 - [إنشاء نمط نسيج في PostScript باستخدام Aspose.Page for Java](/page/java/postscript-texture-patterns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

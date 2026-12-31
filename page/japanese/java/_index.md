@@ -68,10 +68,6 @@ url: /ja/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Pageを使用してPostScriptをPDFに変換する
 
 ## はじめに
@@ -245,10 +241,3 @@ A: Aspose offers perpetual licenses, subscription plans, and metered‑usage lic
 - [How to Add PostScript Pages in Java – A Seamless Guide with Aspose.Page](/page/java/postscript-page-manipulation/add-pages1/)
 
 Additional resources: [PostScript Conversion](./postscript-conversion/), [XPS Conversion](./xps-conversion/), [Java Document Creation](./document-creation/), [EPS Manipulation in Java](./manipulation-eps/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

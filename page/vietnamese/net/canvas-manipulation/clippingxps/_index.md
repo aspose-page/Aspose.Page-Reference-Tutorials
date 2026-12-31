@@ -31,10 +31,6 @@ url: /vi/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cắt XPS bằng Aspose.Page cho .NET
 
 ## Giới thiệu
@@ -260,15 +256,13 @@ A4: Bạn có thể nhận giấy phép tạm thời [tại đây](https://purch
 ### Câu hỏi 5: Có bản dùng thử miễn phí cho Aspose.Page cho .NET không?
 A5: Có, bạn có thể khám phá bản dùng thử miễn phí [tại đây](https://releases.aspose.com/).
 
-## Các câu hỏi thường gặp bổ sung
-
-**Q: Tôi có thể kết hợp nhiều hình học clip trên một canvas duy nhất không?**  
+### Tôi có thể kết hợp nhiều hình học clip trên một canvas duy nhất không?
 A: Có, bạn có thể gán một `PathGeometry` phức tạp chứa nhiều sub‑path vào thuộc tính `Clip`, cho phép mặt nạ lớp.
 
-**Q: Việc cắt có ảnh hưởng đến việc chuyển đổi PDF không?**  
+### Việc cắt có ảnh hưởng đến việc chuyển đổi PDF không?
 A: Khi bạn chuyển đổi XPS sang PDF bằng Aspose.PDF, hình học clip được giữ nguyên, vì vậy kết quả hình ảnh vẫn giống nhau.
 
-**Q: Có thể tạo hoạt ảnh cho clip trong XPS không?**  
+### Có thể tạo hoạt ảnh cho clip trong XPS không?
 A: XPS không hỗ trợ hoạt ảnh; tuy nhiên, bạn có thể tạo một loạt các trang XPS với các hình dạng clip khác nhau để mô phỏng chuyển động.
 
 **Cập nhật lần cuối:** 2026-06-25  
@@ -284,10 +278,3 @@ doc.Save(dataDir + "output2.xps");
 - [Cách biến đổi XPS bằng Aspose.Page cho .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Thêm hình chữ nhật vào tài liệu XPS bằng Aspose.Page cho .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Chuyển đổi XPS sang PDF bằng Aspose.Page cho .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

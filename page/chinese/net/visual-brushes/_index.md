@@ -8,10 +8,6 @@ url: /zh/net/visual-brushes/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Visual Brush 文档
 
 ## 介绍
@@ -84,10 +80,3 @@ Aspose.Page for .NET 不仅是一个工具；它是打开文档处理动态世�
 **最后更新：** 2026-03-29  
 **测试版本：** Aspose.Page 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

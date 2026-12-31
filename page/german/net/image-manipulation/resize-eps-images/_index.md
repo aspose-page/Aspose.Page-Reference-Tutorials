@@ -10,10 +10,6 @@ url: /de/net/image-manipulation/resize-eps-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man EPS‑Bilder mit Aspose.Page für .NET skaliert
 
 ## Einführung
@@ -191,32 +187,28 @@ A4: Absolut! Sie können eine kostenlose Testversion [hier](https://releases.asp
 
 A5: Besuchen Sie das [Aspose.Page‑Forum](https://forum.aspose.com/c/page/39), um mit der Community in Kontakt zu treten und Unterstützung zu erhalten.
 
-## Häufig gestellte Fragen
+### Q6: Funktioniert dieser Code mit .NET Core 6?
 
-**F: Funktioniert dieser Code mit .NET Core 6?**  
-A: Ja. Die API ist kompatibel mit .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ und .NET 6+.
+A6: Ja. Die API ist kompatibel mit .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ und .NET 6+.
 
-**F: Wie kann ich das ursprüngliche Farbprofil erhalten?**  
-A: Die Methode `ResizeEps` ändert keine Farbdaten; sie ändert nur die Begrenzungsbox.
+### Q7: Wie kann ich das ursprüngliche Farbprofil erhalten?
 
-**F: Ist es möglich, ein EPS zu skalieren, ohne die gesamte Datei in den Speicher zu laden?**  
-A: Die Verwendung eines Streams, wie gezeigt, hält den Speicherverbrauch niedrig; das Dokument wird on‑the‑fly verarbeitet.
+A7: Die Methode `ResizeEps` ändert keine Farbdaten; sie ändert nur die Begrenzungsbox.
 
-**F: Kann ich mehrere Skalierungsoperationen hintereinander ausführen?**  
-A: Absolut. Rufen Sie `ResizeEps` nacheinander auf derselben `PsDocument`‑Instanz auf.
+### Q8: Ist es möglich, ein EPS zu skalieren, ohne die gesamte Datei in den Speicher zu laden?
 
-**F: Was passiert mit eingebetteten Bildern im EPS?**  
-A: Sie werden proportional zum Vektorinhalt skaliert und behalten ihre Qualität bei.
+A8: Die Verwendung eines Streams, wie gezeigt, hält den Speicherverbrauch niedrig; das Dokument wird on‑the‑fly verarbeitet.
+
+### Q9: Kann ich mehrere Skalierungsoperationen hintereinander ausführen?
+
+A9: Absolut. Rufen Sie `ResizeEps` nacheinander auf derselben `PsDocument`‑Instanz auf.
+
+### Q10: Was passiert mit eingebetteten Bildern im EPS?
+
+A10: Sie werden proportional zum Vektorinhalt skaliert und behalten ihre Qualität bei.
 
 ---
 
 **Zuletzt aktualisiert:** 2026-03-03  
 **Getestet mit:** Aspose.Page 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

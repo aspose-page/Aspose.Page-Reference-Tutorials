@@ -39,10 +39,6 @@ url: /ko/java/xps-gradient-addition/diagonal/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPS에서 그라디언트 추가: 대각선 그라디언트
 
 ## 소개
@@ -165,11 +161,3 @@ A: 거의 영향을 주지 않습니다; 그라디언트 정의는 XPS 패키지
 - [Aspose Page XPS 그라디언트 추가](/page/java/xps-gradient-addition/)
 - [Java XPS 텍스트 추가 - Aspose.Page 튜토리얼](/page/java/xps-text-manipulation/add-text/)
 - [Java XPS 문서에 이미지 추가 방법 – Aspose.Page 간단 가이드](/page/java/xps-image-manipulation/add-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

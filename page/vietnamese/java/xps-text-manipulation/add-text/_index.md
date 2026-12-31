@@ -13,10 +13,6 @@ url: /vi/java/xps-text-manipulation/add-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Văn Bản XPS trong Java – Hướng Dẫn Aspose.Page
 
 ## Giới thiệu
@@ -114,13 +110,13 @@ Có, bạn có thể truy cập bản dùng thử miễn phí [here](https://rel
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Page?
 Nhận giấy phép tạm thời [here](https://purchase.aspose.com/temporary-license/).
 
-**Q: Tôi có thể nhúng hình ảnh cùng với văn bản không?**  
+### Tôi có thể nhúng hình ảnh cùng với văn bản không?
 **A:** Có – sử dụng các đối tượng `XpsImage` cùng với glyphs để tạo bố cục phong phú.
 
-**Q: Aspose.Page có hỗ trợ ký tự Unicode không?**  
+### Aspose.Page có hỗ trợ ký tự Unicode không?
 **A:** Nó hoàn toàn hỗ trợ Unicode, cho phép bạn thêm văn bản bằng bất kỳ ngôn ngữ nào.
 
-**Q: Phiên bản Aspose.Page nào đã được sử dụng để kiểm tra?**  
+### Phiên bản Aspose.Page nào đã được sử dụng để kiểm tra?
 **A:** Mã đã được kiểm tra với Aspose.Page 23.12 cho Java.
 
 ---
@@ -128,10 +124,3 @@ Nhận giấy phép tạm thời [here](https://purchase.aspose.com/temporary-li
 **Cập nhật lần cuối:** 2026-04-24  
 **Kiểm tra với:** Aspose.Page 23.12 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

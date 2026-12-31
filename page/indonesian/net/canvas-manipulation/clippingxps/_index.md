@@ -32,10 +32,6 @@ url: /id/net/canvas-manipulation/clippingxps/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memotong XPS dengan Aspose.Page untuk .NET
 
 ## Pendahuluan
@@ -261,22 +257,20 @@ A4: Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.co
 ### Q5: Apakah ada percobaan gratis untuk Aspose.Page untuk .NET?
 A5: Ya, Anda dapat menjelajahi percobaan gratis [di sini](https://releases.aspose.com/).
 
-## Pertanyaan Tambahan yang Sering Diajukan
+### Q6: Bisakah saya menggabungkan beberapa geometri clip pada satu kanvas?
+A6: Ya, Anda dapat menetapkan `PathGeometry` kompleks yang berisi beberapa sub‑jalur ke properti `Clip`, memungkinkan masking berlapis.
 
-**Q: Bisakah saya menggabungkan beberapa geometri clip pada satu kanvas?**  
-A: Ya, Anda dapat menetapkan `PathGeometry` kompleks yang berisi beberapa sub‑jalur ke properti `Clip`, memungkinkan masking berlapis.
+### Q7: Apakah pemotongan memengaruhi konversi PDF?
+A7: Ketika Anda kemudian mengonversi XPS ke PDF menggunakan Aspose.PDF, geometri clip dipertahankan, sehingga hasil visual tetap identik.
 
-**Q: Apakah pemotongan memengaruhi konversi PDF?**  
-A: Ketika Anda kemudian mengonversi XPS ke PDF menggunakan Aspose.PDF, geometri clip dipertahankan, sehingga hasil visual tetap identik.
-
-**Q: Apakah memungkinkan untuk menganimasikan pemotongan di XPS?**  
-A: XPS sendiri tidak mendukung animasi; namun, Anda dapat menghasilkan serangkaian halaman XPS dengan bentuk clip yang berbeda untuk mensimulasikan gerakan.
+### Q8: Apakah memungkinkan untuk menganimasikan pemotongan di XPS?
+A8: XPS sendiri tidak mendukung animasi; namun, Anda dapat menghasilkan serangkaian halaman XPS dengan bentuk clip yang berbeda untuk mensimulasikan gerakan.
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Page 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-25  
+**Diuji Dengan:** Aspose.Page 24.11 for .NET  
+**Penulis:** Aspose  
 
 ```csharp
 doc.Save(dataDir + "output2.xps");
@@ -287,10 +281,3 @@ doc.Save(dataDir + "output2.xps");
 - [Cara Mengubah XPS dengan Aspose.Page untuk .NET](/page/net/canvas-manipulation/transformationsxps/)
 - [Tambahkan Persegi Panjang ke Dokumen XPS dengan Aspose.Page untuk .NET](/page/net/drawing-shapes/add-rectangle-to-xps-document/)
 - [Konversi XPS ke PDF dengan Aspose.Page untuk .NET](/page/net/document-conversion/convert-xps-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

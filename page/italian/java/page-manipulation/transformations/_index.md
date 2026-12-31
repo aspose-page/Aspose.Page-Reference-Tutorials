@@ -52,10 +52,6 @@ url: /it/java/page-manipulation/transformations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ridimensionare un rettangolo con Aspose.Page per Java
 
 ## Introduzione
@@ -187,22 +183,20 @@ Ottieni una licenza temporanea tramite la **temporary license request page**: [t
 ### Dove posso trovare supporto della community o fare domande su Aspose.Page per Java?
 Visita il [forum Aspose.Page per Java](https://forum.aspose.com/c/page/39) per discussioni della community, snippet di codice e suggerimenti di risoluzione dei problemi.
 
-## Domande frequenti
+### Qual è la differenza tra `translate` e `scale`?
+`translate` sposta l'origine del sistema di coordinate, mentre `scale` cambia la dimensione degli oggetti disegnati lungo gli assi X e/o Y.
 
-**Q: Qual è la differenza tra `translate` e `scale`?**  
-**A:** `translate` sposta l'origine del sistema di coordinate, mentre `scale` cambia la dimensione degli oggetti disegnati lungo gli assi X e/o Y.
+### Posso combinare più trasformazioni in un unico stato grafico?
+Sì—chiamando `translate`, `scale`, `rotate` o `shear` in sequenza prima del disegno, crei una trasformazione affine combinata.
 
-**Q: Posso combinare più trasformazioni in un unico stato grafico?**  
-**A:** Sì—chiamando `translate`, `scale`, `rotate` o `shear` in sequenza prima del disegno, crei una trasformazione affine combinata.
+### Come resetto le trasformazioni dopo aver disegnato una forma?
+Usa `writeGraphicsRestore()` per tornare allo stato grafico precedentemente salvato.
 
-**Q: Come resetto le trasformazioni dopo aver disegnato una forma?**  
-**A:** Usa `writeGraphicsRestore()` per tornare allo stato grafico precedentemente salvato.
+### È possibile ruotare un rettangolo attorno al suo centro?
+Assolutamente. Trasla il rettangolo all'origine, applica `rotate(angle)`, poi traslalo nuovamente prima del disegno.
 
-**Q: È possibile ruotare un rettangolo attorno al suo centro?**  
-**A:** Assolutamente. Trasla il rettangolo all'origine, applica `rotate(angle)`, poi traslalo nuovamente prima del disegno.
-
-**Q: Aspose.Page supporta l'anti‑aliasing per grafiche più fluide?**  
-**A:** Sì—imposta le opzioni di rendering appropriate in `PsSaveOptions` per abilitare l'anti‑aliasing.
+### Aspose.Page supporta l'anti‑aliasing per grafiche più fluide?
+Sì—imposta le opzioni di rendering appropriate in `PsSaveOptions` per abilitare l'anti‑aliasing.
 
 ---
 
@@ -215,11 +209,3 @@ Visita il [forum Aspose.Page per Java](https://forum.aspose.com/c/page/39) per d
 - [Come disegnare un rettangolo in Java PostScript con Aspose.Page](/page/java/postscript-shapes/add-rectangle/)
 - [Crea gradiente radiale in PostScript con Aspose.Page per Java](/page/java/postscript-gradient-addition/)
 - [Manipolazione di pagine PostScript](/page/java/postscript-page-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

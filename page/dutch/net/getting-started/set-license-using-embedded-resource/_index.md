@@ -10,10 +10,6 @@ url: /nl/net/getting-started/set-license-using-embedded-resource/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe licentie instellen met een ingebedde bron met Aspose.Page voor .NET
 
 ## Introductie
@@ -133,32 +129,28 @@ A4: Verkrijg een tijdelijke licentie [hier](https://purchase.aspose.com/temporar
 
 A5: Je kunt Aspose.Page kopen [hier](https://purchase.aspose.com/buy).
 
-## Veelgestelde vragen
+### Q6: Kan ik de licentie in een class library insluiten en deze toch vanuit een console‑app gebruiken?
 
-**Q: Kan ik de licentie in een class library insluiten en deze toch vanuit een console‑app gebruiken?**  
-A: Ja. Zolang de bibliotheek die de ingebedde licentie bevat wordt gerefereerd, zal de console‑applicatie de bron automatisch vinden.
+A6: Ja. Zolang de bibliotheek die de ingebedde licentie bevat wordt gerefereerd, zal de console‑applicatie de bron automatisch vinden.
 
-**Q: Moet ik `SetLicense` op elke thread aanroepen?**  
-A: Nee. De licentie wordt procesbreed toegepast na de eerste succesvolle aanroep.
+### Q7: Moet ik `SetLicense` op elke thread aanroepen?
 
-**Q: Wat gebeurt er als de ingebedde licentie corrupt is?**  
-A: Aspose.Page zal een `LicenseException` werpen. Vervang de corrupte bron door een nieuw licentiebestand.
+A7: Nee. De licentie wordt procesbreed toegepast na de eerste succesvolle aanroep.
 
-**Q: Is het mogelijk om tijdens runtime tussen meerdere licenties te schakelen?**  
-A: Je kunt aparte `License`‑objecten instantiëren met verschillende licentiebestanden, maar er kan slechts één licentie actief zijn per AppDomain.
+### Q8: Wat gebeurt er als de ingebedde licentie corrupt is?
 
-**Q: Verhoogt het insluiten van de licentie de grootte van de assembly aanzienlijk?**  
-A: Het licentiebestand is meestal een paar kilobytes, dus de impact op de assembly‑grootte is verwaarloosbaar.
+A8: Aspose.Page zal een `LicenseException` werpen. Vervang de corrupte bron door een nieuw licentiebestand.
+
+### Q9: Is het mogelijk om tijdens runtime tussen meerdere licenties te schakelen?
+
+A9: Je kunt aparte `License`‑objecten instantiëren met verschillende licentiebestanden, maar er kan slechts één licentie actief zijn per AppDomain.
+
+### Q10: Verhoogt het insluiten van de licentie de grootte van de assembly aanzienlijk?
+
+A10: Het licentiebestand is meestal een paar kilobytes, dus de impact op de assembly‑grootte is verwaarloosbaar.
 
 ---
 
 **Laatst bijgewerkt:** 2026-02-23  
 **Getest met:** Aspose.Page 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

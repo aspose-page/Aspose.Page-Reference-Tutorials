@@ -81,10 +81,6 @@ url: /th/net/document-conversion/convert-xps-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง XPS เป็น PDF ด้วย Aspose.Page สำหรับ .NET
 
 ## บทนำ
@@ -246,15 +242,8 @@ A: รองรับอย่างเต็มที่ – Aspose.Page for .N
 **ทดสอบด้วย:** Aspose.Page 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [รวมเอกสาร XPS เป็น PDF ด้วย Aspose.Page สำหรับ .NET](/page/net/document-merging/merge-xps-documents-into-pdf/)
 - [สร้างเอกสาร XPS ด้วย Aspose.Page สำหรับ .NET](/page/net/document-creation/create-xps-document/)
 - [Aspose Page Conversion: คู่มือการแปลงเอกสาร](/page/net/document-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

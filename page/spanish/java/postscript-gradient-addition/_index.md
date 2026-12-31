@@ -10,10 +10,6 @@ url: /es/java/postscript-gradient-addition/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un degradado radial – Adición de degradados en PostScript
 
 ## Introducción
@@ -113,10 +109,3 @@ R: Aspose ofrece licencias perpetuas y por suscripción; una licencia de evaluac
 **Última actualización:** 2026-02-10  
 **Probado con:** Aspose.Page for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

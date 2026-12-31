@@ -8,10 +8,6 @@ url: /zh/java/visual-elements/
 weight: 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Visual Brush 添加网格
 
 ## 介绍
@@ -77,13 +73,6 @@ weight: 41
 ### [在 Java 中使用 Visual Brush 添加网格](./add-grid/)
 使用 Aspose.Page 增强 Java 文档的视觉效果！学习如何一步步使用 Visual Brush 添加网格，轻松提升应用程序的吸引力。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## 常见问题
 
 **Q: 创建网格后我可以更改网格颜色吗？**  
@@ -103,6 +92,6 @@ A: 支持。设置刷子的不透明度或线条笔触的不透明度即可实�
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-03-05  
+**测试环境：** Aspose.Page for Java 24.11  
+**作者：** Aspose

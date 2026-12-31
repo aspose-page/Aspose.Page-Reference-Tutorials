@@ -82,10 +82,6 @@ url: /hi/java/file-merging/postscript-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में PS फ़ाइलों से पोस्टस्क्रिप्ट को PDF में कैसे बदलें  
 
 ## परिचय  
@@ -224,9 +220,9 @@ A: प्रश्न पूछने और अनुभव साझा कर
 
 ---  
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Page for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-11-05  
+**परीक्षण किया गया:** Aspose.Page for Java 24.11  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 
@@ -241,10 +237,3 @@ if (suppressErrors) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
