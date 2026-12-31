@@ -120,7 +120,6 @@ Carregue o arquivo EPS, recupere seu pacote XMP existente (ou crie um novo), def
 **Definition anchor:** `EpsInputStream` é a classe Aspose.Page que lê um arquivo EPS a partir de um `Stream` sem carregar todo o documento na memória.
 
 ```csharp
-// ```csharp
 using Aspose.Page.EPS;
 using Aspose.Page.EPS.Device;
 using Aspose.Page.EPS.XMP;
@@ -133,7 +132,6 @@ using System.Text;
 PsDocument representa um documento EPS e fornece acesso ao seu conteúdo e metadados.
 
 ```csharp
-// ```csharp
 // ExStart:3
 string dataDir = "Your Document Directory";
 System.IO.FileStream psStream = new System.IO.FileStream(dataDir + "add_input.eps", System.IO.FileMode.Open, System.IO.FileAccess.Read);
@@ -146,7 +144,6 @@ PsDocument document = new PsDocument(psStream);
 **Definition anchor:** `XmpMetadata` representa o pacote XMP anexado a um arquivo EPS e fornece getters/setters para campos padrão do Dublin Core.
 
 ```csharp
-// ```csharp
 // ExStart:4
 XmpMetadata xmp = document.GetXmpMetadata();
 // ExEnd:4
@@ -159,7 +156,6 @@ Extraia quaisquer metadados de comentários PS existentes e, em seguida, preench
 #### Obter Valor CreatorTool
 
 ```csharp
-// ```csharp
 // ExStart:5
 if (xmp.Contains("xmp:CreatorTool"))
     Console.WriteLine("CreatorTool: " + xmp["xmp:CreatorTool"].ToStringValue());
@@ -169,7 +165,6 @@ if (xmp.Contains("xmp:CreatorTool"))
 #### Obter Valor CreateDate
 
 ```csharp
-// ```csharp
 // ExStart:6
 if (xmp.Contains("xmp:CreateDate"))
     Console.WriteLine("CreateDate: " + xmp["xmp:CreateDate"].ToStringValue());
@@ -179,7 +174,6 @@ if (xmp.Contains("xmp:CreateDate"))
 #### Obter Valor Format
 
 ```csharp
-// ```csharp
 // ExStart:7
 if (xmp.Contains("dc:format"))
     Console.WriteLine("Format: " + xmp["dc:format"].ToStringValue());
@@ -189,7 +183,6 @@ if (xmp.Contains("dc:format"))
 #### Obter Valor Title
 
 ```csharp
-// ```csharp
 // ExStart:8
 if (xmp.Contains("dc:title"))
     Console.WriteLine("Title: " + xmp["dc:title"].ToArray()[0].ToStringValue());
@@ -199,7 +192,6 @@ if (xmp.Contains("dc:title"))
 #### Obter Valor Creator
 
 ```csharp
-// ```csharp
 // ExStart:9
 if (xmp.Contains("dc:creator"))
     Console.WriteLine("Creator: " + xmp["dc:creator"].ToArray()[0].ToStringValue());
@@ -209,7 +201,6 @@ if (xmp.Contains("dc:creator"))
 #### Obter Valor MetadataDate
 
 ```csharp
-// ```csharp
 // ExStart:10
 if (xmp.Contains("xmp:MetadataDate"))
     Console.WriteLine("MetadataDate: " + xmp["xmp:MetadataDate"].ToStringValue());

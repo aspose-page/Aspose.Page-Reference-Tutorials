@@ -114,7 +114,6 @@ EPS 파일을 로드하고 기존 XMP 패킷을 가져오거나 새로 생성한
 **정의:** `EpsInputStream`은 전체 문서를 메모리에 로드하지 않고 `Stream`에서 EPS 파일을 읽는 Aspose.Page 클래스입니다.
 
 ```csharp
-// ```csharp
 using Aspose.Page.EPS;
 using Aspose.Page.EPS.Device;
 using Aspose.Page.EPS.XMP;
@@ -127,7 +126,6 @@ using System.Text;
 PsDocument는 EPS 문서를 나타내며 해당 내용 및 메타데이터에 접근할 수 있습니다.
 
 ```csharp
-// ```csharp
 // ExStart:3
 string dataDir = "Your Document Directory";
 System.IO.FileStream psStream = new System.IO.FileStream(dataDir + "add_input.eps", System.IO.FileMode.Open, System.IO.FileAccess.Read);
@@ -140,7 +138,6 @@ PsDocument document = new PsDocument(psStream);
 **정의:** `XmpMetadata`는 EPS 파일에 첨부된 XMP 패킷을 나타내며 표준 Dublin Core 필드에 대한 getter/setter를 제공합니다.
 
 ```csharp
-// ```csharp
 // ExStart:4
 XmpMetadata xmp = document.GetXmpMetadata();
 // ExEnd:4
@@ -153,7 +150,6 @@ XmpMetadata xmp = document.GetXmpMetadata();
 #### CreatorTool 값 가져오기
 
 ```csharp
-// ```csharp
 // ExStart:5
 if (xmp.Contains("xmp:CreatorTool"))
     Console.WriteLine("CreatorTool: " + xmp["xmp:CreatorTool"].ToStringValue());
@@ -163,7 +159,6 @@ if (xmp.Contains("xmp:CreatorTool"))
 #### CreateDate 값 가져오기
 
 ```csharp
-// ```csharp
 // ExStart:6
 if (xmp.Contains("xmp:CreateDate"))
     Console.WriteLine("CreateDate: " + xmp["xmp:CreateDate"].ToStringValue());
@@ -173,7 +168,6 @@ if (xmp.Contains("xmp:CreateDate"))
 #### Format 값 가져오기
 
 ```csharp
-// ```csharp
 // ExStart:7
 if (xmp.Contains("dc:format"))
     Console.WriteLine("Format: " + xmp["dc:format"].ToStringValue());
@@ -183,7 +177,6 @@ if (xmp.Contains("dc:format"))
 #### Title 값 가져오기
 
 ```csharp
-// ```csharp
 // ExStart:8
 if (xmp.Contains("dc:title"))
     Console.WriteLine("Title: " + xmp["dc:title"].ToArray()[0].ToStringValue());
@@ -193,7 +186,6 @@ if (xmp.Contains("dc:title"))
 #### Creator 값 가져오기
 
 ```csharp
-// ```csharp
 // ExStart:9
 if (xmp.Contains("dc:creator"))
     Console.WriteLine("Creator: " + xmp["dc:creator"].ToArray()[0].ToStringValue());
@@ -203,7 +195,6 @@ if (xmp.Contains("dc:creator"))
 #### MetadataDate 값 가져오기
 
 ```csharp
-// ```csharp
 // ExStart:10
 if (xmp.Contains("xmp:MetadataDate"))
     Console.WriteLine("MetadataDate: " + xmp["xmp:MetadataDate"].ToStringValue());

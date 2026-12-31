@@ -116,7 +116,6 @@ using System.IO;
 **定义锚点：** `EpsInputStream` 是 Aspose.Page 的类，用于从 `Stream` 读取 EPS 文件，而不会将整个文档加载到内存中。
 
 ```csharp
-// ```csharp
 using Aspose.Page.EPS;
 using Aspose.Page.EPS.Device;
 using Aspose.Page.EPS.XMP;
@@ -129,7 +128,6 @@ using System.Text;
 `PsDocument` 表示一个 EPS 文档，并提供对其内容和元数据的访问。
 
 ```csharp
-// ```csharp
 // ExStart:3
 string dataDir = "Your Document Directory";
 System.IO.FileStream psStream = new System.IO.FileStream(dataDir + "add_input.eps", System.IO.FileMode.Open, System.IO.FileAccess.Read);
@@ -142,7 +140,6 @@ PsDocument document = new PsDocument(psStream);
 **定义锚点：** `XmpMetadata` 表示附加在 EPS 文件上的 XMP 包，并提供标准 Dublin Core 字段的 getter/setter。
 
 ```csharp
-// ```csharp
 // ExStart:4
 XmpMetadata xmp = document.GetXmpMetadata();
 // ExEnd:4
@@ -155,7 +152,6 @@ XmpMetadata xmp = document.GetXmpMetadata();
 #### 获取 CreatorTool 值
 
 ```csharp
-// ```csharp
 // ExStart:5
 if (xmp.Contains("xmp:CreatorTool"))
     Console.WriteLine("CreatorTool: " + xmp["xmp:CreatorTool"].ToStringValue());
@@ -165,7 +161,6 @@ if (xmp.Contains("xmp:CreatorTool"))
 #### 获取 CreateDate 值
 
 ```csharp
-// ```csharp
 // ExStart:6
 if (xmp.Contains("xmp:CreateDate"))
     Console.WriteLine("CreateDate: " + xmp["xmp:CreateDate"].ToStringValue());
@@ -175,7 +170,6 @@ if (xmp.Contains("xmp:CreateDate"))
 #### 获取 Format 值
 
 ```csharp
-// ```csharp
 // ExStart:7
 if (xmp.Contains("dc:format"))
     Console.WriteLine("Format: " + xmp["dc:format"].ToStringValue());
@@ -185,7 +179,6 @@ if (xmp.Contains("dc:format"))
 #### 获取 Title 值
 
 ```csharp
-// ```csharp
 // ExStart:8
 if (xmp.Contains("dc:title"))
     Console.WriteLine("Title: " + xmp["dc:title"].ToArray()[0].ToStringValue());
@@ -195,7 +188,6 @@ if (xmp.Contains("dc:title"))
 #### 获取 Creator 值
 
 ```csharp
-// ```csharp
 // ExStart:9
 if (xmp.Contains("dc:creator"))
     Console.WriteLine("Creator: " + xmp["dc:creator"].ToArray()[0].ToStringValue());
@@ -205,7 +197,6 @@ if (xmp.Contains("dc:creator"))
 #### 获取 MetadataDate 值
 
 ```csharp
-// ```csharp
 // ExStart:10
 if (xmp.Contains("xmp:MetadataDate"))
     Console.WriteLine("MetadataDate: " + xmp["xmp:MetadataDate"].ToStringValue());
