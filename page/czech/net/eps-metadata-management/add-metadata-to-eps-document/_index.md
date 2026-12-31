@@ -120,13 +120,11 @@ Načtěte EPS soubor, získejte jeho existující XMP paket (nebo vytvořte nov�
 **Definition anchor:** `EpsInputStream` je třída Aspose.Page, která čte EPS soubor ze `Stream` bez načtení celého dokumentu do paměti.
 
 ```csharp
-// ```csharp
 ```
 
 `PsDocument` představuje EPS dokument a poskytuje přístup k jeho obsahu a metadatům.
 
 ```csharp
-// ```csharp
 // ExStart:3
 string dataDir = "Your Document Directory";
 System.IO.FileStream psStream = new System.IO.FileStream(dataDir + "add_input.eps", System.IO.FileMode.Open, System.IO.FileAccess.Read);
@@ -139,7 +137,6 @@ PsDocument document = new PsDocument(psStream);
 **Definition anchor:** `XmpMetadata` představuje XMP paket připojený k EPS souboru a poskytuje gettery/settery pro standardní pole Dublin Core.
 
 ```csharp
-// ```csharp
 // ExStart:4
 XmpMetadata xmp = document.GetXmpMetadata();
 // ExEnd:4
@@ -152,7 +149,6 @@ Extrahujte jakákoli existující PS komentářová metadata, poté naplňte XMP
 #### Získat hodnotu CreatorTool
 
 ```csharp
-// ```csharp
 // ExStart:5
 if (xmp.Contains("xmp:CreatorTool"))
     Console.WriteLine("CreatorTool: " + xmp["xmp:CreatorTool"].ToStringValue());
@@ -162,7 +158,6 @@ if (xmp.Contains("xmp:CreatorTool"))
 #### Získat hodnotu CreateDate
 
 ```csharp
-// ```csharp
 // ExStart:6
 if (xmp.Contains("xmp:CreateDate"))
     Console.WriteLine("CreateDate: " + xmp["xmp:CreateDate"].ToStringValue());
@@ -172,7 +167,6 @@ if (xmp.Contains("xmp:CreateDate"))
 #### Získat hodnotu Format
 
 ```csharp
-// ```csharp
 // ExStart:7
 if (xmp.Contains("dc:format"))
     Console.WriteLine("Format: " + xmp["dc:format"].ToStringValue());
@@ -182,7 +176,6 @@ if (xmp.Contains("dc:format"))
 #### Získat hodnotu Title
 
 ```csharp
-// ```csharp
 // ExStart:8
 if (xmp.Contains("dc:title"))
     Console.WriteLine("Title: " + xmp["dc:title"].ToArray()[0].ToStringValue());
@@ -192,7 +185,6 @@ if (xmp.Contains("dc:title"))
 #### Získat hodnotu Creator
 
 ```csharp
-// ```csharp
 // ExStart:9
 if (xmp.Contains("dc:creator"))
     Console.WriteLine("Creator: " + xmp["dc:creator"].ToArray()[0].ToStringValue());
@@ -202,7 +194,6 @@ if (xmp.Contains("dc:creator"))
 #### Získat hodnotu MetadataDate
 
 ```csharp
-// ```csharp
 // ExStart:10
 if (xmp.Contains("xmp:MetadataDate"))
     Console.WriteLine("MetadataDate: " + xmp["xmp:MetadataDate"].ToStringValue());
