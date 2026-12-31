@@ -175,6 +175,6 @@ You now have a complete, production‑ready workflow for **how to create XPS** d
 
 ## Related Tutorials
 
-- [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](java/xps-image-manipulation/add-image)
-- [Aspose.Page Java - Add Pages to XPS Tutorial](java/xps-page-manipulation/add-page)
-- [Convert XPS to PDF in Java using Aspose.Page Java](java/file-merging/xps-to-pdf)
+- [How to Add Image to Java XPS Documents – A Simple Guide with Aspose.Page](/page/java/xps-image-manipulation/add-image/)
+- [Aspose.Page Java - Add Pages to XPS Tutorial](/page/java/xps-page-manipulation/add-page/)
+- [Convert XPS to PDF in Java using Aspose.Page Java](/page/java/file-merging/xps-to-pdf/)
