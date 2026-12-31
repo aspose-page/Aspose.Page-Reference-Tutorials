@@ -291,6 +291,6 @@ A: Purchase directly from the Aspose store: [Aspose.Page Buy](https://purchase.a
 
 ## Related Tutorials
 
-[Create XPS Document with Aspose.Page for .NET](page/net/document-creation/create-xps-document)
-[How to Clip XPS with Aspose.Page for .NET](page/net/canvas-manipulation/clippingxps)
-[Convert XPS to PDF with Aspose.Page for .NET](page/net/document-conversion/convert-xps-to-pdf)
+[Create XPS Document with Aspose.Page for .NET](/page/net/document-creation/create-xps-document/)
+[How to Clip XPS with Aspose.Page for .NET](/page/net/canvas-manipulation/clippingxps/)
+[Convert XPS to PDF with Aspose.Page for .NET](/page/net/document-conversion/convert-xps-to-pdf/)
