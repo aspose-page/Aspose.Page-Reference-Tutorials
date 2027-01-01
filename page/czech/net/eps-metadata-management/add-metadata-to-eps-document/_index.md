@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-24
 description: Naučte se, jak přidat metadata do souborů EPS pomocí Aspose.Page pro
   .NET. Tento krok‑za‑krokem průvodce vám ukáže, jak rychle a spolehlivě vložit metadata
